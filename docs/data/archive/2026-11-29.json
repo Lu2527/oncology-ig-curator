@@ -1,0 +1,282 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T12:03:12.635502+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "腫瘤代謝免疫",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-016285",
+      "original_title": "Targeting the lactate-NAT10-LDHA pathway restores antitumor immunity and suppresses diffuse large B-cell lymphoma progression.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【SITC / JITC 突破性研究：靶向乳酸-NAT10-LDHA 代謝軸重塑瀰漫性大 B 細胞淋巴瘤抗腫瘤免疫】\n\n癌症免疫治療學會（SITC）官方旗艦期刊《Journal for Immunotherapy of Cancer》（JITC）發表最新基礎與轉譯腫瘤學研究，深入探討瀰漫性大 B 細胞淋巴瘤（Diffuse Large B-Cell Lymphoma, DLBCL）中腫瘤源性乳酸（Tumor-derived lactate）如何驅動惡性進展並塑造免疫抑制微環境。研究團隊結合定量蛋白質體學與乙醯化 RNA 免疫沉澱定序，揭示了乳酸透過蛋白質乳酸化修飾與 RNA 乙醯化交互作用的核心路徑，並成功開發靶向 N-乙醯轉移酶 10（NAT10）與乳酸脫氫酶 A（LDHA）之奈米遞送系統，有效恢復抗腫瘤免疫反應。\n\n■ 核心作用機制：\n1. 代謝微環境重塑：腫瘤細胞分泌之高濃度乳酸累積於腫瘤微環境（TME），不僅作為能量代謝副產物，更直接參與蛋白質乳酸化修飾（Lactylation），干擾免疫細胞正常效應功能。\n2. 表觀轉錄組調控：透過 RNA 定序與乙醯化 RNA 免疫沉澱定序分析，證實乳酸訊號與 NAT10 介導之 RNA 乙醯化及 LDHA 代謝迴路緊密耦合，加速淋巴瘤細胞增殖與免疫逃脫。\n3. 奈米標靶干預：研究設計聚乙烯亞胺/PC7A（Polyethyleneimine/PC7A）奈米顆粒載體，精準阻斷 NAT10 或 LDHA 活性，在體內與體外模型中雙重抑制腫瘤生長並活化抗腫瘤免疫。\n\n■ 臨床轉譯與研究展望：\n本研究闡明了 DLBCL 表型異質性背後的代謝與表觀遺傳交叉調控機制，證明干預「乳酸-NAT10-LDHA」正向回饋迴路可有效解除微環境免疫抑制，為復發或難治型淋巴瘤提供結合代謝標靶與免疫奈米醫學之新興治療策略。\n\n■ 資料來源 (References)：\n1. Guo X, Liu W, Xing X, Jia H, Wei Y, Zhang A, et al. Targeting the lactate-NAT10-LDHA pathway restores antitumor immunity and suppresses diffuse large B-cell lymphoma progression. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-016285\n2. SITC (癌症免疫治療學會) / JITC. Targeting the lactate-NAT10-LDHA pathway restores antitumor immunity and suppresses diffuse large B-cell lymphoma progression.. https://doi.org/10.1136/jitc-2026-016285\n\n#SITC #JITC #瀰漫性大B細胞淋巴瘤 #DLBCL #腫瘤微環境 #乳酸代謝 #NAT10 #腫瘤免疫學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SITC 腫瘤免疫研究",
+          "headline": "靶向乳酸與 NAT10 代謝軸\n逆轉微環境免疫抑制並\n阻斷大 B 細胞淋巴瘤進展",
+          "subheadline": "PC7A 奈米遞送系統雙重干預 LDHA 與 RNA 乙醯化之機制解析",
+          "meta_badge": "研究焦點：瀰漫性大 B 細胞淋巴瘤 (DLBCL)",
+          "footer": "資料來源：Guo et al. SITC / Journal for immunotherapy of cancer (20"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "腫瘤源性乳酸如何透過\n表觀轉錄組削弱抗腫瘤免疫？",
+          "points": [
+            "蛋白質乳酸化：高濃度腫瘤源性乳酸誘導胞內特定蛋白質發生乳酸化修飾，驅動淋巴瘤惡性表型",
+            "RNA 乙醯化：活化 N-乙醯轉移酶 10（NAT10）調控下游基因轉錄穩定性，維持高糖解代謝狀態",
+            "正向代謝迴路：LDHA 持續催化乳酸生成並外排至微環境，抑制免疫效應細胞浸潤與毒殺活性"
+          ],
+          "footer": "資料來源：Guo et al. SITC / Journal for immunotherapy of cancer (20"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "多體學定序與奈米載體\n如何驗證標靶治療潛力？",
+          "points": [
+            "多體學圖譜分析：結合定量蛋白質體學與乙醯化 RNA 免疫沉澱定序，精準鑑定差異調控靶點",
+            "奈米遞送系統：建構聚乙烯亞胺/PC7A 奈米顆粒，專一性靶向抑制腫瘤組織內 NAT10 或 LDHA",
+            "免疫功能恢復：於體內外實驗證實阻斷該代謝軸可顯著減緩淋巴瘤增殖並重建抗腫瘤免疫微環境"
+          ],
+          "footer": "資料來源：Guo et al. SITC / Journal for immunotherapy of cancer (20"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "串聯代謝重編程與表觀遺傳\n開創淋巴瘤免疫治療新靶點",
+          "summary": "本研究首次於瀰漫性大 B 細胞淋巴瘤中確立「乳酸-NAT10-LDHA」代謝與表觀轉錄組調控軸，揭示腫瘤源性乳酸誘導免疫逃脫的深層分子機制，並透過 PC7A 奈米系統驗證靶向該路徑之高度可行性。",
+          "cta": "後續觀察：NAT10/LDHA 奈米製劑合併免疫檢查點抑制劑於臨床前淋巴瘤模型之協同療效",
+          "footer": "資料來源：Guo et al. SITC / Journal for immunotherapy of cancer (20"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "腫瘤微環境",
+      "source_name": "ScienceDaily Cancer News",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063318.htm",
+      "original_title": "New cancer drug tears down tumors’ walls and unleashes the immune system",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【《Cancer Cell》重磅突破：基質感知型 TGF-β 阻斷劑重編程 CAF-骨髓細胞微環境以誘導持久抗腫瘤免疫】\n\n發表於頂尖期刊《Cancer Cell》的最新跨國轉譯研究中，由韓國 MedPacto 與美國凱斯西儲大學醫學院（Case Western Reserve University）等團隊合作，開發出一種具「基質感知（Stroma-sensing）」特性的新型轉化生長因子-β（TGF-β）阻斷藥物。實體腫瘤（如胰臟癌、乳癌、大腸癌與肺癌）常被緻密的纖維化基質包圍，阻礙 T 細胞浸潤並導致免疫治療失效；該實驗性藥物能從腫瘤內部瓦解此物理與免疫屏障，在動物模型中展現卓越的腫瘤清除能力。\n\n■ 核心作用機制：\n1. 突破纖維化屏障：實體腫瘤周圍由癌症相關纖維母細胞（CAFs）構築出高密度瘢痕樣組織，新藥能專一性感知基質環境並阻斷 TGF-β 訊號傳導，瓦解腫瘤防禦外牆。\n2. 微環境雙重重編程：精準重塑癌症相關纖維母細胞與骨髓源性免疫抑制細胞（CAF-myeloid niches）之交互作用網絡，將免疫排斥型（冷腫瘤）轉化為高度發炎型微環境。\n3. 跨癌種免疫記憶：解除基質屏障後，大量效應 T 細胞得以深入腫瘤核心進行毒殺，並建立長效型全身性免疫記憶，甚至能抵禦不同類型腫瘤細胞的後續攻擊。\n\n■ 臨床轉譯與研究展望：\n此項基質感知型 TGF-β 阻斷策略在小鼠模型中不僅完全消除高侵襲性胰臟腫瘤、阻止乳癌轉移，更使原先對免疫檢查點抑制劑具抗藥性的實體腫瘤重新產生敏感性，為攻克高基質占比之難治型實體癌提供極具潛力的臨床轉譯方向。\n\n■ 資料來源 (References)：\n1. Kang DW, Bae JB, Yoo S, Kim H, Kim P, Mo J, et al. A stroma-sensing TGF-β blockade reprograms CAF-myeloid niches to induce durable tumor immunity. Cancer Cell. 2026. https://doi.org/10.1016/j.ccell.2026.10.007\n2. ScienceDaily Cancer News. New cancer drug tears down tumors’ walls and unleashes the immune system. https://www.sciencedaily.com/releases/2026/11/261126063318.htm\n\n#CancerCell #腫瘤微環境 #TGFbeta #癌症相關纖維母細胞 #胰臟癌 #乳癌轉移 #免疫記憶 #實體腫瘤",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "微環境標靶突破",
+          "headline": "基質感知型 TGF-β 阻斷劑\n瓦解實體腫瘤纖維化屏障\n誘導持久抗腫瘤免疫記憶",
+          "subheadline": "重編程 CAF 與骨髓細胞微環境以克服胰臟癌及乳癌免疫抗藥性",
+          "meta_badge": "研究焦點：高基質實體腫瘤免疫微環境重塑",
+          "footer": "資料來源：Kang et al. Cancer Cell (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "基質感知型藥物如何瓦解\n實體腫瘤的免疫防禦高牆？",
+          "points": [
+            "纖維基質解構：針對腫瘤外圍緻密瘢痕樣組織，專一性阻斷 TGF-β 路徑以軟化物理性防禦屏障",
+            "生態位重編程：調控癌症相關纖維母細胞與骨髓細胞（CAF-myeloid）交互作用，解除免疫抑制",
+            "T 細胞深度浸潤：消除基質阻隔後促使毒殺型 T 細胞長驅直入腫瘤核心，全面啟動免疫清除"
+          ],
+          "footer": "資料來源：Kang et al. Cancer Cell (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "動物模型中展現哪些跨癌種\n腫瘤清除與免疫記憶效益？",
+          "points": [
+            "清除胰臟腫瘤：於小鼠模型中成功根除高侵襲性胰臟癌病灶，並有效阻斷乳癌細胞遠端轉移",
+            "逆轉免疫抗藥：使原本對免疫療法無反應之抗藥性實體腫瘤，重新對免疫攻擊產生高度敏感性",
+            "長效交叉保護：誘導持久性全身免疫記憶，保護實驗動物免於後續同源甚至異源腫瘤之復發挑戰"
+          ],
+          "footer": "資料來源：Kang et al. Cancer Cell (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從單純激活免疫細胞邁向\n瓦解腫瘤基質生態位屏障",
+          "summary": "傳統免疫療法在多數實體腫瘤中受限於緻密基質造成的 T 細胞排斥；本研究證實透過基質感知型 TGF-β 阻斷劑重編程 CAF-骨髓細胞微環境，可從根本拆解腫瘤防禦工事並建立跨癌種長效免疫保護。",
+          "cta": "後續觀察：該基質感知型 TGF-β 抑制劑進入第一期臨床試驗之安全性與聯合免疫治療客觀緩解率",
+          "footer": "資料來源：Kang et al. Cancer Cell (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "轉移分子機制",
+      "source_name": "ScienceDaily Cancer News",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126063326.htm",
+      "original_title": "MIT scientists discover a hidden switch that helps colon cancer spread",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【《Science》重大發現：麻省理工學院揭示神經醯胺合成透過 YAP1 再生程式驅動大腸直腸癌肝轉移】\n\n麻省理工學院（MIT）生物學系與幹細胞研究中心團隊於頂尖期刊《Science》發表最新癌症轉移機制研究，揭開大腸直腸癌（Colorectal Cancer, CRC）擴散至肝臟等遠端器官的關鍵分子開關。研究發現，高脂飲食會刺激小鼠體內特定脂質分子「神經醯胺（Ceramides）」的合成，進而活化原本負責受損組織修復的 YAP1 再生基因程式；癌細胞藉此劫持組織再生機制，獲得強大的增殖、遷移與遠端器官定殖能力。\n\n■ 核心作用機制：\n1. 劫持組織修復程式：YAP1 蛋白在正常生理狀態下負責調控腸道組織受損後的再生修復，大腸癌細胞透過異常活化 YAP1 轉錄計畫，取得在異地器官存活與增殖的優勢。\n2. 脂質代謝驅動開關：高脂飲食顯著提升體內神經醯胺（Ceramides）的生物合成通量，神經醯胺作為上游關鍵訊號分子，直接觸發癌細胞內 YAP1 驅動之再生與轉移程式。\n3. 酵素標靶阻斷轉移：當研究團隊透過基因或藥物手段抑制負責合成神經醯胺的關鍵酵素時，腫瘤細胞便無法啟動 YAP1 再生程式，進而在很大程度上失去於肝臟建立轉移病灶的能力。\n\n■ 臨床轉譯與研究展望：\n遠端器官（尤其是肝臟）轉移是大腸直腸癌患者死亡的首要原因。本研究確立了「飲食脂質－神經醯胺合成酶－YAP1 再生路徑」為具成藥潛力（Druggable）的轉移控制軸，未來開發靶向神經醯胺合成酵素之抑制劑，有望成為預防大腸直腸癌術後肝轉移的全新輔助治療策略。\n\n■ 資料來源 (References)：\n1. Goswami S, Zhang Q, Yildiz AB, Das Adhikari U, Raghawan AK, Bulliard M, et al. Ceramide synthesis mediates colorectal cancer metastasis through a YAP-driven regenerative program. Science. 2026. https://doi.org/10.1126/science.adw8520\n2. ScienceDaily Cancer News. MIT scientists discover a hidden switch that helps colon cancer spread. https://www.sciencedaily.com/releases/2026/11/261126063326.htm\n\n#Science #MIT #大腸直腸癌 #癌症轉移 #肝轉移 #YAP1 #神經醯胺 #腫瘤代謝",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "轉移機制突破",
+          "headline": "神經醯胺合成活化 YAP1\n劫持組織再生修復程式\n驅動大腸直腸癌肝臟轉移",
+          "subheadline": "MIT 團隊揭示高脂飲食促進癌症擴散之可成藥代謝標靶路徑",
+          "meta_badge": "研究焦點：大腸直腸癌 (CRC) 肝轉移代謝調控",
+          "footer": "資料來源：Goswami et al. Science (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "高脂飲食與神經醯胺如何\n開啟大腸癌遠端轉移開關？",
+          "points": [
+            "脂質訊號放大：高脂飲食促使體內大量生成脂肪酸衍生物「神經醯胺」，重塑腫瘤代謝微環境",
+            "劫持再生程式：神經醯胺活化關鍵轉錄調控因子 YAP1，開啟原本用於受損組織癒合的基因程式",
+            "遠端器官定殖：癌細胞利用 YAP1 驅動之再生潛能強化遷移能力，成功跨越屏障於肝臟建立轉移灶"
+          ],
+          "footer": "資料來源：Goswami et al. Science (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "阻斷神經醯胺合成酵素能否\n有效預防大腸癌肝轉移？",
+          "points": [
+            "飲食干預驗證：於小鼠模型證實高脂飲食顯著提高神經醯胺濃度並加速大腸癌細胞向肝臟擴散",
+            "酵素活性抑制：關閉負責製造神經醯胺之關鍵合成酵素後，腫瘤細胞即無法啟動 YAP1 再生開關",
+            "阻斷肝臟播種：缺乏神經醯胺訊號之大腸癌細胞在體內實驗中大幅喪失於肝臟形成轉移腫瘤的能力"
+          ],
+          "footer": "資料來源：Goswami et al. Science (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "鎖定神經醯胺合成酵素\n開創預防大腸癌轉移新策略",
+          "summary": "本研究首次將飲食脂質代謝（神經醯胺合成）與幹細胞組織再生路徑（YAP1）直接連結，闡明大腸直腸癌發生致命性肝轉移的分子開關，並證實神經醯胺合成酵素為極具成藥潛力的抗轉移新靶點。",
+          "cta": "後續觀察：特異性神經醯胺合成酶抑制劑之藥物開發及其於高風險大腸癌轉移預防之臨床前評估",
+          "footer": "資料來源：Goswami et al. Science (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "黏膜免疫防禦",
+      "source_name": "ScienceDaily Cancer News",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261123005348.htm",
+      "original_title": "Scientists discover a hidden gut defense that could prevent colon cancer",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【《Nature》突破性發現：洛克斐勒大學證實腸道免疫球蛋白 A（IgA）可直接抑制上皮細胞過度增殖以預防大腸癌】\n\n洛克斐勒大學（Rockefeller University）黏膜免疫學實驗室於頂尖期刊《Nature》發表最新研究，揭示消化道中含量最豐富的天然抗體「免疫球蛋白 A（Immunoglobulin A, IgA）」除了抵禦病原體外，更是防止大腸直腸癌發生的關鍵內源性防線。研究發現，缺乏 IgA 的基因改造小鼠發生大腸腫瘤的數量是正常小鼠的兩倍以上；更令人振奮的是，透過口服補充 IgA 即可完全消除此一額外致癌風險。\n\n■ 核心作用機制：\n1. 直接結合腸道上皮：過去認為 IgA 主要功能為中和腸道微生物與毒素，本研究發現 IgA 能直接附著於腸道內襯的上皮細胞（Intestinal epithelial cells）表面，發揮非典型之生理調控功能。\n2. 抑制異常細胞分裂：IgA 與腸道上皮細胞結合後，能主動調節並約束上皮細胞的生長與分裂速率，防止因失控性細胞增殖（Uncontrolled cell division）而演變為早期腫瘤病灶。\n3. 口服抗體逆轉風險：在缺乏內源性 IgA 的小鼠模型中，大腸腫瘤發生率暴增逾 2 倍；然而當研究團隊以口服方式給予外源性 IgA 後，小鼠腸道上皮增殖恢復受控，升高的腫瘤風險隨之消失。\n\n■ 臨床轉譯與研究展望：\n多數腫瘤學研究聚焦於摧毀已成形的惡性腫瘤，本研究則從「癌症初級預防（Cancer interception）」角度出發，證明黏膜天然免疫分子具備直接調控上皮組織恆定的抑癌功能，為高風險族群開發口服 IgA 生物製劑以預防大腸癌開闢了全新途徑。\n\n■ 資料來源 (References)：\n1. Donaldson GP, Lima dos Reis G, Saad M, Wichmann C, Mamede I, Chen G, et al. Suppression of epithelial proliferation and tumorigenesis by IgA. Nature. 2026. https://doi.org/10.1038/s41586-026-11264-2\n2. ScienceDaily Cancer News. Scientists discover a hidden gut defense that could prevent colon cancer. https://www.sciencedaily.com/releases/2026/11/261123005348.htm\n\n#Nature #洛克斐勒大學 #大腸直腸癌 #黏膜免疫 #免疫球蛋白A #IgA #癌症預防 #腸道上皮",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "黏膜免疫突破",
+          "headline": "腸道天然抗體 IgA 直接約束\n上皮細胞失控性分裂增殖\n缺乏時大腸腫瘤發生率倍增",
+          "subheadline": "洛克斐勒大學證實口服補充 IgA 可逆轉小鼠腸道致癌風險",
+          "meta_badge": "研究焦點：腸道黏膜免疫與大腸癌初級預防",
+          "footer": "資料來源：Donaldson et al. Nature (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "免疫球蛋白 A 如何在腸道中\n扮演天然抑癌防禦角色？",
+          "points": [
+            "上皮細胞附著：分泌型 IgA 直接結合於腸道內襯上皮細胞表面，建立跨免疫與上皮之直接對話",
+            "約束細胞分裂：主動調控腸道上皮細胞週期與生長訊號，防止細胞分裂速率過快引發癌前病變",
+            "維持組織恆定：在不依賴殺傷性免疫反應的前提下，透過天然抗體物理與訊號作用抑制腫瘤發生"
+          ],
+          "footer": "資料來源：Donaldson et al. Nature (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "基因剔除與口服補充實驗\n呈現哪些關鍵定量證據？",
+          "points": [
+            "腫瘤數量倍增：基因缺乏 IgA 之小鼠模型，其大腸腫瘤生成數量高達正常對照組小鼠的 2 倍以上",
+            "增殖失控驗證：缺乏 IgA 保護的腸道內襯細胞呈現顯著加速之分裂表型，大幅提高致癌敏感性",
+            "口服給藥逆轉：對 IgA 缺陷小鼠進行口服 IgA 補充治療，成功消除額外增加的大腸腫瘤發生風險"
+          ],
+          "footer": "資料來源：Donaldson et al. Nature (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從腫瘤成形後毒殺轉向\n黏膜抗體早期攔截癌變",
+          "summary": "本研究顛覆了對腸道抗體僅具抗感染功能的傳統認知，證實 IgA 能直接附著於腸道上皮並抑制過度增殖，且口服補充即可逆轉致癌風險，為大腸直腸癌的早期微環境攔截與預防醫學立下重要里程碑。",
+          "cta": "後續觀察：人類發炎性腸道疾病或家族性息肉症高風險族群之黏膜 IgA 水平與預防性介入評估",
+          "footer": "資料來源：Donaldson et al. Nature (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "癌症基因體學",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.3390/ijms272210442",
+      "original_title": "Divergent Driver Mutation Frequencies and an Exploratory Prognostic Genomic Score in Colorectal Cancer: A Cohort Study from Kazakhstan.",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【AACR Project GENIE 跨群體比對研究：中亞哈薩克大腸直腸癌世代展現獨特驅動突變頻率與預後基因組評分】\n\n大腸直腸癌（Colorectal Cancer, CRC）在不同族裔與地理群體間具有高度基因體異質性，然而中亞族群在過往大型癌症基因組計畫中長期缺乏代表性。最新發表於《International Journal of Molecular Sciences》的研究利用靶向次世代定序（Targeted NGS, TruSight Oncology 500），剖析了哈薩克大腸直腸癌患者之體細胞突變圖譜，並與美國癌症研究協會（AACR）旗下的 Project GENIE 資料庫（770 例 CRC 參考世代）進行深度比對。\n\n■ 研究核心發現：\n1. 核心驅動突變分布：在哈薩克大腸直腸癌世代（n=32）中，最常發生體細胞突變的驅動基因依序為 TP53（53%）、APC（50%）以及 KRAS（44%），確立其主要致癌路徑骨架。\n2. 跨世代顯著差異：與 AACR Project GENIE 參考世代相比，哈薩克患者展現出顯著較高的 GNAS 基因變異頻率（達 19%），而傳統 APC 抑癌基因突變頻率則相對較低，反映出獨特的地域分子亞型特徵。\n3. 共突變與預後評分：共現性分析（Co-occurrence analysis）揭示了特定的複發性驅動基因組合模式，研究團隊據此建立探索性預後基因組評分（Exploratory Prognostic Genomic Score），協助進行精準風險分層。\n\n■ 臨床轉譯與研究展望：\n本研究透過與 AACR GENIE 大型真實世界基因體資料庫的對照，證實特定地域族群之大腸直腸癌具有差異化的驅動突變頻率（如高比例 GNAS 突變），凸顯在制定精準標靶治療策略與生物標記檢測面板時納入多元族裔基因體數據之必要性。\n\n■ 資料來源 (References)：\n1. Aitkulova A, Daniyarov A, Rakhimova S, Yerezhepov D, Akilzhanova A, Sarbassov D. Divergent Driver Mutation Frequencies and an Exploratory Prognostic Genomic Score in Colorectal Cancer: A Cohort Study from Kazakhstan. International journal of molecular sciences (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.3390/ijms272210442\n2. AACR (美國癌症研究協會) / Cancer Discovery. Divergent Driver Mutation Frequencies and an Exploratory Prognostic Genomic Score in Colorectal Cancer: A Cohort Study from Kazakhstan.. https://doi.org/10.3390/ijms272210442\n\n#AACR #ProjectGENIE #大腸直腸癌 #次世代定序 #驅動突變 #GNAS #KRAS #精準醫療",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR GENIE 基因體比對",
+          "headline": "跨族群大腸癌基因定序揭示\nGNAS 突變高達 19% 且\nAPC 變異頻率顯著差異化",
+          "subheadline": "靶向 NGS 圖譜對照 AACR Project GENIE 資料庫之預後模型解析",
+          "meta_badge": "研究設計：TSO500 定序與 GENIE 世代對照",
+          "footer": "資料來源：Aitkulova et al. AACR / International journal of molecula"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "基因圖譜",
+          "headline": "跨群體次世代定序如何解析\n大腸直腸癌體細胞突變異質性？",
+          "points": [
+            "深度靶向定序：採用 TruSight Oncology 500 (TSO500) 檢測面板，全面描繪腫瘤體細胞突變景觀",
+            "國際數據對標：將中亞地域世代數據與 AACR Project GENIE 資料庫之 770 例大腸癌進行比對",
+            "共現模式分析：解析多重驅動基因之共同突變規律，建構探索性預後基因組評分模型"
+          ],
+          "footer": "資料來源：Aitkulova et al. AACR / International journal of molecula"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "與 AACR GENIE 資料庫相比\n驅動基因突變頻率有何差異？",
+          "points": [
+            "三大高頻突變：世代中最常見之基因變異依序為 TP53（53%）、APC（50%）與 KRAS（44%）",
+            "GNAS 顯著富集：高達 19% 患者攜帶 GNAS 基因變異，顯著高於 AACR GENIE 參考世代之頻率",
+            "APC 比例偏低：相較於歐美為主的 GENIE 資料庫，此特定世代之 APC 突變占比呈現明顯下降"
+          ],
+          "footer": "資料來源：Aitkulova et al. AACR / International journal of molecula"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "填補多元族裔基因體空白\n優化大腸癌精準風險分層",
+          "summary": "本研究結合 TSO500 深度定序與 AACR Project GENIE 資料庫比對，證實不同地域群體之大腸直腸癌存在顯著的驅動基因頻率差異（如 GNAS 富集與 APC 降低），為發展跨族裔精準預後評分提供關鍵實證。",
+          "cta": "後續觀察：GNAS 高頻突變亞型對現行標準化療與 EGFR/KRAS 標靶治療反應率之大型世代驗證",
+          "footer": "資料來源：Aitkulova et al. AACR / International journal of molecula"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
