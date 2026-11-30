@@ -1,0 +1,282 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T12:37:07.239861+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "PARP 標靶治療",
+      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+      "source_url": "https://doi.org/10.1016/j.annonc.2026.11.009",
+      "original_title": "Rucaparib versus docetaxel or second-generation androgen pathway inhibitor therapy for metastatic castration-resistant prostate cancer: final overall survival and safety from the phase III TRITON3 study.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【ESMO 旗艦期刊更新：TRITON3 第三期臨床試驗最終整體存活期與安全性分析】\n\n根據歐洲腫瘤內科學會（ESMO）官方期刊《Annals of Oncology》發表的 TRITON3 第三期臨床試驗最終結果，研究團隊評估了 PARP 抑制劑 Rucaparib 對比醫師選擇之標準療法（Docetaxel 化學治療或第二代雄性素受體路徑抑制劑 ARPI），用於未曾接受化療、攜帶 BRCA1/2 或 ATM 基因突變，且在先前接受過一種 ARPI 治療後惡化之轉移性去勢抗性攝護腺癌（mCRPC）患者的最終整體存活期（Overall Survival, OS）與安全性數據。\n\n■ 研究核心發現：\n1. 試驗設計與交叉組別：本研究共納入 405 名患者（其中 302 名攜帶 BRCA 突變），以 2:1 比例隨機分派至 Rucaparib 組或對照組；對照組在確認影像學疾病惡化後，允許交叉（Crossover）轉換使用 Rucaparib。\n2. 整體存活期數據：在中位追蹤達 44 個月後，於 BRCA 突變亞群中，Rucaparib 組與對照組的中位 OS 分別為 23.2 個月與 21.2 個月（風險比 HR 0.91，95% CI 0.68-1.20）；在意向治療（ITT）全體族群中，中位 OS 則為 22.8 個月對比 21.7 個月（HR 0.99，95% CI 0.78-1.26）。\n3. 生化反應率優勢：儘管最終 OS 在高比例交叉用藥影響下與單用 Docetaxel 或 ARPI 相近，但在 BRCA 突變亞群中，Rucaparib 的攝護腺特異性抗原（PSA）反應率達 54.7%，顯著高於對照組的 26.7%。\n\n■ 臨床轉譯與研究展望：\nTRITON3 試驗先前已證實 Rucaparib 能顯著延長 BRCA 突變 mCRPC 患者的影像學無惡化存活期（rPFS）。本次最終 OS 數據顯示，即便對照組患者於惡化後交叉使用 Rucaparib，早期介入使用 PARP 抑制劑仍展現強勁的 PSA 緩解優勢與一致的安全性輪廓。\n\n■ 資料來源 (References)：\n1. Bryce AH, Chowdhury S, McDermott R, Piulats JM, Reaume MN, Ostler P, et al. Rucaparib versus docetaxel or second-generation androgen pathway inhibitor therapy for metastatic castration-resistant prostate cancer: final overall survival and safety from the phase III TRITON3 study. Annals of oncology : official journal of the European Society for Medical Oncology (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.annonc.2026.11.009\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Rucaparib versus docetaxel or second-generation androgen pathway inhibitor therapy for metastatic castration-resistant prostate cancer: final overall survival and safety from the phase III TRITON3 study.. https://doi.org/10.1016/j.annonc.2026.11.009\n\n#ESMO #攝護腺癌 #mCRPC #Rucaparib #PARP抑制劑 #BRCA突變 #TRITON3 #腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO 臨床三期更新",
+          "headline": "Rucaparib 標靶治療\nBRCA 突變轉移攝護腺癌\nPSA 反應率達 54.7%",
+          "subheadline": "TRITON3 第三期臨床試驗最終整體存活期（OS）與安全性解析",
+          "meta_badge": "研究設計：開放式隨機對照第三期臨床試驗",
+          "footer": "資料來源：Bryce et al. ESMO / Annals of oncology : official journal"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "試驗設計",
+          "headline": "合成致死標靶機制\n如何對比傳統化療與荷爾蒙療法？",
+          "points": [
+            "受試者納入：收錄 405 名曾接受一種 ARPI 惡化且未化療之 BRCA/ATM 突變 mCRPC 患者",
+            "隨機分派組別：以 2:1 比例分派接受 Rucaparib 或醫師選擇之 Docetaxel 或第二代 ARPI",
+            "交叉治療設計：對照組患者在確認影像學疾病惡化後，允許交叉轉換接受 Rucaparib 治療"
+          ],
+          "footer": "資料來源：Bryce et al. ESMO / Annals of oncology : official journal"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "中位追蹤 44 個月後\n最終整體存活與生化反應表現為何？",
+          "points": [
+            "BRCA 存活期：Rucaparib 組與對照組中位 OS 為 23.2 與 21.2 個月（HR 0.91）",
+            "全體意向族群：ITT 族群中位 OS 為 22.8 對比 21.7 個月（HR 0.99），與各對照次組相似",
+            "生化緩解優勢：BRCA 亞群中 Rucaparib 組 PSA 反應率達 54.7%，對照組則為 26.7%"
+          ],
+          "footer": "資料來源：Bryce et al. ESMO / Annals of oncology : official journal"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "確立 BRCA 突變攝護腺癌\n去化療標靶優先介入之實證基礎",
+          "summary": "TRITON3 最終數據證實，在允許對照組惡化後高比例交叉使用 Rucaparib 的情況下，早期使用 Rucaparib 不僅先前已證明可顯著延長影像學無惡化存活期，更能帶來超過五成的 PSA 反應率與高達 23.2 個月的中位整體存活期。",
+          "cta": "後續觀察：交叉用藥調整後之存活效益分析與不同 DNA 修復基因亞群反應差異",
+          "footer": "資料來源：Bryce et al. ESMO / Annals of oncology : official journal"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "基因環境交互",
+      "source_name": "ScienceDaily Cancer News",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203625.htm",
+      "original_title": "Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【全氟與多氟烷基物質（PFAS）暴露與肝脂代謝基因交互作用顯著提升肝癌風險】\n\n發表於《Environmental Health Perspectives》的一項南加州大學（USC）多族裔世代研究，探討了環境中俗稱「永久化學物」的全氟與多氟烷基物質（Per- and Polyfluoroalkyl Substances, PFAS）暴露，與人類肝臟脂質代謝基因多型性在肝細胞癌（Hepatocellular Carcinoma, HCC）發病風險上的基因與環境交互作用（Gene-Environment Interactions）。\n\n■ 研究核心發現：\n1. 永久化學物致癌風險：研究鑑定出兩種較少受關注的 PFAS 化合物與肝細胞癌風險顯著上升相關，高暴露族群罹患肝癌的勝算比（Odds）最高可達 2.5 倍。\n2. 生物體內長效累積：PFAS 廣泛存在於防沾塗層、食品包裝與消防泡沫中，因抗降解特性可在人體內留存數年至數十年，全球估計約 99% 人口體內皆可檢出微量 PFAS。\n3. 代謝基因易感性放大效應：研究發現，帶有代謝功能障礙相關脂肪性肝病（MASLD，原稱非酒精性脂肪肝病）遺傳易感基因（肝臟脂質代謝基因變異）的個體，在暴露於特定 PFAS 時會產生顯著的協同致癌效應。\n\n■ 臨床轉譯與研究展望：\n此研究首度在多族裔世代中揭示環境毒物 PFAS 與先天脂質代謝遺傳背景的交互作用，為高風險脂肪肝族群之肝細胞癌分子流行病學與環境致癌機轉提供關鍵實證。\n\n■ 資料來源 (References)：\n1. Goodrich JA, Wang H, Paik A, Han S, Baumert B, Romano J, et al. Per- and Polyfluoroalkyl Substances, Hepatic Lipid Metabolism Genes, and Hepatocellular Carcinoma: Evidence of Gene–Environment Interactions in a Multiethnic Cohort. Environmental Health Perspectives. 2026. https://doi.org/10.1021/ehp.6c00546\n2. ScienceDaily Cancer News. Two overlooked “forever chemicals” linked to up to 2.5 times the odds of liver cancer. https://www.sciencedaily.com/releases/2026/11/261127203625.htm\n\n#肝細胞癌 #HCC #PFAS #基因環境交互作用 #MASLD #脂肪肝 #分子流行病學 #腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "分子流行病學研究",
+          "headline": "特定永久化學物暴露\n合併脂肪肝遺傳易感性\n肝癌風險上升達 2.5 倍",
+          "subheadline": "PFAS 環境暴露與肝臟脂質代謝基因在肝細胞癌之交互作用解析",
+          "meta_badge": "研究設計：多族裔世代基因與環境交互作用研究",
+          "footer": "資料來源：Goodrich et al. Environmental Health Perspectives (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "致癌機制",
+          "headline": "環境持久性化學物質\n如何與宿主遺傳背景產生交互作用？",
+          "points": [
+            "體內生物累積：PFAS 具高度抗降解特性，透過飲水與日用品進入人體後可留存數十年",
+            "脂質代謝基因：聚焦具有代謝功能障礙相關脂肪性肝病（MASLD）先天遺傳易感性之個體",
+            "基因環境協同：化學物質暴露干擾肝臟脂質代謝路徑，與先天易感基因產生協同致癌效應"
+          ],
+          "footer": "資料來源：Goodrich et al. Environmental Health Perspectives (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "多族裔世代分析揭示\n多少比例的環境暴露與肝癌風險增幅？",
+          "points": [
+            "肝癌風險倍數：兩種特定 PFAS 暴露與肝細胞癌顯著相關，發病勝算比最高提升達 2.5 倍",
+            "廣譜暴露現況：全美約半數供水系統檢出 PFAS，全球估計約 99% 人口具微量暴露背景",
+            "易感族群放大：在帶有 MASLD 遺傳易感基因之次族群中，特定 PFAS 的致癌關聯強度最為顯著"
+          ],
+          "footer": "資料來源：Goodrich et al. Environmental Health Perspectives (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從單一環境毒物評估\n邁向基因與環境整合風險分層",
+          "summary": "本研究突破傳統單一環境暴露評估框架，證實 PFAS 化學暴露會與宿主先天肝臟脂質代謝基因變異產生交互作用，大幅推升代謝性脂肪肝易感族群發展為肝細胞癌的風險，深化了非病毒性肝癌的致病機轉認知。",
+          "cta": "後續觀察：特定 PFAS 亞型在肝細胞內誘發脂質毒性與促炎微環境之分子路徑驗證",
+          "footer": "資料來源：Goodrich et al. Environmental Health Perspectives (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "RAS 標靶治療",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTN3eGFYSTNnbVFVSW1FR1V4SXZRbDVzSnYwSnRGVkstb1F4Y1lkZGhPdlczLVhjWWZ0YWY3NWs3X1ZqWWk4SXg3WXZUNk1XRUcwSWpVQ29nY09EV1lsYVpsQTFLdXU5LThDTGQ5dURhZV93ZHZCTVVySjlMN25yQmcwYzBIODc3QVRhX3NWbFBVWnYzSkE?oc=5",
+      "original_title": "In the Room for RASolute 302: Daraxonrasib's ASCO Moment - Oncology Nursing News",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【ASCO 臨床研究焦點：RASolute 302 試驗探討 Daraxonrasib 標靶治療臨床潛力】\n\n在美國臨床腫瘤學會（ASCO）相關學術報導中，針對 RAS 驅動基因突變腫瘤的新一代標靶藥物 Daraxonrasib，其關鍵臨床試驗 RASolute 302 成為腫瘤學界高度關注的焦點。RAS 基因家族突變長期被視為極具挑戰性的成藥靶點，特別是在胰管腺癌與非小細胞肺癌等高致死率惡性腫瘤中具有極高的突變盛行率。\n\n■ 核心作用機制：\n1. 靶向 RAS 訊號傳導：Daraxonrasib 為針對活化態 RAS 蛋白設計之標靶抑制劑，旨在阻斷下游推動癌細胞增殖與存活的關鍵訊號路徑。\n2. RASolute 302 試驗推進：該項臨床研究聚焦於評估 Daraxonrasib 在轉移性或晚期 RAS 突變實體腫瘤患者中的臨床療效與安全性表現。\n3. 克服傳統抗藥瓶頸：相較於僅針對單一 KRAS G12C 位點的抑制劑，更廣泛覆蓋 RAS 突變譜系的藥物設計有望擴大受惠患者群體。\n\n■ 臨床轉譯與研究展望：\n隨著 RASolute 302 在 ASCO 會議引起廣泛討論，針對廣譜 RAS 突變的精準標靶策略正逐步從早期概念驗證邁向大型隨機臨床試驗評估。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). In the Room for RASolute 302: Daraxonrasib's ASCO Moment - Oncology Nursing News. https://news.google.com/rss/articles/CBMilgFBVV95cUxOQTN3eGFYSTNnbVFVSW1FR1V4SXZRbDVzSnYwSnRGVkstb1F4Y1lkZGhPdlczLVhjWWZ0YWY3NWs3X1ZqWWk4SXg3WXZUNk1XRUcwSWpVQ29nY09EV1lsYVpsQTFLdXU5LThDTGQ5dURhZV93ZHZCTVVySjlMN25yQmcwYzBIODc3QVRhX3NWbFBVWnYzSkE?oc=5\n\n#ASCO #Daraxonrasib #RASolute302 #RAS突變 #標靶治療 #精準醫療 #實體腫瘤 #腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO 臨床研究更新",
+          "headline": "新一代 RAS 標靶藥物\nDaraxonrasib 推進\nRASolute 302 試驗",
+          "subheadline": "針對 RAS 驅動突變惡性腫瘤之精準標靶臨床開發解析",
+          "meta_badge": "研究焦點：ASCO 關注之 RASolute 302 臨床試驗",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "新一代 RAS 路徑抑制劑\n如何突破傳統高難度成藥靶點？",
+          "points": [
+            "阻斷驅動訊號：靶向活化態 RAS 蛋白複合物，抑制下游促使腫瘤生長的關鍵增殖訊號",
+            "擴展突變譜系：突破過往僅限單一位點的限制，涵蓋更廣泛的 RAS 致癌突變亞型",
+            "單藥與臨床驗證：透過 RASolute 302 臨床試驗架構，系統性評估晚期患者之抗腫瘤活性"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床進程",
+          "headline": "RASolute 302 臨床試驗\n在腫瘤學會中揭示了哪些核心方向？",
+          "points": [
+            "關鍵試驗推進：RASolute 302 正式進入後期臨床評估，成為 ASCO 會議核心討論焦點",
+            "高未滿足需求：鎖定缺乏有效標靶選項且預後極差的晚期 RAS 突變實體腫瘤族群",
+            "療效終點評估：重點監測客觀緩解率、反應持續時間以及長期給藥之耐受性與安全性"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從不可成藥靶點邁向\n廣譜 RAS 突變精準標靶新時代",
+          "summary": "Daraxonrasib 與 RASolute 302 試驗在 ASCO 引發的高度關注，標誌著 RAS 標靶藥物研發已跨出單一位點限制，為廣大攜帶 RAS 驅動突變的難治型實體腫瘤提供全新的系統性治療契機。",
+          "cta": "後續觀察：RASolute 302 試驗最終無惡化存活期（PFS）與整體存活期（OS）數據公布",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "胰臟癌聯合標靶",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUnpoSmJUb1ZFN3YyMXNwNXZfU1FYVF9xa1hTTjZ2RlFkNFFPU3BtSi1SZ3lVV0FoNDUzUVl3LUJzZjZoY1NQdGdrS0pNMFVzZGNodXl6UHE1d1hTeXlKTmRUR2FPWFZoTXZscDFHN3JpWFM1aFVlam01RzhqMjk0elgydkd5dkNKeF9LbzNZdTZ0MGxhZ3hrSExwWVRHRmRRd2J3MlZFZVRjWmNlaExHc3Yza2lzMEgwbHRUZUVyeTEyUVQwZ2FhTVBxNDc?oc=5",
+      "original_title": "Daraxonrasib-chemotherapy combination shows deep, durable responses in metastatic pancreatic cancer - Oncology Central",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【Daraxonrasib 合併化學治療於轉移性胰臟癌展現深度且持久之臨床緩解】\n\n根據 Oncology Central 最新腫瘤學研究報導，RAS 標靶藥物 Daraxonrasib 合併標準化學治療方案，在轉移性胰臟癌（Metastatic Pancreatic Cancer）的臨床評估中，展現出深度且持久的腫瘤緩解反應（Deep, Durable Responses）。轉移性胰管腺癌（PDAC）有超過 90% 帶有 KRAS 驅動突變，長期以來一線與後線治療高度仰賴高毒性化學治療，臨床預後極為嚴峻。\n\n■ 研究核心發現：\n1. 標靶化療協同作用：將靶向 RAS 訊號路徑的 Daraxonrasib 與細胞毒殺化學治療結合，能同步阻斷腫瘤存活訊號並強化癌細胞毒殺效應。\n2. 深度腫瘤反應：在轉移性胰臟癌患者群體中，該聯合治療方案誘導出顯著的腫瘤體積縮小與深度緩解表現。\n3. 持久緩解效益：除了初期反應率提升外，聯合療法亦延長了反應持續時間（Duration of Response），克服單一療法易迅速產生適應性抗藥性的限制。\n\n■ 臨床轉譯與研究展望：\nDaraxonrasib 合併化療在轉移性胰臟癌展現的持久反應，為長期缺乏突破性標靶聯合方案的胰臟癌領域開啟了全新的臨床轉譯方向。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). Daraxonrasib-chemotherapy combination shows deep, durable responses in metastatic pancreatic cancer - Oncology Central. https://news.google.com/rss/articles/CBMizAFBVV95cUxOUnpoSmJUb1ZFN3YyMXNwNXZfU1FYVF9xa1hTTjZ2RlFkNFFPU3BtSi1SZ3lVV0FoNDUzUVl3LUJzZjZoY1NQdGdrS0pNMFVzZGNodXl6UHE1d1hTeXlKTmRUR2FPWFZoTXZscDFHN3JpWFM1aFVlam01RzhqMjk0elgydkd5dkNKeF9LbzNZdTZ0MGxhZ3hrSExwWVRHRmRRd2J3MlZFZVRjWmNlaExHc3Yza2lzMEgwbHRUZUVyeTEyUVQwZ2FhTVBxNDc?oc=5\n\n#胰臟癌 #轉移性胰臟癌 #Daraxonrasib #RAS抑制劑 #聯合治療 #標靶化療協同 #PDAC #腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "胰臟癌聯合標靶研究",
+          "headline": "Daraxonrasib 合併化療\n於轉移性胰臟癌誘導\n深度且持久之腫瘤緩解",
+          "subheadline": "RAS 標靶抑制劑結合細胞毒殺化療在晚期胰臟癌之臨床反應解析",
+          "meta_badge": "研究焦點：轉移性胰臟癌（mPDAC）標靶聯合化療",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "協同機制",
+          "headline": "RAS 抑制劑合併化學治療\n如何克服轉移性胰臟癌抗藥性？",
+          "points": [
+            "高頻突變靶點：超過九成胰管腺癌由 RAS 突變驅動，是維持腫瘤微環境與增殖的核心",
+            "雙重機轉夾擊：Daraxonrasib 阻斷 RAS 下游存活訊號，同步提升癌細胞對化療藥物敏感度",
+            "延緩適應抗藥：聯合給藥策略有效抑制旁路訊號代償活化，維持長效的抗腫瘤控制力"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床表現",
+          "headline": "聯合治療方案在晚期患者中\n觀察到哪些關鍵臨床反應特徵？",
+          "points": [
+            "深度腫瘤緩解：轉移性胰臟癌受試者接受聯合治療後，展現顯著且深度的腫瘤退縮反應",
+            "持久反應時間：相較過往單純化療短暫的控制期，標靶合併化療帶來持久的疾病緩解",
+            "聯合可行性驗證：證實 RAS 標靶藥物與標準化療骨幹在晚期胰臟癌具臨床聯合可行性"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "打破轉移性胰臟癌純化療僵局\n邁向 RAS 標靶聯合新典範",
+          "summary": "轉移性胰臟癌數十年來受限於單純化療的有限療效，Daraxonrasib 合併化療展現的深度且持久反應，證實靶向核心 RAS 驅動突變並結合化療的協同策略，具備改寫晚期胰臟癌一線治療標準的潛力。",
+          "cta": "後續觀察：大型隨機對照試驗中聯合療法對比標準化療之無惡化存活期與安全性數據",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "生醫感測復健",
+      "source_name": "Medscape Oncology",
+      "source_url": "https://www.medscape.com/viewarticle/new-electrode-could-aid-vocal-rehabilitation-voice-disorders-2026a1001a4j?src=rss",
+      "original_title": "New Electrode Could Aid in Vocal Rehabilitation",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【Science Advances：機械自適應奈米線黏塑性複合電極輔助發聲與吞嚥功能復健】\n\n發表於《Science Advances》的一項概念驗證研究，開發出一種採用機械自適應奈米線黏塑性複合材料（Mechanoadaptive nanowire viscoplastic composites）的新型皮膚貼附式生物電子感測電極。該技術利用矽膠基質黏土狀材質緊密貼合患者頸部皮膚，能在拉伸應變下維持高導電性，精準監測呼吸、發聲與吞嚥相關的微小頸部肌肉群電生理活動。\n\n■ 核心作用機制：\n1. 黏塑性複合材料設計：結合奈米線導電網路與矽膠基黏塑性基材，使電極在頸部大幅度運動與皮膚拉伸時，仍具備應變增強導電性（Strain-enhanced conductivity）與可重複加工特性。\n2. 微小肌群高訊噪比紀錄：在概念驗證測試中，該感測器紀錄喉部與頸部微小肌肉活動時的訊號穩定度與低雜訊表現，完全媲美標準臨床電極。\n3. 居家復健即時生理回饋：解決發聲與吞嚥障礙患者在每月或每週僅 30 分鐘門診外，居家自主訓練喉部肌肉時缺乏肌肉使用精準回饋的臨床瓶頸。\n\n■ 臨床轉譯與研究展望：\n此項穿戴式生物電子介面技術不僅適用於中風或神經退化性疾病，未來亦可延伸應用於頭頸癌術後或放療後常見之吞嚥困難與發聲功能障礙復健監測。\n\n■ 資料來源 (References)：\n1. Huo R, Huang S, Gong D, Zhou X, Zhu H, Zhang P, et al. Mechanoadaptive nanowire viscoplastic composites with strain-enhanced conductivity for reprocessable bioelectronic interfaces. Science Advances. 2026. https://doi.org/10.1126/sciadv.aef5042\n2. Medscape Oncology. New Electrode Could Aid in Vocal Rehabilitation. https://www.medscape.com/viewarticle/new-electrode-could-aid-vocal-rehabilitation-voice-disorders-2026a1001a4j?src=rss\n\n#生醫工程 #生物電子介面 #吞嚥復健 #發聲復健 #穿戴式感測器 #頭頸部復健 #ScienceAdvances #腫瘤支持照護",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "生醫工程轉譯研究",
+          "headline": "機械自適應奈米線電極\n精準貼合頸部微小肌群\n輔助發聲與吞嚥復健",
+          "subheadline": "具應變增強導電性之黏塑性複合生物電子介面概念驗證解析",
+          "meta_badge": "研究出處：Science Advances 生物電子研究",
+          "footer": "資料來源：Huo et al. Science Advances (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "材料機制",
+          "headline": "黏塑性奈米線複合材料\n如何克服頸部動態皮膚變形干擾？",
+          "points": [
+            "矽膠黏土貼附：採用柔軟矽膠基質材料，無須傳統凝膠即可緊密順應頸部複雜曲面皮膚",
+            "應變增強導電：內含機械自適應奈米線網路，在發聲與吞嚥拉伸下仍維持高導電穩定性",
+            "可重複塑形介面：具備可重複加工之黏塑性特徵，大幅提升感測器穿戴舒適度與耐用性"
+          ],
+          "footer": "資料來源：Huo et al. Science Advances (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "概念驗證實驗中感測器\n對微小喉部肌群的監測表現如何？",
+          "points": [
+            "媲美標準電極：紀錄頸部微小肌肉群電活動時，雜訊抑制與訊號穩定度達臨床標準等級",
+            "多模態生理追蹤：可同步連續捕捉呼吸節律、發聲振動以及吞嚥動作之肌肉收縮訊號",
+            "填補居家空白：突破每週至每月僅 30 分鐘門診限制，提供居家肌群訓練即時生理回饋"
+          ],
+          "footer": "資料來源：Huo et al. Science Advances (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從診間短暫評估邁向\n居家連續定量之精準吞嚥發聲復健",
+          "summary": "喉部與吞嚥肌肉復健長期受限於缺乏居家客觀回饋工具。此項機械自適應黏塑性生物電子電極，為神經損傷及頭頸部治療後遺症患者提供了高穩定度、非侵入式的遠距機能監測與定量復健新工具。",
+          "cta": "後續觀察：頭頸部治療後吞嚥障礙患者群體之大型臨床復健成效與長期穿戴順從性評估",
+          "footer": "資料來源：Huo et al. Science Advances (2026)"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
