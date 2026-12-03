@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:29:06.862253+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "雙特異T細胞銜接",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1158/2159-8290.CD-26-1151",
+      "original_title": "Alveltamig, a DLL3/DLL3/CD3 Trispecific T-Cell Engager, in Chinese Patients with Relapsed/Refractory Small Cell Lung Cancer: A Randomized Phase 2 Trial.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【AACR 旗艦期刊發表：Alveltamig 三特異性 T 細胞銜接器於復發或難治型小細胞肺癌展現高達 56.7% 客觀緩解率】\n\n根據美國癌症研究協會（AACR）官方旗艦期刊《Cancer Discovery》最新發表之隨機分配第二期臨床試驗結果，靶向 DLL3/DLL3/CD3 之新型三特異性 T 細胞銜接器（Trispecific T-Cell Engager）Alveltamig，於重度經治之復發或難治型小細胞肺癌（Relapsed/Refractory Small Cell Lung Cancer, R/R SCLC）患者中展現顯著且持久的抗腫瘤活性。該研究共納入 60 名患者，於接受 1 mg 起始誘導劑量（Priming dose）後，隨機分配至每兩週一次 10 mg 或 30 mg 治療組；在中位追蹤 9 個月時，兩組之確認客觀緩解率（Confirmed ORR）分別達 53.3% 與 56.7%，中位無惡化存活期（Median PFS）則分別達到 7.0 個月與 5.6 個月。\n\n■ 核心作用機制與臨床數據：\n1. 雙價親和設計：Alveltamig 透過雙重 DLL3 結合位點搭配單一 CD3 結合域之三特異性構型，高親和力錨定腫瘤表面異常表現之 DLL3 蛋白並精準募集內源性 T 細胞。\n2. 跨表現量療效：於 10 mg 與 30 mg 雙劑量組中，無論患者基線之腫瘤 DLL3 表現水平高低，皆觀察到一致且強健的腫瘤縮小反應與無惡化存活期獲益。\n3. 安全性可調控：治療相關不良事件（TRAEs）主要為發熱、細胞激素釋放症候群（CRS）及貧血，整體毒性反應透過階梯式給藥皆屬可逆且臨床可控範圍。\n\n■ 臨床轉譯與研究展望：\n小細胞肺癌長期缺乏後線有效標靶藥物，Alveltamig 藉由雙價結合 DLL3 強化免疫突觸形成效率，在維持低劑量（10 mg Q2W）下即能達到 7.0 個月的中位無惡化存活期，為重度經治患者確立了極具潛力的免疫銜接治療新策略。\n\n■ 資料來源 (References)：\n1. Ai X, Yu Y, Li M, Zhang T, Yao W, Yi T, et al. Alveltamig, a DLL3/DLL3/CD3 Trispecific T-Cell Engager, in Chinese Patients with Relapsed/Refractory Small Cell Lung Cancer: A Randomized Phase 2 Trial. Cancer discovery (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2159-8290.CD-26-1151\n2. AACR (美國癌症研究協會) / Cancer Discovery. Alveltamig, a DLL3/DLL3/CD3 Trispecific T-Cell Engager, in Chinese Patients with Relapsed/Refractory Small Cell Lung Cancer: A Randomized Phase 2 Trial.. https://doi.org/10.1158/2159-8290.CD-26-1151\n\n#小細胞肺癌 #SCLC #DLL3 #T細胞銜接器 #Alveltamig #AACR #CancerDiscovery #腫瘤免疫治療",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 臨床二期研究",
+          "headline": "三特異性T細胞銜接器\n治療難治型小細胞肺癌\n客觀緩解率達 56.7%",
+          "subheadline": "Alveltamig (DLL3/DLL3/CD3) 隨機分配二期臨床試驗療效與安全性解析",
+          "meta_badge": "研究焦點：復發或難治型小細胞肺癌 (SCLC)",
+          "footer": "資料來源：Ai et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "三特異性抗體構型如何突破\n小細胞肺癌免疫荒漠屏障？",
+          "points": [
+            "雙價靶向錨定：具備兩個 DLL3 結合域與一個 CD3 結合域，顯著提升對低密度 DLL3 腫瘤細胞的親和力",
+            "免疫突觸重塑：將細胞毒性 T 細胞直接拉近至小細胞肺癌細胞表面，繞過 MHC-I 缺失造成的免疫逃脫",
+            "階梯劑量誘導：採用 1 mg 起始誘導劑量後接續每兩週固定劑量輸注，有效緩衝初期細胞激素釋放峰值"
+          ],
+          "footer": "資料來源：Ai et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "中位追蹤九個月之雙劑量組\n抗腫瘤活性與安全性表現為何？",
+          "points": [
+            "高客觀緩解率：於 60 名受試者中，10 mg 與 30 mg 組之確認客觀緩解率分別達 53.3% 與 56.7%",
+            "無惡化存活期：10 mg 組中位無惡化存活期達 7.0 個月，30 mg 組亦達 5.6 個月，不受 DLL3 高低限制",
+            "毒性可逆可控：主要治療相關不良事件為發熱、細胞激素釋放症候群（CRS）與貧血，均具可逆性"
+          ],
+          "footer": "資料來源：Ai et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從單一表位走向雙價三特異性\n開啟神經內分泌腫瘤免疫新局",
+          "summary": "Alveltamig 在重度經治小細胞肺癌患者中展現超過五成的緩解率與長達 7 個月的無惡化存活期，證實雙價 DLL3 結合設計能克服抗原異質性，為神經內分泌表型腫瘤提供高活性且毒性可控的標準後線選擇。",
+          "cta": "後續觀察：第三期隨機對照試驗之整體存活期（OS）獲益與中樞神經系統轉移控制率",
+          "footer": "資料來源：Ai et al. AACR / Cancer discovery (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "細胞工程免疫",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1007/s00262-026-04566-x",
+      "original_title": "TCR-T cell therapy for advanced solid tumors: a critical review of the 2026 ASCO annual meeting data.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【ASCO 2026 年度數據深度回顧：TCR-T 細胞療法跨越六大晚期實體腫瘤與五類胞內抗原展現臨床突破】\n\n根據發表於《Cancer Immunology, Immunotherapy》針對 2026 年美國臨床腫瘤學會（ASCO）年會最新臨床數據之綜合評論，T 細胞受體工程化 T 細胞（TCR-engineered T-cell, TCR-T）療法在晚期實體腫瘤領域呈現迄今最廣泛的臨床試驗數據集。有別於嵌合抗原受體 T 細胞（CAR-T）僅能辨識細胞表面抗原之生物學限制，TCR-T 能專一性辨識由主要組織相容性複合體（peptide-MHC complexes）所呈現的細胞內蛋白降解胜肽。本次 ASCO 2026 涵蓋 8 項核心臨床研究、橫跨 5 大抗原類別，適應症囊括滑膜肉瘤、黑色素瘤、胰管腺癌（PDAC）、卵巢癌、頭頸癌及大腸直腸癌，且所有試驗均未發生治療相關死亡事件。\n\n■ 核心作用機制與研究發現：\n1. 突破表面限制：TCR-T 藉由基因工程導入高親和力 T 細胞受體，能精準辨識由 MHC 分子呈現之細胞內致癌蛋白與腫瘤相關抗原，將可成藥靶點擴展至全蛋白體。\n2. 多癌種廣泛驗證：2026 ASCO 公布的 8 項臨床試驗橫跨 5 種不同抗原類別，在滑膜肉瘤、胰管腺癌與大腸直腸癌等傳統免疫冷腫瘤中證實其臨床可行性。\n3. 安全性基準確立：在納入分析的所有晚期實體腫瘤 TCR-T 臨床研究中，均未報告任何治療相關死亡案例（Treatment-related deaths），展現良好的耐受性。\n\n■ 臨床轉譯與研究展望：\n過繼性細胞免疫治療（ACT）在血液惡性腫瘤取得成功後，一直受限於實體腫瘤缺乏特異性表面抗原與微環境抑制。ASCO 2026 的跨癌種數據證實 TCR-T 具備靶向胞內驅動突變的獨特優勢，為攻克胰臟癌與肉瘤等高致死率實體瘤奠定基石。\n\n■ 資料來源 (References)：\n1. Miao J, Wang X, Bao Y, Wang W, Yan X, Shen H. TCR-T cell therapy for advanced solid tumors: a critical review of the 2026 ASCO annual meeting data. Cancer immunology, immunotherapy : CII (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1007/s00262-026-04566-x\n2. ASCO (美國臨床腫瘤學會) / JCO. TCR-T cell therapy for advanced solid tumors: a critical review of the 2026 ASCO annual meeting data.. https://doi.org/10.1007/s00262-026-04566-x\n\n#ASCO2026 #TCRT #過繼性細胞治療 #實體腫瘤 #胰管腺癌 #滑膜肉瘤 #細胞免疫工程 #MHC呈現",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO 臨床研究更新",
+          "headline": "工程化 TCR-T 細胞療法\n突破表面抗原生物限制\n橫跨六大晚期實體腫瘤",
+          "subheadline": "2026 ASCO 年會八項臨床試驗與五大胞內抗原類別之綜合療效與安全性評估",
+          "meta_badge": "研究設計：ASCO 2026 八項臨床試驗系統性回顧",
+          "footer": "資料來源：Miao et al. ASCO / Cancer immunology, immunotherapy : CII"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "TCR-T 細胞如何克服 CAR-T\n於實體腫瘤面臨的靶點瓶頸？",
+          "points": [
+            "胞內抗原辨識：透過辨識 peptide-MHC 複合體呈現的胞內胜肽，將靶點範圍從細胞表面擴展至全蛋白體",
+            "高親和力工程：將抗原特異性 T 細胞受體基因轉導至患者 T 細胞，賦予對抗低丰度腫瘤抗原的殺傷力",
+            "跨癌種靶點群：成功鎖定五大抗原類別，涵蓋癌症睪丸抗原與致癌驅動突變胜肽等高度特異性標靶"
+          ],
+          "footer": "資料來源：Miao et al. ASCO / Cancer immunology, immunotherapy : CII"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "2026 ASCO 公布之八項臨床研究\n涵蓋哪些實體癌種與安全指標？",
+          "points": [
+            "六大實體癌種：臨床數據橫跨滑膜肉瘤、黑色素瘤、胰管腺癌（PDAC）、卵巢癌、頭頸癌與大腸直腸癌",
+            "零治療死亡率：在所有納入評估的八項臨床試驗中，均未出現任何與 TCR-T 輸注相關之死亡事件",
+            "臨床可行性驗證：於傳統對免疫檢查點抑制劑反應不佳的冷腫瘤中，證實過繼性細胞轉移的治療潛力"
+          ],
+          "footer": "資料來源：Miao et al. ASCO / Cancer immunology, immunotherapy : CII"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從血液腫瘤表面抗原邁向\n實體腫瘤胞內全蛋白體精準標靶",
+          "summary": "TCR-T 療法藉由辨識 MHC 呈現之胞內抗原，徹底突破 CAR-T 僅能鎖定細胞表面蛋白的限制。2026 ASCO 公布的八項臨床研究不僅確立其跨癌種安全性，更展現攻克胰管腺癌與肉瘤等難治實體瘤的轉譯潛力。",
+          "cta": "後續觀察：HLA 分型限制之克服策略、腫瘤微環境浸潤持久度與持久緩解率（DOR）數據",
+          "footer": "資料來源：Miao et al. ASCO / Cancer immunology, immunotherapy : CII"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "圍手術期免疫",
+      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+      "source_url": "https://doi.org/10.1016/j.esmoop.2026.108634",
+      "original_title": "Outcomes of patients with muscle-invasive bladder cancer who declined radical cystectomy in perioperative therapy trials conducted at San Raffaele Comprehensive Cancer Center.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【ESMO Open 發表：肌肉侵犯型膀胱癌於新輔助治療後拒絕根除性膀胱切除術之器官保留預後解析】\n\n根據歐洲腫瘤內科學會（ESMO）旗下期刊《ESMO Open》最新發表之臨床研究，義大利聖拉斐爾綜合癌症中心（San Raffaele Comprehensive Cancer Center）針對四項前瞻性第二期圍手術期臨床試驗（PURE-01、SURE-01/02 及 NureCombo）進行事後匯總分析（Post hoc analysis），探討 cT2-4N0M0 肌肉侵犯型膀胱癌（Muscle-Invasive Bladder Cancer, MIBC）患者在接受新輔助免疫或合併治療後，拒絕接受標準根除性膀胱切除術（Radical Cystectomy, RC）並改採重複經尿道膀胱腫瘤刮除術（reTURBT）搭配輔助或維持治療之長期臨床預後。\n\n■ 研究核心發現：\n1. 前瞻世代納入了自 2017 年 2 月至 2025 年 7 月共 279 名純尿路上皮癌或佔比 ≥50% 之 MIBC 患者，其中 213 名（76.4%）接受標準 RC，54 名（19.3%）接受 reTURBT，12 名（4.3%）未接受手術。\n2. 器官保留替代策略：拒絕根除性切除之患者改以重複經尿道膀胱腫瘤刮除術（reTURBT）清除局部病灶，並嚴格依據原試驗計畫書接續術後輔助（Adjuvant）或維持性（Maintenance）全身治療。\n3. 多維度預後分層：研究採用 Cox 比例風險模型評估無事件存活期（EFS）、無轉移存活期（MFS）與整體存活期（OS），並針對年齡、特殊組織學型態、臨床 T 分期及「完整圍手術期對比僅新輔助治療」進行次族群剖析。\n\n■ 臨床轉譯與研究展望：\n隨著新輔助免疫治療與抗體藥物複合體（ADC）在膀胱癌創造極高的病理完全緩解率，愈來愈多患者期望保留膀胱功能。本研究透過 PURE-01 與 SURE 系列試驗的長期追蹤，為新輔助全身治療後以 reTURBT 搭配維持治療的膀胱保留策略提供了關鍵的實證風險分層依據。\n\n■ 資料來源 (References)：\n1. Mercinelli C, Basile G, Piacentini M, Cigliola A, Maiorano BA, Serafin D, et al. Outcomes of patients with muscle-invasive bladder cancer who declined radical cystectomy in perioperative therapy trials conducted at San Raffaele Comprehensive Cancer Center. ESMO open (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.esmoop.2026.108634\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Outcomes of patients with muscle-invasive bladder cancer who declined radical cystectomy in perioperative therapy trials conducted at San Raffaele Comprehensive Cancer Center.. https://doi.org/10.1016/j.esmoop.2026.108634\n\n#ESMO #膀胱癌 #MIBC #器官保留 #新輔助免疫治療 #PURE01 #圍手術期治療 #泌尿腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO 圍手術期研究",
+          "headline": "肌肉侵犯型膀胱癌患者\n新輔助治療後拒絕切除\n膀胱保留策略預後解析",
+          "subheadline": "PURE-01、SURE-01/02 與 NureCombo 二期試驗 279 例患者之長期追蹤",
+          "meta_badge": "研究設計：四項前瞻性二期臨床試驗事後匯總分析",
+          "footer": "資料來源：Mercinelli et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "臨床設計",
+          "headline": "新輔助治療後拒絕根除手術者\n如何執行系統性膀胱保留管理？",
+          "points": [
+            "前瞻試驗世代：整合 PURE-01、SURE-01/02 與 NureCombo 四項試驗中 cT2-4N0M0 泌尿上皮癌患者",
+            "局部刮除替代：對拒絕根除性膀胱切除術（RC）者施行重複經尿道膀胱腫瘤刮除術（reTURBT）",
+            "全身維持治療：於局部刮除後依試驗計畫書繼續給予術後輔助或維持性全身藥物治療以控制微轉移"
+          ],
+          "footer": "資料來源：Mercinelli et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "279 名受試者之手術治療分佈\n與關鍵次族群預後評估指標為何？",
+          "points": [
+            "患者處置分佈：279 名患者中 76.4%（213 例）接受標準切除，19.3%（54 例）接受 reTURBT 保留膀胱",
+            "三大存活終點：全面評估兩組患者之無事件存活期（EFS）、無轉移存活期（MFS）與整體存活期（OS）",
+            "關鍵風險分層：透過 Cox 模型剖析臨床 cT 分期、特殊組織學變異及完整圍手術期治療對存活之影響"
+          ],
+          "footer": "資料來源：Mercinelli et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從常規根除性器官切除邁向\n全身系統治療引導之精準膀胱保留",
+          "summary": "在新輔助免疫與標靶治療帶來高緩解率的時代，近兩成 MIBC 患者於臨床試驗中選擇拒絕根除性膀胱切除。透過 reTURBT 結合術後維持治療的系統性評估，本研究為建立生物標記與臨床分期導向的無切除器官保留標準提供了重要基石。",
+          "cta": "後續觀察：結合循環腫瘤 DNA（ctDNA）與核磁共振（MRI）篩選可安全免除膀胱切除之精準族群",
+          "footer": "資料來源：Mercinelli et al. ESMO / ESMO open (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "臨床毒性評估",
+      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+      "source_url": "https://doi.org/10.1016/j.esmoop.2026.108637",
+      "original_title": "Comparison between patient-reported quality of life and provider assessed toxicity within the global phase III PALLAS (AFT-05, ABCSG 42) trial for early HR-positive HER2-negative breast cancer.",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【ESMO Open 發表：全球三期 PALLAS 乳癌臨床試驗中醫師評估毒性與患者自評生活品質之相關性解析】\n\n根據歐洲腫瘤內科學會（ESMO）旗下期刊《ESMO Open》最新發表之全球第三期 PALLAS（AFT-05, ABCSG 42）隨機對照臨床試驗次分析，研究團隊深入比對了早期荷爾蒙受體陽性、第二型人類表皮生長因子受體陰性（HR+/HER2-）乳癌患者，在接受為期 2 年 CDK4/6 抑制劑 Palbociclib 合併輔助內分泌治療（ET）對比單用內分泌治療期間，臨床醫師依據不良事件通用術語標準（CTCAE v4.0）判定之毒性等級，與患者透過歐洲癌症研究與治療組織核心量表（EORTC QLQ-C30）自評生活品質（QoL）之間的量化關聯。\n\n■ 研究核心方法與發現：\n1. 雙盲時間窗配對：研究匯總意向治療（ITT）族群中雙組於第 3、6 及 12 個月之評估數據，嚴格選取在生活品質問卷填寫前後 2 週內完成的 CTCAE 臨床毒性分級進行配對分析。\n2. 量化相關性檢定：採用 Spearman 等級相關係數（Spearman correlation coefficients），系統性計算 CTCAE 不良事件分級（0 至 4 級）與 EORTC QLQ-C30 各項功能及症狀量表分數（0 至 100 分）之相關強度。\n3. 臨床與主觀落差：藉由大型三期試驗的高品質縱向數據，揭示臨床醫師客觀記錄之血液學或非血液學毒性等級，與患者主觀感受之日常功能受損及症狀負擔之間的真實對應關係。\n\n■ 臨床轉譯與研究展望：\n在早期乳癌長達數年的術後輔助標靶與內分泌治療中，輕中度但持續存在的慢性副作用往往是導致患者提早停藥（Treatment discontinuation）的主因。PALLAS 試驗的這項分析凸顯了整合「患者自評結果（PROs）」與傳統 CTCAE 分級的必要性，有助於精準優化早期乳癌的長期支持性照護。\n\n■ 資料來源 (References)：\n1. Bjelic-Radisic V, Sölkner L, Mayer EL, Naughton MJ, Zdenkowski N, Mao J, et al. Comparison between patient-reported quality of life and provider assessed toxicity within the global phase III PALLAS (AFT-05, ABCSG 42) trial for early HR-positive HER2-negative breast cancer. ESMO open (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.esmoop.2026.108637\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Comparison between patient-reported quality of life and provider assessed toxicity within the global phase III PALLAS (AFT-05, ABCSG 42) trial for early HR-positive HER2-negative breast cancer.. https://doi.org/10.1016/j.esmoop.2026.108637\n\n#ESMO #早期乳癌 #HR陽性HER2陰性 #PALLAS試驗 #CDK46抑制劑 #Palbociclib #患者自評結果 #CTCAE",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO 臨床三期分析",
+          "headline": "早期乳癌輔助標靶治療\n醫師評估臨床毒性等級\n與患者生活品質之落差",
+          "subheadline": "全球三期 PALLAS (AFT-05, ABCSG 42) 試驗 CTCAE 與 EORTC QLQ-C30 比對研究",
+          "meta_badge": "研究焦點：HR+/HER2- 早期乳癌術後輔助治療",
+          "footer": "資料來源：Bjelic-Radisic et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "評估方法",
+          "headline": "PALLAS 試驗如何科學化比對\n醫師客觀分級與患者主觀感受？",
+          "points": [
+            "縱向時間錨定：擷取意向治療族群於治療第 3、6 及 12 個月之同步臨床毒性與生活品質數據",
+            "雙週嚴格配對：僅納入在 EORTC QLQ-C30 問卷填寫前後兩週內完成之 CTCAE v4.0 醫師評估紀錄",
+            "統計相關模型：運用 Spearman 相關係數，量化 0-4 級臨床毒性與 0-100 分功能及症狀量表之關聯"
+          ],
+          "footer": "資料來源：Bjelic-Radisic et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "長期輔助內分泌合併標靶治療\n為何需雙軌監測毒性與生活品質？",
+          "points": [
+            "雙組數據匯總：涵蓋為期兩年 Palbociclib 合併內分泌治療組與單用內分泌治療組之龐大受試群體",
+            "多維度功能量表：全面涵蓋 EORTC QLQ-C30 之身體、角色、情緒功能及疲勞、疼痛等核心症狀指標",
+            "優化服藥順從性：彌補傳統 CTCAE 對低級別但長期困擾患者之主觀症狀敏感度不足的臨床盲區"
+          ],
+          "footer": "資料來源：Bjelic-Radisic et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從單向臨床醫師毒性分級邁向\n整合患者自評結果之精準支持照護",
+          "summary": "在早期 HR+/HER2- 乳癌長達數年的輔助治療中，醫師依 CTCAE 判定的毒性等級未必能完全反映患者日常生活的真實負擔。PALLAS 試驗確立了同步納入 EORTC QLQ-C30 患者自評量表的臨床價值，為早期癌症慢病化管理樹立評估標竿。",
+          "cta": "後續觀察：患者自評生活品質惡化指標是否能作為預測早期乳癌輔助治療提早停藥之獨立因子",
+          "footer": "資料來源：Bjelic-Radisic et al. ESMO / ESMO open (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "放射配體診療",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1158/2159-8290.CD-26-1230",
+      "original_title": "Cancer Biology-Informed Radioligand Therapy.",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【AACR 旗艦期刊權威綜述：以癌症生物學為核心之新一代放射配體療法與放射診療一體化】\n\n根據美國癌症研究協會（AACR）官方旗艦期刊《Cancer Discovery》最新發表之專題綜述，來自紀念斯隆-凱特琳癌症中心（MSKCC）、冷泉港實驗室與德州大學安德森癌症中心等頂尖機構學者共同剖析了「癌症生物學導向之放射配體療法（Cancer Biology-Informed Radioligand Therapy, RLT）」。RLT 結合了分子影像診斷與放射性同位素介導之精準細胞毒性輻射，實現了放射診療一體化（Radiotheranostics）。透過發射 β 粒子、α 粒子或鄂惹電子（Auger electrons）之放射性同位素，RLT 能針對原發與全身轉移病灶進行分子標靶照射，並在 DNA 損傷反應（DDR）與全身抗腫瘤免疫交界處展現獨特的生物學效應。\n\n■ 核心作用機制與抗藥性介面：\n1. 多元同位素物理特性：利用 β 射線的長射程交叉火力效應，或 α 粒子與鄂惹電子極高的線性能量轉移（LET）與短射程特性，針對不同腫瘤體積與微轉移病灶進行精準雙股 DNA 斷裂打擊。\n2. DNA 損傷與免疫重塑：RLT 誘導之腫瘤細胞 DNA 損傷反應（DDR）不僅直接觸發細胞凋亡，更能促進免疫原性細胞死亡與抗原釋放，活化全身性抗腫瘤免疫反應。\n3. 跨學科聯合治療契機：深入解析腫瘤內在輻射抗藥性機制，為 RLT 合併 PARP 抑制劑等 DDR 標靶藥物或免疫檢查點抑制劑提供了堅實的分子生物學理論基礎。\n\n■ 臨床轉譯與研究展望：\n放射配體療法已從神經內分泌腫瘤與攝護腺癌逐步擴展至廣泛實體腫瘤。未來次世代放射診療學（Next-generation radiotheranostics）的突破，將仰賴癌症生物學、放射化學、放射生物學與腫瘤免疫學的深度整合，透過活體分子影像即時揭示治療生物學動態。\n\n■ 資料來源 (References)：\n1. Piwnica-Worms D, Keshari KR, Sutcliffe JL, Tuveson DA, Virk J, et al. Cancer Biology-Informed Radioligand Therapy. Cancer discovery (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2159-8290.CD-26-1230\n2. AACR (美國癌症研究協會) / Cancer Discovery. Cancer Biology-Informed Radioligand Therapy.. https://doi.org/10.1158/2159-8290.CD-26-1230\n\n#AACR #CancerDiscovery #放射配體療法 #RLT #診療一體化 #Radiotheranostics #DNA損傷反應 #α粒子治療",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 前瞻機制綜述",
+          "headline": "癌症生物學導向之新一代\n精準放射配體標靶療法\n重塑全身抗腫瘤免疫反應",
+          "subheadline": "整合分子影像與 α/β/鄂惹電子同位素之放射診療一體化機制與抗藥性解析",
+          "meta_badge": "研究焦點：次世代放射診療學 (Radiotheranostics)",
+          "footer": "資料來源：Piwnica-Worms et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "放射配體療法如何結合核種物理\n與腫瘤生物學達成精準殺傷？",
+          "points": [
+            "多元核種射線：運用 β 粒子、高能量 α 粒子或超短射程鄂惹電子，精準匹配大體積腫瘤與微小轉移灶",
+            "診療一體化設計：將診斷用正子攝影與治療用核種連接於同一分子配體，活體即時追蹤標靶分布與代謝",
+            "免疫與DNA損傷：輻射誘導之雙股 DNA 斷裂可激活胞內核酸感測路徑，將局部照射轉化為全身免疫激活"
+          ],
+          "footer": "資料來源：Piwnica-Worms et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "轉譯突破",
+          "headline": "次世代放射配體療法面臨哪些\n抗藥性瓶頸與聯合治療契機？",
+          "points": [
+            "克服輻射抗性：解析腫瘤 DNA 損傷修復（DDR）補償機制與靶點下調，釐清內在與適應性抗藥性根源",
+            "協同聯合策略：建立 RLT 合併 DDR 抑制劑（如 PARP 抑制劑）或免疫檢查點抑制劑之生物學增敏架構",
+            "跨領域技術整合：匯聚癌症生物學、放射化學、放射生物學與免疫學，開發高腫瘤滯留率之新型配體"
+          ],
+          "footer": "資料來源：Piwnica-Worms et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從傳統外照射放射治療邁向\n分子影像導引之全身標靶放射診療",
+          "summary": "放射配體療法（RLT）打破了傳統放療僅能局部控制的限制，將精準醫學概念延伸至核子醫學。透過深度融合 DNA 損傷修復生物學與腫瘤免疫微環境調控，次世代放射診療一體化正成為繼抗體藥物複合體後最具爆發力的全身性精準打擊平台。",
+          "cta": "後續觀察：新型 α 粒子放射配體與 DNA 損傷修復抑制劑聯合療法於泛癌種臨床試驗之協同療效",
+          "footer": "資料來源：Piwnica-Worms et al. AACR / Cancer discovery (2026)"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
