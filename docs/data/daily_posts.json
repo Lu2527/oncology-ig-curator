@@ -1,279 +1,279 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T06:29:06.862253+08:00",
+  "generated_at": "2026-12-04T19:43:36.209156+08:00",
   "posts": [
     {
       "id": "post-1",
       "selected": true,
-      "category": "雙特異T細胞銜接",
+      "category": "抗藥性演化",
       "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
-      "source_url": "https://doi.org/10.1158/2159-8290.CD-26-1151",
-      "original_title": "Alveltamig, a DLL3/DLL3/CD3 Trispecific T-Cell Engager, in Chinese Patients with Relapsed/Refractory Small Cell Lung Cancer: A Randomized Phase 2 Trial.",
+      "source_url": "https://doi.org/10.1158/1078-0432.CCR-26-2056",
+      "original_title": "Dual inhibition of GTP-bound (ON) and GDP-bound (OFF) KRASG12C alone and in combination with RAS-PI3Kα signaling suppression leads to potent tumor inhibition.",
       "theme_color": "#0F766E",
       "accent_color": "#14B8A6",
-      "caption": "【AACR 旗艦期刊發表：Alveltamig 三特異性 T 細胞銜接器於復發或難治型小細胞肺癌展現高達 56.7% 客觀緩解率】\n\n根據美國癌症研究協會（AACR）官方旗艦期刊《Cancer Discovery》最新發表之隨機分配第二期臨床試驗結果，靶向 DLL3/DLL3/CD3 之新型三特異性 T 細胞銜接器（Trispecific T-Cell Engager）Alveltamig，於重度經治之復發或難治型小細胞肺癌（Relapsed/Refractory Small Cell Lung Cancer, R/R SCLC）患者中展現顯著且持久的抗腫瘤活性。該研究共納入 60 名患者，於接受 1 mg 起始誘導劑量（Priming dose）後，隨機分配至每兩週一次 10 mg 或 30 mg 治療組；在中位追蹤 9 個月時，兩組之確認客觀緩解率（Confirmed ORR）分別達 53.3% 與 56.7%，中位無惡化存活期（Median PFS）則分別達到 7.0 個月與 5.6 個月。\n\n■ 核心作用機制與臨床數據：\n1. 雙價親和設計：Alveltamig 透過雙重 DLL3 結合位點搭配單一 CD3 結合域之三特異性構型，高親和力錨定腫瘤表面異常表現之 DLL3 蛋白並精準募集內源性 T 細胞。\n2. 跨表現量療效：於 10 mg 與 30 mg 雙劑量組中，無論患者基線之腫瘤 DLL3 表現水平高低，皆觀察到一致且強健的腫瘤縮小反應與無惡化存活期獲益。\n3. 安全性可調控：治療相關不良事件（TRAEs）主要為發熱、細胞激素釋放症候群（CRS）及貧血，整體毒性反應透過階梯式給藥皆屬可逆且臨床可控範圍。\n\n■ 臨床轉譯與研究展望：\n小細胞肺癌長期缺乏後線有效標靶藥物，Alveltamig 藉由雙價結合 DLL3 強化免疫突觸形成效率，在維持低劑量（10 mg Q2W）下即能達到 7.0 個月的中位無惡化存活期，為重度經治患者確立了極具潛力的免疫銜接治療新策略。\n\n■ 資料來源 (References)：\n1. Ai X, Yu Y, Li M, Zhang T, Yao W, Yi T, et al. Alveltamig, a DLL3/DLL3/CD3 Trispecific T-Cell Engager, in Chinese Patients with Relapsed/Refractory Small Cell Lung Cancer: A Randomized Phase 2 Trial. Cancer discovery (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2159-8290.CD-26-1151\n2. AACR (美國癌症研究協會) / Cancer Discovery. Alveltamig, a DLL3/DLL3/CD3 Trispecific T-Cell Engager, in Chinese Patients with Relapsed/Refractory Small Cell Lung Cancer: A Randomized Phase 2 Trial.. https://doi.org/10.1158/2159-8290.CD-26-1151\n\n#小細胞肺癌 #SCLC #DLL3 #T細胞銜接器 #Alveltamig #AACR #CancerDiscovery #腫瘤免疫治療",
+      "caption": "【AACR 旗艦期刊發表：雙態 KRAS G12C 抑制劑 BBO-8520 克服 OFF 態單一抑制適應性抗藥機制】\n由美國癌症研究協會（AACR）旗下權威期刊《Clinical Cancer Research》發表之最新研究，深入剖析了同時靶向 GTP 結合活化態（ON）與 GDP 結合非活化態（OFF）之共價雙態抑制劑 BBO-8520，於 KRAS G12C 突變非小細胞肺癌（NSCLC）模型中之抗腫瘤活性與訊號傳導調控機制。目前獲批之 KRAS G12C 抑制劑（如 sotorasib）僅能共價結合於非活化之 GDP 結合（OFF）構型，容易受細胞適應性回饋機制影響而產生抗藥性；本研究則系統性比對了雙態抑制與單純 OFF 態抑制在阻斷下游路徑上的分子差異。\n\n■ 核心作用機制：\n1. 雙構型共價結合：BBO-8520 可同時共價結合 GTP 結合（ON）與 GDP 結合（OFF）之 KRAS G12C 突變蛋白，阻斷活化態構型持續傳遞生長訊號。\n2. 雙路徑深度抑制：相較於僅靶向 OFF 態的 sotorasib，BBO-8520 能更持久地抑制 KRAS G12C 活性，並同步降低 MAPK 與 PI3K-AKT 兩大下游存活路徑訊號。\n3. 旁路回饋差異：儘管 BBO-8520 與 sotorasib 治療後皆會引發由野生型 HRAS/NRAS 亞型驅動的 MAPK 訊號回饋再活化，但雙態抑制在 PI3K-AKT 路徑展現不同的調控特徵，且合併 RAS-PI3Kα 訊號抑制可發揮強效抗腫瘤協同作用。\n\n■ 臨床轉譯與研究展望：\n此項基礎與轉譯研究證實，直接封鎖 GTP 結合（ON）態可克服傳統 OFF 態抑制劑面臨的部分適應性阻力，並指出野生型 RAS 亞型與 PI3Kα 訊號在代償性回饋中的關鍵角色，為後續雙態 KRAS G12C 抑制劑合併 RAS-PI3Kα 路徑阻斷劑之臨床試驗設計提供了嚴謹的分子生物學依據。\n\n■ 資料來源 (References)：\n1. Parker K, Ghorbanpoor S, Malik W, Highfield L, Wang J, Hensley E, et al. Dual inhibition of GTP-bound (ON) and GDP-bound (OFF) KRASG12C alone and in combination with RAS-PI3Kα signaling suppression leads to potent tumor inhibition. Clinical cancer research : an official journal of the American Association for Cancer Research (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/1078-0432.CCR-26-2056\n2. AACR (美國癌症研究協會) / Cancer Discovery. Dual inhibition of GTP-bound (ON) and GDP-bound (OFF) KRASG12C alone and in combination with RAS-PI3Kα signaling suppression leads to potent tumor inhibition.. https://doi.org/10.1158/1078-0432.CCR-26-2056\n\n#AACR #KRASG12C #非小細胞肺癌 #標靶治療 #抗藥性機制 #BBO8520 #分子腫瘤學",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "AACR 臨床二期研究",
-          "headline": "三特異性T細胞銜接器\n治療難治型小細胞肺癌\n客觀緩解率達 56.7%",
-          "subheadline": "Alveltamig (DLL3/DLL3/CD3) 隨機分配二期臨床試驗療效與安全性解析",
-          "meta_badge": "研究焦點：復發或難治型小細胞肺癌 (SCLC)",
-          "footer": "資料來源：Ai et al. AACR / Cancer discovery (2026)"
+          "tag": "AACR 標靶機制研究",
+          "headline": "雙態共價抑制 KRAS G12C\n同步阻斷 ON 與 OFF 構型\n突破單一構型適應性抗藥",
+          "subheadline": "BBO-8520 合併 RAS-PI3Kα 訊號阻斷於非小細胞肺癌模型之深度解析",
+          "meta_badge": "研究焦點：KRAS G12C 突變非小細胞肺癌",
+          "footer": "資料來源：Parker et al. AACR / Clinical cancer research : an offici"
         },
         {
           "slide_num": 2,
           "type": "points",
           "tag": "分子機制",
-          "headline": "三特異性抗體構型如何突破\n小細胞肺癌免疫荒漠屏障？",
+          "headline": "雙態抑制劑 BBO-8520\n如何突破傳統 OFF 態抑制瓶頸？",
           "points": [
-            "雙價靶向錨定：具備兩個 DLL3 結合域與一個 CD3 結合域，顯著提升對低密度 DLL3 腫瘤細胞的親和力",
-            "免疫突觸重塑：將細胞毒性 T 細胞直接拉近至小細胞肺癌細胞表面，繞過 MHC-I 缺失造成的免疫逃脫",
-            "階梯劑量誘導：採用 1 mg 起始誘導劑量後接續每兩週固定劑量輸注，有效緩衝初期細胞激素釋放峰值"
+            "雙構型共價結合：同時靶向 GTP 結合（ON）與 GDP 結合（OFF）之 KRAS G12C 蛋白，全面封鎖活化構型",
+            "雙下游路徑阻斷：相較單純 OFF 態抑制劑 sotorasib，能更持久抑制 MAPK 與 PI3K-AKT 訊號傳導",
+            "適應性回饋拆解：揭示野生型 HRAS 與 NRAS 亞型驅動之 MAPK 回饋再活化機制，確立聯合阻斷標的"
           ],
-          "footer": "資料來源：Ai et al. AACR / Cancer discovery (2026)"
+          "footer": "資料來源：Parker et al. AACR / Clinical cancer research : an offici"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "臨床數據",
-          "headline": "中位追蹤九個月之雙劑量組\n抗腫瘤活性與安全性表現為何？",
+          "tag": "實驗驗證",
+          "headline": "體外與體內肺癌模型驗證\n雙態抑制合併療法之協同效益",
           "points": [
-            "高客觀緩解率：於 60 名受試者中，10 mg 與 30 mg 組之確認客觀緩解率分別達 53.3% 與 56.7%",
-            "無惡化存活期：10 mg 組中位無惡化存活期達 7.0 個月，30 mg 組亦達 5.6 個月，不受 DLL3 高低限制",
-            "毒性可逆可控：主要治療相關不良事件為發熱、細胞激素釋放症候群（CRS）與貧血，均具可逆性"
+            "抗腫瘤活性提升：於 KRAS G12C 突變非小細胞肺癌模型中，展現較 sotorasib 更強效且持久的腫瘤抑制",
+            "訊號動力學優勢：持續性壓制 KRAS G12C 活化狀態，顯著延緩下游增殖與存活訊號的代償性反彈",
+            "協同阻斷策略：BBO-8520 合併 RAS-PI3Kα 訊號抑制劑可克服旁路再活化，達成強效腫瘤消退"
           ],
-          "footer": "資料來源：Ai et al. AACR / Cancer discovery (2026)"
+          "footer": "資料來源：Parker et al. AACR / Clinical cancer research : an offici"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "臨床轉譯意義",
-          "headline": "從單一表位走向雙價三特異性\n開啟神經內分泌腫瘤免疫新局",
-          "summary": "Alveltamig 在重度經治小細胞肺癌患者中展現超過五成的緩解率與長達 7 個月的無惡化存活期，證實雙價 DLL3 結合設計能克服抗原異質性，為神經內分泌表型腫瘤提供高活性且毒性可控的標準後線選擇。",
-          "cta": "後續觀察：第三期隨機對照試驗之整體存活期（OS）獲益與中樞神經系統轉移控制率",
-          "footer": "資料來源：Ai et al. AACR / Cancer discovery (2026)"
+          "headline": "從單一非活化態封鎖邁向\n全構型抑制與雙路徑協同標靶",
+          "summary": "傳統 KRAS G12C 抑制劑受限於僅能結合 GDP（OFF）態，易因上游受體與野生型 RAS 代償而失效。本研究釐清同時靶向 ON/OFF 雙態之分子優勢，並確立合併阻斷 RAS-PI3Kα 訊號在克服適應性回饋上的核心地位。",
+          "cta": "後續觀察：BBO-8520 單藥及合併 RAS-PI3Kα 抑制劑於早期臨床試驗之安全性與客觀緩解率數據",
+          "footer": "資料來源：Parker et al. AACR / Clinical cancer research : an offici"
         }
       ]
     },
     {
       "id": "post-2",
       "selected": true,
-      "category": "細胞工程免疫",
+      "category": "胃癌精準標靶",
       "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
-      "source_url": "https://doi.org/10.1007/s00262-026-04566-x",
-      "original_title": "TCR-T cell therapy for advanced solid tumors: a critical review of the 2026 ASCO annual meeting data.",
+      "source_url": "https://doi.org/10.1186/s40164-026-00861-6",
+      "original_title": "Immunotherapy and targeted therapy for gastric cancer: insights from the 2026 ASCO guideline updates and perioperative advances.",
       "theme_color": "#1D4ED8",
       "accent_color": "#3B82F6",
-      "caption": "【ASCO 2026 年度數據深度回顧：TCR-T 細胞療法跨越六大晚期實體腫瘤與五類胞內抗原展現臨床突破】\n\n根據發表於《Cancer Immunology, Immunotherapy》針對 2026 年美國臨床腫瘤學會（ASCO）年會最新臨床數據之綜合評論，T 細胞受體工程化 T 細胞（TCR-engineered T-cell, TCR-T）療法在晚期實體腫瘤領域呈現迄今最廣泛的臨床試驗數據集。有別於嵌合抗原受體 T 細胞（CAR-T）僅能辨識細胞表面抗原之生物學限制，TCR-T 能專一性辨識由主要組織相容性複合體（peptide-MHC complexes）所呈現的細胞內蛋白降解胜肽。本次 ASCO 2026 涵蓋 8 項核心臨床研究、橫跨 5 大抗原類別，適應症囊括滑膜肉瘤、黑色素瘤、胰管腺癌（PDAC）、卵巢癌、頭頸癌及大腸直腸癌，且所有試驗均未發生治療相關死亡事件。\n\n■ 核心作用機制與研究發現：\n1. 突破表面限制：TCR-T 藉由基因工程導入高親和力 T 細胞受體，能精準辨識由 MHC 分子呈現之細胞內致癌蛋白與腫瘤相關抗原，將可成藥靶點擴展至全蛋白體。\n2. 多癌種廣泛驗證：2026 ASCO 公布的 8 項臨床試驗橫跨 5 種不同抗原類別，在滑膜肉瘤、胰管腺癌與大腸直腸癌等傳統免疫冷腫瘤中證實其臨床可行性。\n3. 安全性基準確立：在納入分析的所有晚期實體腫瘤 TCR-T 臨床研究中，均未報告任何治療相關死亡案例（Treatment-related deaths），展現良好的耐受性。\n\n■ 臨床轉譯與研究展望：\n過繼性細胞免疫治療（ACT）在血液惡性腫瘤取得成功後，一直受限於實體腫瘤缺乏特異性表面抗原與微環境抑制。ASCO 2026 的跨癌種數據證實 TCR-T 具備靶向胞內驅動突變的獨特優勢，為攻克胰臟癌與肉瘤等高致死率實體瘤奠定基石。\n\n■ 資料來源 (References)：\n1. Miao J, Wang X, Bao Y, Wang W, Yan X, Shen H. TCR-T cell therapy for advanced solid tumors: a critical review of the 2026 ASCO annual meeting data. Cancer immunology, immunotherapy : CII (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1007/s00262-026-04566-x\n2. ASCO (美國臨床腫瘤學會) / JCO. TCR-T cell therapy for advanced solid tumors: a critical review of the 2026 ASCO annual meeting data.. https://doi.org/10.1007/s00262-026-04566-x\n\n#ASCO2026 #TCRT #過繼性細胞治療 #實體腫瘤 #胰管腺癌 #滑膜肉瘤 #細胞免疫工程 #MHC呈現",
+      "caption": "【ASCO 2026 臨床指引更新：四大核心生物標記領航晚期與圍手術期胃癌精準免疫與標靶決策】\n根據 2026 年美國臨床腫瘤學會（ASCO）最新發布之臨床指引更新與圍手術期治療進展解析，晚期胃癌與胃食道交界處（GEJ）腺癌的一線治療決策已確立由四大關鍵生物標記共同主導：人類表皮生長因子受體 2（HER2）、計畫性死亡配體 1（PD-L1）、錯配修復與微衛星不穩定性狀態（MMR/MSI），以及緊密連接蛋白 18.2（CLDN18.2）。此項更新系統性整合了近期多項關鍵臨床試驗成果，重塑了從局部可切除至晚期轉移性階段的治療演算法。\n\n■ 研究核心發現：\n1. 四大標記分層決策：於 HER2 陰性且錯配修復功能完整/微衛星穩定（pMMR/MSS）之晚期患者中，依據 PD-L1 表現量與 CLDN18.2 陽性狀態，決定採用化學治療合併免疫檢查點抑制劑或合併 CLDN18.2 單株抗體 zolbetuximab。\n2. HER2 陽性雙線推進：雙特異性抗體 zanidatamab 為基礎的聯合療法正擴展 HER2 陽性一線治療選擇；而對於一線 trastuzumab 治療失敗後仍保留 HER2 陽性表現者，抗體藥物複合體 trastuzumab deruxtecan（T-DXd）進一步鞏固了二線標準地位。\n3. 圍手術期與微衛星不穩定策略：針對微衛星高度不穩定/錯配修復缺陷（MSI-H/dMMR）腫瘤，推薦採用免疫治療（單用或合併化療）；而在可切除胃癌中，臨床試驗數據支持圍手術期化療合併免疫治療可帶來顯著存活獲益。\n\n■ 臨床轉譯與研究展望：\n儘管生物標記導向治療已臻成熟，指引亦點出當前亟待釐清的臨床科學問題，包括同時高表現 PD-L1 與 CLDN18.2 雙陽性腫瘤的最佳一線選擇策略，以及可切除胃癌術後免化療維持治療與新輔助放化療的確切貢獻。\n\n■ 資料來源 (References)：\n1. Li X, Yin JY, Wu W. Immunotherapy and targeted therapy for gastric cancer: insights from the 2026 ASCO guideline updates and perioperative advances. Experimental hematology & oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1186/s40164-026-00861-6\n2. ASCO (美國臨床腫瘤學會) / JCO. Immunotherapy and targeted therapy for gastric cancer: insights from the 2026 ASCO guideline updates and perioperative advances.. https://doi.org/10.1186/s40164-026-00861-6\n\n#ASCO2026 #胃癌 #CLDN182 #HER2 #免疫治療 #生物標記 #精準醫療",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "ASCO 臨床研究更新",
-          "headline": "工程化 TCR-T 細胞療法\n突破表面抗原生物限制\n橫跨六大晚期實體腫瘤",
-          "subheadline": "2026 ASCO 年會八項臨床試驗與五大胞內抗原類別之綜合療效與安全性評估",
-          "meta_badge": "研究設計：ASCO 2026 八項臨床試驗系統性回顧",
-          "footer": "資料來源：Miao et al. ASCO / Cancer immunology, immunotherapy : CII"
+          "tag": "ASCO 臨床指引更新",
+          "headline": "2026 ASCO 胃癌指引\n確立四大核心生物標記\n重塑一線與圍手術期標準",
+          "subheadline": "HER2、PD-L1、MMR/MSI 與 CLDN18.2 導向之免疫與標靶治療演算法",
+          "meta_badge": "研究焦點：晚期與可切除胃及胃食道交界處腺癌",
+          "footer": "資料來源：Li et al. ASCO / Experimental hematology & oncology (2026"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "分子機制",
-          "headline": "TCR-T 細胞如何克服 CAR-T\n於實體腫瘤面臨的靶點瓶頸？",
+          "tag": "分子分層",
+          "headline": "四大關鍵生物標記如何精準引導\n晚期胃癌一線與後線標靶決策？",
           "points": [
-            "胞內抗原辨識：透過辨識 peptide-MHC 複合體呈現的胞內胜肽，將靶點範圍從細胞表面擴展至全蛋白體",
-            "高親和力工程：將抗原特異性 T 細胞受體基因轉導至患者 T 細胞，賦予對抗低丰度腫瘤抗原的殺傷力",
-            "跨癌種靶點群：成功鎖定五大抗原類別，涵蓋癌症睪丸抗原與致癌驅動突變胜肽等高度特異性標靶"
+            "雙標記導向分流：HER2 陰性且 pMMR/MSS 患者，依 PD-L1 與 CLDN18.2 狀態選擇免疫或 zolbetuximab",
+            "HER2 標靶革新：一線拓展 zanidatamab 雙特異性抗體組合，二線對保留 HER2 陽性者確立 T-DXd 地位",
+            "微衛星不穩定標靶：針對 MSI-H/dMMR 亞群，指引確立以免疫檢查點抑制劑單用或合併化療為核心方案"
           ],
-          "footer": "資料來源：Miao et al. ASCO / Cancer immunology, immunotherapy : CII"
+          "footer": "資料來源：Li et al. ASCO / Experimental hematology & oncology (2026"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "臨床數據",
-          "headline": "2026 ASCO 公布之八項臨床研究\n涵蓋哪些實體癌種與安全指標？",
+          "tag": "臨床實證",
+          "headline": "從晚期延伸至可切除階段\n圍手術期免疫聯合與未決議題",
           "points": [
-            "六大實體癌種：臨床數據橫跨滑膜肉瘤、黑色素瘤、胰管腺癌（PDAC）、卵巢癌、頭頸癌與大腸直腸癌",
-            "零治療死亡率：在所有納入評估的八項臨床試驗中，均未出現任何與 TCR-T 輸注相關之死亡事件",
-            "臨床可行性驗證：於傳統對免疫檢查點抑制劑反應不佳的冷腫瘤中，證實過繼性細胞轉移的治療潛力"
+            "圍手術期存活獲益：多項臨床試驗實證支持，可切除胃癌導入圍手術期化學免疫聯合治療能改善整體存活",
+            "雙陽性共表現難題：同時表現 PD-L1 與 CLDN18.2 之腫瘤，優先選擇免疫或抗 CLDN18.2 標靶仍待前瞻界定",
+            "術後維持策略評估：術後免化療維持模式之獨立貢獻，以及新輔助放化療在現代免疫世代的角色仍需驗證"
           ],
-          "footer": "資料來源：Miao et al. ASCO / Cancer immunology, immunotherapy : CII"
+          "footer": "資料來源：Li et al. ASCO / Experimental hematology & oncology (2026"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "學術意義與展望",
-          "headline": "從血液腫瘤表面抗原邁向\n實體腫瘤胞內全蛋白體精準標靶",
-          "summary": "TCR-T 療法藉由辨識 MHC 呈現之胞內抗原，徹底突破 CAR-T 僅能鎖定細胞表面蛋白的限制。2026 ASCO 公布的八項臨床研究不僅確立其跨癌種安全性，更展現攻克胰管腺癌與肉瘤等難治實體瘤的轉譯潛力。",
-          "cta": "後續觀察：HLA 分型限制之克服策略、腫瘤微環境浸潤持久度與持久緩解率（DOR）數據",
-          "footer": "資料來源：Miao et al. ASCO / Cancer immunology, immunotherapy : CII"
+          "headline": "從傳統經驗性化學治療邁向\n多維度生物標記整合之個體化醫療",
+          "summary": "2026 ASCO 胃癌指引正式將 CLDN18.2 與既有之 HER2、PD-L1、MMR/MSI 並列為一線常規檢測基石，同時把雙特異性抗體與 ADC 藥物推進標準流程，標誌著上消化道腫瘤進入高度分子分層時代。",
+          "cta": "後續觀察：PD-L1 與 CLDN18.2 雙陽性族群之頭對頭比較或雙標靶聯合臨床試驗結果",
+          "footer": "資料來源：Li et al. ASCO / Experimental hematology & oncology (2026"
         }
       ]
     },
     {
       "id": "post-3",
       "selected": true,
-      "category": "圍手術期免疫",
+      "category": "抗體藥物複合體",
       "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
-      "source_url": "https://doi.org/10.1016/j.esmoop.2026.108634",
-      "original_title": "Outcomes of patients with muscle-invasive bladder cancer who declined radical cystectomy in perioperative therapy trials conducted at San Raffaele Comprehensive Cancer Center.",
+      "source_url": "https://doi.org/10.1016/j.esmoop.2026.108650",
+      "original_title": "Antibody-drug conjugates in breast cancer: biological justification for sequential ADC therapy.",
       "theme_color": "#6D28D9",
       "accent_color": "#8B5CF6",
-      "caption": "【ESMO Open 發表：肌肉侵犯型膀胱癌於新輔助治療後拒絕根除性膀胱切除術之器官保留預後解析】\n\n根據歐洲腫瘤內科學會（ESMO）旗下期刊《ESMO Open》最新發表之臨床研究，義大利聖拉斐爾綜合癌症中心（San Raffaele Comprehensive Cancer Center）針對四項前瞻性第二期圍手術期臨床試驗（PURE-01、SURE-01/02 及 NureCombo）進行事後匯總分析（Post hoc analysis），探討 cT2-4N0M0 肌肉侵犯型膀胱癌（Muscle-Invasive Bladder Cancer, MIBC）患者在接受新輔助免疫或合併治療後，拒絕接受標準根除性膀胱切除術（Radical Cystectomy, RC）並改採重複經尿道膀胱腫瘤刮除術（reTURBT）搭配輔助或維持治療之長期臨床預後。\n\n■ 研究核心發現：\n1. 前瞻世代納入了自 2017 年 2 月至 2025 年 7 月共 279 名純尿路上皮癌或佔比 ≥50% 之 MIBC 患者，其中 213 名（76.4%）接受標準 RC，54 名（19.3%）接受 reTURBT，12 名（4.3%）未接受手術。\n2. 器官保留替代策略：拒絕根除性切除之患者改以重複經尿道膀胱腫瘤刮除術（reTURBT）清除局部病灶，並嚴格依據原試驗計畫書接續術後輔助（Adjuvant）或維持性（Maintenance）全身治療。\n3. 多維度預後分層：研究採用 Cox 比例風險模型評估無事件存活期（EFS）、無轉移存活期（MFS）與整體存活期（OS），並針對年齡、特殊組織學型態、臨床 T 分期及「完整圍手術期對比僅新輔助治療」進行次族群剖析。\n\n■ 臨床轉譯與研究展望：\n隨著新輔助免疫治療與抗體藥物複合體（ADC）在膀胱癌創造極高的病理完全緩解率，愈來愈多患者期望保留膀胱功能。本研究透過 PURE-01 與 SURE 系列試驗的長期追蹤，為新輔助全身治療後以 reTURBT 搭配維持治療的膀胱保留策略提供了關鍵的實證風險分層依據。\n\n■ 資料來源 (References)：\n1. Mercinelli C, Basile G, Piacentini M, Cigliola A, Maiorano BA, Serafin D, et al. Outcomes of patients with muscle-invasive bladder cancer who declined radical cystectomy in perioperative therapy trials conducted at San Raffaele Comprehensive Cancer Center. ESMO open (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.esmoop.2026.108634\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Outcomes of patients with muscle-invasive bladder cancer who declined radical cystectomy in perioperative therapy trials conducted at San Raffaele Comprehensive Cancer Center.. https://doi.org/10.1016/j.esmoop.2026.108634\n\n#ESMO #膀胱癌 #MIBC #器官保留 #新輔助免疫治療 #PURE01 #圍手術期治療 #泌尿腫瘤學",
+      "caption": "【ESMO 旗艦期刊深度解析：乳癌抗體藥物複合體（ADC）序貫治療之生物學基礎與有效載荷趨同限制】\n發表於歐洲腫瘤內科學會（ESMO）旗下《ESMO Open》（Annals of Oncology 系列期刊）之最新綜述研究，針對當前乳癌臨床管理中最迫切的問題——「第一線抗體藥物複合體（ADC）疾病惡化後，如何制定序貫 ADC 治療策略」提供了嚴謹的生物學與臨床證據剖析。目前已有四款 ADC 藥物獲批並整合至乳癌治療準則中，然而多項回溯性世代研究、系統性文獻回顧與一項前瞻性二期臨床試驗均顯示，接受第二種 ADC 治療時普遍出現活性衰減現象。\n\n■ 研究核心發現：\n1. 序貫活性衰減現象：臨床世代數據顯示，在首個 ADC 惡化後接續使用第二個 ADC，常伴隨客觀緩解率（ORR）下降與無惡化存活期（PFS）縮短，尤其連續使用兩款第一型拓撲異構酶（Topo I）抑制劑 ADC 時，PFS 縮短尤為明顯。\n2. 有效載荷趨同限制：造成潛在交叉抗藥性的核心結構瓶頸在於「有效載荷趨同（Payload convergence）」——目前獲批用於乳癌的四款 ADC 中，高達三款均搭載 Topo I 抑制劑作為細胞毒殺載荷。\n3. 突破傳統內吞模型：研究強調，單靠標靶抗原表現量並無法完美預測雙向臨床獲益；傳統「抗體結合-細胞內吞」模型僅能部分解釋 ADC 活性，非內吞依賴性機制與腫瘤微環境旁觀者效應同樣影響序貫療效。\n\n■ 臨床轉譯與研究展望：\n作者群建立了一套假說生成框架（Hypothesis-generating framework），指出未來前瞻性 ADC 序貫臨床試驗不僅需考量更換抗體靶點，更應整合有效載荷作用機轉轉換與抗藥生物標記分析，而非僅依賴單一抗原表現量決定用藥順序。\n\n■ 資料來源 (References)：\n1. Ein-Gal S, Lee J, Fukui J, Ueno NT. Antibody-drug conjugates in breast cancer: biological justification for sequential ADC therapy. ESMO open (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.esmoop.2026.108650\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Antibody-drug conjugates in breast cancer: biological justification for sequential ADC therapy.. https://doi.org/10.1016/j.esmoop.2026.108650\n\n#ESMO #乳癌 #抗體藥物複合體 #ADC序貫治療 #交叉抗藥性 #拓撲異構酶抑制劑 #精準腫瘤學",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "ESMO 圍手術期研究",
-          "headline": "肌肉侵犯型膀胱癌患者\n新輔助治療後拒絕切除\n膀胱保留策略預後解析",
-          "subheadline": "PURE-01、SURE-01/02 與 NureCombo 二期試驗 279 例患者之長期追蹤",
-          "meta_badge": "研究設計：四項前瞻性二期臨床試驗事後匯總分析",
-          "footer": "資料來源：Mercinelli et al. ESMO / ESMO open (2026)"
+          "tag": "ESMO 標靶序貫研究",
+          "headline": "乳癌 ADC 序貫治療瓶頸\n有效載荷趨同致活性衰減\n解析交叉抗藥生物學基礎",
+          "subheadline": "四款獲批抗體藥物複合體於乳癌接續使用之臨床實證與抗藥機制框架",
+          "meta_badge": "研究焦點：轉移性乳癌 ADC 序貫治療策略",
+          "footer": "資料來源：Ein-Gal et al. ESMO / ESMO open (2026)"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "臨床設計",
-          "headline": "新輔助治療後拒絕根除手術者\n如何執行系統性膀胱保留管理？",
+          "tag": "分子機制",
+          "headline": "為何連續使用抗體藥物複合體\n容易面臨療效遞減與交叉抗藥？",
           "points": [
-            "前瞻試驗世代：整合 PURE-01、SURE-01/02 與 NureCombo 四項試驗中 cT2-4N0M0 泌尿上皮癌患者",
-            "局部刮除替代：對拒絕根除性膀胱切除術（RC）者施行重複經尿道膀胱腫瘤刮除術（reTURBT）",
-            "全身維持治療：於局部刮除後依試驗計畫書繼續給予術後輔助或維持性全身藥物治療以控制微轉移"
+            "有效載荷高度趨同：現有四款獲批乳癌 ADC 中有三款搭載第一型拓撲異構酶（Topo I）抑制劑，易誘發載荷抗藥",
+            "抗原預測力受限：標靶表面抗原表現量並非療效的絕對預測指標，高表現未必保證獲益、低表現亦可能有效",
+            "超越傳統內吞模型：經典的細胞內吞釋放途徑僅部分解釋藥效，細胞外裂解與微環境交互作用亦左右序貫反應"
           ],
-          "footer": "資料來源：Mercinelli et al. ESMO / ESMO open (2026)"
+          "footer": "資料來源：Ein-Gal et al. ESMO / ESMO open (2026)"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "研究數據",
-          "headline": "279 名受試者之手術治療分佈\n與關鍵次族群預後評估指標為何？",
+          "tag": "臨床數據",
+          "headline": "回溯性世代與前瞻性二期試驗\n揭示第二線 ADC 治療之真實表現",
           "points": [
-            "患者處置分佈：279 名患者中 76.4%（213 例）接受標準切除，19.3%（54 例）接受 reTURBT 保留膀胱",
-            "三大存活終點：全面評估兩組患者之無事件存活期（EFS）、無轉移存活期（MFS）與整體存活期（OS）",
-            "關鍵風險分層：透過 Cox 模型剖析臨床 cT 分期、特殊組織學變異及完整圍手術期治療對存活之影響"
+            "第二 ADC 活性衰減：多項回溯世代與前瞻二期試驗一致顯示，接續第二款 ADC 之緩解率較首款明顯下降",
+            "同載荷 PFS 縮短：連續序貫使用兩款搭載 Topo I 抑制劑之 ADC，於多個臨床世代中皆觀察到較短的無惡化存活期",
+            "前瞻試驗設計框架：現有數據雖符合交叉抗藥特徵但尚未完全定論，亟需以載荷機制轉換為核心之前瞻序貫試驗"
           ],
-          "footer": "資料來源：Mercinelli et al. ESMO / ESMO open (2026)"
+          "footer": "資料來源：Ein-Gal et al. ESMO / ESMO open (2026)"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
-          "tag": "臨床轉譯意義",
-          "headline": "從常規根除性器官切除邁向\n全身系統治療引導之精準膀胱保留",
-          "summary": "在新輔助免疫與標靶治療帶來高緩解率的時代，近兩成 MIBC 患者於臨床試驗中選擇拒絕根除性膀胱切除。透過 reTURBT 結合術後維持治療的系統性評估，本研究為建立生物標記與臨床分期導向的無切除器官保留標準提供了重要基石。",
-          "cta": "後續觀察：結合循環腫瘤 DNA（ctDNA）與核磁共振（MRI）篩選可安全免除膀胱切除之精準族群",
-          "footer": "資料來源：Mercinelli et al. ESMO / ESMO open (2026)"
+          "tag": "學術意義與展望",
+          "headline": "從單純更換抗體表面靶點邁向\n載荷機制轉換之立體序貫設計",
+          "summary": "隨多款 ADC 進入乳癌前線，臨床面臨嚴峻的序貫決策挑戰。本研究點出 Topo I 載荷趨同是限制序貫療效的關鍵結構因素，打破僅依靶點抗原輪替的傳統思維，為新一代雙載荷或異質載荷 ADC 研發指明方向。",
+          "cta": "後續觀察：整合抗藥生物標記與不同作用機轉載荷（如微管抑制劑與 Topo I 輪替）之前瞻性序貫試驗",
+          "footer": "資料來源：Ein-Gal et al. ESMO / ESMO open (2026)"
         }
       ]
     },
     {
       "id": "post-4",
       "selected": true,
-      "category": "臨床毒性評估",
-      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
-      "source_url": "https://doi.org/10.1016/j.esmoop.2026.108637",
-      "original_title": "Comparison between patient-reported quality of life and provider assessed toxicity within the global phase III PALLAS (AFT-05, ABCSG 42) trial for early HR-positive HER2-negative breast cancer.",
+      "category": "分子影像生物標記",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1200/JCO-26-00698",
+      "original_title": "[",
       "theme_color": "#B45309",
       "accent_color": "#F59E0B",
-      "caption": "【ESMO Open 發表：全球三期 PALLAS 乳癌臨床試驗中醫師評估毒性與患者自評生活品質之相關性解析】\n\n根據歐洲腫瘤內科學會（ESMO）旗下期刊《ESMO Open》最新發表之全球第三期 PALLAS（AFT-05, ABCSG 42）隨機對照臨床試驗次分析，研究團隊深入比對了早期荷爾蒙受體陽性、第二型人類表皮生長因子受體陰性（HR+/HER2-）乳癌患者，在接受為期 2 年 CDK4/6 抑制劑 Palbociclib 合併輔助內分泌治療（ET）對比單用內分泌治療期間，臨床醫師依據不良事件通用術語標準（CTCAE v4.0）判定之毒性等級，與患者透過歐洲癌症研究與治療組織核心量表（EORTC QLQ-C30）自評生活品質（QoL）之間的量化關聯。\n\n■ 研究核心方法與發現：\n1. 雙盲時間窗配對：研究匯總意向治療（ITT）族群中雙組於第 3、6 及 12 個月之評估數據，嚴格選取在生活品質問卷填寫前後 2 週內完成的 CTCAE 臨床毒性分級進行配對分析。\n2. 量化相關性檢定：採用 Spearman 等級相關係數（Spearman correlation coefficients），系統性計算 CTCAE 不良事件分級（0 至 4 級）與 EORTC QLQ-C30 各項功能及症狀量表分數（0 至 100 分）之相關強度。\n3. 臨床與主觀落差：藉由大型三期試驗的高品質縱向數據，揭示臨床醫師客觀記錄之血液學或非血液學毒性等級，與患者主觀感受之日常功能受損及症狀負擔之間的真實對應關係。\n\n■ 臨床轉譯與研究展望：\n在早期乳癌長達數年的術後輔助標靶與內分泌治療中，輕中度但持續存在的慢性副作用往往是導致患者提早停藥（Treatment discontinuation）的主因。PALLAS 試驗的這項分析凸顯了整合「患者自評結果（PROs）」與傳統 CTCAE 分級的必要性，有助於精準優化早期乳癌的長期支持性照護。\n\n■ 資料來源 (References)：\n1. Bjelic-Radisic V, Sölkner L, Mayer EL, Naughton MJ, Zdenkowski N, Mao J, et al. Comparison between patient-reported quality of life and provider assessed toxicity within the global phase III PALLAS (AFT-05, ABCSG 42) trial for early HR-positive HER2-negative breast cancer. ESMO open (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.esmoop.2026.108637\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Comparison between patient-reported quality of life and provider assessed toxicity within the global phase III PALLAS (AFT-05, ABCSG 42) trial for early HR-positive HER2-negative breast cancer.. https://doi.org/10.1016/j.esmoop.2026.108637\n\n#ESMO #早期乳癌 #HR陽性HER2陰性 #PALLAS試驗 #CDK46抑制劑 #Palbociclib #患者自評結果 #CTCAE",
+      "caption": "【ASCO 旗艦期刊 JCO 發表：ECOG-ACRIN EAI142 臨床試驗以 18F-FES PET/CT 預測 ER+ 轉移性乳癌內分泌治療效益】\n由美國臨床腫瘤學會（ASCO）官方旗艦期刊《Journal of Clinical Oncology》（JCO）發表之 ECOG-ACRIN 多中心臨床試驗（EAI142），評估了在雌激素受體陽性（ER+）轉移性乳癌（MBC）患者接受第一線內分泌治療（單用或合併標靶治療）前，利用 [18F]16α-fluoro-17β-estradiol（FES）正子電腦斷層掃描（PET/CT）定量測量病灶雌激素受體攝取量，對於預測臨床獲益與無惡化存活期（PFS）之精準度。\n\n■ 研究核心發現：\n1. 多中心前瞻性驗證：該研究橫跨 14 個醫學中心共納入 105 名患者（98 名完成研究程序與內分泌治療），並於其中 67 名患者同步取得基線 [18F]FDG-PET/CT 影像進行雙示蹤劑比對分析。\n2. 病灶定量與再現性評估：研究針對每位患者最多 5 處轉移病灶進行最大標準攝取值（SUVmax）之定性與定量分析；在鑑定的 450 處病灶中以骨轉移佔多數，且透過 10 名患者治療前重複 FES-PET/CT 掃描，嚴謹驗證了 SUVmax 測量的高度再現性。\n3. 雙重臨床終點追蹤：主要終點為治療 6 個月時的腫瘤反應（區分為臨床獲益或疾病惡化），次要終點則為長期追蹤（至最後一名患者入組後滿 2 年）之無惡化存活期（PFS），確立功能性 ER 顯像與內分泌療效之關聯。\n\n■ 臨床轉譯與研究展望：\n傳統單一部位組織切片難以反映全身多發轉移病灶（特別是骨轉移）之雌激素受體異質性。EAI142 試驗證實全身性 18F-FES PET/CT 能無創且具高再現性地量化功能性 ER 表現，為 ER+ 轉移性乳癌一線內分泌聯合標靶治療的精準篩選提供了可靠的分子影像生物標記。\n\n■ 資料來源 (References)：\n1. Linden HM, Duan F, Dehdashti F, Fowler AM, Clark AS, Specht JM, et al. [ Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-00698\n2. ASCO (美國臨床腫瘤學會) / JCO. [. https://doi.org/10.1200/JCO-26-00698\n\n#ASCO #JCO #轉移性乳癌 #分子影像 #FESPET #雌激素受體 #生物標記",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "ESMO 臨床三期分析",
-          "headline": "早期乳癌輔助標靶治療\n醫師評估臨床毒性等級\n與患者生活品質之落差",
-          "subheadline": "全球三期 PALLAS (AFT-05, ABCSG 42) 試驗 CTCAE 與 EORTC QLQ-C30 比對研究",
-          "meta_badge": "研究焦點：HR+/HER2- 早期乳癌術後輔助治療",
-          "footer": "資料來源：Bjelic-Radisic et al. ESMO / ESMO open (2026)"
+          "tag": "ASCO 臨床試驗發表",
+          "headline": "18F-FES 正子分子影像\n無創量化全身雌激素受體\n精準預測乳癌內分泌療效",
+          "subheadline": "ECOG-ACRIN EAI142 多中心前瞻試驗評估一線內分泌與標靶治療臨床獲益",
+          "meta_badge": "研究設計：14 中心前瞻性臨床試驗 (N=105)",
+          "footer": "資料來源：Linden et al. ASCO / Journal of clinical oncology : offic"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "評估方法",
-          "headline": "PALLAS 試驗如何科學化比對\n醫師客觀分級與患者主觀感受？",
+          "tag": "分子診斷",
+          "headline": "功能性雌激素受體正子顯像\n如何克服傳統組織切片異質性限制？",
           "points": [
-            "縱向時間錨定：擷取意向治療族群於治療第 3、6 及 12 個月之同步臨床毒性與生活品質數據",
-            "雙週嚴格配對：僅納入在 EORTC QLQ-C30 問卷填寫前後兩週內完成之 CTCAE v4.0 醫師評估紀錄",
-            "統計相關模型：運用 Spearman 相關係數，量化 0-4 級臨床毒性與 0-100 分功能及症狀量表之關聯"
+            "專一性受體結合：利用 18F-FES 示蹤劑專一結合具備配體結合活性之雌激素受體，反映真實功能狀態",
+            "雙示蹤劑立體比對：於 67 名患者同步結合基線 FDG-PET/CT 與 FES-PET/CT，對照糖代謝活性與受體表現",
+            "克服骨轉移採樣瓶頸：針對高達 450 處以骨骼為主的轉移病灶進行無創全身評估，避免骨切片脫鈣造成的偽陰性"
           ],
-          "footer": "資料來源：Bjelic-Radisic et al. ESMO / ESMO open (2026)"
+          "footer": "資料來源：Linden et al. ASCO / Journal of clinical oncology : offic"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "研究數據",
-          "headline": "長期輔助內分泌合併標靶治療\n為何需雙軌監測毒性與生活品質？",
+          "tag": "臨床數據",
+          "headline": "EAI142 多中心試驗量化指標\n驗證 SUVmax 再現性與療效預測力",
           "points": [
-            "雙組數據匯總：涵蓋為期兩年 Palbociclib 合併內分泌治療組與單用內分泌治療組之龐大受試群體",
-            "多維度功能量表：全面涵蓋 EORTC QLQ-C30 之身體、角色、情緒功能及疲勞、疼痛等核心症狀指標",
-            "優化服藥順從性：彌補傳統 CTCAE 對低級別但長期困擾患者之主觀症狀敏感度不足的臨床盲區"
+            "高完成度多中心世代：14 家中心納入 105 名 ER+ 轉移性乳癌患者，98 名完整接受基線顯像與一線內分泌治療",
+            "影像定量高度再現：每位患者評估至多 5 處病灶之 SUVmax，並於 10 名患者治療前重複掃描證實高再現性",
+            "長期存活終點連結：以 6 個月臨床獲益率為主要終點，並完成末位患者入組後長達 2 年之 PFS 追蹤驗證"
           ],
-          "footer": "資料來源：Bjelic-Radisic et al. ESMO / ESMO open (2026)"
+          "footer": "資料來源：Linden et al. ASCO / Journal of clinical oncology : offic"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "臨床轉譯意義",
-          "headline": "從單向臨床醫師毒性分級邁向\n整合患者自評結果之精準支持照護",
-          "summary": "在早期 HR+/HER2- 乳癌長達數年的輔助治療中，醫師依 CTCAE 判定的毒性等級未必能完全反映患者日常生活的真實負擔。PALLAS 試驗確立了同步納入 EORTC QLQ-C30 患者自評量表的臨床價值，為早期癌症慢病化管理樹立評估標竿。",
-          "cta": "後續觀察：患者自評生活品質惡化指標是否能作為預測早期乳癌輔助治療提早停藥之獨立因子",
-          "footer": "資料來源：Bjelic-Radisic et al. ESMO / ESMO open (2026)"
+          "headline": "從單點靜態免疫組織化學染色邁向\n全身動態功能性受體分子顯像",
+          "summary": "ER+ 轉移性乳癌常因腫瘤空間異質性導致內分泌治療原發性抗藥。EAI142 試驗透過標準化 SUVmax 定量與 FDG 雙影像整合，確立 18F-FES PET/CT 作為一線內分泌單藥或合併標靶治療前之非侵入性預測工具。",
+          "cta": "後續觀察：FES 與 FDG 攝取比值在指導 CDK4/6 抑制劑等聯合標靶降階或升階治療之前瞻性應用",
+          "footer": "資料來源：Linden et al. ASCO / Journal of clinical oncology : offic"
         }
       ]
     },
     {
       "id": "post-5",
       "selected": true,
-      "category": "放射配體診療",
+      "category": "早期臨床試驗設計",
       "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
-      "source_url": "https://doi.org/10.1158/2159-8290.CD-26-1230",
-      "original_title": "Cancer Biology-Informed Radioligand Therapy.",
+      "source_url": "https://doi.org/10.1158/1078-0432.CCR-26-1583",
+      "original_title": "Research Biopsy Participation and Safety in Early Phase Clinical Trials.",
       "theme_color": "#BE123C",
       "accent_color": "#F43F5E",
-      "caption": "【AACR 旗艦期刊權威綜述：以癌症生物學為核心之新一代放射配體療法與放射診療一體化】\n\n根據美國癌症研究協會（AACR）官方旗艦期刊《Cancer Discovery》最新發表之專題綜述，來自紀念斯隆-凱特琳癌症中心（MSKCC）、冷泉港實驗室與德州大學安德森癌症中心等頂尖機構學者共同剖析了「癌症生物學導向之放射配體療法（Cancer Biology-Informed Radioligand Therapy, RLT）」。RLT 結合了分子影像診斷與放射性同位素介導之精準細胞毒性輻射，實現了放射診療一體化（Radiotheranostics）。透過發射 β 粒子、α 粒子或鄂惹電子（Auger electrons）之放射性同位素，RLT 能針對原發與全身轉移病灶進行分子標靶照射，並在 DNA 損傷反應（DDR）與全身抗腫瘤免疫交界處展現獨特的生物學效應。\n\n■ 核心作用機制與抗藥性介面：\n1. 多元同位素物理特性：利用 β 射線的長射程交叉火力效應，或 α 粒子與鄂惹電子極高的線性能量轉移（LET）與短射程特性，針對不同腫瘤體積與微轉移病灶進行精準雙股 DNA 斷裂打擊。\n2. DNA 損傷與免疫重塑：RLT 誘導之腫瘤細胞 DNA 損傷反應（DDR）不僅直接觸發細胞凋亡，更能促進免疫原性細胞死亡與抗原釋放，活化全身性抗腫瘤免疫反應。\n3. 跨學科聯合治療契機：深入解析腫瘤內在輻射抗藥性機制，為 RLT 合併 PARP 抑制劑等 DDR 標靶藥物或免疫檢查點抑制劑提供了堅實的分子生物學理論基礎。\n\n■ 臨床轉譯與研究展望：\n放射配體療法已從神經內分泌腫瘤與攝護腺癌逐步擴展至廣泛實體腫瘤。未來次世代放射診療學（Next-generation radiotheranostics）的突破，將仰賴癌症生物學、放射化學、放射生物學與腫瘤免疫學的深度整合，透過活體分子影像即時揭示治療生物學動態。\n\n■ 資料來源 (References)：\n1. Piwnica-Worms D, Keshari KR, Sutcliffe JL, Tuveson DA, Virk J, et al. Cancer Biology-Informed Radioligand Therapy. Cancer discovery (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2159-8290.CD-26-1230\n2. AACR (美國癌症研究協會) / Cancer Discovery. Cancer Biology-Informed Radioligand Therapy.. https://doi.org/10.1158/2159-8290.CD-26-1230\n\n#AACR #CancerDiscovery #放射配體療法 #RLT #診療一體化 #Radiotheranostics #DNA損傷反應 #α粒子治療",
+      "caption": "【AACR 旗艦期刊發表：早期癌症臨床試驗中研究性腫瘤切片之參與率落差與安全性大規模實證分析】\n發表於美國癌症研究協會（AACR）旗下《Clinical Cancer Research》之最新臨床研究，針對 2023 年至 2025 年間於創新癌症治療計畫中執行的 91 項早期介入性臨床試驗（共納入 678 名患者）進行了前瞻性資料庫分析，全面評估研究性腫瘤組織切片（Research Biopsy）在早期生物標記探索試驗中的患者參與影響因素與臨床安全性。\n\n■ 研究核心發現：\n1. 強制與自願切片參與率懸殊：在納入分析的 91 項試驗中，62.6%（57 項）將組織切片列為強制性（其中 41 項允許使用庫存組織），22.0%（20 項）列為自願性（Optional），15.4%（14 項）同時包含強制與自願切片。數據顯示，強制性世代的切片執行率高達 94.5%（138/146），而自願性世代則驟降至 27.2%（58/213）。\n2. 跨癌種代表性世代特徵：678 名入組患者中位年齡為 61 歲（IQR 51-69），女性佔 53.5%，常見原發癌種依序為肝膽胰腫瘤（45.6%）、乳癌（12.2%）與婦科腫瘤（9.6%）。\n3. 人口學特徵無顯著偏差：統計分析顯示，實際接受研究性切片與未接受切片之患者間，在年齡、性別、種族等人口學或臨床特徵上並無顯著差異，顯示影響參與率的關鍵在於試驗設計規範而非患者本身屬性。\n\n■ 臨床轉譯與研究展望：\n早期臨床試驗仰賴研究性腫瘤切片以驗證藥效動力學（PD）與探索抗藥生物標記。本研究以真實世界前瞻性數據證實，僅將切片設為「自願性」會導致超過七成樣本流失，為未來早期轉譯臨床試驗如何平衡科學必要性、庫存組織替代方案與受試者權益提供了關鍵實證基礎。\n\n■ 資料來源 (References)：\n1. Adesoye T, Elders M, Le H, Hong D, Chi X, Belay SY, et al. Research Biopsy Participation and Safety in Early Phase Clinical Trials. Clinical cancer research : an official journal of the American Association for Cancer Research (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/1078-0432.CCR-26-1583\n2. AACR (美國癌症研究協會) / Cancer Discovery. Research Biopsy Participation and Safety in Early Phase Clinical Trials.. https://doi.org/10.1158/1078-0432.CCR-26-1583\n\n#AACR #早期臨床試驗 #腫瘤切片 #生物標記探索 #轉譯醫學 #臨床試驗設計 #精準醫療",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "AACR 前瞻機制綜述",
-          "headline": "癌症生物學導向之新一代\n精準放射配體標靶療法\n重塑全身抗腫瘤免疫反應",
-          "subheadline": "整合分子影像與 α/β/鄂惹電子同位素之放射診療一體化機制與抗藥性解析",
-          "meta_badge": "研究焦點：次世代放射診療學 (Radiotheranostics)",
-          "footer": "資料來源：Piwnica-Worms et al. AACR / Cancer discovery (2026)"
+          "tag": "AACR 臨床試驗研究",
+          "headline": "早期臨床試驗腫瘤切片\n強制與自願參與率差逾三倍\n解析生物標記採樣關鍵因素",
+          "subheadline": "91 項創新癌症介入試驗、678 名患者之切片參與率與安全性前瞻資料庫分析",
+          "meta_badge": "研究設計：91 項早期臨床試驗世代分析 (N=678)",
+          "footer": "資料來源：Adesoye et al. AACR / Clinical cancer research : an offic"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "分子機制",
-          "headline": "放射配體療法如何結合核種物理\n與腫瘤生物學達成精準殺傷？",
+          "tag": "試驗設計",
+          "headline": "早期癌症試驗生物標記探索\n面臨哪些組織採樣與設計挑戰？",
           "points": [
-            "多元核種射線：運用 β 粒子、高能量 α 粒子或超短射程鄂惹電子，精準匹配大體積腫瘤與微小轉移灶",
-            "診療一體化設計：將診斷用正子攝影與治療用核種連接於同一分子配體，活體即時追蹤標靶分布與代謝",
-            "免疫與DNA損傷：輻射誘導之雙股 DNA 斷裂可激活胞內核酸感測路徑，將局部照射轉化為全身免疫激活"
+            "試驗規範高度分歧：91 項早期試驗中，62.6% 設為強制切片、22.0% 為自願切片，15.4% 採混合設計",
+            "庫存組織替代機制：在 57 項強制要求提供腫瘤組織的試驗中，有 41 項允許以既往庫存組織（Archival tissue）替代",
+            "跨癌種受試者結構：涵蓋肝膽腫瘤（45.6%）、乳癌（12.2%）與婦科癌症（9.6%），中位年齡為 61 歲"
           ],
-          "footer": "資料來源：Piwnica-Worms et al. AACR / Cancer discovery (2026)"
+          "footer": "資料來源：Adesoye et al. AACR / Clinical cancer research : an offic"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "轉譯突破",
-          "headline": "次世代放射配體療法面臨哪些\n抗藥性瓶頸與聯合治療契機？",
+          "tag": "研究數據",
+          "headline": "678 名早期臨床試驗患者數據\n揭示自願性切片之嚴峻樣本流失",
           "points": [
-            "克服輻射抗性：解析腫瘤 DNA 損傷修復（DDR）補償機制與靶點下調，釐清內在與適應性抗藥性根源",
-            "協同聯合策略：建立 RLT 合併 DDR 抑制劑（如 PARP 抑制劑）或免疫檢查點抑制劑之生物學增敏架構",
-            "跨領域技術整合：匯聚癌症生物學、放射化學、放射生物學與免疫學，開發高腫瘤滯留率之新型配體"
+            "參與率落差逾三倍：強制性切片世代實際執行率達 94.5%（138/146），自願性世代僅 27.2%（58/213）",
+            "無人口學選擇偏差：接受與未接受切片之患者在年齡、性別與種族等人口學及臨床特徵上均無統計學顯著差異",
+            "制度決定採樣成敗：數據證實患者參與意願主要由試驗計畫書之強制或自願條款決定，而非特定臨床亞群排斥"
           ],
-          "footer": "資料來源：Piwnica-Worms et al. AACR / Cancer discovery (2026)"
+          "footer": "資料來源：Adesoye et al. AACR / Clinical cancer research : an offic"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "學術意義與展望",
-          "headline": "從傳統外照射放射治療邁向\n分子影像導引之全身標靶放射診療",
-          "summary": "放射配體療法（RLT）打破了傳統放療僅能局部控制的限制，將精準醫學概念延伸至核子醫學。透過深度融合 DNA 損傷修復生物學與腫瘤免疫微環境調控，次世代放射診療一體化正成為繼抗體藥物複合體後最具爆發力的全身性精準打擊平台。",
-          "cta": "後續觀察：新型 α 粒子放射配體與 DNA 損傷修復抑制劑聯合療法於泛癌種臨床試驗之協同療效",
-          "footer": "資料來源：Piwnica-Worms et al. AACR / Cancer discovery (2026)"
+          "headline": "從被動依賴自願性組織採樣邁向\n科學導向之精準切片與液態互補設計",
+          "summary": "研究性腫瘤切片是早期臨床試驗確認靶點接合與探索生物標記的核心，但自願性切片僅 27.2% 的執行率嚴重削弱統計檢定力。此研究為倫理委員會與試驗設計者提供實證，促使學界重新審視強制採樣的科學合理性與液態切片替代方案。",
+          "cta": "後續觀察：結合循環腫瘤 DNA（ctDNA）液態切片能否在早期試驗中降低侵入性組織切片需求並維持生物標記探索品質",
+          "footer": "資料來源：Adesoye et al. AACR / Clinical cancer research : an offic"
         }
       ]
     }
