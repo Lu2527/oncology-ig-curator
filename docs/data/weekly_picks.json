@@ -479,6 +479,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-11-21",
+      "post_id": "post-1",
+      "picked_at": "2026-12-04T03:29:32.576Z",
+      "issue": null,
+      "post": {
+        "id": "post-1",
+        "category": "雙重免疫檢查點",
+        "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+        "source_url": "https://doi.org/10.1016/j.jtho.2026.106258",
+        "original_title": "Nivolumab Plus Ipilimumab as First-Line Treatment for Patients With Metastatic Non-Small Cell Lung Cancer: Final, 7.5-Year Outcomes From CheckMate 227.",
+        "theme_color": "#0F766E",
+        "accent_color": "#14B8A6",
+        "caption": "【WCLC / JTO 重磅發表：CheckMate 227 最終 7.5 年長期隨訪，雙重免疫療法展現晚期非小細胞肺癌持久存活效益】\n由世界肺癌大會（WCLC / IASLC）官方旗艦期刊《Journal of Thoracic Oncology》（JTO）發表之第三期臨床試驗 CheckMate 227 Part 1 最終分析，揭示了第一線 Nivolumab（抗 PD-1 單株抗體）合併 Ipilimumab（抗 CTLA-4 單株抗體）對比傳統化學治療，於無 EGFR 或 ALK 敏感性突變之第四期或復發性非小細胞肺癌（NSCLC）患者的 7.5 年（最短隨訪時間 91.9 個月）長期療效與安全性數據。\n\n■ 研究核心發現：\n1. PD-L1 陽性群體存活率：在腫瘤 PD-L1 表現量 ≥1% 的患者群體（n = 1189）中，雙重免疫治療組的 7 年整體存活率（OS rate）達 19%，顯著優於傳統化療組的 10%（風險比 HR 為 0.78；95% CI: 0.67–0.91）。\n2. PD-L1 陰性群體突破：在臨床極具挑戰性的腫瘤 PD-L1 <1% 患者群體（n = 550）中，雙重免疫組的 7 年整體存活率達 14%，為化療組（4%）的 3.5 倍（HR 為 0.64；95% CI: 0.51–0.79）。\n3. 持久緩解記憶效應：於治療有反應的患者中，長達 7 年仍維持持續客觀緩解（Ongoing Response）的比例，在 PD-L1 ≥1% 與 <1% 亞群中分別高達 25% 與 20%，而化療組皆僅有 3%。\n\n■ 臨床轉譯與研究展望：\n此項長達 7.5 年的里程碑數據證實，去化療（Chemo-free）的 PD-1 與 CTLA-4 雙重免疫檢查點阻斷策略，能無論 PD-L1 表現狀態如何，在晚期 NSCLC 患者體內建立長期的抗腫瘤免疫記憶與存活高原期（Survival Plateau）。\n\n■ 資料來源 (References)：\n1. Reck M, Ciuleanu TE, Pluzanski A, Lee JS, Mahave M, Audigier-Valette C, et al. Nivolumab Plus Ipilimumab as First-Line Treatment for Patients With Metastatic Non-Small Cell Lung Cancer: Final, 7.5-Year Outcomes From CheckMate 227. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.1016/j.jtho.2026.106258\n2. WCLC (世界肺癌大會 / IASLC) / JTO. Nivolumab Plus Ipilimumab as First-Line Treatment for Patients With Metastatic Non-Small Cell Lung Cancer: Final, 7.5-Year Outcomes From CheckMate 227.. https://doi.org/10.1016/j.jtho.2026.106258\n\n#WCLC #JTO #非小細胞肺癌 #CheckMate227 #雙重免疫療法 #Nivolumab #Ipilimumab #腫瘤免疫學",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "WCLC 晚期肺癌數據",
+            "headline": "雙重免疫療法一線治療\n晚期非小細胞肺癌達\n7.5年長期存活里程碑",
+            "footer": "資料來源：Reck et al. WCLC / Journal of thoracic oncology : officia",
+            "subheadline": "CheckMate 227 三期試驗最終分析：Nivolumab 合併 Ipilimumab 長期效益",
+            "meta_badge": "研究設計：多中心隨機對照第三期臨床試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "雙重免疫檢查點阻斷\n如何跨越 PD-L1 表現限制？",
+            "footer": "資料來源：Reck et al. WCLC / Journal of thoracic oncology : officia",
+            "points": [
+              "協同免疫活化：CTLA-4 抑制劑於淋巴結促進初始 T 細胞活化，PD-1 抑制劑於微環境恢復效應功能",
+              "分層隨機設計：納入無 EGFR/ALK 敏感突變之四期或復發患者，依 PD-L1 表現量 ≥1% 或 <1% 嚴格分層",
+              "長效免疫記憶：誘導去化療之特異性記憶 T 細胞擴增，使有反應患者在停藥後仍維持長期腫瘤控制"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "最短隨訪逾 91.9 個月\n7 年存活率與持續緩解表現為何？",
+            "footer": "資料來源：Reck et al. WCLC / Journal of thoracic oncology : officia",
+            "points": [
+              "陽性群體存活：PD-L1 ≥1% 患者之 7 年整體存活率達 19%，顯著優於化療組之 10%（HR 0.78）",
+              "陰性群體突破：PD-L1 <1% 患者之 7 年整體存活率達 14%，對比化療組僅 4%，死亡風險降低 36%",
+              "持久緩解比例：達 7 年仍維持緩解之比例於 PD-L1 陽性與陰性組分別為 25% 與 20%（化療組皆為 3%）"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "確立晚期肺癌去化療免疫方案\n長達七年以上之存活高原期",
+            "footer": "資料來源：Reck et al. WCLC / Journal of thoracic oncology : officia",
+            "summary": "CheckMate 227 最終 7.5 年隨訪結果提供了迄今最長期的雙重免疫檢查點抑制劑臨床實證。無論腫瘤 PD-L1 表現是否大於 1%，Nivolumab 合併 Ipilimumab 皆能使約五分之一的緩解者維持超過 7 年的持久反應。",
+            "cta": "後續觀察：長期存活患者之免疫微環境生物標記特徵與次發性抗藥性演化機制"
+          }
+        ]
+      }
     }
   ]
 }
