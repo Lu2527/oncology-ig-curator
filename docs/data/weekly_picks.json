@@ -539,6 +539,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-04",
+      "post_id": "post-1",
+      "picked_at": "2026-12-04T03:40:42.805Z",
+      "issue": null,
+      "post": {
+        "id": "post-1",
+        "category": "雙特異T細胞銜接",
+        "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+        "source_url": "https://doi.org/10.1158/2159-8290.CD-26-1151",
+        "original_title": "Alveltamig, a DLL3/DLL3/CD3 Trispecific T-Cell Engager, in Chinese Patients with Relapsed/Refractory Small Cell Lung Cancer: A Randomized Phase 2 Trial.",
+        "theme_color": "#0F766E",
+        "accent_color": "#14B8A6",
+        "caption": "【AACR 旗艦期刊發表：Alveltamig 三特異性 T 細胞銜接器於復發或難治型小細胞肺癌展現高達 56.7% 客觀緩解率】\n\n根據美國癌症研究協會（AACR）官方旗艦期刊《Cancer Discovery》最新發表之隨機分配第二期臨床試驗結果，靶向 DLL3/DLL3/CD3 之新型三特異性 T 細胞銜接器（Trispecific T-Cell Engager）Alveltamig，於重度經治之復發或難治型小細胞肺癌（Relapsed/Refractory Small Cell Lung Cancer, R/R SCLC）患者中展現顯著且持久的抗腫瘤活性。該研究共納入 60 名患者，於接受 1 mg 起始誘導劑量（Priming dose）後，隨機分配至每兩週一次 10 mg 或 30 mg 治療組；在中位追蹤 9 個月時，兩組之確認客觀緩解率（Confirmed ORR）分別達 53.3% 與 56.7%，中位無惡化存活期（Median PFS）則分別達到 7.0 個月與 5.6 個月。\n\n■ 核心作用機制與臨床數據：\n1. 雙價親和設計：Alveltamig 透過雙重 DLL3 結合位點搭配單一 CD3 結合域之三特異性構型，高親和力錨定腫瘤表面異常表現之 DLL3 蛋白並精準募集內源性 T 細胞。\n2. 跨表現量療效：於 10 mg 與 30 mg 雙劑量組中，無論患者基線之腫瘤 DLL3 表現水平高低，皆觀察到一致且強健的腫瘤縮小反應與無惡化存活期獲益。\n3. 安全性可調控：治療相關不良事件（TRAEs）主要為發熱、細胞激素釋放症候群（CRS）及貧血，整體毒性反應透過階梯式給藥皆屬可逆且臨床可控範圍。\n\n■ 臨床轉譯與研究展望：\n小細胞肺癌長期缺乏後線有效標靶藥物，Alveltamig 藉由雙價結合 DLL3 強化免疫突觸形成效率，在維持低劑量（10 mg Q2W）下即能達到 7.0 個月的中位無惡化存活期，為重度經治患者確立了極具潛力的免疫銜接治療新策略。\n\n■ 資料來源 (References)：\n1. Ai X, Yu Y, Li M, Zhang T, Yao W, Yi T, et al. Alveltamig, a DLL3/DLL3/CD3 Trispecific T-Cell Engager, in Chinese Patients with Relapsed/Refractory Small Cell Lung Cancer: A Randomized Phase 2 Trial. Cancer discovery (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2159-8290.CD-26-1151\n2. AACR (美國癌症研究協會) / Cancer Discovery. Alveltamig, a DLL3/DLL3/CD3 Trispecific T-Cell Engager, in Chinese Patients with Relapsed/Refractory Small Cell Lung Cancer: A Randomized Phase 2 Trial.. https://doi.org/10.1158/2159-8290.CD-26-1151\n\n#小細胞肺癌 #SCLC #DLL3 #T細胞銜接器 #Alveltamig #AACR #CancerDiscovery #腫瘤免疫治療",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "AACR 臨床二期研究",
+            "headline": "三特異性T細胞銜接器\n治療難治型小細胞肺癌\n客觀緩解率達 56.7%",
+            "footer": "資料來源：Ai et al. AACR / Cancer discovery (2026)",
+            "subheadline": "Alveltamig (DLL3/DLL3/CD3) 隨機分配二期臨床試驗療效與安全性解析",
+            "meta_badge": "研究焦點：復發或難治型小細胞肺癌 (SCLC)"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "三特異性抗體構型如何突破\n小細胞肺癌免疫荒漠屏障？",
+            "footer": "資料來源：Ai et al. AACR / Cancer discovery (2026)",
+            "points": [
+              "雙價靶向錨定：具備兩個 DLL3 結合域與一個 CD3 結合域，顯著提升對低密度 DLL3 腫瘤細胞的親和力",
+              "免疫突觸重塑：將細胞毒性 T 細胞直接拉近至小細胞肺癌細胞表面，繞過 MHC-I 缺失造成的免疫逃脫",
+              "階梯劑量誘導：採用 1 mg 起始誘導劑量後接續每兩週固定劑量輸注，有效緩衝初期細胞激素釋放峰值"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "中位追蹤九個月之雙劑量組\n抗腫瘤活性與安全性表現為何？",
+            "footer": "資料來源：Ai et al. AACR / Cancer discovery (2026)",
+            "points": [
+              "高客觀緩解率：於 60 名受試者中，10 mg 與 30 mg 組之確認客觀緩解率分別達 53.3% 與 56.7%",
+              "無惡化存活期：10 mg 組中位無惡化存活期達 7.0 個月，30 mg 組亦達 5.6 個月，不受 DLL3 高低限制",
+              "毒性可逆可控：主要治療相關不良事件為發熱、細胞激素釋放症候群（CRS）與貧血，均具可逆性"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "從單一表位走向雙價三特異性\n開啟神經內分泌腫瘤免疫新局",
+            "footer": "資料來源：Ai et al. AACR / Cancer discovery (2026)",
+            "summary": "Alveltamig 在重度經治小細胞肺癌患者中展現超過五成的緩解率與長達 7 個月的無惡化存活期，證實雙價 DLL3 結合設計能克服抗原異質性，為神經內分泌表型腫瘤提供高活性且毒性可控的標準後線選擇。",
+            "cta": "後續觀察：第三期隨機對照試驗之整體存活期（OS）獲益與中樞神經系統轉移控制率"
+          }
+        ]
+      }
     }
   ]
 }
