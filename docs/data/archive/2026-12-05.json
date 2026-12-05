@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T12:49:08.189963+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "放療與內分泌治療",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1200/JCO-26-00256",
+      "original_title": "Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【ASCO / JCO 系統性文獻回顧：早期荷爾蒙受體陽性乳癌術後放療與內分泌治療之安全性與時序解析】\n\n發表於美國臨床腫瘤學會（ASCO）官方旗艦期刊《Journal of Clinical Oncology》（JCO）的最新系統性文獻回顧，針對荷爾蒙受體陽性（HR+）早期乳癌患者，全面評估了術後放射線治療（Radiation Therapy, RT）與內分泌治療（Endocrine Therapy, ET）合併使用時的最佳介入時序與安全性。臨床上長期對於是否應將內分泌治療延後至放療結束後再行給藥（序列性治療），以降低輻射相關不良事件（Adverse Events, AEs）存有討論，本研究整合近三十年實證數據提供關鍵臨床指引。\n\n■ 研究核心發現：\n1. 嚴謹文獻篩選：依循 PRISMA 指南檢索 1995 年至 2026 年 3 月間五大醫學資料庫，納入隨機對照試驗、前瞻與回溯性世代研究及登錄資料庫分析。\n2. 歷史數據對比：早期臨床研究曾報告同步給予 Tamoxifen 與放射線治療，可能增加影像學或亞臨床等級之乳房與肺部纖維化變化。\n3. 當代實證結論：針對 Tamoxifen 與芳香環酶抑制劑（Aromatase Inhibitors, AIs）之當代研究顯示，同步或序列性給藥之臨床顯著毒性發生率皆處於低水準。\n\n■ 臨床轉譯與研究展望：\n此項大規模系統性回顧釐清了當代精準放療技術下合併內分泌治療的安全性輪廓，幫助臨床腫瘤團隊在無需過度擔憂嚴重纖維化毒性的前提下，依據患者個別復發風險與耐受度制定放療與內分泌治療之銜接策略。\n\n■ 資料來源 (References)：\n1. Meattini I, Kraja F, Becherini C, Arecco L, de Azambuja E, Boersma LJ, et al. Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing. Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-00256\n2. ASCO (美國臨床腫瘤學會) / JCO. Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing.. https://doi.org/10.1200/JCO-26-00256\n\n#ASCO #JCO #早期乳癌 #荷爾蒙受體陽性 #放射線治療 #內分泌治療 #腫瘤學研究",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO / JCO 系統回顧",
+          "headline": "早期乳癌術後放療\n合併內分泌治療時序\n當代實證確認安全性",
+          "subheadline": "探討同步或序列性給予 Tamoxifen 與芳香環酶抑制劑之輻射相關不良事件",
+          "meta_badge": "研究設計：1995-2026 系統性文獻回顧",
+          "footer": "資料來源：Meattini et al. ASCO / Journal of clinical oncology : off"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "臨床問題",
+          "headline": "術後放療與內分泌治療\n同步或序列給藥如何抉擇？",
+          "points": [
+            "常規標準組合：荷爾蒙受體陽性早期乳癌常規結合術後放射線治療與內分泌治療以降低復發",
+            "給藥時序爭議：臨床長期關注是否應延後內分泌治療至放療完成後，以減少輻射相關不良事件",
+            "早期纖維化疑慮：歷史文獻曾記載同步使用 Tamoxifen 與放療會增加亞臨床乳房與肺部纖維化"
+          ],
+          "footer": "資料來源：Meattini et al. ASCO / Journal of clinical oncology : off"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實證數據",
+          "headline": "橫跨三十年五大資料庫\n當代臨床研究呈現何種趨勢？",
+          "points": [
+            "廣泛文獻檢索：依循 PRISMA 規範檢索 1995 至 2026 年間涵蓋隨機試驗與大型世代之臨床研究",
+            "核心藥物評估：實證數據主要聚焦於術後輔助治療階段之 Tamoxifen 與芳香環酶抑制劑",
+            "當代安全性高：現代放療技術下之研究證實，同步給藥引發臨床顯著不良事件之發生率極低"
+          ],
+          "footer": "資料來源：Meattini et al. ASCO / Journal of clinical oncology : off"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "破除歷史次臨床毒性迷思\n確立當代合併治療安全性",
+          "summary": "本篇發表於 JCO 的系統性回顧整合近三十年臨床證據，指出早期文獻觀察到的亞臨床乳房與肺部纖維化影像變化，在當代臨床研究中已極少轉化為具臨床意義的嚴重毒性，為早期乳癌術後輔助治療時序提供堅實依據。",
+          "cta": "後續觀察：新型口服選擇性雌激素受體降解劑（SERD）與高劑量低分次放療同步應用之長期安全性數據",
+          "footer": "資料來源：Meattini et al. ASCO / Journal of clinical oncology : off"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "腫瘤代謝與轉移",
+      "source_name": "ScienceDaily Cancer News",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+      "original_title": "Scientists discover how Viagra may help stop cancer from spreading",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【AACR 期刊《Cancer Research》突破性發現：抑制 PDE5A 可透過非典型 cGMP 路徑阻斷 NPC1 介導之膽固醇運輸並限制癌症轉移】\n\n由以色列魏茨曼科學研究所（Weizmann Institute of Science）Ayelet Erez 教授與 Yarden Ariav 博士團隊發表於美國癌症研究協會（AACR）旗下權威期刊《Cancer Research》的最新研究，揭示了磷酸二酯酶 5A（PDE5A）抑制劑 Sildenafil 限制癌細胞遠端轉移的全新分子機制。研究證實，癌細胞在脫離原發腫瘤、進入循環並侵襲遠端器官時高度依賴膽固醇作為細胞膜結構原料，而切斷其膽固醇供應鏈可有效扼止轉移病灶形成。\n\n■ 核心作用機制：\n1. 膽固醇依賴性：癌細胞於脫離原發灶與遠端器官著床過程中，極度仰賴細胞內膽固醇運輸以維持細胞膜結構完整性與侵襲能力。\n2. 靶向運輸通道：抑制 PDE5A 會啟動非典型環磷酸鳥苷（cGMP）依賴性訊號路徑，進而干擾 Niemann-Pick C1（NPC1）蛋白介導的細胞內膽固醇運輸。\n3. 雙藥協同效應：將 PDE5A 抑制劑與降膽固醇藥物 Statins 合併使用可產生協同阻斷效果，且臨床醫療紀錄分析亦顯示此組合與癌症存活率改善具正向關聯。\n\n■ 臨床轉譯與研究展望：\n本研究從細胞代謝與脂質運輸角度切入，闡明老藥新用靶向 PDE5A-cGMP-NPC1 軸線的抗轉移潛力，為預防高風險實體腫瘤遠端轉移開闢了結合代謝干預的全新治療策略。\n\n■ 資料來源 (References)：\n1. Ariav Y, Hayek S, Cantore T, Sanghvi N, Adler LN, Darzi N, et al. PDE5A Inhibition Restricts Cancer Metastasis by Disrupting NPC1-Mediated Cholesterol Trafficking through a Noncanonical cGMP-Dependent Pathway. Cancer Research. 2026. https://doi.org/10.1158/0008-5472.can-26-1818\n2. ScienceDaily Cancer News. Scientists discover how Viagra may help stop cancer from spreading. https://www.sciencedaily.com/releases/2026/11/261130004245.htm\n\n#AACR #CancerResearch #癌症轉移 #膽固醇代謝 #PDE5A #NPC1 #腫瘤微環境",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 期刊代謝研究",
+          "headline": "抑制 PDE5A 阻斷膽固醇運輸\n切斷癌細胞細胞膜資源\n有效限制腫瘤遠端轉移",
+          "subheadline": "探討 Sildenafil 經由非典型 cGMP 路徑干擾 NPC1 介導之脂質代謝機制",
+          "meta_badge": "研究焦點：PDE5A 抑制與抗轉移代謝路徑",
+          "footer": "資料來源：Ariav et al. Cancer Research (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "PDE5A 抑制劑如何切斷\n癌細胞轉移所需的膽固醇？",
+          "points": [
+            "轉移脂質需求：癌細胞脫離原發腫瘤並侵襲遠端器官時，高度依賴膽固醇建構細胞膜結構",
+            "非典型訊號軸：抑制 PDE5A 會活化非典型環磷酸鳥苷（cGMP）依賴性下游分子傳遞路徑",
+            "阻斷胞內運輸：直接干擾 NPC1 蛋白介導之膽固醇胞內轉運，使癌細胞喪失轉移擴散能力"
+          ],
+          "footer": "資料來源：Ariav et al. Cancer Research (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "合併降血脂藥物 Statins\n是否具備協同抗轉移潛力？",
+          "points": [
+            "雙重路徑封鎖：同時抑制內源性合成（Statins）與胞內運輸（PDE5A 抑制）可強化膽固醇剝奪",
+            "動物模型驗證：於臨床前實驗中證實切斷膽固醇取用能顯著減少遠端器官新腫瘤病灶形成",
+            "臨床紀錄關聯：回溯分析真實世界醫療紀錄，發現兩類藥物併用與患者癌症存活率改善相關"
+          ],
+          "footer": "資料來源：Ariav et al. Cancer Research (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從心血管藥理跨足腫瘤代謝\n靶向脂質運輸防範癌症轉移",
+          "summary": "魏茨曼科學研究所團隊首次釐清 PDE5A 抑制劑透過非典型 cGMP 路徑干擾 NPC1 膽固醇運輸的分子機制，證明剝奪癌細胞對膽固醇的利用可有效阻斷轉移級聯反應，並展現與 Statins 類藥物併用的高度臨床轉譯價值。",
+          "cta": "後續觀察：PDE5A 抑制劑合併 Statins 於高轉移風險實體腫瘤之前瞻性臨床試驗驗證",
+          "footer": "資料來源：Ariav et al. Cancer Research (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "受體訊號與骨重塑",
+      "source_name": "ScienceDaily Cancer News",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+      "original_title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【《Signal Transduction and Targeted Therapy》標靶訊號研究：機械敏感性黏附型 G 蛋白偶聯受體 GPR133 促進骨質生成之分子開關】\n\n由德國萊比錫大學（Leipzig University）研究團隊發表於《Signal Transduction and Targeted Therapy》的基礎與轉譯醫學研究，鎖定過去較少被深入探討的黏附型 G 蛋白偶聯受體（adhesion G protein-coupled receptors）家族成員 GPR133（亦稱 ADGRD1）。由於荷爾蒙濃度下降（如停經後雌激素減少或內分泌治療相關骨流失）會加速骨質密度降低與骨折風險，鑑定調控骨質強度的全新生物學機制對於開發長效且低副作用的骨骼保護標靶療法至關重要。\n\n■ 核心作用機制：\n1. 機械敏感特性：GPR133/ADGRD1 位於細胞表面，屬於具備機械力學感應能力的黏附型 G 蛋白偶聯受體，能將物理刺激轉化為促骨生成生化訊號。\n2. 雙向調控重塑：活化此分子開關不僅能直接促進造骨細胞建造更強韌的骨質，同時亦能防止骨質過度分解流失。\n3. 實驗藥物驗證：於小鼠動物模型中給予活化 GPR133 的實驗性化合物，證實可顯著強化骨骼結構強度，且先前研究亦顯示其具備提升肌肉強度的雙重效益。\n\n■ 臨床轉譯與研究展望：\n此項研究揭示了 GPR133 作為骨骼與肌肉強度共調控開關的分子潛力，未來不僅有望應用於原發性骨質疏鬆症，亦為腫瘤內分泌治療相關骨質流失提供全新的標靶干預方向。\n\n■ 資料來源 (References)：\n1. Lehmann J, Lin H, Zhang Z, Wiermann M, Ricken AM, Brinkmann F, et al. The mechanosensitive adhesion G protein-coupled receptor 133 (GPR133/ADGRD1) enhances bone formation. Signal Transduction and Targeted Therapy. 2025. https://doi.org/10.1038/s41392-025-02291-y\n2. ScienceDaily Cancer News. Scientists discover a hidden bone-building switch that could fight osteoporosis. https://www.sciencedaily.com/releases/2026/12/261202040430.htm\n\n#GPR133 #ADGRD1 #G蛋白偶聯受體 #骨質重塑 #標靶訊號 #轉譯醫學 #分子開關",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "標靶訊號轉導研究",
+          "headline": "鑑定機械敏感受體 GPR133\n啟動促骨質生成分子開關\n同步強化骨骼與肌肉強度",
+          "subheadline": "黏附型 G 蛋白偶聯受體 ADGRD1 調控骨生成與防止骨分解之臨床前驗證",
+          "meta_badge": "研究焦點：GPR133/ADGRD1 機械敏感訊號軸",
+          "footer": "資料來源：Lehmann et al. Signal Transduction and Targeted Therapy (2025)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "黏附型受體 GPR133\n如何雙向調控骨質重塑平衡？",
+          "points": [
+            "跨膜受體定位：GPR133 屬於黏附型 G 蛋白偶聯受體家族，座落於骨組織細胞膜表面",
+            "機械力學感應：具備機械敏感（mechanosensitive）特性，能感知力學環境並傳遞胞內訊號",
+            "促骨生成開關：開啟下游活化路徑以促進新骨基質形成，同時抑制骨質分解以維持骨密度"
+          ],
+          "footer": "資料來源：Lehmann et al. Signal Transduction and Targeted Therapy (2025)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "小分子激動劑於動物模型中\n展現何種骨骼與肌肉保護效益？",
+          "points": [
+            "荷爾蒙骨流失：針對雌激素下降等導致之骨密度減退與脆弱性骨折風險提供新型干預靶點",
+            "小鼠模型強化：給予實驗性小分子化合物特異性活化 GPR133，顯著提升小鼠骨骼結構強度",
+            "肌骨雙重協同：該化合物除強化骨質外，先前實驗亦證實其具備同步提升肌肉強度的生理作用"
+          ],
+          "footer": "資料來源：Lehmann et al. Signal Transduction and Targeted Therapy (2025)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "解鎖黏附型 GPCR 家族潛力\n開創肌骨同步強化標靶策略",
+          "summary": "萊比錫研究團隊成功鑑定出機械敏感性受體 GPR133/ADGRD1 在骨質生成中的核心調控角色，透過單一受體激動劑即可在小鼠模型中同時促進骨質強健並改善肌肉力量，突破現有骨質疏鬆藥物的單一作用瓶頸。",
+          "cta": "後續觀察：GPR133 特異性小分子激動劑之藥物動力學優化與人體臨床一期的安全性評估",
+          "footer": "資料來源：Lehmann et al. Signal Transduction and Targeted Therapy (2025)"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "微小RNA與肝病變",
+      "source_name": "ScienceDaily Cancer News",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
+      "original_title": "A common vitamin could help fight fatty liver disease at its roots",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【《Metabolism》與《Nutrients》肝臟代謝基因體學研究：維生素 B3（Niacin）透過抑制肝臟 miR-93 恢復 SIRT1 活性以逆轉代謝性脂肪肝病變】\n\n綜合發表於《Metabolism》與 2026 年《Nutrients》的最新研究，科學家鑑定出驅動代謝功能障礙相關脂肪性肝病（Metabolic dysfunction-associated steatotic liver disease, MASLD）的關鍵微小 RNA 分子「miR-93」。肝臟中異常升高的 miR-93 會破壞正常脂質代謝，誘發脂肪堆積、慢性發炎與肝纖維化疤痕形成（肝癌之重要前驅病變）；而透過篩選 150 種美國食品藥物管理局（FDA）核准藥物，研究團隊發現菸鹼酸（Niacin，即維生素 B3）能最有效地抑制此一致病分子。\n\n■ 核心作用機制：\n1. 致病基因驅動：肝臟內的微小 RNA 分子 miR-93 會特異性抑制去乙醯化酶 SIRT1 的表現，進而干擾正常肝細胞脂質代謝並促發發炎與纖維化。\n2. 老藥篩選平台：研究團隊針對 150 種 FDA 核准藥物進行高通量篩選，評估各化合物抑制 miR-93 表現的藥理活性。\n3. 代謝功能修復：菸鹼酸（維生素 B3）展現最強的 miR-93 抑制能力，於小鼠實驗中成功恢復 SIRT1 途徑與肝臟健康脂肪代謝。\n\n■ 臨床轉譯與研究展望：\n針對全球影響近三分之一人口且可能演變為肝硬化與肝細胞癌的 MASLD，本研究從表觀遺傳調控軸線（miR-93/SIRT1）揭示了維生素 B3 及其衍生物的精準分子靶點，為代謝性肝病變的早期干預提供新方向。\n\n■ 資料來源 (References)：\n1. s : Yo Han Lee, Jinyoung Lee, Joonho Jeong, Kieun Park, Bukyung Baik, Yuseong Kwon, Kimyeong Kim, Keon Woo Khim, Haneul Ji, Ji Young Lee, Kwangho Kim, Ji Won Kim, Tam Dao, Misung Kim, Tae Young Lee, Yong Ryoul Yang, Haejin Yoon, Dongryeol Ryu, Seonghwan Hwang, Haeseung Lee, Dougu Nam, Won Kon Kim, Neung Hwa Park, Hwayoung Yun, Jang Hyun Choi. Hepatic miR-93 promotes the pathogenesis of metabolic dysfunction-associated steatotic liver disease by suppressing SIRT1 . Metabolism , 2025; 169: 156266 DOI: 10.1016/j.metabol.2025.156266 Marina Idalia Rojo-López, Julia Niño-Narvión, Maria Antentas, Berta Fernández-Camins, Elizabeth Martínez-Rojo, Maria Poca, María Antonia Martínez-Sánchez, Bruno Ramos-Molina, Joana Rossell, Didac Mauricio, Josep Julve. Niacin Derivatives in MASLD: Metabolic and Therapeutic Insights . Nutrients , 2026; 18 (6): 996 DOI: 10.3390/nu18060996 Rasha R. El-Kady, Amani K. Ali, Lamia M. El Wakeel, Nagwa A. Sabri, May A. Shawki. Nicotinamide supplementation in diabetic nonalcoholic fatty liver disease patients: randomized controlled trial . Therapeutic Advances in Chronic Disease , 2022; 13 DOI: 10.1177/20406223221077958 Jing Zhou, Jun Han. Association of niacin intake and metabolic dysfunction-associated steatotic liver disease: findings from National Health and Nutrition Examination Survey . BMC Public Health , 2024; 24 (1) DOI: 10.1186/s12889-024-20161-0 Frank Tacke, Paul Horn, Vincent Wai-Sun Wong, Vlad Ratziu, Elisabetta Bugianesi, Sven Francque, Shira Zelber-Sagi, Cyrielle Caussy, Michael Roden, Amalia Gastaldelli, Andreea Ciudin, Barbara McGowan. EASL-EASD-EASO guidance on the use of resmetirom and semaglutide as MASH-targeted therapy . Journal of Hepatology , 2026; 85 (6): 1176 DOI: 10.1016/j.jhep.2026.08.028\n2. ScienceDaily Cancer News. A common vitamin could help fight fatty liver disease at its roots. https://www.sciencedaily.com/releases/2026/11/261130220647.htm\n\n#miR93 #SIRT1 #MASLD #脂肪性肝病 #肝纖維化 #藥物篩選 #代謝重編程",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "肝臟代謝與表觀遺傳",
+          "headline": "鎖定肝病變驅動因子 miR-93\n篩選 150 種 FDA 核准藥物\n證實菸鹼酸可恢復肝臟代謝",
+          "subheadline": "靶向 miR-93/SIRT1 訊號軸逆轉肝臟脂肪堆積、發炎與纖維化疤痕生成",
+          "meta_badge": "研究焦點：MASLD 微小 RNA 標靶藥物篩選",
+          "footer": "資料來源：ScienceDaily Cancer News"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "微小 RNA 分子 miR-93\n如何誘發肝臟發炎與纖維化？",
+          "points": [
+            "表觀遺傳失調：肝細胞內小分子 RNA（miR-93）過度表現，成為代謝性脂肪肝病的隱形推手",
+            "抑制保護蛋白：miR-93 直接抑制關鍵代謝調控因子 SIRT1，破壞肝臟正常的脂質分解與能量轉換",
+            "病變級聯反應：脂質代謝失衡進而觸發肝內脂肪大量堆積、慢性發炎反應與組織纖維化疤痕"
+          ],
+          "footer": "資料來源：ScienceDaily Cancer News"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "篩選 150 種 FDA 核准藥物\n為何菸鹼酸脫穎而出？",
+          "points": [
+            "高通量藥物庫：針對 150 種已獲 FDA 核准之臨床藥物進行抑制 miR-93 活性的系統性篩選",
+            "最強抑制候選：菸鹼酸（Niacin / 維生素 B3）在所有受試化合物中展現最顯著的 miR-93 抑制效力",
+            "動物模型逆轉：於小鼠實驗中給予菸鹼酸，證實能透過壓制 miR-93 重新恢復肝臟健康脂肪代謝"
+          ],
+          "footer": "資料來源：ScienceDaily Cancer News"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "靶向 miR-93/SIRT1 訊號軸\n從分子根源阻斷代謝性肝病變",
+          "summary": "本研究結合基因體學與老藥新用篩選，確認肝臟 miR-93 透過抑制 SIRT1 驅動 MASLD 病程，並證實菸鹼酸可精準下調 miR-93 以改善小鼠肝臟脂肪代謝與纖維化，為防範慢性肝病惡化提供低成本且具明確機制的潛在策略。",
+          "cta": "後續觀察：菸鹼酸及其衍生物於人類 MASLD 與代謝性脂肪性肝炎（MASH）臨床試驗之療效再現性",
+          "footer": "資料來源：ScienceDaily Cancer News"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "晚期乳癌標靶治療",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTTZDTHRtd2FGNUgtWFcwMEpsLXROLTJrSnU5MmNINHZBdmRWQTdCcEJLWEk1dTE4YkFGa2xLNGRwNExCTm9xMjVXbU9PSk1raUMxX2U0T0gzRGs1bExialpNcENmV3NlLTgxYU5SaHZaTzZsS3BVcGJadTFVaENFYXdxSEcyWmNpMG1UN1ljWVlYZXE4Mm9JUExraFdfZlNVNWY0c3VIZF93QXdLU21FUlNXWGdsOG1nc2ZtMFZpNXZScDJ1aU5Eamg2WHE5MHNkRzhXTUxidU93d2ZpSmRfWnVTN3lQMFo4Y3UwQ1dfQW51U1ROWXlLb3I4c3Q?oc=5",
+      "original_title": "Advances in the Management of HR+/HER2− Metastatic Breast Cancer: Key Data From the ESMO 2026 Annual Meeting - EMJ",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【ESMO 2026 年會臨床進展綜述：荷爾蒙受體陽性、HER2 陰性（HR+/HER2−）轉移性乳癌之最新治療策略與關鍵數據】\n\n根據 2026 年歐洲腫瘤內科學會年會（ESMO 2026 Annual Meeting）公布的重點臨床研究彙整，荷爾蒙受體陽性、第二型人類表皮生長因子受體陰性（HR+/HER2−）轉移性乳癌（Metastatic Breast Cancer, mBC）的臨床管理正迎來重大數據更新。HR+/HER2− 亞型占所有乳癌病例的最大宗，如何克服第一線內分泌合併標靶治療後的抗藥性並延長存活期，是本屆 ESMO 大會的核心焦點。\n\n■ 研究核心發現：\n1. ESMO 年度數據：彙整 ESMO 2026 年會發表之關鍵臨床試驗結果，聚焦於晚期與轉移性 HR+/HER2− 乳癌的最新治療組合。\n2. 精準亞型管理：針對 HR+/HER2− 轉移性乳癌之分子特徵，優化全身性標靶與內分泌療法的臨床給藥序列。\n3. 臨床實務演進：整合最新存活與療效評估數據，為晚期乳癌的多線治療策略提供實證醫學支持。\n\n■ 臨床轉譯與研究展望：\n透過 ESMO 2026 年會揭示的臨床試驗數據，腫瘤內科團隊得以更精確地評估 HR+/HER2− 轉移性乳癌患者在各治療線別的效益，推動晚期乳癌照護標準的持續演進。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). Advances in the Management of HR+/HER2− Metastatic Breast Cancer: Key Data From the ESMO 2026 Annual Meeting - EMJ. https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTTZDTHRtd2FGNUgtWFcwMEpsLXROLTJrSnU5MmNINHZBdmRWQTdCcEJLWEk1dTE4YkFGa2xLNGRwNExCTm9xMjVXbU9PSk1raUMxX2U0T0gzRGs1bExialpNcENmV3NlLTgxYU5SaHZaTzZsS3BVcGJadTFVaENFYXdxSEcyWmNpMG1UN1ljWVlYZXE4Mm9JUExraFdfZlNVNWY0c3VIZF93QXdLU21FUlNXWGdsOG1nc2ZtMFZpNXZScDJ1aU5Eamg2WHE5MHNkRzhXTUxidU93d2ZpSmRfWnVTN3lQMFo4Y3UwQ1dfQW51U1ROWXlLb3I4c3Q?oc=5\n\n#ESMO2026 #轉移性乳癌 #HR陽性乳癌 #HER2陰性 #晚期乳癌 #腫瘤內科學 #臨床試驗更新",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO 2026 臨床進展",
+          "headline": "ESMO 2026 乳癌重點數據\nHR+/HER2− 轉移性乳癌\n臨床管理與治療策略新進展",
+          "subheadline": "彙整歐洲腫瘤內科學會年會發表之晚期荷爾蒙受體陽性乳癌關鍵臨床數據",
+          "meta_badge": "研究焦點：ESMO 2026 轉移性乳癌專題",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "臨床背景",
+          "headline": "HR+/HER2− 轉移性乳癌\n臨床治療面臨哪些核心挑戰？",
+          "points": [
+            "主要乳癌亞型：HR+/HER2− 為臨床最常見之乳癌分子亞型，晚期階段需仰賴全身性藥物控制",
+            "抗藥性演進：經歷前線內分泌與標靶治療後，腫瘤易產生次發性抗藥突變導致疾病惡化",
+            "治療序列優化：需仰賴大型國際腫瘤會議公布之最新臨床試驗數據，確立後線最佳接續方案"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "會議焦點",
+          "headline": "ESMO 2026 年會報告\n帶來哪些臨床管理關鍵更新？",
+          "points": [
+            "最新試驗數據：全面盤點 ESMO 2026 年會中針對 HR+/HER2− 轉移性乳癌發表的關鍵臨床研究",
+            "精準分層策略：依據腫瘤生物標記與先前治療反應，細化晚期患者的個體化用藥選擇",
+            "照護標準升級：將會議最新實證轉化為臨床實務指引，提升晚期乳癌整體疾病控制效益"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "整合 ESMO 2026 實證數據\n推進晚期乳癌精準治療序列",
+          "summary": "ESMO 2026 年會針對 HR+/HER2− 轉移性乳癌公布的關鍵臨床數據，進一步完善了從一線至後線治療的臨床決策框架，協助腫瘤科醫師在面對複雜抗藥性演化時制定更具實證基礎的全身性治療方案。",
+          "cta": "後續觀察：ESMO 2026 各項晚期乳癌三期臨床試驗之最終整體存活期（OS）與生活品質次群體分析",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
