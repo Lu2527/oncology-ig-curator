@@ -484,7 +484,7 @@
       "date": "2026-11-21",
       "post_id": "post-1",
       "picked_at": "2026-12-04T03:29:32.576Z",
-      "issue": null,
+      "issue": "2026-12-06",
       "post": {
         "id": "post-1",
         "category": "雙重免疫檢查點",
@@ -544,7 +544,7 @@
       "date": "2026-12-04",
       "post_id": "post-1",
       "picked_at": "2026-12-04T03:40:42.805Z",
-      "issue": null,
+      "issue": "2026-12-06",
       "post": {
         "id": "post-1",
         "category": "雙特異T細胞銜接",
@@ -604,7 +604,7 @@
       "date": "2026-12-05",
       "post_id": "post-2",
       "picked_at": "2026-12-06T11:18:11.494Z",
-      "issue": null,
+      "issue": "2026-12-06",
       "post": {
         "id": "post-2",
         "category": "腫瘤代謝與轉移",
