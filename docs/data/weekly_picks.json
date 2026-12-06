@@ -599,6 +599,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-05",
+      "post_id": "post-2",
+      "picked_at": "2026-12-06T11:18:11.494Z",
+      "issue": null,
+      "post": {
+        "id": "post-2",
+        "category": "腫瘤代謝與轉移",
+        "source_name": "ScienceDaily Cancer News",
+        "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+        "original_title": "Scientists discover how Viagra may help stop cancer from spreading",
+        "theme_color": "#1D4ED8",
+        "accent_color": "#3B82F6",
+        "caption": "【AACR 期刊《Cancer Research》突破性發現：抑制 PDE5A 可透過非典型 cGMP 路徑阻斷 NPC1 介導之膽固醇運輸並限制癌症轉移】\n\n由以色列魏茨曼科學研究所（Weizmann Institute of Science）Ayelet Erez 教授與 Yarden Ariav 博士團隊發表於美國癌症研究協會（AACR）旗下權威期刊《Cancer Research》的最新研究，揭示了磷酸二酯酶 5A（PDE5A）抑制劑 Sildenafil 限制癌細胞遠端轉移的全新分子機制。研究證實，癌細胞在脫離原發腫瘤、進入循環並侵襲遠端器官時高度依賴膽固醇作為細胞膜結構原料，而切斷其膽固醇供應鏈可有效扼止轉移病灶形成。\n\n■ 核心作用機制：\n1. 膽固醇依賴性：癌細胞於脫離原發灶與遠端器官著床過程中，極度仰賴細胞內膽固醇運輸以維持細胞膜結構完整性與侵襲能力。\n2. 靶向運輸通道：抑制 PDE5A 會啟動非典型環磷酸鳥苷（cGMP）依賴性訊號路徑，進而干擾 Niemann-Pick C1（NPC1）蛋白介導的細胞內膽固醇運輸。\n3. 雙藥協同效應：將 PDE5A 抑制劑與降膽固醇藥物 Statins 合併使用可產生協同阻斷效果，且臨床醫療紀錄分析亦顯示此組合與癌症存活率改善具正向關聯。\n\n■ 臨床轉譯與研究展望：\n本研究從細胞代謝與脂質運輸角度切入，闡明老藥新用靶向 PDE5A-cGMP-NPC1 軸線的抗轉移潛力，為預防高風險實體腫瘤遠端轉移開闢了結合代謝干預的全新治療策略。\n\n■ 資料來源 (References)：\n1. Ariav Y, Hayek S, Cantore T, Sanghvi N, Adler LN, Darzi N, et al. PDE5A Inhibition Restricts Cancer Metastasis by Disrupting NPC1-Mediated Cholesterol Trafficking through a Noncanonical cGMP-Dependent Pathway. Cancer Research. 2026. https://doi.org/10.1158/0008-5472.can-26-1818\n2. ScienceDaily Cancer News. Scientists discover how Viagra may help stop cancer from spreading. https://www.sciencedaily.com/releases/2026/11/261130004245.htm\n\n#AACR #CancerResearch #癌症轉移 #膽固醇代謝 #PDE5A #NPC1 #腫瘤微環境",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "AACR 期刊代謝研究",
+            "headline": "抑制 PDE5A 阻斷膽固醇運輸\n切斷癌細胞細胞膜資源\n有效限制腫瘤遠端轉移",
+            "footer": "資料來源：Ariav et al. Cancer Research (2026)",
+            "subheadline": "探討 Sildenafil 經由非典型 cGMP 路徑干擾 NPC1 介導之脂質代謝機制",
+            "meta_badge": "研究焦點：PDE5A 抑制與抗轉移代謝路徑"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "PDE5A 抑制劑如何切斷\n癌細胞轉移所需的膽固醇？",
+            "footer": "資料來源：Ariav et al. Cancer Research (2026)",
+            "points": [
+              "轉移脂質需求：癌細胞脫離原發腫瘤並侵襲遠端器官時，高度依賴膽固醇建構細胞膜結構",
+              "非典型訊號軸：抑制 PDE5A 會活化非典型環磷酸鳥苷（cGMP）依賴性下游分子傳遞路徑",
+              "阻斷胞內運輸：直接干擾 NPC1 蛋白介導之膽固醇胞內轉運，使癌細胞喪失轉移擴散能力"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "實驗驗證",
+            "headline": "合併降血脂藥物 Statins\n是否具備協同抗轉移潛力？",
+            "footer": "資料來源：Ariav et al. Cancer Research (2026)",
+            "points": [
+              "雙重路徑封鎖：同時抑制內源性合成（Statins）與胞內運輸（PDE5A 抑制）可強化膽固醇剝奪",
+              "動物模型驗證：於臨床前實驗中證實切斷膽固醇取用能顯著減少遠端器官新腫瘤病灶形成",
+              "臨床紀錄關聯：回溯分析真實世界醫療紀錄，發現兩類藥物併用與患者癌症存活率改善相關"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "學術意義與展望",
+            "headline": "從心血管藥理跨足腫瘤代謝\n靶向脂質運輸防範癌症轉移",
+            "footer": "資料來源：Ariav et al. Cancer Research (2026)",
+            "summary": "魏茨曼科學研究所團隊首次釐清 PDE5A 抑制劑透過非典型 cGMP 路徑干擾 NPC1 膽固醇運輸的分子機制，證明剝奪癌細胞對膽固醇的利用可有效阻斷轉移級聯反應，並展現與 Statins 類藥物併用的高度臨床轉譯價值。",
+            "cta": "後續觀察：PDE5A 抑制劑合併 Statins 於高轉移風險實體腫瘤之前瞻性臨床試驗驗證"
+          }
+        ]
+      }
     }
   ]
 }
