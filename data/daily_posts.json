@@ -1,279 +1,279 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T12:23:41.342053+08:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:45:27.053698+08:00",
   "posts": [
     {
       "id": "post-1",
       "selected": true,
-      "category": "單細胞侵襲模型",
-      "source_name": "ScienceDaily Cancer News",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
-      "original_title": "AI reveals why deadly brain cancer may be so difficult to stop",
+      "category": "二線化療臨床試驗",
+      "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+      "source_url": "https://doi.org/10.1016/j.jtho.2026.106248",
+      "original_title": "Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan) in Relapsed Small Cell Lung Cancer: Results from the Phase 3 LAGOON Trial.",
       "theme_color": "#0F766E",
       "accent_color": "#14B8A6",
-      "caption": "【AI 整合活體顯微成像系統 GlioTrace 解構膠質母細胞瘤單細胞時空侵襲動態】\n\n瑞典烏普薩拉大學（Uppsala University）研究團隊於《Nature Communications》發表最新神經腫瘤學研究，開發出結合人工智慧（AI）與活體腦組織顯微成像的分析系統「GlioTrace」，成功於活體腦組織中即時追蹤數千個膠質母細胞瘤（Glioblastoma, GBM）單一癌細胞的時空侵襲軌跡（Spatiotemporal Dynamics），揭示腫瘤細胞如何跨越手術切除邊界浸潤正常腦組織並產生治療耐受性。\n\n■ 核心作用機制：\n1. 單細胞追蹤：透過 GlioTrace 結合活體顯微成像與深度學習演算法，同步重構數千個膠質母細胞瘤單細胞於活體腦組織內的連續移動軌跡。\n2. 形態可塑性：解析癌細胞在浸潤周圍健康腦實質過程中，如何動態改變細胞形態與運動模式，以利跨越外科手術安全切除邊界。\n3. 治療反應評估：比較不同患者來源之腫瘤樣本於抗癌治療壓力下的運動表型變化，鑑定與腫瘤復發相關之抗藥性侵襲亞群。\n\n■ 臨床轉譯與研究展望：\n傳統病理分析僅能提供腫瘤擴散的靜態快照，而 GlioTrace 系統首次實現活體腦組織內的單細胞動態監測，不僅能系統性比對不同患者腫瘤異質性，更為開發精準阻斷膠質母細胞瘤瀰漫性浸潤與預防術後復發的標靶策略提供關鍵定量平台。\n\n■ 資料來源 (References)：\n1. Mangukiya HB, Skeppås M, Lasses Armatowski A, Uppman I, Hallin L, Kruse F, et al. Reconstructing the single-cell spatiotemporal dynamics of glioblastoma invasion. Nature Communications. 2026. https://doi.org/10.1038/s41467-026-78908-9\n2. ScienceDaily Cancer News. AI reveals why deadly brain cancer may be so difficult to stop. https://www.sciencedaily.com/releases/2026/11/261129014723.htm\n\n#膠質母細胞瘤 #Glioblastoma #人工智慧醫療 #單細胞追蹤 #腫瘤侵襲機制 #神經腫瘤學",
+      "caption": "【JTO 三期臨床試驗 LAGOON：Lurbinectedin 單藥或合併 Irinotecan 治療復發型小細胞肺癌之存活效益評估】\n\n近期發表於國際肺癌研究協會（IASLC / WCLC）官方旗艦期刊《Journal of Thoracic Oncology》（JTO）的隨機、開放式三期 LAGOON 臨床試驗，針對曾接受過一線含鉑化療後復發的小細胞肺癌（SCLC）患者，系統性評估了選擇性致癌基因轉錄抑制劑 Lurbinectedin 單藥治療，以及 Lurbinectedin 合併拓樸異構酶抑制劑 Irinotecan，相較於試驗主持人選擇之標準二線化療（Topotecan 或 Irinotecan）的臨床療效與安全性。該研究共納入 724 名復發型 SCLC 患者，以 1:1:1 比例隨機分派至三組，並以整體存活期（Overall Survival, OS）作為主要評估終點。\n\n■ 研究核心發現：\n1. 試驗分組設計：A 組接受 Lurbinectedin 3.2 mg/m2 單藥（240 人）；B 組接受 Lurbinectedin 2.0 mg/m2 合併 Irinotecan 75 mg/m2（242 人）；C 組則接受每三週一次之 Topotecan 或 Irinotecan 對照治療（242 人）。\n2. 整體存活數據：Lurbinectedin 單藥組中位 OS 為 8.7 個月，對照組為 10.7 個月（HR 1.190, 95% CI 0.959-1.476, p=0.1127）；合併治療組中位 OS 為 10.9 個月（HR 0.902, 95% CI 0.729-1.116, p=0.3414），兩實驗組皆未達顯著優於對照組之主要終點。\n3. 疾病控制表現：經獨立審查委員會（IRC）評估之無惡化存活期（PFS），Lurbinectedin 單藥組顯著劣於標準化療對照組（中位 PFS 為 3.4 個月對比 4.2 個月）。\n\n■ 臨床轉譯與研究展望：\n儘管 Lurbinectedin 先前憑藉二期單臂試驗獲部分國家核准用於復發型 SCLC，但 LAGOON 三期隨機對照試驗結果顯示，無論單藥或合併 Irinotecan 皆未能超越傳統拓樸異構酶抑制劑的整體存活表現。此結果凸顯復發型小細胞肺癌二線治療的臨床瓶頸，未來需進一步探索生物標記分層或與免疫檢查點抑制劑、DLL3 標靶藥物之新型組合策略。\n\n■ 資料來源 (References)：\n1. Besse B, Novello S, Vidal OJ, Aguado de la Rosa C, Paz-Ares L, Peters S, et al. Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan) in Relapsed Small Cell Lung Cancer: Results from the Phase 3 LAGOON Trial. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.1016/j.jtho.2026.106248\n2. WCLC (世界肺癌大會 / IASLC) / JTO. Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan) in Relapsed Small Cell Lung Cancer: Results from the Phase 3 LAGOON Trial.. https://doi.org/10.1016/j.jtho.2026.106248\n\n#小細胞肺癌 #SCLC #Lurbinectedin #LAGOON試驗 #WCLC #JTO #臨床三期試驗 #腫瘤內科學",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "空間腫瘤學與 AI 成像",
-          "headline": "AI 活體成像系統 GlioTrace\n重構膠質母細胞瘤\n單細胞時空侵襲動態",
-          "subheadline": "結合人工智慧與活體顯微技術解析惡性腦瘤浸潤與抗藥性機制",
-          "meta_badge": "研究焦點：膠質母細胞瘤 (GBM) 單細胞侵襲軌跡",
-          "footer": "資料來源：Mangukiya et al. Nature Communications (2026)"
+          "tag": "WCLC / JTO 三期試驗",
+          "headline": "復發型小細胞肺癌三期\nLAGOON 試驗公布\n整體存活期最終結果",
+          "subheadline": "評估 Lurbinectedin 單藥或合併 Irinotecan 對比標準二線化療之臨床效益",
+          "meta_badge": "研究設計：724 例多中心隨機對照三期臨床試驗",
+          "footer": "資料來源：Besse et al. WCLC / Journal of thoracic oncology : offici"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "分子機制",
-          "headline": "膠質母細胞瘤如何跨越\n手術邊界浸潤正常腦組織？",
+          "tag": "試驗設計架構",
+          "headline": "LAGOON 隨機對照試驗\n如何檢驗二線治療策略？",
           "points": [
-            "單細胞追蹤：結合活體顯微成像與 AI 演算法，即時重構數千個癌細胞於活體腦組織內的移動軌跡",
-            "形態可塑性：觀測癌細胞浸潤健康腦實質時之動態形態轉換與運動模式調整，解析瀰漫性擴散機制",
-            "跨手術邊界：定量分析高侵襲性癌細胞如何移行超越外科安全切除範圍，導致術後微殘存病灶復發"
+            "目標族群：納入 724 名曾接受過一種含鉑化療處方後疾病復發之小細胞肺癌（SCLC）患者",
+            "實驗給藥：1:1:1 分派至 Lurbinectedin 單藥組、合併 Irinotecan 組或標準化療對照組",
+            "評估終點：以整體存活期（OS）為主要終點，並由獨立審查委員會評估無惡化存活期（PFS）"
           ],
-          "footer": "資料來源：Mangukiya et al. Nature Communications (2026)"
+          "footer": "資料來源：Besse et al. WCLC / Journal of thoracic oncology : offici"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "研究數據",
-          "headline": "GlioTrace 平台於活體組織\n揭示哪些關鍵腫瘤行為？",
+          "tag": "臨床數據",
+          "headline": "單藥與合併治療方案\n是否優於傳統二線化療？",
           "points": [
-            "突破靜態限制：克服傳統切片僅能提供靜態快照之瓶頸，實現高時間解析度之活體腦組織動態觀測",
-            "患者異質性：比對不同患者來源之膠質母細胞瘤樣本，證實各腫瘤具有特異性之單細胞侵襲動力學",
-            "治療壓力反應：即時監測抗癌治療前後之細胞運動表型變化，篩選出具治療耐受性之高遷移力亞群"
+            "單藥存活：Lurbinectedin 單藥組中位 OS 為 8.7 個月，未優於對照組之 10.7 個月（p=0.1127）",
+            "合併存活：Lurbinectedin 合併 Irinotecan 中位 OS 為 10.9 個月，與對照組無統計學顯著差異",
+            "無惡化期：經獨立審查委員會（IRC）評估，單藥組中位 PFS 為 3.4 個月，劣於對照組之 4.2 個月"
           ],
-          "footer": "資料來源：Mangukiya et al. Nature Communications (2026)"
+          "footer": "資料來源：Besse et al. WCLC / Journal of thoracic oncology : offici"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
-          "tag": "學術意義與展望",
-          "headline": "從靜態病理切片邁向\n單細胞時空動態精準攔截",
-          "summary": "膠質母細胞瘤的高復發率源於癌細胞對周圍正常腦組織的微觀浸潤。GlioTrace 結合 AI 與活體成像，首次將數千個癌細胞的時空運動與治療反應視覺化與定量化，為研發抑制腦瘤遷移與抗復發的新型標靶藥物建立高通量篩選模型。",
-          "cta": "後續觀察：針對單細胞運動表型所篩選出之抗侵襲標靶藥物於臨床前腦瘤模型之抑瘤效益",
-          "footer": "資料來源：Mangukiya et al. Nature Communications (2026)"
+          "tag": "臨床轉譯意義",
+          "headline": "大型三期隨機對照數據\n重新界定二線化療臨床定位",
+          "summary": "LAGOON 試驗作為驗證 Lurbinectedin 療效的關鍵三期隨機對照研究，證實其單藥或合併 Irinotecan 在未經分子分層的復發型小細胞肺癌族群中，未能帶來優於傳統 Topotecan 或 Irinotecan 的整體存活優勢，為臨床治療選擇提供了高證據等級的客觀依據。",
+          "cta": "後續觀察：次族群無鉑間隔（CTFI）分析數據與新型標靶聯合療法之三期試驗進展",
+          "footer": "資料來源：Besse et al. WCLC / Journal of thoracic oncology : offici"
         }
       ]
     },
     {
       "id": "post-2",
       "selected": true,
-      "category": "神經內分泌腫瘤學",
-      "source_name": "National Cancer Institute (NCI)",
-      "source_url": "https://www.cancer.gov/news-events/press-releases/2026/study-suggests-testosterone-suppresses-brain-tumor-growth",
-      "original_title": "NIH-funded study suggests that testosterone suppresses brain tumor growth in males",
+      "category": "表觀遺傳調控",
+      "source_name": "ScienceDaily Cancer News",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075014.htm",
+      "original_title": "One in five cancers may share the same hidden weakness",
       "theme_color": "#1D4ED8",
       "accent_color": "#3B82F6",
-      "caption": "【NCI/Nature 重磅研究：雄性激素缺失經由活化 HPA 軸與局部發炎加速男性膠質母細胞瘤生長】\n\n由美國國家衛生院（NIH）資助、克里夫蘭診所（Cleveland Clinic）研究團隊發表於《Nature》的突破性研究發現，睪固酮（Testosterone）等雄性激素在抑制男性膠質母細胞瘤（Glioblastoma, GBM）生長中扮演關鍵調控角色。臨床前模型與逾 1,300 名男性患者數據分析顯示，雄性激素缺失會透過誘發局部發炎反應與活化下視丘-腦下垂體-腎上腺軸（HPA Axis），顯著加速腦瘤惡化。\n\n■ 核心作用機制：\n1. 內分泌軸失調：於男性膠質母細胞瘤臨床前模型中，雄性激素（如睪固酮）缺失會觸發下視丘-腦下垂體-腎上腺軸（HPA Axis）過度活化並釋放壓力荷爾蒙。\n2. 微環境促炎反應：雄性激素下降伴隨腫瘤微環境局部發炎反應增強，進而解除對腦瘤細胞增殖的抑制並加速腫瘤生長。\n3. 臨床存活關聯：統合分析超過 1,300 名男性膠質母細胞瘤患者臨床資料，證實接受睪固酮補充與整體存活期（Overall Survival, OS）顯著改善呈正相關。\n\n■ 臨床轉譯與研究展望：\n此項發現翻轉過往對性荷爾蒙單純促進腫瘤生長的既定認知，闡明雄性激素透過抑制壓力荷爾蒙路徑與神經發炎來限制男性腦瘤惡化的保護機制，為膠質母細胞瘤提供結合神經內分泌調控與抗發炎的全新精準治療靶點。\n\n■ 資料來源 (References)：\n1. Lee J, Chung YM, Silver DJ, Hao Y, Harwood DSL, Ealy A, et al. Androgen loss accelerates brain tumour growth via HPA axis activation. Nature. 2026. https://doi.org/10.1038/s41586-026-10451-5\n2. National Cancer Institute (NCI). NIH-funded study suggests that testosterone suppresses brain tumor growth in males. https://www.cancer.gov/news-events/press-releases/2026/study-suggests-testosterone-suppresses-brain-tumor-growth\n\n#膠質母細胞瘤 #睪固酮 #HPA軸 #神經腫瘤學 #腫瘤微環境 #Nature研究",
+      "caption": "【Nature 揭示跨癌種共同弱點：BAF 染色質重塑複合體突變透過 CTCF 重組三維基因體結構驅動腫瘤生長】\n\n發表於頂尖期刊《Nature》的一項由威爾康乃爾醫學院（Weill Cornell Medicine）主導的基礎腫瘤學研究，解開了人類約 20% 癌症共同攜帶的 BAF（即 SWI/SNF）染色質重塑複合體基因突變如何跨組織驅動腫瘤惡化的分子機制。BAF 複合體突變廣泛存在於淋巴瘤、乳癌、卵巢癌與肝癌等多種惡性腫瘤中，但過去科學界一直難以用單一機制解釋其在不同組織中的致癌作用。研究團隊發現，三維染色質結構調節蛋白 CTCF 與黏連蛋白（Cohesin）在其中扮演了關鍵的結構重組樞紐。\n\n■ 核心作用機制：\n1. 複合體功能失調：正常生理狀態下，BAF（SWI/SNF）複合體負責在細胞核內調控染色質開放狀態與基因轉錄活性；當其組成基因發生突變時，會喪失對染色質邊界的正常約束能力。\n2. 染色質三維重組：BAF 突變使轉錄調節蛋白 CTCF 獲得異常增高的 DNA 結合近用性（Accessibility），進而與 Cohesin 協同作用，大幅重組基因體的三維空間結構（3D Chromatin Architecture）。\n3. 逆轉致癌表型：上述三維空間結構改變會異常激活促癌基因轉錄網路並加速癌細胞增殖；然而在動物模型中，一旦透過基因剔除技術移除 CTCF 蛋白，即可成功逆轉 BAF 突變所誘導的致癌效應。\n\n■ 臨床轉譯與研究展望：\n此項研究確立了 BAF 突變腫瘤依賴 CTCF 進行三維染色質重塑的統一分子模型，不僅解釋了高達五分之一人類癌症的共同致病機轉，更將 CTCF 與三維染色質交互作用介面定位為極具潛力的廣譜合成致死（Synthetic Lethality）治療新靶點。\n\n■ 資料來源 (References)：\n1. Debek S, Meydan C, Chin CR, Yu J, Durmaz C, Tsialta I, et al. SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin. Nature. 2026. https://doi.org/10.1038/s41586-026-11197-w\n2. ScienceDaily Cancer News. One in five cancers may share the same hidden weakness. https://www.sciencedaily.com/releases/2026/11/261130075014.htm\n\n#表觀遺傳學 #染色質重塑 #BAF複合體 #SWISNF #CTCF #三維基因體 #Nature #分子腫瘤學",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "神經內分泌與腫瘤微環境",
-          "headline": "雄性激素缺失活化 HPA 軸\n加速男性膠質母細胞瘤生長\n補充睪固酮與存活改善相關",
-          "subheadline": "克里夫蘭診所解析逾 1,300 例男性腦瘤數據與壓力荷爾蒙促癌機制",
-          "meta_badge": "研究設計：臨床前小鼠模型與逾 1,300 例患者世代分析",
-          "footer": "資料來源：Lee et al. Nature (2026)"
+          "tag": "表觀遺傳與染色質研究",
+          "headline": "五分之一人類癌症共享\nBAF 突變致癌機轉與\n三維染色質重組弱點",
+          "subheadline": "《Nature》揭示 SWI/SNF 複合體缺失透過 CTCF 改變基因體空間結構",
+          "meta_badge": "研究焦點：跨癌種 BAF (SWI/SNF) 突變與 3D 染色質架構",
+          "footer": "資料來源：Debek et al. Nature (2026)"
         },
         {
           "slide_num": 2,
           "type": "points",
           "tag": "分子機制",
-          "headline": "雄性激素缺失如何透過\n神經內分泌軸驅動腦瘤惡化？",
+          "headline": "BAF 染色質複合體突變\n如何跨組織驅動腫瘤生長？",
           "points": [
-            "HPA 軸活化：雄性激素如睪固酮流失會刺激下視丘-腦下垂體-腎上腺軸，促使壓力荷爾蒙大量分泌",
-            "局部發炎誘導：荷爾蒙失衡直接改變腦部腫瘤微環境，誘發局部促炎反應並加速膠質母細胞瘤增殖",
-            "抑瘤路徑解除：正常生理濃度之雄性激素具備限制男性腦瘤生長的保護作用，缺失則導致腫瘤失控"
+            "複合體失活：約 20% 人類癌症（含乳癌、卵巢癌、肝癌與淋巴瘤）帶有 BAF 複合體基因突變",
+            "近用性大增：BAF 突變使調節蛋白 CTCF 獲得更高之 DNA 近用性，異常結合至染色質特定位點",
+            "三維結構重組：CTCF 協同 Cohesin 重塑三維基因體空間摺疊，進而改變基因轉錄活性以加速腫瘤生長"
           ],
-          "footer": "資料來源：Lee et al. Nature (2026)"
+          "footer": "資料來源：Debek et al. Nature (2026)"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "臨床數據",
-          "headline": "臨床前實驗與大型患者世代\n驗證哪些關鍵存活效益？",
+          "tag": "實驗驗證",
+          "headline": "靶向移除 CTCF 調節蛋白\n能否逆轉突變致癌效應？",
           "points": [
-            "千人世代分析：納入超過 1,300 名男性膠質母細胞瘤患者之臨床數據進行荷爾蒙狀態與預後評估",
-            "存活顯著改善：臨床資料證實接受補充性睪固酮之男性患者，其整體存活率呈現具有統計意義之提升",
-            "跨模型一致性：人體臨床世代之存活效益與臨床前動物模型中補充雄性激素抑制腦瘤生長之結果吻合"
+            "統一機制建立：證實不同組織來源之 BAF 突變腫瘤皆共享依賴 CTCF 重組三維染色質之致病途徑",
+            "動物模型驗證：在體內動物模型中剔除 CTCF 蛋白，可有效阻斷異常的三維基因體重組現象",
+            "表型成功逆轉：消除 CTCF 活性後，BAF 突變所引發的促癌轉錄失調與腫瘤生長加速效應均被逆轉"
           ],
-          "footer": "資料來源：Lee et al. Nature (2026)"
+          "footer": "資料來源：Debek et al. Nature (2026)"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
-          "tag": "臨床轉譯意義",
-          "headline": "靶向神經內分泌與壓力荷爾蒙軸\n開創男性惡性腦瘤治療新策略",
-          "summary": "本研究揭示年齡或疾病相關之雄性激素下降如何透過 HPA 軸壓力荷爾蒙與局部發炎促進男性膠質母細胞瘤進展。結合逾 1,300 名患者的臨床存活證據，顯示調控雄性激素水平或阻斷壓力荷爾蒙信號有望成為男性腦瘤輔助治療的新方向。",
-          "cta": "後續觀察：前瞻性臨床試驗評估睪固酮補充或 HPA 軸抑制劑合併標準放化療之安全性與存活終點",
-          "footer": "資料來源：Lee et al. Nature (2026)"
+          "tag": "學術意義與展望",
+          "headline": "從三維染色質結構重組\n發掘廣譜合成致死新靶點",
+          "summary": "本研究首次為高達 20% 攜帶 BAF（SWI/SNF）突變的人類惡性腫瘤建立了統一的三維染色質致病機制，證實 CTCF 介導的空間基因體重組是此類癌症維持增殖的核心弱點，為開發跨癌種表觀遺傳標靶藥物奠定堅實理論基礎。",
+          "cta": "後續觀察：針對 BAF 突變腫瘤開發之 CTCF/Cohesin 交互作用小分子抑制劑前臨床評估",
+          "footer": "資料來源：Debek et al. Nature (2026)"
         }
       ]
     },
     {
       "id": "post-3",
       "selected": true,
-      "category": "微創消融治療",
-      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
-      "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS2VjSTFieUROYjBkbHJvM1FTbHc3V29kbG9PdURkdnNKekpCX05fVjliVlFQbFgzQzJsN0lvTGxzb3BfRGNuX2VMZV9URm11Q0dIS0Ewam9jc1ZJMGViOTdVMzBmNmJzNkFOLTh4QjZEQWVKMjViT3BzOGI5b2xCMHM5bVYwNVAtQ2pKSTVJNUNIX0laUmhZcnhYNlVrYnkzRTJ2cEIzVWZkcllHQVcxOUoyV0VEd3cwNlg2UjJKeWtjOXNUekQyWTRmSVVTUQ?oc=5",
-      "original_title": "Phase III Trial Evaluates Ultrasound-Guided Cryoablation in Early-Stage Breast Cancer - The ASCO Post",
+      "category": "單細胞預後模型",
+      "source_name": "National Cancer Institute (NCI)",
+      "source_url": "https://www.cancer.gov/news-events/press-releases/2026/ai-predicts-cancer-survival",
+      "original_title": "NIH-funded AI model predicts cancer survival from single-cell tumor data",
       "theme_color": "#6D28D9",
       "accent_color": "#8B5CF6",
-      "caption": "【ASCO 臨床研究更新：第三期臨床試驗評估超音波導引冷凍消融術於早期乳癌之局部控制效益】\n\n根據《The ASCO Post》報導之最新臨床腫瘤學進展，一項隨機或前瞻性第三期臨床試驗（Phase III Clinical Trial）正系統性評估超音波導引冷凍消融術（Ultrasound-Guided Cryoablation）應用於早期乳癌（Early-Stage Breast Cancer）患者的療效與安全性，探討以微創局部消融技術取代傳統乳房保留手術（Breast-Conserving Surgery）之臨床可行性。\n\n■ 核心作用機制：\n1. 超音波精準導引：利用高解析度即時超音波影像定位早期乳腺腫瘤邊界，引導冷凍探針精準置入病灶中心。\n2. 極低溫細胞壞死：透過探針急速降溫形成冰球（Iceball）包覆腫瘤組織，藉由細胞內外結冰與解凍循環破壞癌細胞膜結構並阻斷腫瘤微血管供應。\n3. 組織結構保留：在達成局部腫瘤完全消融的同時，最大限度保留周圍正常乳腺實質與外觀完整性，降低傳統外科切除之組織創傷。\n\n■ 臨床轉譯與研究展望：\n隨著早期乳癌篩檢普及與低風險亞群分層精準化，局部治療降階（De-escalation of Local Therapy）已成為臨床研究核心。此項第三期臨床試驗數據將為超音波導引冷凍消融術能否成為低風險早期乳癌標準非手術替代方案提供高實證等級依據。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). Phase III Trial Evaluates Ultrasound-Guided Cryoablation in Early-Stage Breast Cancer - The ASCO Post. https://news.google.com/rss/articles/CBMizgFBVV95cUxQS2VjSTFieUROYjBkbHJvM1FTbHc3V29kbG9PdURkdnNKekpCX05fVjliVlFQbFgzQzJsN0lvTGxzb3BfRGNuX2VMZV9URm11Q0dIS0Ewam9jc1ZJMGViOTdVMzBmNmJzNkFOLTh4QjZEQWVKMjViT3BzOGI5b2xCMHM5bVYwNVAtQ2pKSTVJNUNIX0laUmhZcnhYNlVrYnkzRTJ2cEIzVWZkcllHQVcxOUoyV0VEd3cwNlg2UjJKeWtjOXNUekQyWTRmSVVTUQ?oc=5\n\n#ASCO #早期乳癌 #冷凍消融術 #Cryoablation #微創腫瘤治療 #臨床三期試驗",
+      "caption": "【Cancer Discovery 發表單細胞機器學習框架 scSurvival：從單細胞腫瘤圖譜精準識別高風險亞群並預測臨床存活率】\n\n由美國國家衛生研究院（NIH）資助、奧勒岡健康與科學大學（OHSU）等團隊合作發表於 AACR 旗艦期刊《Cancer Discovery》的研究，開發出一款名為「scSurvival」的機器學習分析框架。傳統整體組織定序（Bulk Sequencing）往往會掩蓋腫瘤內部的高度異質性，導致少數決定預後的關鍵惡性細胞亞群被忽略；而 scSurvival 則專門設計用於在單細胞解析度（Single-cell Resolution）下分析大規模臨床癌症隊列數據，直接連結特定細胞狀態與患者臨床存活結局。\n\n■ 核心作用機制：\n1. 單細胞解析架構：scSurvival 採用專為大規模單細胞轉錄體數據設計的機器學習演算法，克服了單細胞數據維度高且雜訊多的運算瓶頸，將細胞層級特徵映射至患者整體的存活風險。\n2. 臨床隊列驗證：研究團隊在超過 150 名癌症患者的臨床單細胞數據集上測試該模型，證實其能準確預測患者的臨床存活結果（Survival Outcomes），並區分出高復發或高死亡風險的患者群體。\n3. 致病亞群定位：除了輸出患者的整體風險評分外，該工具更能精準標定出腫瘤微環境中直接導致不良預後的特定高風險腫瘤細胞亞群（Cell Populations），提供背後的生物學成因線索。\n\n■ 臨床轉譯與研究展望：\n正如美國國家癌症研究所（NCI）所長 Anthony Letai 博士所指出，scSurvival 不僅能告知臨床研究人員哪些患者處於高風險狀態，更能從單細胞層級揭示「為何高風險」的細胞學機制，有助於未來針對難治型癌症中的高致死性細胞亞群設計精準清除策略。\n\n■ 資料來源 (References)：\n1. Ren T, Zhao F, Chen C, Zhou L, Wu LY, Mills GB, et al. scSurvival: Single-Cell Survival Analysis of Clinical Cancer Cohort Data at Cellular Resolution. Cancer Discovery. 2026. https://doi.org/10.1158/2159-8290.cd-25-0965\n2. National Cancer Institute (NCI). NIH-funded AI model predicts cancer survival from single-cell tumor data. https://www.cancer.gov/news-events/press-releases/2026/ai-predicts-cancer-survival\n\n#單細胞定序 #機器學習 #scSurvival #預後模型 #腫瘤異質性 #CancerDiscovery #AACR #NCI",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "ASCO 臨床三期研究更新",
-          "headline": "超音波導引冷凍消融術\n挑戰早期乳癌局部治療\n第三期臨床試驗成效評估",
-          "subheadline": "探討微創低溫消融技術於早期乳癌局部控制與治療降階之臨床價值",
-          "meta_badge": "研究設計：ASCO 報導之早期乳癌第三期臨床試驗",
-          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+          "tag": "AACR 旗艦期刊研究",
+          "headline": "單細胞 AI 模型 scSurvival\n精準預測癌症患者存活並\n鎖定高風險致病細胞亞群",
+          "subheadline": "《Cancer Discovery》發表結合單細胞解析度與臨床隊列之機器學習框架",
+          "meta_badge": "研究焦點：超過 150 例癌症患者單細胞轉錄體與存活分析",
+          "footer": "資料來源：Ren et al. Cancer Discovery (2026)"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "治療機制",
-          "headline": "超音波導引冷凍消融術\n如何精準摧毀早期乳癌病灶？",
+          "tag": "演算法架構",
+          "headline": "scSurvival 機器學習框架\n如何連結單細胞數據與預後？",
           "points": [
-            "即時影像定位：運用高解析度超音波即時監控探針路徑與冰球擴張範圍，確保完整涵蓋腫瘤安全邊界",
-            "低溫物理消融：透過快速冷凍與解凍循環誘發細胞內冰晶形成、細胞膜破裂及微血管栓塞性壞死",
-            "微創組織保留：免除傳統外科手術切除，大幅減少正常乳腺組織缺損並維持乳房解剖結構完整性"
+            "突破傳統限制：克服傳統整體組織定序無法解析腫瘤內部罕見惡性細胞亞群之技術瓶頸",
+            "高解析度建模：運用機器學習框架直接處理大規模單細胞層級數據，提取具預後價值的分子特徵",
+            "雙重輸出機制：同步計算患者個體層級的存活風險，並反向追蹤驅動該風險的特定腫瘤細胞群體"
           ],
-          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+          "footer": "資料來源：Ren et al. Cancer Discovery (2026)"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "臨床評估",
-          "headline": "第三期臨床試驗聚焦哪些\n早期乳癌局部控制指標？",
+          "tag": "研究數據",
+          "headline": "臨床癌症患者隊列測試\n展現何種預測與解析效能？",
           "points": [
-            "局部控制率：評估超音波導引冷凍消融術後之同側乳房腫瘤復發率與長期局部無惡化存活表現",
-            "手術降階潛力：驗證特定低風險早期乳癌患者以門診微創消融取代傳統乳房保留手術之臨床等效性",
-            "安全性與耐受度：系統性記錄術後不良反應、組織修復狀況及患者生活品質等次要臨床試驗終點"
+            "臨床樣本驗證：由奧勒岡健康與科學大學（OHSU）於超過 150 名臨床癌症患者數據集進行實證測試",
+            "存活風險分層：模型成功根據單細胞圖譜預測患者臨床存活結局，精準識別出高風險患者族群",
+            "致病機制溯源：明確標定出與不良預後高度相關的特定細胞亞群，為難治型癌症提供分子機轉線索"
           ],
-          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+          "footer": "資料來源：Ren et al. Cancer Discovery (2026)"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
-          "tag": "臨床轉譯意義",
-          "headline": "從傳統外科手術切除邁向\n影像導引微創消融治療降階",
-          "summary": "針對生物學行為良好之早期乳癌，局部治療正由廣泛切除轉向精準微創。此項第三期臨床試驗深入檢視超音波導引冷凍消融術的腫瘤控制效力，有望為符合條件之早期乳癌患者建立兼具根治性與低侵入性的局部治療新標準。",
-          "cta": "後續觀察：第三期試驗之五年同側乳房局部復發率（IBTR）與結合術後輔助內分泌治療之長期數據",
-          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+          "tag": "學術意義與展望",
+          "headline": "從宏觀組織風險評估邁向\n單細胞解析度精準預後醫學",
+          "summary": "scSurvival 成功架起單細胞高通量組學與臨床存活世代研究之間的橋樑，使研究人員得以在龐雜的腫瘤微環境中直接指認出決定患者生死的高風險細胞亞群，大幅提升生物標記探勘與抗藥性亞群研究的精準度。",
+          "cta": "後續觀察：scSurvival 於多癌種前瞻性臨床試驗隊列與空間轉錄體數據之整合驗證",
+          "footer": "資料來源：Ren et al. Cancer Discovery (2026)"
         }
       ]
     },
     {
       "id": "post-4",
       "selected": true,
-      "category": "HER2 標靶治療",
-      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaHhrWks4aXl0VlJGcUtyVnNPVXVrdkJZUTNUUmlGYmdMczhrQzBTSjFaYnoxVFNSLTN0YTBDZzlKX0RweUh3TlQ1VXZibkVBRDBnOUNibGdrY2RZUFlZODBxTTFrdGtjcThNcmtfSm9VenEwX3ptTVR2QzloVnEzRWxpSUVxT2RyX3JtOVNXakRGdGZXZ2xHX0ctN2ZUR2pQd0JhYjVsRzNtMWNMNHQ0bnNKUGU2QUhhLV9FbHBfTll4SnpQdFE?oc=5",
-      "original_title": "Spotlight on HER2-Positive Early Breast Cancer: Key Updates from ESMO 2026 - EMJ",
+      "category": "基因體演化機制",
+      "source_name": "National Cancer Institute (NCI)",
+      "source_url": "https://www.cancer.gov/news-events/press-releases/2025/mobile-dna-lung-cancer",
+      "original_title": "NIH-led study reveals role of mobile DNA elements in lung cancer progression",
       "theme_color": "#B45309",
       "accent_color": "#F59E0B",
-      "caption": "【ESMO 2026 重點更新：HER2 陽性早期乳癌之圍手術期標靶策略與精準風險分層進展】\n\n於 2026 年歐洲腫瘤內科學會年會（ESMO 2026）公布並由《EMJ》彙整之最新乳癌研究進展中，針對第二型人類表皮生長因子受體陽性（HER2-Positive）早期乳癌（Early Breast Cancer）的臨床試驗更新成為全場焦點。研究聚焦於如何依據術前前導性治療（Neoadjuvant Therapy）之病理完全緩解（pCR）狀態與生物標記，優化抗 HER2 標靶治療與抗體藥物複合體（ADC）之升降階配置。\n\n■ 研究核心發現：\n1. 圍手術期最佳化：ESMO 2026 最新數據整合術前前導性與術後輔助性抗 HER2 標靶方案，強化高復發風險早期患者之無侵襲性疾病存活期（iDFS）。\n2. 病理反應導引：依據術後病理完全緩解（pCR）與殘存病灶狀態進行精準分層，決定後續是否升級強化標靶治療或進行安全去化療降階。\n3. 生物標記整合：結合腫瘤微環境免疫指標與基因表現圖譜，提升對 HER2 陽性早期乳癌患者預後評估與標靶藥物敏感性之預測精準度。\n\n■ 臨床轉譯與研究展望：\nESMO 2026 揭示的 HER2 陽性早期乳癌更新數據，進一步推動臨床決策由傳統解剖分期轉向「動態生物學反應導引」，在最大化高風險患者根治機會的同時，避免低風險患者承受過度全身性化療毒性。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). Spotlight on HER2-Positive Early Breast Cancer: Key Updates from ESMO 2026 - EMJ. https://news.google.com/rss/articles/CBMixgFBVV95cUxNaHhrWks4aXl0VlJGcUtyVnNPVXVrdkJZUTNUUmlGYmdMczhrQzBTSjFaYnoxVFNSLTN0YTBDZzlKX0RweUh3TlQ1VXZibkVBRDBnOUNibGdrY2RZUFlZODBxTTFrdGtjcThNcmtfSm9VenEwX3ptTVR2QzloVnEzRWxpSUVxT2RyX3JtOVNXakRGdGZXZ2xHX0ctN2ZUR2pQd0JhYjVsRzNtMWNMNHQ0bnNKUGU2QUhhLV9FbHBfTll4SnpQdFE?oc=5\n\n#ESMO2026 #HER2陽性乳癌 #早期乳癌 #標靶治療 #病理完全緩解 #精準腫瘤學",
+      "caption": "【Nature 大規模全基因體研究：揭露移動 DNA 元件 LINE-1 重激活與 ID2 突變特徵驅動高侵襲性肺腺癌演化】\n\n由美國國家衛生研究院（NIH）主導的國際研究團隊，利用「Sherlock-Lung」大型肺癌研究計畫的生物檢體，在《Nature》發表了關於肺腺癌（Lung Adenocarcinoma）基因體演化與腫瘤起源的重大發現。研究團隊對超過 1,000 例肺癌個案進行全基因體定序（Whole-Genome Sequencing, WGS），並深入剖析其中 542 例具多樣化株落架構（Clonal Architectures）的肺腺癌，揭示了人類基因體中古老移動 DNA 元件在惡性肺癌演進中的核心角色。\n\n■ 研究核心發現：\n1. 全基因體株落剖析：研究聚焦於 542 例肺腺癌的全基因體序列，追蹤腫瘤從早期發生到晚期惡化過程中的突變累積與株落演化軌跡。\n2. ID2 突變特徵富集：在臨床表現極具侵襲性的肺腺癌亞群中，研究人員發現「ID2 突變特徵」（ID2 Mutational Signature，以單一鹼基對缺失 Single Base Pair Deletion 為主要特徵）呈現高度富集現象。\n3. LINE-1 轉位子激活：進一步分析證實，ID2 突變特徵與名為 LINE-1（Long Interspersed Nuclear Element-1, L1）的移動 DNA 元件（逆轉錄轉位子）異常重新激活密切相關，該元件在基因體內的跳躍與插入直接加速了基因體不穩定性與高侵襲性腫瘤演化。\n\n■ 臨床轉譯與研究展望：\n此項發現首次描繪出由內源性移動 DNA 元件 LINE-1 重激活所驅動的高侵襲性肺腺癌起源路徑，不僅拓展了對肺癌株落演化的基礎認知，更提示 ID2 突變特徵與 LINE-1 活性可作為識別高惡性度肺腺癌的潛在分子分型標記。\n\n■ 資料來源 (References)：\n1. Zhang T, Zhao W, Wirth C, Díaz-Gay M, Yin J, Cecati M, et al. Uncovering the role of LINE-1 in the evolution of lung adenocarcinoma. Nature. 2026. https://doi.org/10.1038/s41586-025-09825-y\n2. National Cancer Institute (NCI). NIH-led study reveals role of mobile DNA elements in lung cancer progression. https://www.cancer.gov/news-events/press-releases/2025/mobile-dna-lung-cancer\n\n#肺腺癌 #基因體演化 #LINE1 #逆轉錄轉位子 #突變特徵 #全基因體定序 #Nature #SherlockLung",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "ESMO 2026 臨床研究更新",
-          "headline": "ESMO 2026 聚焦早期乳癌\nHER2 陽性標靶治療更新\n優化圍手術期精準分層",
-          "subheadline": "解析最新前導性與輔助性抗 HER2 標靶策略及動態生物標記臨床進展",
-          "meta_badge": "研究焦點：ESMO 2026 HER2 陽性早期乳癌專題",
-          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+          "tag": "演化腫瘤學研究",
+          "headline": "千例肺癌全基因體定序\n揭露移動 DNA 元件 LINE-1\n驅動高侵襲性肺腺癌演化",
+          "subheadline": "NIH Sherlock-Lung 計畫於《Nature》發表肺腺癌株落演化與突變特徵新起源",
+          "meta_badge": "研究焦點：542 例肺腺癌全基因體株落架構與 ID2 突變特徵",
+          "footer": "資料來源：Zhang et al. Nature (2026)"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "治療策略",
-          "headline": "HER2 陽性早期乳癌如何實現\n個體化治療升降階配置？",
+          "tag": "分子機制",
+          "headline": "古老移動 DNA 元件重激活\n如何促進高侵襲性肺癌形成？",
           "points": [
-            "雙標靶阻斷機制：於圍手術期協同抑制 HER2 受體二聚體化與下游訊息傳遞，提升腫瘤細胞清除率",
-            "病理反應分流：利用前導性治療後是否達成病理完全緩解（pCR），作為術後輔助治療強度調整依據",
-            "微環境標記預測：整合免疫浸潤與分子亞型特徵，精準識別可免除高強度化療之高敏感度患者群體"
+            "轉位子重激活：正常體細胞中受抑制的古老移動 DNA 元件 LINE-1 (L1) 在特定肺腺癌中發生異常重激活",
+            "誘導缺失突變：LINE-1 活動與單一鹼基對缺失所構成的 ID2 突變特徵（ID2 Mutational Signature）高度連結",
+            "加速株落演化：基因體不穩定性隨之劇增，重塑腫瘤株落架構並驅動肺腺癌朝向高侵襲性表型演化"
           ],
-          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+          "footer": "資料來源：Zhang et al. Nature (2026)"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "臨床進展",
-          "headline": "ESMO 2026 公布的關鍵更新\n如何影響早期乳癌臨床決策？",
+          "tag": "研究數據",
+          "headline": "Sherlock-Lung 大型隊列\n揭示何種基因體演化證據？",
           "points": [
-            "強化殘存病灶控制：針對未達病理完全緩解之高風險亞群，驗證新一代抗 HER2 療法降低遠端復發效益",
-            "低風險降階驗證：評估生物標記篩選之低風險患者採用去化療或縮短療程方案之長期無復發存活表現",
-            "長期安全性平衡：全面監測圍手術期標靶聯合方案之心臟安全性與停藥率，優化患者長期治療耐受度"
+            "千例定序規模：完成超過 1,000 例肺癌全基因體定序（WGS），深度解析 542 例肺腺癌之株落演化架構",
+            "高惡性亞群鑑定：在臨床病程極具侵襲性的肺腺癌檢體中，觀察到顯著富集的 ID2 單一鹼基缺失突變特徵",
+            "臨床預後關聯：證實 LINE-1 驅動的突變軌跡是決定肺腺癌演化方向與患者不良臨床預後的關鍵內源性因子"
           ],
-          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+          "footer": "資料來源：Zhang et al. Nature (2026)"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
-          "tag": "臨床轉譯意義",
-          "headline": "以動態病理反應與生物標記\n重塑 HER2 早期乳癌根治標準",
-          "summary": "ESMO 2026 關於 HER2 陽性早期乳癌的關鍵更新，確立了「依治療反應動態調整」的精準醫療典範。透過整合前導性治療反應與分子生物標記，臨床得以更精確地平衡抗腫瘤強度與長期安全性，持續推升早期乳癌的根治率。",
-          "cta": "後續觀察：新一代抗體藥物複合體（ADC）前移至早期乳癌圍手術期之長期無侵襲性疾病存活期數據",
-          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+          "tag": "學術意義與展望",
+          "headline": "從外源致癌物突變擴展至\n內源性轉位子驅動演化模型",
+          "summary": "本研究透過大規模全基因體定序，首次確立了移動 DNA 元件 LINE-1 與 ID2 突變特徵在肺腺癌惡性演化中的核心地位，揭示了不依賴傳統外源性致癌物的內源性基因體不穩定新機制，為高侵襲性肺癌的早期分子分型提供全新視角。",
+          "cta": "後續觀察：LINE-1 逆轉錄酶活性抑制劑或相關表觀遺傳調控策略於高 ID2 特徵肺癌之轉譯研究",
+          "footer": "資料來源：Zhang et al. Nature (2026)"
         }
       ]
     },
     {
       "id": "post-5",
       "selected": true,
-      "category": "細胞能量代謝",
-      "source_name": "ScienceDaily Cancer News",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
-      "original_title": "Vitamin B12 may be far more important for healthy aging than we thought",
+      "category": "放射組學AI",
+      "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+      "source_url": "https://doi.org/10.21037/jtd-2026-1713",
+      "original_title": "Development and validation of a Transformer model based on radiomics and deep learning features for preoperative prediction of high-grade histological patterns in lung adenocarcinoma with bubble-like signs and biological relevance exploration: a multicenter study.",
       "theme_color": "#BE123C",
       "accent_color": "#F43F5E",
-      "caption": "【康乃爾大學發表《The Journal of Nutrition》研究：維生素 B12 缺乏直接損害骨骼肌粒線體氧化磷酸化產能】\n\n美國康乃爾大學（Cornell University）與阿拉巴馬大學伯明罕分校（UAB）合作並發表於《The Journal of Nutrition》的最新基礎與轉譯代謝研究，首次證實維生素 B12（Vitamin B12）對骨骼肌細胞粒線體能量生成具有直接調控作用。研究指出，維生素 B12 缺乏會顯著破壞骨骼肌氧化磷酸化（Oxidative Phosphorylation, OXPHOS）產能，而於高齡小鼠模型中補充維生素 B12 則能有效修復粒線體功能。\n\n■ 核心作用機制：\n1. 粒線體氧化磷酸化：首次證實維生素 B12 缺乏會直接干擾骨骼肌細胞粒線體之氧化磷酸化能力，降低高耗能肌肉組織之能量合成效率。\n2. 高齡模型功能修復：於高齡雄性小鼠模型中進行維生素 B12 補充干預，證實可顯著逆轉年齡與營養缺乏相關之骨骼肌粒線體能量代謝衰退。\n3. 早期營養壓力標記：鑑定出新型代謝生物標記（Biomarkers），可在典型臨床貧血或神經病變症狀出現前，靈敏偵測細胞層級之邊緣性維生素 B12 缺乏與代謝壓力。\n\n■ 臨床轉譯與研究展望：\n骨骼肌能量代謝失調與粒線體功能障礙不僅影響高齡肌肉健康，亦與慢性疾病及腫瘤惡病質（Cancer Cachexia）之肌肉消耗密切相關。本研究確立之早期代謝標記與粒線體調控機制，為早期識別亞臨床營養壓力與維持肌肉代謝恆定提供全新分子依據。\n\n■ 資料來源 (References)：\n1. Castillo LF, Heyden KE, Williamson AR, Ma W, Malysheva OV, Vacanti NM, et al. Vitamin B12 Supports Skeletal Muscle Oxidative Phosphorylation Capacity in Male Mice. The Journal of Nutrition. 2026. https://doi.org/10.1016/j.tjnut.2026.101367\n2. ScienceDaily Cancer News. Vitamin B12 may be far more important for healthy aging than we thought. https://www.sciencedaily.com/releases/2026/11/261130004236.htm\n\n#細胞代謝 #粒線體功能 #氧化磷酸化 #維生素B12 #生物標記 #骨骼肌代謝",
+      "caption": "【多中心肺癌影像與轉錄體整合研究：結合放射組學與深度學習之 Transformer 模型於術前精準預測泡狀徵象肺腺癌高惡性度病理亞型】\n\n發表於《Journal of Thoracic Disease》的一項雙中心研究，針對臨床上極具診斷挑戰性的「伴隨泡狀徵象（Bubble-like Signs）之侵襲性肺腺癌（LUAD）」，開發並驗證了一套整合放射組學（Radiomics）與深度學習（Deep Learning, DL）特徵的 Transformer 人工智慧模型，並結合整體 RNA 定序（Bulk RNA-seq）探討其背後的生物學關聯。肺腺癌是否存在高惡性度組織學型態（High-Grade Histological Patterns, HGPs，如實體型或微乳突型），直接決定了外科手術切除範圍（肺葉切除術對比亞肺葉有限切除）及術後輔助治療決策；然而伴隨泡狀徵象的病灶常與貼壁型（Lepidic）生長混雜，導致術前穿刺切片容易因取樣偏差而低估惡性度。\n\n■ 研究核心發現：\n1. 多中心隊列建構：研究納入 2020 年 10 月至 2025 年 5 月間來自兩個醫學中心（中日友好醫院與中山大學附屬第一醫院）、共 289 例經病理證實具泡狀徵象之侵襲性肺腺癌患者，分別以 4:1 比例建構內部訓練/驗證集，並設立獨立外部測試集。\n2. 雙模態特徵融合：模型直接從術前非顯影電腦斷層（Non-enhanced CT）影像中提取高通量放射組學特徵與深度學習特徵，透過 Transformer 架構進行特徵交互與融合，於術前非侵入性預測高惡性度組織學型態（HGPs）。\n3. 轉錄體生物學驗證：研究同步納入配對之整體 RNA 定序（Bulk RNA Sequencing）數據集，將影像 AI 模型所預測的高風險特徵與腫瘤轉錄體分子路徑進行關聯剖析，賦予深度學習模型明確的生物學可解釋性。\n\n■ 臨床轉譯與研究展望：\n此項結合 Transformer 影像模型與轉錄體學的多中心研究，有效克服了泡狀徵象肺腺癌術前活檢取樣受限的臨床困境，為胸腔外科在術前精準規劃手術切除範圍提供了可靠的非侵入性決策輔助工具。\n\n■ 資料來源 (References)：\n1. Xu B, Liu H, Yang H, Zhu Y, Chang S, Wang S, et al. Development and validation of a Transformer model based on radiomics and deep learning features for preoperative prediction of high-grade histological patterns in lung adenocarcinoma with bubble-like signs and biological relevance exploration: a multicenter study. Journal of thoracic disease (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.21037/jtd-2026-1713\n2. WCLC (世界肺癌大會 / IASLC) / JTO. Development and validation of a Transformer model based on radiomics and deep learning features for preoperative prediction of high-grade histological patterns in lung adenocarcinoma with bubble-like signs and biological relevance exploration: a multicenter study.. https://doi.org/10.21037/jtd-2026-1713\n\n#肺腺癌 #放射組學 #深度學習 #Transformer模型 #影像組學 #胸腔外科 #轉錄體學 #精準醫療",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "粒線體與細胞能量代謝",
-          "headline": "維生素 B12 缺乏直接抑制\n骨骼肌粒線體氧化磷酸化\n補充干預修復高齡能量代謝",
-          "subheadline": "康乃爾大學揭示維生素 B12 調控細胞能量產出與早期營養壓力生物標記",
-          "meta_badge": "研究焦點：骨骼肌粒線體氧化磷酸化 (OXPHOS) 產能機制",
-          "footer": "資料來源：Castillo et al. The Journal of Nutrition (2026)"
+          "tag": "多中心影像與分子研究",
+          "headline": "Transformer 深度學習模型\n術前非侵入性精準預測\n泡狀徵象肺腺癌高惡性亞型",
+          "subheadline": "結合非顯影 CT 放射組學特徵與 RNA 定序解析之雙中心驗證研究",
+          "meta_badge": "研究設計：289 例雙中心肺腺癌影像隊列與轉錄體關聯分析",
+          "footer": "資料來源：Xu et al. WCLC / Journal of thoracic disease (2026)"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "分子機制",
-          "headline": "維生素 B12 如何調控骨骼肌\n粒線體能量生成與代謝恆定？",
+          "tag": "模型架構",
+          "headline": "為何泡狀徵象肺腺癌需要\nAI 影像模型輔助術前診斷？",
           "points": [
-            "氧化磷酸化受損：首次證實維生素 B12 缺乏會直接削弱骨骼肌細胞粒線體之氧化磷酸化產能效率",
-            "高耗能組織敏感性：骨骼肌具高度能量需求，即使邊緣性維生素 B12 不足亦會引發細胞層級之代謝失調",
-            "新型生物標記鑑定：篩選出可反映細胞內部營養壓力的代謝指標，早於傳統血液學或神經症狀顯現"
+            "臨床診斷痛點：泡狀徵象常與貼壁型生長並存，導致術前小樣本穿刺切片極易因取樣限制而漏診高惡性亞型",
+            "手術決策關鍵：術前準確識別高惡性度組織學型態（HGPs），是決定採取標準肺葉切除或有限切除的核心依據",
+            "跨模態特徵融合：利用 Transformer 架構整合非顯影 CT 之放射組學與深度學習特徵，並連結 RNA 定序探索生物學意義"
           ],
-          "footer": "資料來源：Castillo et al. The Journal of Nutrition (2026)"
+          "footer": "資料來源：Xu et al. WCLC / Journal of thoracic disease (2026)"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "實驗驗證",
-          "headline": "高齡動物模型實驗證實\n哪些關鍵代謝修復效益？",
+          "tag": "研究數據",
+          "headline": "雙中心臨床隊列與轉錄體\n如何驗證模型預測可靠性？",
           "points": [
-            "高齡小鼠模型：於雄性高齡小鼠中評估維生素 B12 缺乏與補充對骨骼肌粒線體呼吸鏈功能之影響",
-            "產能顯著改善：實驗數據證實補充維生素 B12 可有效提升高齡小鼠骨骼肌之氧化磷酸化能量產出",
-            "亞臨床早期偵測：驗證新型生物標記能精準捕捉邊緣性缺乏狀態，突破傳統臨床檢測之靈敏度限制"
+            "多中心樣本：納入 2020 至 2025 年間兩大醫學中心共 289 例病理確診具泡狀徵象之侵襲性肺腺癌患者",
+            "嚴格外部驗證：中心一按 HGP 狀態以 4:1 劃分訓練與內部驗證集，並以中心二作為獨立外部測試集",
+            "生物學可解釋性：結合配對之整體 RNA 定序（Bulk RNA-seq）隊列，證實模型預測結果具備潛在轉錄組學分子基礎"
           ],
-          "footer": "資料來源：Castillo et al. The Journal of Nutrition (2026)"
+          "footer": "資料來源：Xu et al. WCLC / Journal of thoracic disease (2026)"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
-          "tag": "學術意義與展望",
-          "headline": "從傳統造血與神經維持拓展至\n骨骼肌粒線體能量代謝調控",
-          "summary": "過往對維生素 B12 的認知多集中於紅血球生成與神經髓鞘維持。本研究首次將其分子功能延伸至骨骼肌粒線體氧化磷酸化，並建立早期營養壓力生物標記，為預防高齡或慢性消耗性疾病之肌肉能量衰退提供精準代謝干預靶點。",
-          "cta": "後續觀察：早期營養壓力生物標記於人體臨床世代及肌肉消耗症候群患者之粒線體功能驗證",
-          "footer": "資料來源：Castillo et al. The Journal of Nutrition (2026)"
+          "tag": "臨床轉譯意義",
+          "headline": "從侵入性局部穿刺切片邁向\n全腫瘤影像組學無創病理分型",
+          "summary": "本研究針對易因活檢取樣偏差而低估惡性度的泡狀徵象肺腺癌，建立了經獨立外部中心與 RNA 定序雙重驗證的 Transformer 預測模型，展示了融合放射組學與深度學習技術在優化早期肺癌外科手術決策上的高度臨床價值。",
+          "cta": "後續觀察：前瞻性臨床試驗中結合該 AI 影像模型指導亞肺葉切除對比肺葉切除之無復發生存率",
+          "footer": "資料來源：Xu et al. WCLC / Journal of thoracic disease (2026)"
         }
       ]
     }
