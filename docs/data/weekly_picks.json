@@ -659,6 +659,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-07",
+      "post_id": "post-1",
+      "picked_at": "2026-12-07T09:25:11.652Z",
+      "issue": null,
+      "post": {
+        "id": "post-1",
+        "category": "二線化療臨床試驗",
+        "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+        "source_url": "https://doi.org/10.1016/j.jtho.2026.106248",
+        "original_title": "Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan) in Relapsed Small Cell Lung Cancer: Results from the Phase 3 LAGOON Trial.",
+        "theme_color": "#0F766E",
+        "accent_color": "#14B8A6",
+        "caption": "【JTO 三期臨床試驗 LAGOON：Lurbinectedin 單藥或合併 Irinotecan 治療復發型小細胞肺癌之存活效益評估】\n\n近期發表於國際肺癌研究協會（IASLC / WCLC）官方旗艦期刊《Journal of Thoracic Oncology》（JTO）的隨機、開放式三期 LAGOON 臨床試驗，針對曾接受過一線含鉑化療後復發的小細胞肺癌（SCLC）患者，系統性評估了選擇性致癌基因轉錄抑制劑 Lurbinectedin 單藥治療，以及 Lurbinectedin 合併拓樸異構酶抑制劑 Irinotecan，相較於試驗主持人選擇之標準二線化療（Topotecan 或 Irinotecan）的臨床療效與安全性。該研究共納入 724 名復發型 SCLC 患者，以 1:1:1 比例隨機分派至三組，並以整體存活期（Overall Survival, OS）作為主要評估終點。\n\n■ 研究核心發現：\n1. 試驗分組設計：A 組接受 Lurbinectedin 3.2 mg/m2 單藥（240 人）；B 組接受 Lurbinectedin 2.0 mg/m2 合併 Irinotecan 75 mg/m2（242 人）；C 組則接受每三週一次之 Topotecan 或 Irinotecan 對照治療（242 人）。\n2. 整體存活數據：Lurbinectedin 單藥組中位 OS 為 8.7 個月，對照組為 10.7 個月（HR 1.190, 95% CI 0.959-1.476, p=0.1127）；合併治療組中位 OS 為 10.9 個月（HR 0.902, 95% CI 0.729-1.116, p=0.3414），兩實驗組皆未達顯著優於對照組之主要終點。\n3. 疾病控制表現：經獨立審查委員會（IRC）評估之無惡化存活期（PFS），Lurbinectedin 單藥組顯著劣於標準化療對照組（中位 PFS 為 3.4 個月對比 4.2 個月）。\n\n■ 臨床轉譯與研究展望：\n儘管 Lurbinectedin 先前憑藉二期單臂試驗獲部分國家核准用於復發型 SCLC，但 LAGOON 三期隨機對照試驗結果顯示，無論單藥或合併 Irinotecan 皆未能超越傳統拓樸異構酶抑制劑的整體存活表現。此結果凸顯復發型小細胞肺癌二線治療的臨床瓶頸，未來需進一步探索生物標記分層或與免疫檢查點抑制劑、DLL3 標靶藥物之新型組合策略。\n\n■ 資料來源 (References)：\n1. Besse B, Novello S, Vidal OJ, Aguado de la Rosa C, Paz-Ares L, Peters S, et al. Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan) in Relapsed Small Cell Lung Cancer: Results from the Phase 3 LAGOON Trial. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.1016/j.jtho.2026.106248\n2. WCLC (世界肺癌大會 / IASLC) / JTO. Lurbinectedin Alone or Combined with Irinotecan Versus Investigator's Choice (Topotecan or Irinotecan) in Relapsed Small Cell Lung Cancer: Results from the Phase 3 LAGOON Trial.. https://doi.org/10.1016/j.jtho.2026.106248\n\n#小細胞肺癌 #SCLC #Lurbinectedin #LAGOON試驗 #WCLC #JTO #臨床三期試驗 #腫瘤內科學",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "WCLC / JTO 三期試驗",
+            "headline": "復發型小細胞肺癌三期\nLAGOON 試驗公布\n整體存活期最終結果",
+            "footer": "資料來源：Besse et al. WCLC / Journal of thoracic oncology : offici",
+            "subheadline": "評估 Lurbinectedin 單藥或合併 Irinotecan 對比標準二線化療之臨床效益",
+            "meta_badge": "研究設計：724 例多中心隨機對照三期臨床試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "試驗設計架構",
+            "headline": "LAGOON 隨機對照試驗\n如何檢驗二線治療策略？",
+            "footer": "資料來源：Besse et al. WCLC / Journal of thoracic oncology : offici",
+            "points": [
+              "目標族群：納入 724 名曾接受過一種含鉑化療處方後疾病復發之小細胞肺癌（SCLC）患者",
+              "實驗給藥：1:1:1 分派至 Lurbinectedin 單藥組、合併 Irinotecan 組或標準化療對照組",
+              "評估終點：以整體存活期（OS）為主要終點，並由獨立審查委員會評估無惡化存活期（PFS）"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "單藥與合併治療方案\n是否優於傳統二線化療？",
+            "footer": "資料來源：Besse et al. WCLC / Journal of thoracic oncology : offici",
+            "points": [
+              "單藥存活：Lurbinectedin 單藥組中位 OS 為 8.7 個月，未優於對照組之 10.7 個月（p=0.1127）",
+              "合併存活：Lurbinectedin 合併 Irinotecan 中位 OS 為 10.9 個月，與對照組無統計學顯著差異",
+              "無惡化期：經獨立審查委員會（IRC）評估，單藥組中位 PFS 為 3.4 個月，劣於對照組之 4.2 個月"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "大型三期隨機對照數據\n重新界定二線化療臨床定位",
+            "footer": "資料來源：Besse et al. WCLC / Journal of thoracic oncology : offici",
+            "summary": "LAGOON 試驗作為驗證 Lurbinectedin 療效的關鍵三期隨機對照研究，證實其單藥或合併 Irinotecan 在未經分子分層的復發型小細胞肺癌族群中，未能帶來優於傳統 Topotecan 或 Irinotecan 的整體存活優勢，為臨床治療選擇提供了高證據等級的客觀依據。",
+            "cta": "後續觀察：次族群無鉑間隔（CTFI）分析數據與新型標靶聯合療法之三期試驗進展"
+          }
+        ]
+      }
     }
   ]
 }
