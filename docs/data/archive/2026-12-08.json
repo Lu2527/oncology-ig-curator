@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T16:43:41.008213+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "中樞轉移標靶",
+      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+      "source_url": "https://doi.org/10.1016/j.esmoop.2026.108659",
+      "original_title": "High-dose furmonertinib and intraventricular pemetrexed for leptomeningeal metastases from EGFR-mutant NSCLC after third-generation EGFR-TKI failure: a phase II trial.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【ESMO Open 第二期臨床試驗：高劑量 Furmonertinib 合併腦室內注射 Pemetrexed 突破 EGFR 突變肺癌腦膜轉移抗藥性】\n\n根據歐洲腫瘤內科學會（ESMO）官方期刊《ESMO Open》最新發表之單臂第二期臨床試驗，針對第三代組胺酸激酶抑制劑（EGFR-TKI）治療失敗後發生軟腦膜轉移（Leptomeningeal Metastasis, LM）之表皮生長因子受體（EGFR）突變非小細胞肺癌（NSCLC）患者，採用高劑量口服 Furmonertinib（每日 160 mg）合併經由 Ommaya 儲液囊進行腦室內注射（Intraventricular）Pemetrexed，展現出顯著的顱內腫瘤控制效益，並同步透過腦脊髓液（CSF）與血漿循環腫瘤 DNA（ctDNA）進行縱向分子動態監測。\n\n■ 核心作用機制與臨床數據：\n1. 雙重給藥途徑：利用高劑量每日 160 mg Furmonertinib 強化血腦障壁穿透率，並結合 Ommaya 儲液囊直接將化療藥物送入腦脊髓液空間。\n2. 顱內控制效益：在 40 名三代 EGFR-TKI 抗藥性患者中，中位顱內無惡化存活期（iPFS）達 9.56 個月，顱內客觀緩解率（iORR）達 42.5%。\n3. 整體存活突破：中位整體存活期（OS）延長至 15.41 個月（95% CI 12.72-18.10），搭配腦脊髓液與血漿 ctDNA 縱向分析追蹤抗藥性演化。\n\n■ 臨床轉譯與研究展望：\n第三代 EGFR-TKI 治療失敗後的軟腦膜轉移向來缺乏標準治療方案且預後極差，本研究證實全身性高劑量高穿腦率標靶藥物結合局部腦室內化療的可行性，為中樞神經系統晚期轉移提供了具高度臨床價值的救援治療策略。\n\n■ 資料來源 (References)：\n1. Xie Y, Xu T, Peng L, Liu N, Xu S, Cheng W, et al. High-dose furmonertinib and intraventricular pemetrexed for leptomeningeal metastases from EGFR-mutant NSCLC after third-generation EGFR-TKI failure: a phase II trial. ESMO open (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.esmoop.2026.108659\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. High-dose furmonertinib and intraventricular pemetrexed for leptomeningeal metastases from EGFR-mutant NSCLC after third-generation EGFR-TKI failure: a phase II trial.. https://doi.org/10.1016/j.esmoop.2026.108659\n\n#非小細胞肺癌 #軟腦膜轉移 #EGFR突變 #Furmonertinib #ESMO #液態切片",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO 二期臨床研究",
+          "headline": "高劑量標靶合併腦室化療\n突破肺癌軟腦膜轉移\n中位存活達 15.41 個月",
+          "subheadline": "Furmonertinib 合併腦室內注射 Pemetrexed 治療三代 EGFR-TKI 抗藥性研究",
+          "meta_badge": "研究設計：單臂二期臨床試驗與腦脊髓液 ctDNA 分析",
+          "footer": "資料來源：Xie et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "治療機制",
+          "headline": "全身高劑量標靶結合局部給藥\n如何突破血腦障壁與抗藥性？",
+          "points": [
+            "倍增標靶劑量：給予每日一次 160 mg 高劑量 Furmonertinib，提升中樞神經系統藥物濃度以克服三代 TKI 抗藥性",
+            "腦室直接給藥：透過植入式 Ommaya 儲液囊進行腦室內 Pemetrexed 注射，繞過血腦障壁直接清除腦脊髓液內腫瘤細胞",
+            "雙重液態切片：縱向採集患者腦脊髓液（CSF）與外周血漿之循環腫瘤 DNA（ctDNA），動態解析顱內外分子演化軌跡"
+          ],
+          "footer": "資料來源：Xie et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "40 例三代標靶失敗腦膜轉移\n顱內緩解與存活期具體表現為何？",
+          "points": [
+            "顱內無惡化期：主要終點之中位顱內無惡化存活期（iPFS）達到 9.56 個月（95% 信賴區間為 7.25 至 11.88 個月）",
+            "客觀緩解比率：顱內客觀緩解率（iORR）達到 42.5%，展現對瀰漫性軟腦膜病灶之高度實質腫瘤退縮能力",
+            "整體存活延長：次要終點之中位整體存活期（OS）達 15.41 個月（95% 信賴區間為 12.72 至 18.10 個月）"
+          ],
+          "footer": "資料來源：Xie et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "建立三代標靶抗藥後\n軟腦膜轉移立體救援新典範",
+          "summary": "針對第三代 EGFR-TKI 失敗後無標準療法可用的軟腦膜轉移非小細胞肺癌患者，高劑量 Furmonertinib 合併 Ommaya 囊腦室內化療展現了超過 15 個月的中位整體存活期，同時驗證了腦脊髓液 ctDNA 縱向監測的臨床價值。",
+          "cta": "後續觀察：腦脊髓液 ctDNA 清除率與顱內無惡化存活期之生物標記關聯分析",
+          "footer": "資料來源：Xie et al. ESMO / ESMO open (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "基因體抗藥性",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1158/1078-0432.CCR-26-3051",
+      "original_title": "Tissue and ctDNA Genomic Profiling Identifies Determinants of Response in Advanced Esophagogastric Cancer: A Phase I/II Study of Abemaciclib plus Ramucirumab.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【AACR 臨床研究：組織與 ctDNA 基因體定序揭示晚期食道胃交界腺癌對 Abemaciclib 合併 Ramucirumab 之反應決定因子】\n\n根據美國癌症研究協會（AACR）旗下期刊《Clinical Cancer Research》發表之第一/二期臨床試驗，研究團隊針對重度接受過前線治療（70% 為三線以上）的轉移性食道與胃食道交界處（E/GEJ）腺癌患者，評估 CDK4/6 抑制劑 Abemaciclib（每日兩次 150 mg）合併抗血管新生標靶藥物 Ramucirumab（每兩週 8 mg/kg）之療效，並結合腫瘤組織基因體定序與連續性無腫瘤先驗（Tumor-naive）循環腫瘤 DNA（ctDNA）甲基化分析，精準定義出預測臨床獲益與原發性抗藥的分子標記。\n\n■ 研究核心發現：\n1. 臨床反應分布：全意向治療族群（ITT）之客觀緩解率（ORR）為 10%，疾病控制率（DCR）為 40%，臨床獲益平均持續時間達 10.3 個月。\n2. 敏感性基因群：18 例可評估患者中有 8 例帶有 CDK4/6 路徑變異，所有達到部分緩解（PR）之患者均完全集中於此分子亞群。\n3. 旁路抗藥機制：若共同帶有細胞週期旁路變異（MYC、CCNE1、MDM2、MDM4），無惡化存活期風險比（PFS HR）惡化達 3.31（p=0.043），整體存活風險比（OS HR）高達 4.48（p=0.029）。\n\n■ 臨床轉譯與研究展望：\n食道胃腺癌雖常見 Cyclin D-CDK4/6-Rb 軸線失調，但單憑單一標靶往往難以克服異質性；本研究透過組織與液態切片雙重定序，證實必須排除 CCNE1 與 MYC 等旁路擴增，方能精準篩選出真正受惠於 CDK4/6 抑制劑聯合療法的患者。\n\n■ 資料來源 (References)：\n1. Kelly RJ, Sherry CR, Anees M, Qazi SU, Paulson S, Kitchens B, et al. Tissue and ctDNA Genomic Profiling Identifies Determinants of Response in Advanced Esophagogastric Cancer: A Phase I/II Study of Abemaciclib plus Ramucirumab. Clinical cancer research : an official journal of the American Association for Cancer Research (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/1078-0432.CCR-26-3051\n2. AACR (美國癌症研究協會) / Cancer Discovery. Tissue and ctDNA Genomic Profiling Identifies Determinants of Response in Advanced Esophagogastric Cancer: A Phase I/II Study of Abemaciclib plus Ramucirumab.. https://doi.org/10.1158/1078-0432.CCR-26-3051\n\n#食道胃交界癌 #CDK46抑制劑 #Abemaciclib #ctDNA甲基化 #AACR #精準腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 臨床與基因體研究",
+          "headline": "雙重標靶治療晚期食道胃癌\n組織與 ctDNA 定序揪出\n細胞週期旁路抗藥基因",
+          "subheadline": "Abemaciclib 合併 Ramucirumab 一/二期試驗之生物標記與甲基化解析",
+          "meta_badge": "研究焦點：轉移性食道胃腺癌 (E/GEJ) 標靶抗藥機制",
+          "footer": "資料來源：Kelly et al. AACR / Clinical cancer research : an officia"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "細胞週期基因體失調\n如何決定 CDK4/6 抑制劑敏感與抗藥？",
+          "points": [
+            "軸線活化依賴：食道胃交界腺癌高頻率出現 Cyclin D-CDK4/6-Rb 路徑失調，所有臨床部分緩解案例均具備此路徑變異",
+            "旁路代償抗藥：當腫瘤帶有 MYC、CCNE1、MDM2 或 MDM4 基因變異時，癌細胞可繞過 CDK4/6 阻斷直接驅動細胞週期",
+            "甲基化動態監測：結合腫瘤組織基因定序與連續性無腫瘤先驗 ctDNA 甲基化評估，即時捕捉治療過程中的克隆消長"
+          ],
+          "footer": "資料來源：Kelly et al. AACR / Clinical cancer research : an officia"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "重度前線治療轉移性患者\n聯合療法療效與基因分層預後為何？",
+          "points": [
+            "整體控制表現：於 20 名患者中疾病控制率（DCR）達 40%，獲益患者平均持續時間達 10.3 個月，中位 OS 為 7.4 個月",
+            "旁路惡化風險：帶有細胞週期旁路基因變異之抗藥亞群，其無惡化存活期風險比（PFS HR）顯著上升至 3.31（p=0.043）",
+            "複合預後劣勢：當旁路抗藥基因與 CDK4/6 敏感變異同時共存時，患者預後最差，複合整體存活風險比（OS HR）達 4.48"
+          ],
+          "footer": "資料來源：Kelly et al. AACR / Clinical cancer research : an officia"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從單一驅動突變走向\n正向敏感與負向旁路基因複合篩選",
+          "summary": "本研究揭示了 CDK4/6 抑制劑在晚期食道胃交界腺癌中失靈的關鍵原因在於 MYC 與 CCNE1 等細胞週期旁路變異的共存。透過納入 SMARCA4、CHEK2、CDK4 與 CCND3 等候選基因面板並排除旁路突變，可大幅提升標靶富集精準度。",
+          "cta": "後續觀察：4 基因候選面板（SMARCA4/CHEK2/CDK4/CCND3）於前瞻性試驗之預測效度",
+          "footer": "資料來源：Kelly et al. AACR / Clinical cancer research : an officia"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "術前內分泌標靶",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1158/1078-0432.CCR-26-2549",
+      "original_title": "Preoperative elacestrant ± triptorelin in premenopausal women with ER+/HER2- early breast cancer: Primary analysis from the SOLTI-2104-PREMIÈRE phase 2 trial.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【AACR 臨床試驗解析：SOLTI-2104-PREMIÈRE 第二期試驗評估停經前早期乳癌術前單用口服 SERD Elacestrant 之細胞週期阻滯效益】\n\n根據美國癌症研究協會（AACR）《Clinical Cancer Research》發表之 SOLTI-2104-PREMIÈRE 隨機開放標籤機會之窗（Window-of-Opportunity）第二期臨床試驗，研究團隊針對未曾接受治療、年齡 35 歲以上、ER+/HER2- 且基線 Ki67 介於 10% 至 35% 的停經前早期乳癌（EBC）女性，依 PAM50 分子亞型（Luminal A 與非 Luminal A）進行分層，按 1:1 隨機分配接受為期 30 天的術前口服選擇性雌激素受體降解劑（SERD）Elacestrant（每日 345 mg）單一治療，或合併卵巢功能抑制劑（OFS）Triptorelin（第 1 與 29 天給予 3.75 mg），藉此釐清口服 SERD 在未抑制卵巢功能下的抗增殖活性。\n\n■ 研究核心發現：\n1. 主要終點定義：評估治療 30 天後手術或粗針切片檢體達到完全細胞週期阻滯（Complete Cell Cycle Arrest, CCCA，定義為中央實驗室評估 Ki67 ≤ 2.7%）之比率。\n2. 單藥對比聯合：在 47 名可評估患者中，Elacestrant 單藥組之 CCCA 達成率為 29%（95% CI 11-52%），而合併 Triptorelin 組之 CCCA 達成率為 27%（95% CI 12-48%）。\n3. 分子分層設計：透過 PAM50 基因表現量分析將患者嚴格區分為 Luminal A 與非 Luminal A 亞型，確保兩組在內在生物學增殖潛能上的高度平衡。\n\n■ 臨床轉譯與研究展望：\n傳統上停經前荷爾蒙陽性早期乳癌使用芳香環酶抑制劑必須搭配卵巢功能抑制（OFS），常伴隨顯著低雌激素副作用；本研究初步顯示口服 SERD Elacestrant 在短期術前窗口中，無論是否合併 OFS 皆能誘導約近三成患者達成完全細胞週期阻滯，為未來免除卵巢抑制策略提供關鍵生物學依據。\n\n■ 資料來源 (References)：\n1. Bellet M, Tolosa P, Hernando C, Vidal M, Ortega V, Tapia M, et al. Preoperative elacestrant ± triptorelin in premenopausal women with ER+/HER2- early breast cancer: Primary analysis from the SOLTI-2104-PREMIÈRE phase 2 trial. Clinical cancer research : an official journal of the American Association for Cancer Research (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/1078-0432.CCR-26-2549\n2. AACR (美國癌症研究協會) / Cancer Discovery. Preoperative elacestrant ± triptorelin in premenopausal women with ER+/HER2- early breast cancer: Primary analysis from the SOLTI-2104-PREMIÈRE phase 2 trial.. https://doi.org/10.1158/1078-0432.CCR-26-2549\n\n#停經前乳癌 #口服SERD #Elacestrant #卵巢功能抑制 #細胞週期阻滯 #AACR",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 二期臨床試驗",
+          "headline": "停經前早期乳癌術前治療\n單用口服 Elacestrant\n完全細胞週期阻滯達 29%",
+          "subheadline": "SOLTI-2104-PREMIÈRE 試驗評估口服 SERD 合併或免除卵巢功能抑制之活性",
+          "meta_badge": "研究設計：隨機開放標籤機會之窗二期臨床試驗",
+          "footer": "資料來源：Bellet et al. AACR / Clinical cancer research : an offici"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "藥理機制",
+          "headline": "口服選擇性雌激素受體降解劑\n能否在停經前環境獨立抑制腫瘤增殖？",
+          "points": [
+            "受體構型降解：Elacestrant 為口服選擇性雌激素受體降解劑（SERD），可直接結合並誘導 ERα 蛋白經蛋白酶體途徑降解",
+            "卵巢抑制疑問：停經前女性體內具有高濃度內源性雌激素，過往未知單靠口服 SERD 是否需額外加上促性腺激素釋放激素激動劑",
+            "增殖終點量化：採用嚴格之完全細胞週期阻滯（CCCA，即治療後中央檢測 Ki67 ≤ 2.7%）作為衡量抗腫瘤增殖深度之黃金指標"
+          ],
+          "footer": "資料來源：Bellet et al. AACR / Clinical cancer research : an offici"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "49 例停經前 ER+/HER2- 患者\n30 天術前治療之細胞週期抑制數據為何？",
+          "points": [
+            "單藥阻滯比率：僅接受每日 345 mg Elacestrant 單藥治療組（21 例可評估），其完全細胞週期阻滯率（CCCA）達到 29%",
+            "聯合治療表現：接受 Elacestrant 合併第 1、29 天 Triptorelin 3.75 mg 組（26 例可評估），其 CCCA 比率為 27%",
+            "亞型精準分層：受試者基線 Ki67 皆介於 10% 至 35% 之間，並依據 PAM50 分子分型（Luminal A 與否）完成均衡隨機分派"
+          ],
+          "footer": "資料來源：Bellet et al. AACR / Clinical cancer research : an offici"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "挑戰停經前乳癌內分泌治療\n強制合併卵巢功能抑制之傳統教條",
+          "summary": "SOLTI-2104-PREMIÈRE 試驗首度在停經前 ER+/HER2- 早期乳癌的術前機會之窗中證實，單用口服 Elacestrant 與合併 Triptorelin 在 30 天內達成完全細胞週期阻滯的比率相當（29% 對 27%），顯示口服 SERD 具備在生理雌激素環境下直接阻斷腫瘤增殖的潛力。",
+          "cta": "後續觀察：長期給藥下內源性雌激素回升對單用口服 SERD 耐久性之影響",
+          "footer": "資料來源：Bellet et al. AACR / Clinical cancer research : an offici"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "放療內分泌時序",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1200/JCO-26-00256",
+      "original_title": "Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing.",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【ASCO 旗艦期刊 JCO 系統性回顧：早期荷爾蒙受體陽性乳癌術後放射線治療與內分泌治療之安全性與最佳給藥時序解析】\n\n根據美國臨床腫瘤學會（ASCO）官方旗艦期刊《Journal of Clinical Oncology》（JCO）發表之最新系統性文獻回顧，研究團隊針對荷爾蒙受體陽性（HR+）早期乳癌患者術後常規合併使用的內分泌治療（Endocrine Therapy, ET）與放射線治療（Radiation Therapy, RT），依循 PRISMA 準則全面檢索 1995 年至 2026 年 3 月間於 MEDLINE、Embase、Web of Science、Cochrane Library 與 Scopus 發表之隨機臨床試驗、前瞻性與回溯性世代研究及登錄資料庫分析，深入探討同步給藥（Concurrent）或序貫延遲給藥（Sequential）是否影響放射線相關不良事件（AEs）與纖維化風險。\n\n■ 研究核心發現：\n1. 歷史數據落差：早期研究曾報告同步使用 Tamoxifen 與放射線治療會增加影像學可見或亞臨床之乳房與肺部纖維化改變。\n2. 當代安全性證據：涵蓋現代放射治療技術與芳香環酶抑制劑（AIs）之當代研究顯示，同步或序貫治療之臨床顯著不良事件發生率均處於低水平。\n3. 跨資料庫驗證：整合超過三十年之隨機對照試驗與大型真實世界世代數據，釐清刻意延遲內分泌治療至放療結束後並無顯著毒性降低優勢。\n\n■ 臨床轉譯與研究展望：\n臨床上過去常因擔憂放射性肺纖維化或乳房纖維化而將內分泌治療延後至放療結束，本篇 JCO 系統性回顧透過當代精準放療時代的實證醫學證據，為早期乳癌多專科團隊制定同步或彈性時序治療提供了高證據等級的安全性背書。\n\n■ 資料來源 (References)：\n1. Meattini I, Kraja F, Becherini C, Arecco L, de Azambuja E, Boersma LJ, et al. Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing. Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-00256\n2. ASCO (美國臨床腫瘤學會) / JCO. Radiation Therapy and Endocrine Therapy in Early Breast Cancer: A Systematic Review of Safety and Sequencing.. https://doi.org/10.1200/JCO-26-00256\n\n#早期乳癌 #放射線治療 #內分泌治療 #治療時序 #ASCO #JCO",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO / JCO 系統性回顧",
+          "headline": "早期乳癌術後放療與內分泌\n同步或序貫給藥時序\n當代臨床安全性全面解析",
+          "subheadline": "涵蓋 1995 至 2026 年 Tamoxifen 與芳香環酶抑制劑合併放療之實證評估",
+          "meta_badge": "研究設計：PRISMA 系統性文獻回顧與多資料庫分析",
+          "footer": "資料來源：Meattini et al. ASCO / Journal of clinical oncology : off"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "交互機制",
+          "headline": "內分泌藥物與游離輻射並用\n為何曾引發組織纖維化之安全性疑慮？",
+          "points": [
+            "細胞週期假說：內分泌治療會使荷爾蒙敏感細胞停滯於 G0/G1 期，理論上曾被懷疑可能改變組織對放射線損傷之修復動力學",
+            "早期纖維化觀察：歷史文獻曾記載同步給予 Tamoxifen 與舊式乳房照射時，會增加影像學或亞臨床等級之肺部與乳房組織纖維化",
+            "當代技術演進：隨著現代放射治療劑量順形度提升以及芳香環酶抑制劑（AIs）廣泛應用，過往之非標靶組織交互毒性已大幅降低"
+          ],
+          "footer": "資料來源：Meattini et al. ASCO / Journal of clinical oncology : off"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實證數據",
+          "headline": "橫跨三十年五大權威資料庫\n系統性回顧揭示哪些關鍵臨床結論？",
+          "points": [
+            "廣泛文獻納入：系統性篩選 1995 年至 2026 年 3 月期間發表之隨機臨床試驗、前瞻與回溯性世代研究及大型癌症登錄分析",
+            "藥物類別涵蓋：實證評估重點聚焦於術後輔助治療階段最核心之 Tamoxifen 以及各類非類固醇與類固醇芳香環酶抑制劑",
+            "低臨床不良率：當代臨床研究一致證實，無論採取放療與內分泌同步進行或序貫延遲，具臨床意義之嚴重放射線不良事件率皆極低"
+          ],
+          "footer": "資料來源：Meattini et al. ASCO / Journal of clinical oncology : off"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "破除歷史亞臨床纖維化迷思\n賦予早期乳癌術後輔助時序高度彈性",
+          "summary": "本篇發表於 JCO 的系統性回顧釐清了早期荷爾蒙受體陽性乳癌術後治療的長期爭議：早期研究觀察到的 Tamoxifen 同步放療纖維化多屬影像學或亞臨床變化，在當代精準放療與芳香環酶抑制劑普及下，同步或序貫給藥皆具備高度臨床安全性。",
+          "cta": "後續觀察：新型口服 SERD 或 CDK4/6 抑制劑與術後放療同步給藥之長期安全性",
+          "footer": "資料來源：Meattini et al. ASCO / Journal of clinical oncology : off"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "臨床終點評估",
+      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+      "source_url": "https://doi.org/10.1016/j.esmoop.2026.108644",
+      "original_title": "When overall survival is not enough: the emerging need for context-sensitive endpoint frameworks in oncology.",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【ESMO Open 跨學科專家共識：當整體存活期（OS）尚未成熟時，建構腫瘤學具臨床脈絡敏感性之替代終點評估框架】\n\n根據歐洲腫瘤內科學會（ESMO）期刊《ESMO Open》發表之最新概念性文獻回顧，儘管整體存活期（Overall Survival, OS）仍是腫瘤學新藥評估的黃金參考標準，但在法規核准與醫療科技評估（Health Technology Assessment, HTA）決策當下，OS 數據往往尚未成熟或受後續跨線治療干擾而難以解讀。由涵蓋臨床腫瘤學、生物統計方法學、法規監管、HTA 機構與病友代表組成之多專科專家小組，透過檢視歐洲藥品管理局（EMA）以及英國（NICE）、法國（HAS）與德國（G-BA）三大 HTA 機構之審查文件，提出了一套四步驟的情境敏感性（Context-sensitive）終點價值評估框架。\n\n■ 研究核心發現：\n1. 無轉移存活期（MFS）：以非轉移性去勢抗性攝護腺癌（nmCRPC）使用 Apalutamide 為例，評估延緩遠端轉移對患者生活與疾病負荷之獨立價值。\n2. 無疾病存活期（DFS）：以切除後食道癌術後輔助使用 Nivolumab 為例，解析在早期根治性情境下預防復發之臨床意義。\n3. 緩解深度（Depth of Response）：以適合移植之多發性骨髓瘤使用 Daratumumab 聯合三藥方案（VTd）為例，探討深度分子緩解在長病程血液腫瘤中的決策權重。\n\n■ 臨床轉譯與研究展望：\n本研究指出目前缺乏獨立於「預測 OS 替代相關性」之外、直接衡量替代終點對患者本身價值的驗證框架；透過建立結構化的四步驟評估體系，有助於拉近法規核准與各國 HTA 給付審查在早期與慢病化癌症適應症上的認知落差。\n\n■ 資料來源 (References)：\n1. Cardone A, Griesinger F, Helland Å, Gladwell D, Diaz J. When overall survival is not enough: the emerging need for context-sensitive endpoint frameworks in oncology. ESMO open (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.esmoop.2026.108644\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. When overall survival is not enough: the emerging need for context-sensitive endpoint frameworks in oncology.. https://doi.org/10.1016/j.esmoop.2026.108644\n\n#臨床試驗設計 #整體存活期 #醫療科技評估 #無轉移存活期 #ESMO #法規科學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO 臨床研究方法學",
+          "headline": "當整體存活期尚未成熟\n如何評估癌症新藥價值？\n情境敏感性終點框架解析",
+          "subheadline": "檢視 EMA 與英法德 HTA 機構對 MFS、DFS 與緩解深度之決策標準",
+          "meta_badge": "研究焦點：腫瘤學臨床試驗替代終點與醫療科技評估",
+          "footer": "資料來源：Cardone et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "評估限制",
+          "headline": "僅依賴整體存活期作為唯一標準\n在當代腫瘤新藥評估面臨哪些瓶頸？",
+          "points": [
+            "數據成熟延遲：在早期癌症術後輔助治療或長病程腫瘤中，等待整體存活期（OS）達到統計成熟往往需耗時數年至十數年",
+            "跨線治療干擾：患者於試驗惡化後接受多線新型救援療法，常稀釋一線或輔助治療在最終 OS 數據上的統計顯著性",
+            "獨立價值缺失：現有體系過度強調替代終點對 OS 的統計預測力，卻忽略延緩轉移或復發本身對患者帶來的直接臨床價值"
+          ],
+          "footer": "資料來源：Cardone et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "案例實證",
+          "headline": "橫跨歐盟 EMA 與英法德審查機構\n三大代表性癌症適應症如何被評估？",
+          "points": [
+            "無轉移存活期：剖析 Apalutamide 於非轉移性去勢抗性攝護腺癌之樞紐試驗，確立 MFS 在阻斷症狀性骨骼轉移上的獨立臨床效益",
+            "無疾病存活期：檢視 Nivolumab 於切除後食道癌輔助治療之數據，評估高復發風險實體腫瘤中延長 DFS 的患者中心價值",
+            "反應緩解深度：以 Daratumumab 合併 VTd 治療適合移植多發性骨髓瘤為例，分析反應深度於英國 NICE、法國 HAS 與德國 G-BA 之評價差異"
+          ],
+          "footer": "資料來源：Cardone et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從單一存活替代相關性邁向\n以患者價值為核心之四步驟評估體系",
+          "summary": "本研究集結臨床、方法學、法規與 HTA 專家，揭示了當樞紐試驗呈現顯著非 OS 獲益但 OS 尚未成熟時的審查困境。透過導入四步驟情境敏感性框架，能系統性量化 MFS、DFS 與緩解深度對特定病程階段患者的真實臨床意義。",
+          "cta": "後續觀察：歐盟聯合臨床評估（JCA）框架對非 OS 替代終點採認標準之協調演進",
+          "footer": "資料來源：Cardone et al. ESMO / ESMO open (2026)"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
