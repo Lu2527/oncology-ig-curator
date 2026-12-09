@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T16:04:38.333924+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "肉瘤預後分層",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1200/JCO-26-01066",
+      "original_title": "Toward a Common Risk Stratification for Localized Rhabdomyosarcoma: Results of an International Soft Tissue Sarcoma Consortium Pooled Analysis From North American and European Collaborative Groups.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【JCO 國際肉瘤聯盟整合分析：建立局限性橫紋肌肉瘤跨大西洋統一風險分層系統】\n\n長期以來，北美與歐洲兒童腫瘤協作組織針對局限性橫紋肌肉瘤（Localized Rhabdomyosarcoma, RMS）採用不同的風險分層標準，限制了跨國臨床試驗的數據比對與精準預後評估。近期發表於美國臨床腫瘤學會（ASCO）官方旗艦期刊《Journal of Clinical Oncology》（JCO）的國際軟組織肉瘤聯盟（INSTRuCT）重磅研究，匯集了 1990 年至 2016 年間共 10 項大型臨床試驗、橫跨五大協作組織的 4,621 名局限性橫紋肌肉瘤患者數據，成功建構並驗證出一套全球通用的整合預後風險分層模型。\n\n■ 研究核心發現：\n1. 統計建模驗證：研究以無事件存活期（Event-Free Survival, EFS）為主要終點，採用按協作組織分層之 Cox 比例風險模型，並透過貝氏資訊準則（BIC）向後選擇法與 5 折交叉驗證（5-fold cross-validation），推導出加權風險評分系統。\n2. 六大獨立因子：多變量分析確立了 6 項與 EFS 獨立相關的核心預後變項，包含患者診斷年齡、原發腫瘤解剖部位、腫瘤侵襲性（Invasiveness）、腫瘤大小、國際橫紋肌肉瘤研究組（IRS）分期，以及關鍵的 FOXO1 基因融合狀態（FOXO1 fusion status）。\n3. 年齡雙峰風險：分析明確指出診斷年齡呈現非線性預後影響，小於 3 歲或大於 12 歲的患兒，其無事件存活期顯著劣於 3 至 12 歲的基準族群，證實年齡與分子生物學特徵共同主導了疾病進程。\n\n■ 臨床轉譯與研究展望：\n此項跨大西洋大型整合分析消除了歐美分期系統的歷史分歧，將傳統解剖分期與 FOXO1 融合基因狀態深度結合。這套標準化風險評分不僅能精準識別高復發風險族群以強化治療，更可避免低風險患者接受過度化療，為未來全球橫紋肌肉瘤共同臨床試驗奠定統一的入組基準。\n\n■ 資料來源 (References)：\n1. De Salvo GL, Del Bianco P, Bisogno G, Chisholm JC, Ebinger M, Hawkins DS, et al. Toward a Common Risk Stratification for Localized Rhabdomyosarcoma: Results of an International Soft Tissue Sarcoma Consortium Pooled Analysis From North American and European Collaborative Groups. Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-01066\n2. ASCO (美國臨床腫瘤學會) / JCO. Toward a Common Risk Stratification for Localized Rhabdomyosarcoma: Results of an International Soft Tissue Sarcoma Consortium Pooled Analysis From North American and European Collaborative Groups.. https://doi.org/10.1200/JCO-26-01066\n\n#橫紋肌肉瘤 #Rhabdomyosarcoma #FOXO1 #預後風險分層 #ASCO #JCO #兒童腫瘤學 #軟組織肉瘤",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO 臨床研究更新",
+          "headline": "國際軟組織肉瘤聯盟整合\n4,621 例橫紋肌肉瘤數據\n確立全球統一預後分層",
+          "subheadline": "結合 FOXO1 基因融合狀態與五大臨床病理指標之跨國預後模型解析",
+          "meta_badge": "研究設計：跨五大協作組 10 項臨床試驗匯集分析",
+          "footer": "資料來源：De et al. ASCO / Journal of clinical oncology : official "
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "模型建構",
+          "headline": "如何整合歐美臨床試驗差異\n建立標準化預後評估模型？",
+          "points": [
+            "跨國隊列整合：匯集北美與歐洲五大協作組織共 10 項臨床試驗、4,621 名局限性橫紋肌肉瘤患者數據",
+            "多變量模型：以無事件存活期為主要終點，採用分層 Cox 比例風險模型與貝氏資訊準則篩選獨立變項",
+            "內部交叉驗證：透過五折交叉驗證法確認模型穩定度，並依據迴歸係數轉化為臨床實用的加權風險評分"
+          ],
+          "footer": "資料來源：De et al. ASCO / Journal of clinical oncology : official "
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "主導橫紋肌肉瘤無事件存活期\n的六大獨立預後因子為何？",
+          "points": [
+            "分子基因狀態：納入 FOXO1 融合基因狀態，將分子生物學特徵正式整合至傳統臨床解剖分期系統中",
+            "腫瘤解剖特徵：原發腫瘤部位、腫瘤大小、局部侵襲性以及 IRS 分期均被證實為獨立預後決定因子",
+            "年齡雙峰分布：小於 3 歲或大於 12 歲患者之無事件存活期，顯著劣於 3 至 12 歲之標準年齡層族群"
+          ],
+          "footer": "資料來源：De et al. ASCO / Journal of clinical oncology : official "
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "打破歐美臨床試驗分期壁壘\n邁向分子導向精準風險分層",
+          "summary": "本研究成功弭平北美與歐洲協作組織在局限性橫紋肌肉瘤風險定義上的分歧，確認 FOXO1 融合狀態與五項臨床指標的聯合預測價值。此加權評分系統將成為全球協作試驗的統一標準，有助於精準調控治療強度。",
+          "cta": "後續觀察：此統一風險分層系統於前瞻性跨國臨床試驗中之治療降階與強化策略驗證",
+          "footer": "資料來源：De et al. ASCO / Journal of clinical oncology : official "
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "腫瘤細胞可塑性",
+      "source_name": "ScienceDaily Cancer News",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+      "original_title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【Nature 重磅研究：解碼膠質母細胞瘤表型可塑性之分子調控網絡與治療弱點】\n\n膠質母細胞瘤（Glioblastoma, GBM）是成人最常見且致死率最高的惡性腦瘤，其高度治療抗性主要源於單一腫瘤內部的異質性與細胞表型可塑性（Cellular Plasticity）。近期由歐洲分子生物學實驗室（EMBL）、德國癌症研究中心（DKFZ）與英國 Wellcome Sanger 研究所聯合發表於《Nature》的研究，結合人工智慧運算模型與基因組學剖析，首次破譯了控制膠質母細胞瘤細胞轉換分子身分的潛在規則。\n\n■ 核心作用機制：\n1. 多重分子表型：研究指出單一膠質母細胞瘤內的癌細胞可採取多種截然不同的分子狀態，包括模擬正常神經細胞（Neural-like）、類似幹細胞（Stem-like）狀態，或鎖定於類似組織損傷反應的高度侵襲性狀態。\n2. 預測轉換規則：過去學界認為癌細胞在這些狀態間的轉換是隨機且不可控的，但團隊透過計算生物學模型證明，膠質母細胞瘤的表型轉換遵循嚴格且可預測的轉錄與表觀遺傳調控程序（Regulatory programs）。\n3. 靶向分子開關：研究人員在實驗模型中精準干預控制狀態轉換的關鍵分子開關（Molecular switches），成功阻斷癌細胞逃避治療的適應能力，並使其轉化為增殖與侵襲威脅較低的細胞狀態。\n\n■ 臨床轉譯與研究展望：\n這項研究翻轉了對惡性腦瘤異質性的傳統認知，證明賦予膠質母細胞瘤強大適應力的「表型可塑性」本身即受控於特定分子迴路。針對這些調控樞紐開發新型態的表型鎖定或誘導療法，有望與現有放化療產生協同效應，克服腦瘤長期以來難以根治的抗藥性瓶頸。\n\n■ 資料來源 (References)：\n1. Saraswat M, Rueda-Gensini L, Heinzelmann E, Gracia T, Memi F, de Jong G, et al. Decoding the regulatory programs governing glioblastoma plasticity. Nature. 2026. https://doi.org/10.1038/s41586-026-11177-0\n2. ScienceDaily Cancer News. AI reveals a hidden weakness in the deadliest form of brain cancer. https://www.sciencedaily.com/releases/2026/12/261202080923.htm\n\n#膠質母細胞瘤 #Glioblastoma #細胞可塑性 #腫瘤異質性 #Nature #神經腫瘤學 #抗藥性機制 #分子開關",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "基礎與轉譯腫瘤學",
+          "headline": "破譯膠質母細胞瘤轉換規則\n靶向細胞可塑性分子開關\n逆轉惡性腦瘤治療抗性",
+          "subheadline": "EMBL 與 DKFZ 團隊於《Nature》發表惡性腦瘤表型調控網絡研究解析",
+          "meta_badge": "研究焦點：膠質母細胞瘤 (GBM) 表型可塑性調控",
+          "footer": "資料來源：Saraswat et al. Nature (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "膠質母細胞瘤如何透過\n轉換分子身分逃避臨床治療？",
+          "points": [
+            "瘤內高度異質：單一腦瘤內部同時存在類神經細胞、類幹細胞與類損傷反應等截然不同的分子亞群",
+            "動態表型轉換：癌細胞並非固定於單一狀態，而是能重複轉換分子身分以適應微環境壓力並逃避治療",
+            "可預測性法則：透過計算模型解碼轉錄調控網絡，證實看似混亂的細胞狀態轉換實則遵循特定分子規則"
+          ],
+          "footer": "資料來源：Saraswat et al. Nature (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "干預關鍵調控樞紐如何削弱\n惡性腦瘤的侵襲與適應力？",
+          "points": [
+            "跨國聯合攻關：由 EMBL、德國癌症研究中心與英國 Sanger 研究所共同建立腦瘤可塑性圖譜",
+            "鎖定分子開關：鑑定出主導癌細胞進入高侵襲性損傷反應狀態的核心調控因子與關鍵分子開關",
+            "降低惡性表型：於實驗中精準操控上述分子開關，成功限制癌細胞身分轉換並顯著降低其惡性危害程度"
+          ],
+          "footer": "資料來源：Saraswat et al. Nature (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從被動應對腫瘤異質性\n邁向主動調控癌細胞表型",
+          "summary": "膠質母細胞瘤的動態可塑性一直是標靶與化學治療失敗的主因。本研究揭示了控制細胞狀態轉換的底層調控程序，證明透過干預分子開關可將高侵襲性癌細胞誘導至低威脅狀態，開啟腦瘤「表型重編程」治療新範式。",
+          "cta": "後續觀察：靶向腦瘤可塑性關鍵轉錄開關之小分子抑制劑開發與臨床前活體模型驗證",
+          "footer": "資料來源：Saraswat et al. Nature (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "雙特異性標靶",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbldYenhSdkZicmFPSTNNdWhMay1wRG9rWTg0cV9uZkY0aDZMUkRYeWJOWTdzUm1pUnVLWmRnR1RwMDhRUFBaOC1GTGF1TnM3YlJ2RkRQWGJ1WnlKUmI2a3FOQTZZRGxNZ1N5UHBsWXNMSUhXMWJScVdXcXItd0lkU1c4dl9xU0VUeXp6dnRLSWZ0R3RfZ1BkRzBMblNZbU9qMmNrbmRJSkZXOHFiZ2x0UG1FWWx4MEdnRVhWTXNSbTF2X1ZyRVZvT1NUOA?oc=5",
+      "original_title": "Gastric/GEJ Cancer: ASKB589 Plus Chemotherapy and PD-1 Blockade Shows Early Activity - The ASCO Post",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【ASCO 臨床研究聚焦：Claudin 18.2 抗體 ASKB589 合併化療與 PD-1 抑制劑於胃及胃食道交界處癌展現早期活性】\n\n晚期胃癌及胃食道交界處腺癌（Gastric/GEJ Cancer）預後普遍不佳，緊密連接蛋白 Claudin 18.2（CLDN18.2）已成為繼 HER2 之後最重要的胃癌分子標靶之一。根據《The ASCO Post》報導之近期臨床研究進展，新型抗 CLDN18.2 單株抗體 ASKB589 聯合標準化學治療與 PD-1 免疫檢查點抑制劑的三聯療法，在晚期胃癌與胃食道交界處癌患者中展現出具潛力的早期抗腫瘤活性。\n\n■ 核心作用機制：\n1. 精準靶向結合：ASKB589 能高親和力地專一性結合胃癌細胞表面暴露的 CLDN18.2 抗原表位，透過抗體依賴性細胞介導的細胞毒殺作用（ADCC）與補體依賴性細胞毒殺作用（CDC）直接裂解腫瘤細胞。\n2. 化療免疫原性：併用之標準鉑類與氟尿嘧啶類化學治療可誘導腫瘤細胞發生免疫原性細胞死亡（Immunogenic Cell Death），促進腫瘤抗原釋放並提升微環境中免疫細胞的浸潤程度。\n3. 協同免疫解鎖：PD-1 阻斷劑進一步解除腫瘤微環境中的 T 細胞耗竭抑制狀態，與 ASKB589 誘導之先天免疫效應及化療抗原釋放形成三方協同抗腫瘤反應。\n\n■ 臨床轉譯與研究展望：\n隨著 CLDN18.2 標靶藥物正式進入胃癌一線治療版圖，如何將標靶抗體與現有的一線「化療＋PD-1 抑制劑」標準骨幹療法無縫整合，是當前臨床腫瘤學的核心課題。ASKB589 三聯療法的早期正向信號，為 CLDN18.2 陽性胃癌患者提供了提升客觀緩解率與延長存活期的潛在新策略。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). Gastric/GEJ Cancer: ASKB589 Plus Chemotherapy and PD-1 Blockade Shows Early Activity - The ASCO Post. https://news.google.com/rss/articles/CBMiywFBVV95cUxNbldYenhSdkZicmFPSTNNdWhMay1wRG9rWTg0cV9uZkY0aDZMUkRYeWJOWTdzUm1pUnVLWmRnR1RwMDhRUFBaOC1GTGF1TnM3YlJ2RkRQWGJ1WnlKUmI2a3FOQTZZRGxNZ1N5UHBsWXNMSUhXMWJScVdXcXItd0lkU1c4dl9xU0VUeXp6dnRLSWZ0R3RfZ1BkRzBMblNZbU9qMmNrbmRJSkZXOHFiZ2x0UG1FWWx4MEdnRVhWTXNSbTF2X1ZyRVZvT1NUOA?oc=5\n\n#胃癌 #胃食道交界處癌 #Claudin182 #ASKB589 #PD1抑制劑 #ASCO #消化道腫瘤 #標靶免疫聯合",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO 臨床研究更新",
+          "headline": "ASKB589 聯合化療與 PD-1\n於晚期胃及胃食道交界處癌\n展現早期協同抗腫瘤活性",
+          "subheadline": "靶向 Claudin 18.2 單株抗體合併化學免疫三聯療法之早期臨床數據解析",
+          "meta_badge": "研究焦點：胃及胃食道交界處癌 (Gastric/GEJ)",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "ASKB589 標靶抗體如何與\n化療及 PD-1 抑制劑協同作用？",
+          "points": [
+            "專一抗原靶向：ASKB589 精準識別胃癌細胞表面暴露之 Claudin 18.2 蛋白並啟動抗體依賴性細胞毒殺",
+            "化療增敏效應：化學治療破壞腫瘤結構並釋放大量腫瘤相關抗原，重塑有利於免疫浸潤的微環境",
+            "免疫檢查點阻斷：PD-1 抑制劑解除效應 T 細胞之免疫煞車，與標靶抗體之 ADCC 效應產生協同殺傷"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床評估",
+          "headline": "三聯療法於晚期胃癌臨床試驗\n展現哪些關鍵早期進展？",
+          "points": [
+            "一線骨幹整合：成功將抗 CLDN18.2 標靶治療嵌入現有「化學治療＋PD-1 抑制劑」之標準治療架構",
+            "早期抗瘤活性：於晚期胃癌與胃食道交界處腺癌受試者中，觀察到具臨床意義的早期腫瘤緩解信號",
+            "聯合策略驗證：支持同時啟動標靶細胞毒殺與適應性 T 細胞免疫反應，以克服單一療法之抗藥性"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "整合 CLDN18.2 標靶與免疫治療\n推進晚期胃癌一線三聯策略",
+          "summary": "在晚期胃及胃食道交界處癌治療中，同時具備 CLDN18.2 表現與免疫治療潛力的患者亟需更強效的聯合方案。ASKB589 合併化療與 PD-1 阻斷劑的早期活性，驗證了標靶與化學免疫三聯療法的臨床可行性。",
+          "cta": "後續觀察：不同 CLDN18.2 與 PD-L1 CPS 共表現亞群之無惡化存活期（PFS）與三期試驗結果",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "多模態AI預後",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNYzB4eDFOSVQzNFF2TEVON1dHOExjVGFLb0hQSzhJQUtWM2h4WUpGYlhpRXR5WGZIeW9Gc0wwTWg1SE4tZU9kSGhhWkcxdFY2TFJmaFpSbG9HV3hIcFV4ZDNMOXZoSkl0NTc3R2xmd1FUbU1TVjVRY21sNkxYNk9DVS1zTDNwQjYzS3NxbnlsYkk5TnlSUXBWVFd1cDk4czE1d0lRSEZiaWZySHhSRmIxVWZ6SjJ5eHdwWGhJbHJFRUNNckhFTklCZXN3NDRfVHdhUFBOZkkwNDJWZ0FpMlJjZFY2bHU5ZjZFcFBwdHJySVJnN0MtV2duNzQ2MXJwSGd1cVFLUg?oc=5",
+      "original_title": "New Artera Data at SABCS 2026 Demonstrates Multimodal AI May Identify Breast Cancer Patients at Low Risk of Recurrence After Year Five - BioSpace",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【SABCS 2026 乳癌研究突破：Artera 多模態 AI 模型精準識別五年後低晚期復發風險之早期乳癌患者】\n\n激素受體陽性（HR+）早期乳癌患者在完成五年輔助內分泌治療後，仍面臨長期的晚期遠端復發風險；然而，延長內分泌治療至十年亦伴隨顯著的骨質流失、心血管與生活品質副作用。於 2026 年聖安東尼奧乳癌研討會（SABCS 2026）公布的最新臨床驗證研究中，Artera 開發之多模態人工智慧（Multimodal AI, MMAI）數位病理模型，成功展示出識別「五年後極低復發風險」乳癌族群的精準預測能力。\n\n■ 研究核心發現：\n1. 多模態特徵融合：該 AI 模型整合了標準蘇木紫-伊紅染色（H&E）全玻片數位病理影像中的微觀組織學特徵，以及患者的基準臨床病理參數（如年齡、腫瘤大小與淋巴結狀態），無需額外耗用珍貴的腫瘤組織進行昂貴基因檢測。\n2. 晚期復發風險分層：SABCS 2026 公布的驗證數據顯示，MMAI 模型能有效區分早期乳癌患者在診斷第 5 年之後的晚期復發（Late Recurrence）風險軌跡，精準篩選出五年後復發機率極低的患者亞群。\n3. 優化延長治療決策：透過客觀量化五年後的殘餘復發風險，該模型提供了高解析度的風險評估工具，有助於界定哪些患者可安全免除五年以上之延長內分泌治療（Extended Endocrine Therapy）。\n\n■ 臨床轉譯與研究展望：\n數位病理與多模態 AI 的結合正在重塑早期乳癌的長期個人化管理。相較於傳統分子基因檢測，基於常規病理玻片的 AI 生物標記具備高度可及性與快速周轉優勢，能直接協助臨床精準權衡延長抗荷爾蒙治療的獲益與毒性風險。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). New Artera Data at SABCS 2026 Demonstrates Multimodal AI May Identify Breast Cancer Patients at Low Risk of Recurrence After Year Five - BioSpace. https://news.google.com/rss/articles/CBMihAJBVV95cUxNYzB4eDFOSVQzNFF2TEVON1dHOExjVGFLb0hQSzhJQUtWM2h4WUpGYlhpRXR5WGZIeW9Gc0wwTWg1SE4tZU9kSGhhWkcxdFY2TFJmaFpSbG9HV3hIcFV4ZDNMOXZoSkl0NTc3R2xmd1FUbU1TVjVRY21sNkxYNk9DVS1zTDNwQjYzS3NxbnlsYkk5TnlSUXBWVFd1cDk4czE1d0lRSEZiaWZySHhSRmIxVWZ6SjJ5eHdwWGhJbHJFRUNNckhFTklCZXN3NDRfVHdhUFBOZkkwNDJWZ0FpMlJjZFY2bHU5ZjZFcFBwdHJySVJnN0MtV2duNzQ2MXJwSGd1cVFLUg?oc=5\n\n#SABCS2026 #早期乳癌 #多模態AI #數位病理 #晚期復發風險 #內分泌治療 #生物標記 #精準醫療",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SABCS 乳癌研究更新",
+          "headline": "SABCS 公布多模態 AI 驗證\n精準識別早期乳癌患者\n五年後低晚期復發風險族群",
+          "subheadline": "結合數位病理玻片影像與臨床參數之 Artera MMAI 晚期復發預測模型解析",
+          "meta_badge": "研究焦點：早期乳癌五年後延長治療風險分層",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "演算法機制",
+          "headline": "多模態人工智慧如何從常規病理\n預測五年後的晚期復發風險？",
+          "points": [
+            "數位病理萃取：利用深度學習演算法解析常規 H&E 染色病理玻片，捕捉肉眼難以量化的微環境形態特徵",
+            "跨模態數據融合：將高維度組織學影像特徵與患者基準臨床病理變項結合，建構多模態風險預測架構",
+            "零組織耗損優勢：僅需既有數位化玻片影像即可完成評估，避免傳統多基因檢測對檢體消耗與時間成本"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "SABCS 2026 公布的驗證數據\n帶來哪些關鍵臨床決策價值？",
+          "points": [
+            "鎖定晚期復發：專門針對乳癌診斷滿五年後之遠期復發風險進行建模，解決臨床長期追蹤的預測痛點",
+            "識別低風險群：驗證數據證實多模態 AI 能可靠區分出五年後復發機率極低的早期乳癌患者亞群",
+            "避免過度治療：為評估是否需要延長五年以上內分泌治療提供客觀依據，減少不必要的長期藥物副作用"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從傳統基因檢測邁向\n數位病理多模態 AI 預後模型",
+          "summary": "早期乳癌患者滿五年後的延長內分泌治療決策長期存在過度治療與治療不足的兩難。SABCS 2026 公布的 Artera 多模態 AI 數據證明，透過數位病理結合臨床參數即可精準識別低晚期復發風險族群，實現無創且高效的精準減法醫療。",
+          "cta": "後續觀察：多模態 AI 生物標記於前瞻性延長內分泌治療臨床試驗中之預測效度驗證",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "腫瘤行為醫學",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1177/11795549261491443",
+      "original_title": "Determinants of Continued Smoking After Cancer Diagnosis: The Role of Household and Social Exposure.",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【AACR 問卷量表應用研究：解析肺癌與頭頸癌患者確診後持續吸菸之家庭與社會暴露決定因子】\n\n癌症確診後持續使用可燃性菸草（Combustible tobacco）與治療毒性增加、第二原發癌風險上升及總體死亡率惡化密切相關；然而，相當比例的與菸草相關癌症患者在確診後仍難以成功戒菸。近期發表於《Clinical Medicine Insights: Oncology》、採用美國國家癌症研究所與美國癌症研究協會（NCI-AACR）開發之標準化工具的研究，深入探討了肺癌與頭頸癌患者確診後持續吸菸的臨床與社會環境決定因子。\n\n■ 研究核心發現：\n1. 標準化評估工具：研究團隊針對 2022 年 6 月至 2023 年 12 月間於癌症中心接受治療、具吸菸史的肺癌與頭頸癌患者，採用 NCI-AACR 癌症患者菸草使用問卷（C-TUQ）與 Fagerström 尼古丁依賴量表（FTND）進行結構化剖析。\n2. 家庭與伴侶暴露：多變量邏輯斯迴歸（Multivariable logistic regression）分析顯示，除了生理上的尼古丁依賴程度外，家庭成員與伴侶的日常吸菸行為（Household and partner tobacco use）以及社交環境暴露，是患者確診後未能戒菸的關鍵阻礙因素。\n3. 風險認知與照護介入：研究同時評估了患者對菸草相關癌症惡化風險的認知程度、戒菸動機，以及基層醫療提供者（Primary Care Provider, PCP）的參與度，揭示單靠腫瘤科門診勸導難以克服高暴露家庭環境的負面影響。\n\n■ 臨床轉譯與研究展望：\n本研究凸顯了將 NCI-AACR C-TUQ 標準化量表納入腫瘤臨床常規評估的價值。針對肺癌與頭頸癌患者的戒菸支持，必須從「個人尼古丁成癮干預」擴大至「家庭與伴侶共同戒菸介入」，方能實質改善腫瘤治療預後。\n\n■ 資料來源 (References)：\n1. Pemmaraju A, Neumann M, Rajan S, Aziz N, Sullivan K, Seetharamu N. Determinants of Continued Smoking After Cancer Diagnosis: The Role of Household and Social Exposure. Clinical Medicine Insights. Oncology (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1177/11795549261491443\n2. AACR (美國癌症研究協會) / Cancer Discovery. Determinants of Continued Smoking After Cancer Diagnosis: The Role of Household and Social Exposure.. https://doi.org/10.1177/11795549261491443\n\n#AACR #肺癌 #頭頸癌 #腫瘤行為醫學 #戒菸介入 #CTUQ #社會決定因子 #癌症存活率",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 量表臨床研究",
+          "headline": "肺癌與頭頸癌患者確診後\n家庭與伴侶菸草暴露環境\n顯著影響戒菸成敗與預後",
+          "subheadline": "基於 NCI-AACR 癌症患者菸草使用問卷 (C-TUQ) 之多變量因子解析",
+          "meta_badge": "研究焦點：肺癌與頭頸癌患者社會環境暴露",
+          "footer": "資料來源：Pemmaraju et al. AACR / Clinical Medicine Insights. Oncol"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "評估架構",
+          "headline": "如何系統性量化癌症患者\n確診後持續吸菸的阻礙因素？",
+          "points": [
+            "標準化問卷工具：結合 NCI-AACR 癌症患者菸草使用問卷（C-TUQ）與 Fagerström 尼古丁依賴量表進行調查",
+            "高風險癌種納入了於癌症中心接受治療且具終生菸草暴露史之肺癌與頭頸部惡性腫瘤患者隊列",
+            "多維度變項收集：全面涵蓋腫瘤分期、伴侶與家庭吸菸狀況、基層醫療參與度及患者對癌症風險之認知"
+          ],
+          "footer": "資料來源：Pemmaraju et al. AACR / Clinical Medicine Insights. Oncol"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "多變量迴歸分析揭示哪些\n影響確診後戒菸的關鍵因子？",
+          "points": [
+            "家庭環境暴露：同住家庭成員與伴侶的持續吸菸行為，是阻礙患者於確診後成功戒菸的核心環境因素",
+            "生理心理雙重依賴：尼古丁成癮程度與患者對持續吸菸危害治療預後的風險認知落差共同影響戒菸動機",
+            "跨科別照護缺口：凸顯基層醫療提供者（PCP）與腫瘤團隊協同介入患者社交與家庭支持網絡的重要性"
+          ],
+          "footer": "資料來源：Pemmaraju et al. AACR / Clinical Medicine Insights. Oncol"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從單一患者成癮控制\n轉向家庭為核心的腫瘤戒菸照護",
+          "summary": "肺癌與頭頸癌患者確診後持續吸菸會直接削弱放化療與免疫治療療效。本研究透過 NCI-AACR 標準量表證實，家庭與社交菸草暴露是戒菸失敗的主因之一，提示腫瘤戒菸計畫必須將伴侶與同住家屬納入整合干預範疇。",
+          "cta": "後續觀察：結合家庭成員共同戒菸方案與基層醫療介入對肺癌患者存活率之長期影響",
+          "footer": "資料來源：Pemmaraju et al. AACR / Clinical Medicine Insights. Oncol"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
