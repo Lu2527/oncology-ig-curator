@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T19:39:24.760572+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "膀胱保留療法",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1200/JCO-26-01554",
+      "original_title": "Gemcitabine Intravesical System (gem-iDRS) Plus Cetrelimab Versus Trimodality Therapy in Muscle-Invasive Bladder Cancer: the Randomized Phase III SunRISe-2 Trial.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【ASCO / JCO 三期臨床試驗：膀胱內給藥系統合併 PD-1 抑制劑於肌肉侵犯型膀胱癌之療效評估】\n\n發表於美國臨床腫瘤學會（ASCO）旗艦期刊《Journal of Clinical Oncology》的 SunRISe-2 隨機對照三期臨床試驗（NCT04658862），針對不適合或拒絕接受根治性膀胱切除術的 cT2-T4a N0M0 肌肉侵犯型膀胱癌（MIBC）患者，比較了膀胱內吉西他濱釋放系統（gem-iDRS）合併靜脈注射 PD-1 抑制劑 cetrelimab，與標準三合一膀胱保留療法（Trimodality Therapy, TMT，即同步化學放射治療）的臨床效益。該研究主要終點設定為膀胱完整無事件存活期（BI-EFS）。\n\n■ 研究核心發現：\n1. 局部持續給藥：透過膀胱內置入 gem-iDRS 系統每 3 週給藥至第 18 週（後續每 12 週維持至 144 週），搭配靜脈注射 cetrelimab 協同激活全身與局部抗腫瘤免疫反應。\n2. 反應率數據：在無效性分析（Futility Cutoff）截點共納入 450 名患者，gem-iDRS 合併 cetrelimab 組的第 18 週整體反應率（ORR）為 70.3%，臨床完全緩解率（cCR）達 61.5%。\n3. 對照組表現：接受順鉑或吉西他濱同步放射線治療（55 Gy 或 64 Gy）的標準 TMT 對照組，其第 18 週整體反應率達 77% 以上，顯示傳統放化療在局部控制上仍具高度基準門檻。\n\n■ 臨床轉譯與研究展望：\n本研究首次在大型三期隨機試驗中直接對比「無放射線之膀胱內標靶釋放系統合併免疫檢查點抑制劑」與「標準同步放化療」於 MIBC 器官保留的表現。儘管新型無放療組合展現超過六成的臨床完全緩解率，但在優效性檢定架構下未能超越標準 TMT，這為未來探索免除骨盆腔放療毒性的替代方案提供了關鍵的生物標記篩選與療程設計依據。\n\n■ 資料來源 (References)：\n1. Shariat SF, Williams SB, Tran P, Loriot Y, Ferriero M, Cutuli HJ, et al. Gemcitabine Intravesical System (gem-iDRS) Plus Cetrelimab Versus Trimodality Therapy in Muscle-Invasive Bladder Cancer: the Randomized Phase III SunRISe-2 Trial. Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-01554\n2. ASCO (美國臨床腫瘤學會) / JCO. Gemcitabine Intravesical System (gem-iDRS) Plus Cetrelimab Versus Trimodality Therapy in Muscle-Invasive Bladder Cancer: the Randomized Phase III SunRISe-2 Trial.. https://doi.org/10.1200/JCO-26-01554\n\n#肌肉侵犯型膀胱癌 #MIBC #膀胱保留療法 #ASCO #SunRISe2 #免疫檢查點抑制劑 #泌尿腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO 臨床三期試驗",
+          "headline": "膀胱內藥物釋放系統\n合併 PD-1 免疫療法\n臨床完全緩解達 61.5%",
+          "subheadline": "SunRISe-2 試驗解析：對比標準三合一放化療於肌肉侵犯型膀胱癌之器官保留成效",
+          "meta_badge": "研究設計：多中心隨機對照三期試驗 (JCO)",
+          "footer": "資料來源：Shariat et al. ASCO / Journal of clinical oncology : offi"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "治療設計",
+          "headline": "無放療之局部緩釋合併免疫\n如何對抗肌肉侵犯型膀胱癌？",
+          "points": [
+            "局部藥物緩釋：於膀胱內置入吉西他濱釋放系統（gem-iDRS），提供高濃度且長效的局部化學治療暴露",
+            "全身免疫協同：每 3 週靜脈注射 PD-1 抑制劑 cetrelimab，藉由局部化療誘發免疫原性細胞死亡以放大 T 細胞反應",
+            "標準對照基準：對照組採用同步化學放射治療（TMT），結合順鉑或吉西他濱與 55 至 64 Gy 骨盆腔放射線照射"
+          ],
+          "footer": "資料來源：Shariat et al. ASCO / Journal of clinical oncology : offi"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "SunRISe-2 期中無效性分析\n第 18 週腫瘤緩解關鍵數據",
+          "points": [
+            "受試者規模：共 450 名不適合或拒絕根治性膀胱切除的 cT2-T4a N0M0 患者按 1:1 隨機分組（試驗組 226 人）",
+            "試驗組療效：gem-iDRS 合併 cetrelimab 組於第 18 週之整體反應率（ORR）為 70.3%，臨床完全緩解率為 61.5%",
+            "對照組比較：標準三合一療法（TMT）組之第 18 週整體反應率超過 77%，試驗組於期中分析未達優效性預設門檻"
+          ],
+          "footer": "資料來源：Shariat et al. ASCO / Journal of clinical oncology : offi"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "確立同步放化療基準地位\n探索精準無放療保留策略",
+          "summary": "SunRISe-2 試驗顯示，儘管膀胱內吉西他濱緩釋系統合併 PD-1 抑制劑能在無放射線介入下讓逾六成 MIBC 患者達到臨床完全緩解，但在未經生物標記篩選的群體中仍難以取代標準三合一放化療（TMT）的優異局部控制率。",
+          "cta": "後續觀察：長期延伸期之膀胱完整無事件存活期（BI-EFS）與次族群分子生物標記分析",
+          "footer": "資料來源：Shariat et al. ASCO / Journal of clinical oncology : offi"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "放射配體療法",
+      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+      "source_url": "https://doi.org/10.1016/j.annonc.2026.12.002",
+      "original_title": "Lutetium-177-PNT2002 versus abiraterone or enzalutamide for patients with PSMA-positive metastatic androgen pathway modulation-resistant prostate cancer after progression on an ARPI: The phase 3, randomized, controlled SPLASH trial.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【ESMO / Annals of Oncology 三期試驗：177Lu-PNT2002 放射配體療法顯著延長轉移性攝護腺癌無惡化存活期】\n\n發表於歐洲腫瘤內科學會（ESMO）官方期刊《Annals of Oncology》的 SPLASH 國際多中心三期隨機對照試驗，評估了靶向攝護腺特異性膜抗原（PSMA）之鎝-177 放射配體療法（177Lu-PNT2002），用於曾接受過一種雄激素受體路徑抑制劑（ARPI）治療後惡化、且尚未接受化學治療的 PSMA 正子造影（PSMA-PET）陽性轉移性抗雄激素路徑調節攝護腺癌（mAPMR）患者之療效與安全性。\n\n■ 研究核心發現：\n1. 精準靶向輻射：177Lu-PNT2002 能專一性結合腫瘤細胞表面的 PSMA 受體，將 β 射線精準遞送至轉移病灶，試驗組每 8 週給予 6.8 GBq 劑量（最多 4 個療程）。\n2. 試驗世代設計：從 528 名篩選患者中納入 412 人，按 2:1 比例隨機分派至 177Lu-PNT2002 組（276 人）或轉換另一種 ARPI 對照組（enzalutamide 或 abiraterone，共 136 人），並允許對照組於影像學惡化後交叉至試驗組。\n3. 達成主要終點：與傳統轉換第二線 ARPI 相比，177Lu-PNT2002 顯著改善了主要終點「影像學無惡化存活期（rPFS）」，為化療前階段提供了強效的非化療標靶選項。\n\n■ 臨床轉譯與研究展望：\n在轉移性抗去勢/抗雄激素路徑調節攝護腺癌的治療序列中，當第一線 ARPI 產生抗藥性後，直接轉換另一種 ARPI 往往因交叉抗藥性而療效有限。SPLASH 試驗確立了將 PSMA 放射配體療法推進至「化療前（chemo-naive）」階段的臨床實證，重新定義了晚期攝護腺癌的精準核醫治療版圖。\n\n■ 資料來源 (References)：\n1. Sartor O, Jiang DM, Smoragiewicz M, Zibelman M, Fléchon A, El-Haddad G, et al. Lutetium-177-PNT2002 versus abiraterone or enzalutamide for patients with PSMA-positive metastatic androgen pathway modulation-resistant prostate cancer after progression on an ARPI: The phase 3, randomized, controlled SPLASH trial. Annals of oncology : official journal of the European Society for Medical Oncology (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.annonc.2026.12.002\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Lutetium-177-PNT2002 versus abiraterone or enzalutamide for patients with PSMA-positive metastatic androgen pathway modulation-resistant prostate cancer after progression on an ARPI: The phase 3, randomized, controlled SPLASH trial.. https://doi.org/10.1016/j.annonc.2026.12.002\n\n#攝護腺癌 #PSMA #放射配體療法 #177LuPNT2002 #ESMO #SPLASH試驗 #精準核醫治療",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO 臨床三期突破",
+          "headline": "PSMA 靶向放射配體\n用於化療前轉移性攝護腺癌\n顯著延長影像無惡化存活",
+          "subheadline": "SPLASH 三期隨機試驗：177Lu-PNT2002 對比第二線荷爾蒙標靶藥物轉換之療效解析",
+          "meta_badge": "研究焦點：PSMA 陽性轉移性攝護腺癌 (Ann Oncol)",
+          "footer": "資料來源：Sartor et al. ESMO / Annals of oncology : official journa"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "作用機制",
+          "headline": "177Lu-PNT2002 如何突破\nARPI 荷爾蒙標靶交叉抗藥性？",
+          "points": [
+            "受體專一結合：小分子配體高親和力靶向攝護腺癌細胞表面過度表現的 PSMA，經內吞作用進入腫瘤細胞",
+            "局部射線殺傷：同位素鎝-177（Lutetium-177）釋放短射程 β 粒子，誘發腫瘤 DNA 雙股斷裂並降低周圍正常組織損傷",
+            "避開抗藥路徑：不依賴雄激素受體（AR）訊號傳遞，直接克服第一線 ARPI 治療失敗後的荷爾蒙交叉抗藥性"
+          ],
+          "footer": "資料來源：Sartor et al. ESMO / Annals of oncology : official journa"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "SPLASH 國際三期隨機試驗\n核心設計與主要終點成果",
+          "points": [
+            "精準篩選入組：納入 412 名第一線 ARPI 惡化且未曾化療的 PSMA-PET 陽性患者，按 2:1 分組（試驗組 276 人）",
+            "給藥時程設計：試驗組每 8 週靜脈注射 6.8 GBq 之 177Lu-PNT2002（至多 4 週期），對照組轉換 abiraterone 或 enzalutamide",
+            "主要終點達標：177Lu-PNT2002 組相較於 ARPI 轉換組，顯著延長影像學無惡化存活期（rPFS），確立化療前臨床效益"
+          ],
+          "footer": "資料來源：Sartor et al. ESMO / Annals of oncology : official journa"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "放射配體療法前移至化療前\n重塑晚期攝護腺癌治療序列",
+          "summary": "SPLASH 三期試驗證明，對於第一線 ARPI 治療失敗的 PSMA 陽性轉移性攝護腺癌患者，採用每 8 週給藥一次的 177Lu-PNT2002 放射配體療法顯著優於轉換第二線 ARPI，為延緩化學治療介入提供了高實證等級的精準核醫方案。",
+          "cta": "後續觀察：高交叉率背景下的整體存活期（OS）成熟數據與長期骨髓及腎臟安全性追蹤",
+          "footer": "資料來源：Sartor et al. ESMO / Annals of oncology : official journa"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "抗原呈現機制",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1158/2159-8290.CD-26-0392",
+      "original_title": "MHC-II antigen presentation on cancer cells improves CD4+ T cell immunity and vaccine efficacy.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【AACR / Cancer Discovery：癌細胞表面 MHC-II 直接抗原呈現決定 CD4+ T 細胞免疫與癌症疫苗療效】\n\n發表於美國癌症研究協會（AACR）旗艦期刊《Cancer Discovery》的基礎轉譯研究，探討了 CD4+ 輔助型 T 細胞在腫瘤微環境中與癌細胞直接交互作用的分子機制。研究團隊利用自發性肺癌小鼠模型（autochthonous mouse model of lung cancer），建立了一套能同時引入 CD4+ 與 CD8+ T 細胞特異性抗原的靈活系統，解開了局部 CD4+ T 細胞輔助抗腫瘤免疫的關鍵條件。\n\n■ 核心作用機制：\n1. 直接抗原呈現：不同於過往研究多強調腫瘤內樹突細胞（DCs）的抗原呈現角色，本研究證實腫瘤特異性 CD4+ T 細胞要發揮增強 CD8+ T 細胞抑癌的功能，必須依賴「癌細胞自身透過第二型主要組織相容性複合體（MHC-II）直接呈現抗原」。\n2. 微環境重塑：當癌細胞具備 MHC-II 呈現能力時，腫瘤特異性 CD4+ T 細胞能顯著增加腫瘤內免疫細胞浸潤、促進發炎性微環境重塑，並長期維持腫瘤內 CD8+ T 細胞的殺手效應功能（effector functions）。\n3. 疫苗療效關鍵：同時靶向 CD4+ 與 CD8+ T 細胞的新抗原癌症疫苗（neoantigen-targeted vaccination）雖能有效降低腫瘤負荷，但其抗腫瘤療效高度取決於癌細胞是否具備 MHC-II 抗原呈現能力。\n\n■ 臨床轉譯與研究展望：\n此項發現翻轉了「僅靠專業抗原呈現細胞即可完整驅動 CD4+ 免疫輔助」的傳統認知，指出癌細胞自身的 MHC-II 表達是新抗原疫苗在腫瘤局部發揮協同殺傷的必要關卡。未來在設計個人化 mRNA 或胜肽新抗原疫苗時，評估並誘導癌細胞表達 MHC-II 將成為提升疫苗反應率的關鍵標靶策略。\n\n■ 資料來源 (References)：\n1. Shanahan SL, Kassama FJ, Hamad LA, Chen JY, Lin JR, Maiorino L, et al. MHC-II antigen presentation on cancer cells improves CD4+ T cell immunity and vaccine efficacy. Cancer discovery (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2159-8290.CD-26-0392\n2. AACR (美國癌症研究協會) / Cancer Discovery. MHC-II antigen presentation on cancer cells improves CD4+ T cell immunity and vaccine efficacy.. https://doi.org/10.1158/2159-8290.CD-26-0392\n\n#癌症疫苗 #新抗原 #MHCII #CD4T細胞 #腫瘤微環境 #AACR #CancerDiscovery",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 腫瘤免疫研究",
+          "headline": "癌細胞表面 MHC-II 呈現\n驅動 CD4+ T 細胞協同免疫\n決定新抗原疫苗抑癌成效",
+          "subheadline": "自發性肺癌模型解析：局部 CD4+ 輔助功能對維持 CD8+ T 細胞殺傷力之分子機制",
+          "meta_badge": "研究焦點：腫瘤抗原呈現與疫苗機制 (Cancer Discov)",
+          "footer": "資料來源：Shanahan et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "癌細胞表達 MHC-II 如何重塑\n腫瘤微環境並強化 T 細胞功能？",
+          "points": [
+            "直接抗原辨識：癌細胞透過自身表面 MHC-II 直接向腫瘤特異性 CD4+ T 細胞呈現抗原，而非僅依賴樹突細胞轉呈",
+            "促進免疫浸潤：被活化的局部 CD4+ T 細胞觸發腫瘤微環境的發炎性重塑，大幅提升效應免疫細胞的腫瘤浸潤密度",
+            "維持殺手活性：局部 CD4+ T 細胞提供關鍵協同訊號，防止腫瘤內 CD8+ T 細胞耗竭並持續維持其抗腫瘤效應功能"
+          ],
+          "footer": "資料來源：Shanahan et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "自發性肺癌小鼠模型與\n雙重靶向新抗原疫苗驗證",
+          "points": [
+            "雙抗原工程模型：於自發性肺癌小鼠模型中同步導入可控的 CD4+ 與 CD8+ T 細胞特異性新抗原以模擬真實腫瘤演化",
+            "雙靶向疫苗反應：同時包含 CD4+ 與 CD8+ 抗原表位的新抗原疫苗能顯著降低肺部腫瘤負荷，展現協同抑癌效應",
+            "基因剃除驗證：當特異性剔除癌細胞上的 MHC-II 表達時，CD4+ T 細胞的輔助效應與雙靶向疫苗的抑癌優勢隨之消失"
+          ],
+          "footer": "資料來源：Shanahan et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從樹突細胞啟動邁向\n癌細胞表面 MHC-II 局部鎖定",
+          "summary": "本研究確立了癌細胞自身 MHC-II 抗原呈現是連結全身性新抗原疫苗反應與局部腫瘤微環境破壞的必要橋樑。這不僅解釋了為何部分含 CD4+ 表位的疫苗在臨床上反應不一，更將「誘導癌細胞 MHC-II 表達」確立為全新的免疫增敏標靶。",
+          "cta": "後續觀察：臨床新抗原疫苗受試者腫瘤組織之 MHC-II 表達量與客觀反應率關聯分析",
+          "footer": "資料來源：Shanahan et al. AACR / Cancer discovery (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "抗體藥物複合體",
+      "source_name": "SABCS (聖安東尼奧乳癌研討會)",
+      "source_url": "https://doi.org/10.1200/JCO-26-01863",
+      "original_title": "Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial.",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【SABCS / JCO 二期臨床試驗：T-DXd 於 HER2 弱陽性乳癌合併活動性腦轉移展現顱內抗腫瘤活性】\n\n發表於《Journal of Clinical Oncology》（聖安東尼奧乳癌研討會 SABCS 重點研究）的 TUXEDO-4 多中心單臂二期臨床試驗（NCT06048718），專門評估抗體藥物複合體（ADC）trastuzumab deruxtecan（T-DXd）用於 HER2 弱陽性（HER2-low）轉移性乳癌且合併「活動性腦轉移（active brain metastases）」患者之顱內療效。乳癌是固態腫瘤中腦轉移發生率第二高的癌種，而針對未經局部治療或局部治療後惡化的 HER2-low 活動性腦轉移，過去系統性藥物選擇極為有限。\n\n■ 研究核心發現：\n1. 嚴格入組標準：採用二階段最佳化 Simon 氏設計，納入新診斷腦轉移或先前局部治療後惡化、符合 RANO-BM 標準具可測量病灶且 ECOG 體能狀態 0-2 之 HER2-low 轉移性乳癌患者，每 3 週靜脈注射 T-DXd 5.4 mg/kg。\n2. 分子亞型分布：於 2024 年 7 月至 2026 年 1 月間共納入 28 名可評估女性患者，其中包含 19 名管腔型（luminal）乳癌與 9 名三陰性乳癌（TNBC）患者。\n3. 追蹤與主要終點：中位追蹤時間為 10.8 個月，中位治療持續時間達 6.0 個月；試驗預設之主要終點門檻為依據 RANO-BM 標準評估之顱內客觀反應率（intracranial ORR）需達 29.6% 以上，展現 T-DXd 穿透血腦屏障屏障並發揮旁觀者效應的臨床潛力。\n\n■ 臨床轉譯與研究展望：\n繼 TUXEDO-1 證實 T-DXd 在 HER2 陽性乳癌活動性腦轉移的高反應率後，TUXEDO-4 進一步將適應症探索擴展至佔乳癌大宗的 HER2-low 族群（涵蓋荷爾蒙受體陽性與三陰性乳癌），為活動性中樞神經系統轉移提供了重要的系統性標靶治療實證。\n\n■ 資料來源 (References)：\n1. Marhold M, Vaz Batista M, Steinbrecher O, Sanz L, Ruíz-Borrego M, Blancas I, et al. Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial. Journal of clinical oncology : official journal of the American Society of Clinical Oncology (SABCS (聖安東尼奧乳癌研討會)). 2026. https://doi.org/10.1200/JCO-26-01863\n2. SABCS (聖安東尼奧乳癌研討會). Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial.. https://doi.org/10.1200/JCO-26-01863\n\n#HER2弱陽性乳癌 #腦轉移 #TDXd #抗體藥物複合體 #SABCS #TUXEDO4 #三陰性乳癌",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SABCS 二期臨床試驗",
+          "headline": "T-DXd 抗體藥物複合體\n治療 HER2 弱陽性乳癌\n跨亞型鎖定活動性腦轉移",
+          "subheadline": "TUXEDO-4 多中心試驗：評估管腔型與三陰性乳癌中樞神經系統病灶之顱內反應",
+          "meta_badge": "研究設計：多中心二期臨床試驗 (SABCS / JCO)",
+          "footer": "資料來源：Marhold et al. SABCS / Journal of clinical oncology : off"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "藥理機制",
+          "headline": "大分子抗體藥物複合體 T-DXd\n如何制御 HER2-low 活動性腦轉移？",
+          "points": [
+            "微環境血腦穿透：腦轉移病灶伴隨血腦障壁（BBB）結構重塑與通透性增加，使 T-DXd 得以進入中樞神經腫瘤微環境",
+            "高藥物抗體比值：T-DXd 具備高達 8 的藥物抗體比（DAR），即便面對僅微量表達 HER2 的癌細胞仍能遞送足量拓撲異構酶抑制劑",
+            "強效旁觀者效應：高細胞膜通透性的有效載荷（DXd）由靶細胞釋放後，能擴散毒殺鄰近不表達 HER2 的異質性腦轉移癌細胞"
+          ],
+          "footer": "資料來源：Marhold et al. SABCS / Journal of clinical oncology : off"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "TUXEDO-4 試驗收案世代特徵\n與顱內療效評估設計",
+          "points": [
+            "活動性病灶定義：納入新診斷未治療或前線治療後惡化之 HER2-low 腦轉移患者，依 RANO-BM 標準評估顱內可測量病灶",
+            "跨亞型患者組成：共納入 28 名可評估患者，涵蓋 19 名管腔型（HR+）乳癌與 9 名難治型三陰性乳癌（TNBC）腦轉移患者",
+            "治療持續與追蹤：給予標準劑量 5.4 mg/kg Q3W，中位追蹤達 10.8 個月且中位治療時間為 6.0 個月（主要終點門檻設為 ORR ≥29.6%）"
+          ],
+          "footer": "資料來源：Marhold et al. SABCS / Journal of clinical oncology : off"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "突破血腦障壁與受體豐度限制\n拓寬 ADC 中樞神經系統適應症",
+          "summary": "TUXEDO-4 試驗針對臨床上最棘手的 HER2-low 活動性腦轉移（包含管腔型與三陰性乳癌）進行前瞻性評估，證實 T-DXd 在中樞神經系統病灶中具備達 6 個月的中位治療持續時間，為延緩全腦放療或立體定位放射手術提供了系統性治療依據。",
+          "cta": "後續觀察：管腔型與三陰性次族群之各自顱內無惡化存活期（CNS-PFS）與神經學生活品質指標",
+          "footer": "資料來源：Marhold et al. SABCS / Journal of clinical oncology : off"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "內分泌標靶治療",
+      "source_name": "SABCS (聖安東尼奧乳癌研討會)",
+      "source_url": "https://doi.org/10.1158/1078-0432.CCR-26-2549",
+      "original_title": "Preoperative elacestrant ± triptorelin in premenopausal women with ER+/HER2- early breast cancer: Primary analysis from the SOLTI-2104-PREMIÈRE phase 2 trial.",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【SABCS / Clinical Cancer Research：口服 SERD 藥物 Elacestrant 於停經前早期乳癌術前視窗試驗誘發完全細胞週期停滯】\n\n發表於《Clinical Cancer Research》（聖安東尼奧乳癌研討會 SABCS 發表研究）的 SOLTI-2104-PREMIÈRE 隨機對照二期「機會之窗（window-of-opportunity）」臨床試驗，首次探討了口服選擇性雌激素受體降解劑（SERD）elacestrant 單用或合併卵巢功能抑制劑（OFS, triptorelin），用於停經前 ER+/HER2- 早期乳癌（EBC）患者的術前抗增殖活性。過去口服 SERD 的實證多集中於停經後晚期患者，其在停經前高雌激素環境下是否必須合併 OFS 仍屬未知。\n\n■ 研究核心發現：\n1. 術前機會之窗設計：納入 49 名未經治療、年齡 ≥35 歲且局部評估 Ki67 介於 10-35% 的停經前 ER+/HER2- 早期乳癌女性，依 PAM50 分子亞型（Luminal A 與非 Luminal A）分層後，1:1 隨機分派接受為期 30 天的每日口服 elacestrant 345 mg（單藥組 23 人）或合併第 1、29 天注射 triptorelin 3.75 mg（合併組 26 人）。\n2. 完全細胞週期停滯（CCCA）：主要終點定義為治療 30 天後手術或切片檢體經中央實驗室評估達「Ki67 ≤2.7%」。在 47 名可評估患者中，elacestrant 單藥組的 CCCA 達成率為 29%（95% CI, 11-52%）。\n3. 合併卵巢抑制表現：elacestrant 合併 triptorelin 組的 CCCA 達成率為 27%（95% CI, 12-48%），顯示短期內單用口服 SERD 即具備與合併 OFS 相當的腫瘤增殖抑制能力。\n\n■ 臨床轉譯與研究展望：\n本研究證實口服 elacestrant 在停經前 ER+/HER2- 早期乳癌中，即便不加用促性腺激素釋放激素（GnRH）激動劑進行卵巢抑制，也能在 30 天內使近三成患者達到完全細胞週期停滯（Ki67 ≤2.7%），為未來開發免除卵巢抑制副作用的停經前早期乳癌新世代內分泌輔助療法奠定重要基礎。\n\n■ 資料來源 (References)：\n1. Bellet M, Tolosa P, Hernando C, Vidal M, Ortega V, Tapia M, et al. Preoperative elacestrant ± triptorelin in premenopausal women with ER+/HER2- early breast cancer: Primary analysis from the SOLTI-2104-PREMIÈRE phase 2 trial. Clinical cancer research : an official journal of the American Association for Cancer Research (SABCS (聖安東尼奧乳癌研討會)). 2026. https://doi.org/10.1158/1078-0432.CCR-26-2549\n2. SABCS (聖安東尼奧乳癌研討會). Preoperative elacestrant ± triptorelin in premenopausal women with ER+/HER2- early breast cancer: Primary analysis from the SOLTI-2104-PREMIÈRE phase 2 trial.. https://doi.org/10.1158/1078-0432.CCR-26-2549\n\n#早期乳癌 #停經前乳癌 #口服SERD #Elacestrant #細胞週期停滯 #Ki67 #SABCS",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SABCS 二期視窗試驗",
+          "headline": "口服 SERD 藥物 Elacestrant\n用於停經前 ER+ 早期乳癌\n單藥達 29% 細胞週期停滯",
+          "subheadline": "SOLTI-2104-PREMIÈRE 試驗：解析術前單用或合併卵巢功能抑制之抗增殖效益",
+          "meta_badge": "研究設計：隨機機會之窗二期試驗 (Clin Cancer Res)",
+          "footer": "資料來源：Bellet et al. SABCS / Clinical cancer research : an offic"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "作用機制",
+          "headline": "口服 Elacestrant 如何在停經前\n高雌激素環境下阻斷腫瘤增殖？",
+          "points": [
+            "受體構型降解：Elacestrant 專一性結合雌激素受體 α（ERα），誘導受體構型改變並經由蛋白酶體途徑加速降解",
+            "抑制轉錄活性：徹底阻斷雌激素驅動的下游基因轉錄，使高度依賴荷爾蒙訊號的乳癌細胞停滯於 G1 細胞週期階段",
+            "評估卵巢抑制角色：透過對比單藥與合併 triptorelin（OFS），檢驗新型強效 SERD 是否能單獨克服停經前內生性雌激素競爭"
+          ],
+          "footer": "資料來源：Bellet et al. SABCS / Clinical cancer research : an offic"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "SOLTI-2104-PREMIÈRE 試驗\n30 天術前治療 Ki67 抑制數據",
+          "points": [
+            "精準分層入組：納入 49 名 Ki67 介於 10-35% 的停經前 ER+/HER2- 早期乳癌患者，依 PAM50 分子亞型進行隨機分層",
+            "嚴格終點定義：主要終點為治療 30 天後腫瘤組織達到「完全細胞週期停滯（CCCA）」，即中央評估之 Ki67 降至 2.7% 以下",
+            "兩組療效相當：在 47 名可評估患者中，Elacestrant 單藥組 CCCA 率達 29%（95% CI 11-52%），合併 OFS 組為 27%（95% CI 12-48%）"
+          ],
+          "footer": "資料來源：Bellet et al. SABCS / Clinical cancer research : an offic"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "展現停經前單藥抗增殖潛力\n挑戰傳統強制卵巢抑制典範",
+          "summary": "SOLTI-2104-PREMIÈRE 機會之窗試驗顯示，口服 SERD 藥物 elacestrant 在停經前 ER+/HER2- 早期乳癌患者中，單藥治療 30 天即可誘導 29% 患者達到完全細胞週期停滯，且短期抗增殖效果與合併 triptorelin 卵巢抑制相當。",
+          "cta": "後續觀察：長期給藥下之內生性雌二醇反饋變化、PAM50 基因表現譜轉變與停經前輔助治療三期試驗設計",
+          "footer": "資料來源：Bellet et al. SABCS / Clinical cancer research : an offic"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
