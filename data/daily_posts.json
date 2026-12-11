@@ -1,279 +1,279 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T19:39:24.760572+08:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T20:24:26.440430+08:00",
   "posts": [
     {
       "id": "post-1",
       "selected": true,
-      "category": "膀胱保留療法",
+      "category": "局部降階治療",
       "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
-      "source_url": "https://doi.org/10.1200/JCO-26-01554",
-      "original_title": "Gemcitabine Intravesical System (gem-iDRS) Plus Cetrelimab Versus Trimodality Therapy in Muscle-Invasive Bladder Cancer: the Randomized Phase III SunRISe-2 Trial.",
+      "source_url": "https://doi.org/10.1200/JCO-26-02543",
+      "original_title": "Omission of Surgery in Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer With Clinical Complete Response After Primary Systemic Therapy: The Single-Arm Confirmatory Trial JCOG1806 (AMATERAS-BC).",
       "theme_color": "#0F766E",
       "accent_color": "#14B8A6",
-      "caption": "【ASCO / JCO 三期臨床試驗：膀胱內給藥系統合併 PD-1 抑制劑於肌肉侵犯型膀胱癌之療效評估】\n\n發表於美國臨床腫瘤學會（ASCO）旗艦期刊《Journal of Clinical Oncology》的 SunRISe-2 隨機對照三期臨床試驗（NCT04658862），針對不適合或拒絕接受根治性膀胱切除術的 cT2-T4a N0M0 肌肉侵犯型膀胱癌（MIBC）患者，比較了膀胱內吉西他濱釋放系統（gem-iDRS）合併靜脈注射 PD-1 抑制劑 cetrelimab，與標準三合一膀胱保留療法（Trimodality Therapy, TMT，即同步化學放射治療）的臨床效益。該研究主要終點設定為膀胱完整無事件存活期（BI-EFS）。\n\n■ 研究核心發現：\n1. 局部持續給藥：透過膀胱內置入 gem-iDRS 系統每 3 週給藥至第 18 週（後續每 12 週維持至 144 週），搭配靜脈注射 cetrelimab 協同激活全身與局部抗腫瘤免疫反應。\n2. 反應率數據：在無效性分析（Futility Cutoff）截點共納入 450 名患者，gem-iDRS 合併 cetrelimab 組的第 18 週整體反應率（ORR）為 70.3%，臨床完全緩解率（cCR）達 61.5%。\n3. 對照組表現：接受順鉑或吉西他濱同步放射線治療（55 Gy 或 64 Gy）的標準 TMT 對照組，其第 18 週整體反應率達 77% 以上，顯示傳統放化療在局部控制上仍具高度基準門檻。\n\n■ 臨床轉譯與研究展望：\n本研究首次在大型三期隨機試驗中直接對比「無放射線之膀胱內標靶釋放系統合併免疫檢查點抑制劑」與「標準同步放化療」於 MIBC 器官保留的表現。儘管新型無放療組合展現超過六成的臨床完全緩解率，但在優效性檢定架構下未能超越標準 TMT，這為未來探索免除骨盆腔放療毒性的替代方案提供了關鍵的生物標記篩選與療程設計依據。\n\n■ 資料來源 (References)：\n1. Shariat SF, Williams SB, Tran P, Loriot Y, Ferriero M, Cutuli HJ, et al. Gemcitabine Intravesical System (gem-iDRS) Plus Cetrelimab Versus Trimodality Therapy in Muscle-Invasive Bladder Cancer: the Randomized Phase III SunRISe-2 Trial. Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-01554\n2. ASCO (美國臨床腫瘤學會) / JCO. Gemcitabine Intravesical System (gem-iDRS) Plus Cetrelimab Versus Trimodality Therapy in Muscle-Invasive Bladder Cancer: the Randomized Phase III SunRISe-2 Trial.. https://doi.org/10.1200/JCO-26-01554\n\n#肌肉侵犯型膀胱癌 #MIBC #膀胱保留療法 #ASCO #SunRISe2 #免疫檢查點抑制劑 #泌尿腫瘤學",
+      "caption": "【ASCO / JCO 臨床驗證：早期 HER2 陽性乳癌達臨床完全緩解後省略手術之精準治療策略（JCOG1806 / AMATERAS-BC）】\n發表於美國臨床腫瘤學會（ASCO）官方旗艦期刊《Journal of Clinical Oncology》（JCO）的多中心單臂確效性臨床試驗 JCOG1806（AMATERAS-BC），針對年齡 20 至 74 歲、臨床分期為 cT1-2N0M0 之早期第二型人類表皮生長因子受體（HER2）陽性乳癌患者，深入評估接受初級全身性治療（Primary Systemic Therapy, PST，即化學治療合併抗 HER2 標靶治療）達到臨床完全緩解（Clinical Complete Response, cCR）後，省略乳房與腋下淋巴結手術之有效性與安全性。\n\n■ 研究核心發現：\n1. 嚴格緩解判定：cCR 需透過理學檢查與乳房影像學評估；針對荷爾蒙受體（HR）陰性且影像疑似殘留病灶者進行粗針切片，而 HR 陽性患者則全面強制執行穿刺切片以確認病理上無殘存腫瘤。\n2. 局部替代策略：確認達成 cCR 的受試者完全省略乳房切除與腋下淋巴結手術，直接轉入全乳放射線治療（Whole-Breast Radiotherapy）並於腫瘤床追加劑量（Tumor Bed Boost），同時持續完成抗 HER2 標靶維持治療。\n3. 預設療效終點：全試驗共登錄 353 名患者，其中 342 名符合資格、195 名達成試驗定義之 cCR；主要評估終點設定為 3 年無遠端轉移存活率（3-year Distant Metastasis-Free Survival, DMFS），並以 93.0% 作為預設臨床療效門檻。\n\n■ 臨床轉譯與研究展望：\n此項試驗為早期高反應性 HER2 陽性乳癌提供了去手術化（De-escalation of Surgery）的嚴謹臨床框架，顯示在嚴密影像與穿刺切片篩選下，放療合併標靶維持有望取代傳統外科切除，大幅降低手術相關併發症並保留器官完整性。\n\n■ 資料來源 (References)：\n1. Shigematsu H, Fujisawa T, Kajikawa R, Hara F, Yoshimura M, Shikama N, et al. Omission of Surgery in Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer With Clinical Complete Response After Primary Systemic Therapy: The Single-Arm Confirmatory Trial JCOG1806 (AMATERAS-BC). Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-02543\n2. ASCO (美國臨床腫瘤學會) / JCO. Omission of Surgery in Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer With Clinical Complete Response After Primary Systemic Therapy: The Single-Arm Confirmatory Trial JCOG1806 (AMATERAS-BC).. https://doi.org/10.1200/JCO-26-02543\n\n#HER2陽性乳癌 #JCOG1806 #ASCO #降階治療 #臨床完全緩解",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "ASCO 臨床三期試驗",
-          "headline": "膀胱內藥物釋放系統\n合併 PD-1 免疫療法\n臨床完全緩解達 61.5%",
-          "subheadline": "SunRISe-2 試驗解析：對比標準三合一放化療於肌肉侵犯型膀胱癌之器官保留成效",
-          "meta_badge": "研究設計：多中心隨機對照三期試驗 (JCO)",
-          "footer": "資料來源：Shariat et al. ASCO / Journal of clinical oncology : offi"
+          "tag": "ASCO 臨床試驗更新",
+          "headline": "早期 HER2 陽性乳癌\n術前標靶達完全緩解後\n省略乳房與腋下手術驗證",
+          "subheadline": "JCOG1806 (AMATERAS-BC) 多中心單臂確效性臨床試驗設計與降階局部治療解析",
+          "meta_badge": "研究設計：多中心單臂確效性臨床試驗",
+          "footer": "資料來源：Shigematsu et al. ASCO / Journal of clinical oncology : o"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "治療設計",
-          "headline": "無放療之局部緩釋合併免疫\n如何對抗肌肉侵犯型膀胱癌？",
+          "tag": "篩選與介入",
+          "headline": "如何精準界定臨床完全緩解\n以安全執行去手術化治療策略？",
           "points": [
-            "局部藥物緩釋：於膀胱內置入吉西他濱釋放系統（gem-iDRS），提供高濃度且長效的局部化學治療暴露",
-            "全身免疫協同：每 3 週靜脈注射 PD-1 抑制劑 cetrelimab，藉由局部化療誘發免疫原性細胞死亡以放大 T 細胞反應",
-            "標準對照基準：對照組採用同步化學放射治療（TMT），結合順鉑或吉西他濱與 55 至 64 Gy 骨盆腔放射線照射"
+            "研究族群：納入 20 至 74 歲 cT1-2N0M0 早期 HER2 陽性乳癌患者，先給予化療合併抗 HER2 標靶",
+            "分層切片：HR 陰性僅於影像疑似殘留時切片；HR 陽性患者則強制執行粗針穿刺切片確認無殘存癌細胞",
+            "放療替代：達成 cCR 者省略乳房與腋下手術，改以全乳放療加腫瘤床追加劑量並延續抗 HER2 治療"
           ],
-          "footer": "資料來源：Shariat et al. ASCO / Journal of clinical oncology : offi"
+          "footer": "資料來源：Shigematsu et al. ASCO / Journal of clinical oncology : o"
         },
         {
           "slide_num": 3,
           "type": "points",
           "tag": "臨床數據",
-          "headline": "SunRISe-2 期中無效性分析\n第 18 週腫瘤緩解關鍵數據",
+          "headline": "JCOG1806 試驗收案規模\n與主要存活終點設定標準",
           "points": [
-            "受試者規模：共 450 名不適合或拒絕根治性膀胱切除的 cT2-T4a N0M0 患者按 1:1 隨機分組（試驗組 226 人）",
-            "試驗組療效：gem-iDRS 合併 cetrelimab 組於第 18 週之整體反應率（ORR）為 70.3%，臨床完全緩解率為 61.5%",
-            "對照組比較：標準三合一療法（TMT）組之第 18 週整體反應率超過 77%，試驗組於期中分析未達優效性預設門檻"
+            "收案規模：試驗共登錄 353 名患者，其中 342 名符合納入試驗標準並接受初級全身性標靶化療",
+            "達標比例：在 342 名合格受試者中，共有 195 名成功達到試驗方案嚴格定義之臨床完全緩解",
+            "主要終點：以 3 年無遠端轉移存活率（DMFS）作為核心指標，預設確效門檻值定為 93.0%"
           ],
-          "footer": "資料來源：Shariat et al. ASCO / Journal of clinical oncology : offi"
+          "footer": "資料來源：Shigematsu et al. ASCO / Journal of clinical oncology : o"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "臨床轉譯意義",
-          "headline": "確立同步放化療基準地位\n探索精準無放療保留策略",
-          "summary": "SunRISe-2 試驗顯示，儘管膀胱內吉西他濱緩釋系統合併 PD-1 抑制劑能在無放射線介入下讓逾六成 MIBC 患者達到臨床完全緩解，但在未經生物標記篩選的群體中仍難以取代標準三合一放化療（TMT）的優異局部控制率。",
-          "cta": "後續觀察：長期延伸期之膀胱完整無事件存活期（BI-EFS）與次族群分子生物標記分析",
-          "footer": "資料來源：Shariat et al. ASCO / Journal of clinical oncology : offi"
+          "headline": "從全面外科切除邁向\n高敏感亞群之精準局部免手術",
+          "summary": "JCOG1806 試驗建立了一套依賴荷爾蒙受體狀態分層的嚴格 cCR 驗證標準。對於抗 HER2 療法高度敏感的早期乳癌患者，透過影像學與強制性穿刺切片雙重把關，為臨床上以精準放療取代外科手術的降階治療模式奠定重要實證基礎。",
+          "cta": "後續觀察：追蹤 195 名省略手術患者之長期局部區域復發率與 5 年整體存活期數據",
+          "footer": "資料來源：Shigematsu et al. ASCO / Journal of clinical oncology : o"
         }
       ]
     },
     {
       "id": "post-2",
       "selected": true,
-      "category": "放射配體療法",
-      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
-      "source_url": "https://doi.org/10.1016/j.annonc.2026.12.002",
-      "original_title": "Lutetium-177-PNT2002 versus abiraterone or enzalutamide for patients with PSMA-positive metastatic androgen pathway modulation-resistant prostate cancer after progression on an ARPI: The phase 3, randomized, controlled SPLASH trial.",
+      "category": "核醫診療一體",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1158/1078-0432.CCR-26-2518",
+      "original_title": "A MET-Targeted Variable New Antigen Receptor Theranostic for Non-Small Cell Lung Cancer.",
       "theme_color": "#1D4ED8",
       "accent_color": "#3B82F6",
-      "caption": "【ESMO / Annals of Oncology 三期試驗：177Lu-PNT2002 放射配體療法顯著延長轉移性攝護腺癌無惡化存活期】\n\n發表於歐洲腫瘤內科學會（ESMO）官方期刊《Annals of Oncology》的 SPLASH 國際多中心三期隨機對照試驗，評估了靶向攝護腺特異性膜抗原（PSMA）之鎝-177 放射配體療法（177Lu-PNT2002），用於曾接受過一種雄激素受體路徑抑制劑（ARPI）治療後惡化、且尚未接受化學治療的 PSMA 正子造影（PSMA-PET）陽性轉移性抗雄激素路徑調節攝護腺癌（mAPMR）患者之療效與安全性。\n\n■ 研究核心發現：\n1. 精準靶向輻射：177Lu-PNT2002 能專一性結合腫瘤細胞表面的 PSMA 受體，將 β 射線精準遞送至轉移病灶，試驗組每 8 週給予 6.8 GBq 劑量（最多 4 個療程）。\n2. 試驗世代設計：從 528 名篩選患者中納入 412 人，按 2:1 比例隨機分派至 177Lu-PNT2002 組（276 人）或轉換另一種 ARPI 對照組（enzalutamide 或 abiraterone，共 136 人），並允許對照組於影像學惡化後交叉至試驗組。\n3. 達成主要終點：與傳統轉換第二線 ARPI 相比，177Lu-PNT2002 顯著改善了主要終點「影像學無惡化存活期（rPFS）」，為化療前階段提供了強效的非化療標靶選項。\n\n■ 臨床轉譯與研究展望：\n在轉移性抗去勢/抗雄激素路徑調節攝護腺癌的治療序列中，當第一線 ARPI 產生抗藥性後，直接轉換另一種 ARPI 往往因交叉抗藥性而療效有限。SPLASH 試驗確立了將 PSMA 放射配體療法推進至「化療前（chemo-naive）」階段的臨床實證，重新定義了晚期攝護腺癌的精準核醫治療版圖。\n\n■ 資料來源 (References)：\n1. Sartor O, Jiang DM, Smoragiewicz M, Zibelman M, Fléchon A, El-Haddad G, et al. Lutetium-177-PNT2002 versus abiraterone or enzalutamide for patients with PSMA-positive metastatic androgen pathway modulation-resistant prostate cancer after progression on an ARPI: The phase 3, randomized, controlled SPLASH trial. Annals of oncology : official journal of the European Society for Medical Oncology (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.annonc.2026.12.002\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Lutetium-177-PNT2002 versus abiraterone or enzalutamide for patients with PSMA-positive metastatic androgen pathway modulation-resistant prostate cancer after progression on an ARPI: The phase 3, randomized, controlled SPLASH trial.. https://doi.org/10.1016/j.annonc.2026.12.002\n\n#攝護腺癌 #PSMA #放射配體療法 #177LuPNT2002 #ESMO #SPLASH試驗 #精準核醫治療",
+      "caption": "【AACR / CCR 前瞻研發：靶向 MET 受體之鯊魚源單域抗體（VNAR）核醫診療一體化平台於非小細胞肺癌之應用】\n發表於美國癌症研究協會（AACR）旗下期刊《Clinical Cancer Research》的轉譯醫學研究，針對具有 MET 受體酪胺酸激酶（Receptor Tyrosine Kinase MET）表現與調控異常之高侵襲性非小細胞肺癌（NSCLC），開發出結合分子影像定量與靶向放射治療的「診療一體化（Theranostics）」創新平台。目前臨床上尚無核准用於 NSCLC 的放射藥物，且缺乏能精準定量全身 MET 表現的伴隨式診斷工具，本研究成功突破此雙重臨床瓶頸。\n\n■ 核心作用機制：\n1. 鯊魚源單域抗體：研究團隊以 MET 胞外結構域（Extracellular Domain）免疫護士鯊（Ginglymostoma cirratum），篩選出高親和力之單域可變新抗原受體（Variable New Antigen Receptor, VNAR），命名為 vMET1。\n2. 雙價融合蛋白工程：將先導分子 vMET1 嫁接至人類免疫球蛋白 Fc 結構域上，建構出具備雙價結合能力與理想藥物動力學半衰期的融合蛋白（vMET1-Fc）。\n3. 雙核種診療轉換：透過標記正子發射核種鋯-89（[89Zr]Zr-vMET1-Fc）作為高靈敏度正子斷層造影（PET）探針以定量腫瘤 MET 表現；並轉換標記β射線治療核種鎦-177（[177Lu]Lu-vMET1-Fc）進行靶向放射配體治療，於 MET 異常 NSCLC 臨床前模型與非人靈長類動物中驗證其生物分布與抗腫瘤活性。\n\n■ 臨床轉譯與研究展望：\n此項研究首創以鯊魚源 VNAR 工程化抗體作為肺癌放射診療載體，不僅能無創篩選高表現 MET 之受惠族群，更為標靶藥物產生抗藥性後的 MET 變異型肺癌提供全新的核醫精準放射打擊手段。\n\n■ 資料來源 (References)：\n1. Minne RL, West JL, Luo NY, Nickel KP, Gunaratne GS, Ott KL, et al. A MET-Targeted Variable New Antigen Receptor Theranostic for Non-Small Cell Lung Cancer. Clinical cancer research : an official journal of the American Association for Cancer Research (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/1078-0432.CCR-26-2518\n2. AACR (美國癌症研究協會) / Cancer Discovery. A MET-Targeted Variable New Antigen Receptor Theranostic for Non-Small Cell Lung Cancer.. https://doi.org/10.1158/1078-0432.CCR-26-2518\n\n#非小細胞肺癌 #MET突變 #核醫診療一體 #AACR #單域抗體",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "ESMO 臨床三期突破",
-          "headline": "PSMA 靶向放射配體\n用於化療前轉移性攝護腺癌\n顯著延長影像無惡化存活",
-          "subheadline": "SPLASH 三期隨機試驗：177Lu-PNT2002 對比第二線荷爾蒙標靶藥物轉換之療效解析",
-          "meta_badge": "研究焦點：PSMA 陽性轉移性攝護腺癌 (Ann Oncol)",
-          "footer": "資料來源：Sartor et al. ESMO / Annals of oncology : official journa"
+          "tag": "AACR 轉譯醫學突破",
+          "headline": "靶向 MET 鯊魚單域抗體\n開創非小細胞肺癌\n核醫影像與放射診療一體平台",
+          "subheadline": "vMET1-Fc 融合蛋白結合 [89Zr] 正子造影與 [177Lu] 靶向放射治療之臨床前驗證",
+          "meta_badge": "研究焦點：MET 變異非小細胞肺癌放射診療",
+          "footer": "資料來源：Minne et al. AACR / Clinical cancer research : an officia"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "作用機制",
-          "headline": "177Lu-PNT2002 如何突破\nARPI 荷爾蒙標靶交叉抗藥性？",
+          "tag": "分子工程",
+          "headline": "鯊魚源可變新抗原受體（VNAR）\n如何轉化為雙效核醫診療載體？",
           "points": [
-            "受體專一結合：小分子配體高親和力靶向攝護腺癌細胞表面過度表現的 PSMA，經內吞作用進入腫瘤細胞",
-            "局部射線殺傷：同位素鎝-177（Lutetium-177）釋放短射程 β 粒子，誘發腫瘤 DNA 雙股斷裂並降低周圍正常組織損傷",
-            "避開抗藥路徑：不依賴雄激素受體（AR）訊號傳遞，直接克服第一線 ARPI 治療失敗後的荷爾蒙交叉抗藥性"
+            "免疫篩選：以 MET 胞外結構域免疫護士鯊，分離出具備極小分子量與高穿透力之單域抗體 vMET1",
+            "結構嫁接：將 vMET1 融合至人類 Fc 結構域形成雙價蛋白 vMET1-Fc，優化體內循環穩定度與親和力",
+            "核種置換：同源載體分別螯合診斷型核種 [89Zr] 與治療型核種 [177Lu]，實現精準定位與放射殺傷"
           ],
-          "footer": "資料來源：Sartor et al. ESMO / Annals of oncology : official journa"
+          "footer": "資料來源：Minne et al. AACR / Clinical cancer research : an officia"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "臨床數據",
-          "headline": "SPLASH 國際三期隨機試驗\n核心設計與主要終點成果",
+          "tag": "實驗驗證",
+          "headline": "突破肺癌缺乏核醫藥物困境\n並完成非人靈長類生物分布評估",
           "points": [
-            "精準篩選入組：納入 412 名第一線 ARPI 惡化且未曾化療的 PSMA-PET 陽性患者，按 2:1 分組（試驗組 276 人）",
-            "給藥時程設計：試驗組每 8 週靜脈注射 6.8 GBq 之 177Lu-PNT2002（至多 4 週期），對照組轉換 abiraterone 或 enzalutamide",
-            "主要終點達標：177Lu-PNT2002 組相較於 ARPI 轉換組，顯著延長影像學無惡化存活期（rPFS），確立化療前臨床效益"
+            "無創定量：[89Zr]Zr-vMET1-Fc 解決過往缺乏診斷試劑以量化全身病灶 MET 表現量之分層難題",
+            "靶向放療：[177Lu]Lu-vMET1-Fc 在 MET 異常之非小細胞肺癌臨床前模型中展現特異性放射抑瘤活性",
+            "跨物種驗證：研究團隊同步完成非人靈長類動物實驗，確立該融合蛋白於大型動物體內的安全性與代謝特徵"
           ],
-          "footer": "資料來源：Sartor et al. ESMO / Annals of oncology : official journa"
+          "footer": "資料來源：Minne et al. AACR / Clinical cancer research : an officia"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
-          "tag": "臨床轉譯意義",
-          "headline": "放射配體療法前移至化療前\n重塑晚期攝護腺癌治療序列",
-          "summary": "SPLASH 三期試驗證明，對於第一線 ARPI 治療失敗的 PSMA 陽性轉移性攝護腺癌患者，採用每 8 週給藥一次的 177Lu-PNT2002 放射配體療法顯著優於轉換第二線 ARPI，為延緩化學治療介入提供了高實證等級的精準核醫方案。",
-          "cta": "後續觀察：高交叉率背景下的整體存活期（OS）成熟數據與長期骨髓及腎臟安全性追蹤",
-          "footer": "資料來源：Sartor et al. ESMO / Annals of oncology : official journa"
+          "tag": "學術意義與展望",
+          "headline": "填補肺癌核醫放射配體空白\n克服傳統 MET 標靶治療抗藥性",
+          "summary": "針對 MET 訊號異常的晚期非小細胞肺癌，傳統小分子抑制劑容易面臨後天抗藥性。本研究利用獨特的鯊魚源單域抗體平台（vMET1-Fc），成功將正子影像生物標記分層與鎦-177 靶向放射治療合而為一，為實體腫瘤放射藥物開發開拓全新結構範式。",
+          "cta": "後續觀察：vMET1-Fc 平台進入人體一期臨床試驗之劑量限制毒性與病灶攝取標準化數值",
+          "footer": "資料來源：Minne et al. AACR / Clinical cancer research : an officia"
         }
       ]
     },
     {
       "id": "post-3",
       "selected": true,
-      "category": "抗原呈現機制",
-      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
-      "source_url": "https://doi.org/10.1158/2159-8290.CD-26-0392",
-      "original_title": "MHC-II antigen presentation on cancer cells improves CD4+ T cell immunity and vaccine efficacy.",
+      "category": "免疫抗藥分型",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1016/j.ejca.2026.118209",
+      "original_title": "Recurrence timing after adjuvant anti-PD-1 therapy in melanoma by SITC criteria: Prognostic impact in a real-world multicenter study.",
       "theme_color": "#6D28D9",
       "accent_color": "#8B5CF6",
-      "caption": "【AACR / Cancer Discovery：癌細胞表面 MHC-II 直接抗原呈現決定 CD4+ T 細胞免疫與癌症疫苗療效】\n\n發表於美國癌症研究協會（AACR）旗艦期刊《Cancer Discovery》的基礎轉譯研究，探討了 CD4+ 輔助型 T 細胞在腫瘤微環境中與癌細胞直接交互作用的分子機制。研究團隊利用自發性肺癌小鼠模型（autochthonous mouse model of lung cancer），建立了一套能同時引入 CD4+ 與 CD8+ T 細胞特異性抗原的靈活系統，解開了局部 CD4+ T 細胞輔助抗腫瘤免疫的關鍵條件。\n\n■ 核心作用機制：\n1. 直接抗原呈現：不同於過往研究多強調腫瘤內樹突細胞（DCs）的抗原呈現角色，本研究證實腫瘤特異性 CD4+ T 細胞要發揮增強 CD8+ T 細胞抑癌的功能，必須依賴「癌細胞自身透過第二型主要組織相容性複合體（MHC-II）直接呈現抗原」。\n2. 微環境重塑：當癌細胞具備 MHC-II 呈現能力時，腫瘤特異性 CD4+ T 細胞能顯著增加腫瘤內免疫細胞浸潤、促進發炎性微環境重塑，並長期維持腫瘤內 CD8+ T 細胞的殺手效應功能（effector functions）。\n3. 疫苗療效關鍵：同時靶向 CD4+ 與 CD8+ T 細胞的新抗原癌症疫苗（neoantigen-targeted vaccination）雖能有效降低腫瘤負荷，但其抗腫瘤療效高度取決於癌細胞是否具備 MHC-II 抗原呈現能力。\n\n■ 臨床轉譯與研究展望：\n此項發現翻轉了「僅靠專業抗原呈現細胞即可完整驅動 CD4+ 免疫輔助」的傳統認知，指出癌細胞自身的 MHC-II 表達是新抗原疫苗在腫瘤局部發揮協同殺傷的必要關卡。未來在設計個人化 mRNA 或胜肽新抗原疫苗時，評估並誘導癌細胞表達 MHC-II 將成為提升疫苗反應率的關鍵標靶策略。\n\n■ 資料來源 (References)：\n1. Shanahan SL, Kassama FJ, Hamad LA, Chen JY, Lin JR, Maiorino L, et al. MHC-II antigen presentation on cancer cells improves CD4+ T cell immunity and vaccine efficacy. Cancer discovery (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2159-8290.CD-26-0392\n2. AACR (美國癌症研究協會) / Cancer Discovery. MHC-II antigen presentation on cancer cells improves CD4+ T cell immunity and vaccine efficacy.. https://doi.org/10.1158/2159-8290.CD-26-0392\n\n#癌症疫苗 #新抗原 #MHCII #CD4T細胞 #腫瘤微環境 #AACR #CancerDiscovery",
+      "caption": "【SITC 標準真實世界驗證：黑色素瘤術後輔助抗 PD-1 治療之早期復發（原發性抗藥）顯著惡化整體存活期】\n這項涵蓋西班牙多中心的真實世界回溯性研究，針對第 IIB 至 IV 期完全切除後接受輔助性抗程序性細胞死亡蛋白-1（Anti-PD-1）免疫治療卻發生復發的黑色素瘤患者，驗證了癌症免疫治療學會（SITC）所定義之「早期復發／原發性抗藥（Early Relapse / Primary Resistance，即治療期間或完成治療後 12 週內復發）」對患者長期預後的臨床影響。\n\n■ 研究核心發現：\n1. 早期復發臨床特徵：在納入分析的 122 名復發患者中，高達 70 名（57%）屬於 SITC 定義之早期復發，且 51% 帶有 BRAF V600 突變；早期復發族群年齡顯著較長（中位數 62 歲 vs 54 歲）、更常發生肝臟轉移（17% vs 4%）以及同步局部區域合併遠端復發（29% vs 8%）。\n2. 整體存活期顯著縮短：儘管一線復發後的中位無惡化存活期（PFS）均為 8.0 個月且無組間差異，但早期復發組的中位整體存活期（OS）顯著短於晚期復發組（全體隊列：17.5 個月 vs 41.0 個月，p = 0.05）。\n3. 遠端轉移與再挑戰風險：在遠端或無法切除之復發亞群（n = 110）中，早期復發者的中位 OS 僅 16.0 個月，遠低於晚期復發者的 36.4 個月（風險比 HR 3.06，95% CI 1.62-5.77）；而在接受抗 PD-1 再次治療（Retreatment，n = 39）的亞群中，早期復發者的中位 OS 亦顯著較差（28.4 個月 vs 51.4 個月）。\n\n■ 臨床轉譯與研究展望：\n本研究證實 SITC 的 12 週復發時間切點能有效識別出具有高侵襲性轉移特徵（如肝轉移）且對免疫再挑戰反應不佳的原發性抗藥黑色素瘤患者，支持將 SITC 抗藥分型納入二線臨床試驗分層標準。\n\n■ 資料來源 (References)：\n1. Martinez-Recio S, Molina-Pérez MA, Muñoz-Couselo E, Sevillano-Tripero AR, Aya F, Arance A, et al. Recurrence timing after adjuvant anti-PD-1 therapy in melanoma by SITC criteria: Prognostic impact in a real-world multicenter study. European journal of cancer (Oxford, England : 1990) (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1016/j.ejca.2026.118209\n2. SITC (癌症免疫治療學會) / JITC. Recurrence timing after adjuvant anti-PD-1 therapy in melanoma by SITC criteria: Prognostic impact in a real-world multicenter study.. https://doi.org/10.1016/j.ejca.2026.118209\n\n#黑色素瘤 #SITC #免疫抗藥性 #PD1抑制劑 #術後輔助治療",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "AACR 腫瘤免疫研究",
-          "headline": "癌細胞表面 MHC-II 呈現\n驅動 CD4+ T 細胞協同免疫\n決定新抗原疫苗抑癌成效",
-          "subheadline": "自發性肺癌模型解析：局部 CD4+ 輔助功能對維持 CD8+ T 細胞殺傷力之分子機制",
-          "meta_badge": "研究焦點：腫瘤抗原呈現與疫苗機制 (Cancer Discov)",
-          "footer": "資料來源：Shanahan et al. AACR / Cancer discovery (2026)"
+          "tag": "SITC 抗藥標準臨床驗證",
+          "headline": "黑色素瘤術後免疫輔助治療\n停藥 12 週內早期復發者\n整體存活期縮短超過五成",
+          "subheadline": "依循 SITC 原發性抗藥標準評估抗 PD-1 輔助治療失敗後之轉移特徵與預後影響",
+          "meta_badge": "研究設計：西班牙多中心真實世界回溯研究",
+          "footer": "資料來源：Martinez-Recio et al. SITC / European journal of cancer ("
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "分子機制",
-          "headline": "癌細胞表達 MHC-II 如何重塑\n腫瘤微環境並強化 T 細胞功能？",
+          "tag": "抗藥表型",
+          "headline": "符合 SITC 早期復發定義之患者\n具備哪些高風險臨床與轉移特徵？",
           "points": [
-            "直接抗原辨識：癌細胞透過自身表面 MHC-II 直接向腫瘤特異性 CD4+ T 細胞呈現抗原，而非僅依賴樹突細胞轉呈",
-            "促進免疫浸潤：被活化的局部 CD4+ T 細胞觸發腫瘤微環境的發炎性重塑，大幅提升效應免疫細胞的腫瘤浸潤密度",
-            "維持殺手活性：局部 CD4+ T 細胞提供關鍵協同訊號，防止腫瘤內 CD8+ T 細胞耗竭並持續維持其抗腫瘤效應功能"
+            "時間切點：SITC 將治療期間或結束後 12 週內復發定義為原發性抗藥，佔全體復發隊列達 57%",
+            "肝臟轉移：早期復發組發生肝臟轉移的比例高達 17%，顯著高於晚期復發組的 4%，且年齡層偏高",
+            "同步復發：高達 29% 早期復發者呈現局部區域與遠端同步復發（晚期復發組僅 8%），疾病負荷極高"
           ],
-          "footer": "資料來源：Shanahan et al. AACR / Cancer discovery (2026)"
+          "footer": "資料來源：Martinez-Recio et al. SITC / European journal of cancer ("
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "實驗驗證",
-          "headline": "自發性肺癌小鼠模型與\n雙重靶向新抗原疫苗驗證",
+          "tag": "存活數據",
+          "headline": "校正 BRAF 狀態與轉移負荷後\n早期復發對各亞群存活期之衝擊",
           "points": [
-            "雙抗原工程模型：於自發性肺癌小鼠模型中同步導入可控的 CD4+ 與 CD8+ T 細胞特異性新抗原以模擬真實腫瘤演化",
-            "雙靶向疫苗反應：同時包含 CD4+ 與 CD8+ 抗原表位的新抗原疫苗能顯著降低肺部腫瘤負荷，展現協同抑癌效應",
-            "基因剃除驗證：當特異性剔除癌細胞上的 MHC-II 表達時，CD4+ T 細胞的輔助效應與雙靶向疫苗的抑癌優勢隨之消失"
+            "全體存活：早期復發組中位整體存活期（OS）僅 17.5 個月，顯著劣於晚期復發組的 41.0 個月",
+            "遠端轉移：於無法切除或遠端轉移亞群（n=110），早期復發死亡風險激增逾三倍（HR 3.06）",
+            "免疫再挑戰：於再度接受抗 PD-1 治療亞群（n=39），早期復發組中位 OS 為 28.4 個月（對照組 51.4 個月）"
           ],
-          "footer": "資料來源：Shanahan et al. AACR / Cancer discovery (2026)"
+          "footer": "資料來源：Martinez-Recio et al. SITC / European journal of cancer ("
         },
         {
           "slide_num": 4,
           "type": "takeaway",
-          "tag": "學術意義與展望",
-          "headline": "從樹突細胞啟動邁向\n癌細胞表面 MHC-II 局部鎖定",
-          "summary": "本研究確立了癌細胞自身 MHC-II 抗原呈現是連結全身性新抗原疫苗反應與局部腫瘤微環境破壞的必要橋樑。這不僅解釋了為何部分含 CD4+ 表位的疫苗在臨床上反應不一，更將「誘導癌細胞 MHC-II 表達」確立為全新的免疫增敏標靶。",
-          "cta": "後續觀察：臨床新抗原疫苗受試者腫瘤組織之 MHC-II 表達量與客觀反應率關聯分析",
-          "footer": "資料來源：Shanahan et al. AACR / Cancer discovery (2026)"
+          "tag": "臨床轉譯意義",
+          "headline": "確立 SITC 12 週抗藥分界點\n指導免疫失敗後之二線精準換藥",
+          "summary": "這項多中心研究證實，依據 SITC 標準定義的術後抗 PD-1 早期復發，代表著內在生物學高度惡性且易伴隨肝轉移的原發性抗藥表型。由於此族群對單純抗 PD-1 再挑戰的長期存活獲益有限，臨床試驗設計應據此進行嚴格預後分層。",
+          "cta": "後續觀察：原發性抗藥亞群轉用雙重免疫檢查點抑制劑或 BRAF/MEK 標靶之存活表現",
+          "footer": "資料來源：Martinez-Recio et al. SITC / European journal of cancer ("
         }
       ]
     },
     {
       "id": "post-4",
       "selected": true,
-      "category": "抗體藥物複合體",
-      "source_name": "SABCS (聖安東尼奧乳癌研討會)",
-      "source_url": "https://doi.org/10.1200/JCO-26-01863",
-      "original_title": "Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial.",
+      "category": "骨髓免疫代謝",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-017622",
+      "original_title": "Separating metabolic signaling from complement protection in CD55-directed cancer immunotherapy.",
       "theme_color": "#B45309",
       "accent_color": "#F59E0B",
-      "caption": "【SABCS / JCO 二期臨床試驗：T-DXd 於 HER2 弱陽性乳癌合併活動性腦轉移展現顱內抗腫瘤活性】\n\n發表於《Journal of Clinical Oncology》（聖安東尼奧乳癌研討會 SABCS 重點研究）的 TUXEDO-4 多中心單臂二期臨床試驗（NCT06048718），專門評估抗體藥物複合體（ADC）trastuzumab deruxtecan（T-DXd）用於 HER2 弱陽性（HER2-low）轉移性乳癌且合併「活動性腦轉移（active brain metastases）」患者之顱內療效。乳癌是固態腫瘤中腦轉移發生率第二高的癌種，而針對未經局部治療或局部治療後惡化的 HER2-low 活動性腦轉移，過去系統性藥物選擇極為有限。\n\n■ 研究核心發現：\n1. 嚴格入組標準：採用二階段最佳化 Simon 氏設計，納入新診斷腦轉移或先前局部治療後惡化、符合 RANO-BM 標準具可測量病灶且 ECOG 體能狀態 0-2 之 HER2-low 轉移性乳癌患者，每 3 週靜脈注射 T-DXd 5.4 mg/kg。\n2. 分子亞型分布：於 2024 年 7 月至 2026 年 1 月間共納入 28 名可評估女性患者，其中包含 19 名管腔型（luminal）乳癌與 9 名三陰性乳癌（TNBC）患者。\n3. 追蹤與主要終點：中位追蹤時間為 10.8 個月，中位治療持續時間達 6.0 個月；試驗預設之主要終點門檻為依據 RANO-BM 標準評估之顱內客觀反應率（intracranial ORR）需達 29.6% 以上，展現 T-DXd 穿透血腦屏障屏障並發揮旁觀者效應的臨床潛力。\n\n■ 臨床轉譯與研究展望：\n繼 TUXEDO-1 證實 T-DXd 在 HER2 陽性乳癌活動性腦轉移的高反應率後，TUXEDO-4 進一步將適應症探索擴展至佔乳癌大宗的 HER2-low 族群（涵蓋荷爾蒙受體陽性與三陰性乳癌），為活動性中樞神經系統轉移提供了重要的系統性標靶治療實證。\n\n■ 資料來源 (References)：\n1. Marhold M, Vaz Batista M, Steinbrecher O, Sanz L, Ruíz-Borrego M, Blancas I, et al. Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial. Journal of clinical oncology : official journal of the American Society of Clinical Oncology (SABCS (聖安東尼奧乳癌研討會)). 2026. https://doi.org/10.1200/JCO-26-01863\n2. SABCS (聖安東尼奧乳癌研討會). Trastuzumab Deruxtecan for Active Brain Metastases in HER2-Low Metastatic Breast Cancer: A Multicenter Phase II Trial.. https://doi.org/10.1200/JCO-26-01863\n\n#HER2弱陽性乳癌 #腦轉移 #TDXd #抗體藥物複合體 #SABCS #TUXEDO4 #三陰性乳癌",
+      "caption": "【SITC / JITC 機制剖析：解耦 CD55 介導之骨髓源性抑制細胞（MDSC）糖原代謝訊號與補體保護功能】\n發表於癌症免疫治療學會（SITC）官方期刊《Journal for Immunotherapy of Cancer》（JITC）的深度機制評論，探討補體調節蛋白 CD55（又稱衰變加速因子）如何透過與肝糖原磷酸化酶（Liver Glycogen Phosphorylase, PYGL）的潛在交互作用，重編程骨髓源性抑制細胞（Myeloid-Derived Suppressor Cells, MDSCs）之代謝途徑並驅動腫瘤免疫逃脫。文章系統性提出將此機制轉譯為安全癌症免疫療法的關鍵實驗驗證藍圖。\n\n■ 核心作用機制：\n1. 跨膜拓撲學難題：CD55 為一種透過糖基磷脂醯肌醇（GPI）錨定於細胞膜外葉的胞外蛋白，要釐清其如何跨越脂質雙層直接接觸位於細胞質內的代謝酵素 PYGL，必須依賴次細胞區室高解析定位（Compartment-Resolved Localization）與受控鄰近標記分析（Controlled Proximity Assays）。\n2. 代謝通量與因果驗證：為區分基因敲除或藥物介入是直接阻斷糖原動員（Glycogen Mobilization），抑或僅改變受質可用性（Substrate Availability），需結合生理性功能拯救實驗（Physiological Rescue）與穩定同位素代謝流追蹤（Isotope Tracing）。\n3. 功能分離變異體設計：由於 CD55 在正常組織中扮演保護宿主細胞免受自體補體系統攻擊的重要角色，開發「功能分離變異體（Separation-of-Function Variants）」以獨立阻斷 CD55-PYGL 免疫抑制代謝訊號、同時完整保留其補體調節活性，是避免全身性補體毒性之核心關鍵。\n\n■ 臨床轉譯與研究展望：\n針對近期報導能干擾 CD55-PYGL 結合的小分子化合物番茄鹼（Tomatidine），未來必須嚴格驗證其直接結合靶點與細胞內靶點接合度（Cellular Target Engagement），方能引導新一代高選擇性 MDSC 代謝免疫檢查點抑制劑的臨床開發。\n\n■ 資料來源 (References)：\n1. Chen Z, Tan J, Peng X. Separating metabolic signaling from complement protection in CD55-directed cancer immunotherapy. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-017622\n2. SITC (癌症免疫治療學會) / JITC. Separating metabolic signaling from complement protection in CD55-directed cancer immunotherapy.. https://doi.org/10.1136/jitc-2026-017622\n\n#SITC #骨髓源性抑制細胞 #腫瘤免疫代謝 #CD55 #免疫逃脫",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "SABCS 二期臨床試驗",
-          "headline": "T-DXd 抗體藥物複合體\n治療 HER2 弱陽性乳癌\n跨亞型鎖定活動性腦轉移",
-          "subheadline": "TUXEDO-4 多中心試驗：評估管腔型與三陰性乳癌中樞神經系統病灶之顱內反應",
-          "meta_badge": "研究設計：多中心二期臨床試驗 (SABCS / JCO)",
-          "footer": "資料來源：Marhold et al. SABCS / Journal of clinical oncology : off"
+          "tag": "SITC 免疫代謝機制解析",
+          "headline": "解耦 CD55 糖原代謝訊號\n與正常細胞補體保護功能\n精準逆轉骨髓免疫抑制微環境",
+          "subheadline": "剖析 GPI 錨定蛋白 CD55 與胞質酵素 PYGL 交互作用於 MDSC 免疫逃脫之轉譯關鍵",
+          "meta_badge": "研究焦點：MDSC 代謝重編程與靶向免疫治療",
+          "footer": "資料來源：Chen et al. SITC / Journal for immunotherapy of cancer (2"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "藥理機制",
-          "headline": "大分子抗體藥物複合體 T-DXd\n如何制御 HER2-low 活動性腦轉移？",
+          "tag": "分子機制",
+          "headline": "胞外 GPI 錨定之 CD55 蛋白\n如何調控胞質內 PYGL 糖原代謝？",
           "points": [
-            "微環境血腦穿透：腦轉移病灶伴隨血腦障壁（BBB）結構重塑與通透性增加，使 T-DXd 得以進入中樞神經腫瘤微環境",
-            "高藥物抗體比值：T-DXd 具備高達 8 的藥物抗體比（DAR），即便面對僅微量表達 HER2 的癌細胞仍能遞送足量拓撲異構酶抑制劑",
-            "強效旁觀者效應：高細胞膜通透性的有效載荷（DXd）由靶細胞釋放後，能擴散毒殺鄰近不表達 HER2 的異質性腦轉移癌細胞"
+            "膜拓撲學：解析胞外 GPI 錨定之 CD55 如何跨膜接觸胞質內肝糖原磷酸化酶（PYGL）之空間機制",
+            "代謝追蹤：運用次細胞區室定位、鄰近標記與同位素追蹤，確立糖原分解直接驅動 MDSC 免疫抑制",
+            "靶點確效：針對候選抑制劑番茄鹼（Tomatidine），需驗證其直接結合靶點與細胞內真實接合效率"
           ],
-          "footer": "資料來源：Marhold et al. SABCS / Journal of clinical oncology : off"
+          "footer": "資料來源：Chen et al. SITC / Journal for immunotherapy of cancer (2"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "臨床數據",
-          "headline": "TUXEDO-4 試驗收案世代特徵\n與顱內療效評估設計",
+          "tag": "轉譯策略",
+          "headline": "如何避免靶向 CD55 引發溶血毒性\n並實現高選擇性免疫代謝重塑？",
           "points": [
-            "活動性病灶定義：納入新診斷未治療或前線治療後惡化之 HER2-low 腦轉移患者，依 RANO-BM 標準評估顱內可測量病灶",
-            "跨亞型患者組成：共納入 28 名可評估患者，涵蓋 19 名管腔型（HR+）乳癌與 9 名難治型三陰性乳癌（TNBC）腦轉移患者",
-            "治療持續與追蹤：給予標準劑量 5.4 mg/kg Q3W，中位追蹤達 10.8 個月且中位治療時間為 6.0 個月（主要終點門檻設為 ORR ≥29.6%）"
+            "功能解耦：建構功能分離突變體，在阻斷 PYGL 代謝訊號的同時，完整保留 CD55 抑制補體活化之功能",
+            "生理拯救：區分糖原動員受阻與受質耗竭之差異，透過生理條件救援實驗確立代謝抑制之因果關係",
+            "安全視窗：選擇性切斷腫瘤微環境中 MDSC 的免疫抑制代謝鏈，避免全身性補體過度激活導致正常組織損傷"
           ],
-          "footer": "資料來源：Marhold et al. SABCS / Journal of clinical oncology : off"
+          "footer": "資料來源：Chen et al. SITC / Journal for immunotherapy of cancer (2"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
-          "tag": "臨床轉譯意義",
-          "headline": "突破血腦障壁與受體豐度限制\n拓寬 ADC 中樞神經系統適應症",
-          "summary": "TUXEDO-4 試驗針對臨床上最棘手的 HER2-low 活動性腦轉移（包含管腔型與三陰性乳癌）進行前瞻性評估，證實 T-DXd 在中樞神經系統病灶中具備達 6 個月的中位治療持續時間，為延緩全腦放療或立體定位放射手術提供了系統性治療依據。",
-          "cta": "後續觀察：管腔型與三陰性次族群之各自顱內無惡化存活期（CNS-PFS）與神經學生活品質指標",
-          "footer": "資料來源：Marhold et al. SABCS / Journal of clinical oncology : off"
+          "tag": "學術意義與展望",
+          "headline": "從廣譜表面抗體阻斷邁向\n次細胞拓撲與功能解耦之精準免疫",
+          "summary": "靶向兼具正常生理保護功能與腫瘤免疫抑制雙重角色的表面分子（如 CD55），常因脫靶毒性而受限。本研究確立了透過解析膜拓撲結構與設計功能分離變異體的嚴謹實驗標準，為選擇性瓦解 MDSC 糖原代謝防線而不傷及宿主補體穩態指明方向。",
+          "cta": "後續觀察：具備補體保護保留特性之選擇性 CD55-PYGL 蛋白交互作用小分子抑制劑研發",
+          "footer": "資料來源：Chen et al. SITC / Journal for immunotherapy of cancer (2"
         }
       ]
     },
     {
       "id": "post-5",
       "selected": true,
-      "category": "內分泌標靶治療",
-      "source_name": "SABCS (聖安東尼奧乳癌研討會)",
-      "source_url": "https://doi.org/10.1158/1078-0432.CCR-26-2549",
-      "original_title": "Preoperative elacestrant ± triptorelin in premenopausal women with ER+/HER2- early breast cancer: Primary analysis from the SOLTI-2104-PREMIÈRE phase 2 trial.",
+      "category": "肺癌分子圖譜",
+      "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+      "source_url": "https://doi.org/10.3389/fonc.2026.1837047",
+      "original_title": "LANTERN 2: inter relationship between PDL1 expression, gene mutations, and lung cancer histotype in a perspective real world population.",
       "theme_color": "#BE123C",
       "accent_color": "#F43F5E",
-      "caption": "【SABCS / Clinical Cancer Research：口服 SERD 藥物 Elacestrant 於停經前早期乳癌術前視窗試驗誘發完全細胞週期停滯】\n\n發表於《Clinical Cancer Research》（聖安東尼奧乳癌研討會 SABCS 發表研究）的 SOLTI-2104-PREMIÈRE 隨機對照二期「機會之窗（window-of-opportunity）」臨床試驗，首次探討了口服選擇性雌激素受體降解劑（SERD）elacestrant 單用或合併卵巢功能抑制劑（OFS, triptorelin），用於停經前 ER+/HER2- 早期乳癌（EBC）患者的術前抗增殖活性。過去口服 SERD 的實證多集中於停經後晚期患者，其在停經前高雌激素環境下是否必須合併 OFS 仍屬未知。\n\n■ 研究核心發現：\n1. 術前機會之窗設計：納入 49 名未經治療、年齡 ≥35 歲且局部評估 Ki67 介於 10-35% 的停經前 ER+/HER2- 早期乳癌女性，依 PAM50 分子亞型（Luminal A 與非 Luminal A）分層後，1:1 隨機分派接受為期 30 天的每日口服 elacestrant 345 mg（單藥組 23 人）或合併第 1、29 天注射 triptorelin 3.75 mg（合併組 26 人）。\n2. 完全細胞週期停滯（CCCA）：主要終點定義為治療 30 天後手術或切片檢體經中央實驗室評估達「Ki67 ≤2.7%」。在 47 名可評估患者中，elacestrant 單藥組的 CCCA 達成率為 29%（95% CI, 11-52%）。\n3. 合併卵巢抑制表現：elacestrant 合併 triptorelin 組的 CCCA 達成率為 27%（95% CI, 12-48%），顯示短期內單用口服 SERD 即具備與合併 OFS 相當的腫瘤增殖抑制能力。\n\n■ 臨床轉譯與研究展望：\n本研究證實口服 elacestrant 在停經前 ER+/HER2- 早期乳癌中，即便不加用促性腺激素釋放激素（GnRH）激動劑進行卵巢抑制，也能在 30 天內使近三成患者達到完全細胞週期停滯（Ki67 ≤2.7%），為未來開發免除卵巢抑制副作用的停經前早期乳癌新世代內分泌輔助療法奠定重要基礎。\n\n■ 資料來源 (References)：\n1. Bellet M, Tolosa P, Hernando C, Vidal M, Ortega V, Tapia M, et al. Preoperative elacestrant ± triptorelin in premenopausal women with ER+/HER2- early breast cancer: Primary analysis from the SOLTI-2104-PREMIÈRE phase 2 trial. Clinical cancer research : an official journal of the American Association for Cancer Research (SABCS (聖安東尼奧乳癌研討會)). 2026. https://doi.org/10.1158/1078-0432.CCR-26-2549\n2. SABCS (聖安東尼奧乳癌研討會). Preoperative elacestrant ± triptorelin in premenopausal women with ER+/HER2- early breast cancer: Primary analysis from the SOLTI-2104-PREMIÈRE phase 2 trial.. https://doi.org/10.1158/1078-0432.CCR-26-2549\n\n#早期乳癌 #停經前乳癌 #口服SERD #Elacestrant #細胞週期停滯 #Ki67 #SABCS",
+      "caption": "【WCLC / IASLC 實證關聯：LANTERN 2 前瞻性真實世界研究揭示非小細胞肺癌組織學亞型、PD-L1 與 523 基因突變圖譜之交互關係】\n這項源自 LANTERN 計畫的前瞻性多中心觀察研究（LANTERN 2），針對非小細胞肺癌（NSCLC）患者整合了國際肺癌研究協會（IASLC）組織病理學亞型分類、免疫組織化學染色（PD-L1 表現量）以及次世代全方位基因體分析（Comprehensive Genomic Profiling, CGP），旨在釐清腫瘤突變特徵與組織學表型之間的深層生物學關聯。\n\n■ 研究核心發現：\n1. 前瞻性多中心隊列：研究於 2023 年 3 月至 2024 年 12 月間共前瞻性納入 271 名非小細胞肺癌患者，患者中位年齡為 69 歲；其中肺腺癌（Adenocarcinoma）佔絕大多數（234/271 例，約 86.3%）。\n2. 深度基因體定序：全數檢體採用 TruSight Oncology 500（TSO500）檢測平台，一次性全面剖析 523 個癌症相關基因之突變狀態、腫瘤突變負荷（Tumor Mutational Burden, TMB）以及微衛星不穩定性（Microsatellite Instability, MSI）。\n3. 病理與免疫標記整合：在 234 例肺腺癌隊列中，共有 140 例具備完整的 IASLC 組織學亞型分級資料，並於 229 例腫瘤中完成 PD-L1 免疫表現量評估，建構出橫跨微觀病理結構、驅動基因突變與免疫檢查點生物標記的三維真實世界資料庫。\n\n■ 臨床轉譯與研究展望：\nLANTERN 2 研究透過標準化 TSO500 大型基因面板與 IASLC 病理分型的結合，證明在真實世界臨床實踐中同步解析組織學分化等級、TMB 與 PD-L1 表現，能更精確描繪肺腺癌的分子異質性，優化標靶與免疫治療的個體化組合決策。\n\n■ 資料來源 (References)：\n1. Sassorossi C, De Paolis E, Dalfovo D, Cancellieri A, Carriero I, Campanella A, et al. LANTERN 2: inter relationship between PDL1 expression, gene mutations, and lung cancer histotype in a perspective real world population. Frontiers in oncology (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.3389/fonc.2026.1837047\n2. WCLC (世界肺癌大會 / IASLC) / JTO. LANTERN 2: inter relationship between PDL1 expression, gene mutations, and lung cancer histotype in a perspective real world population.. https://doi.org/10.3389/fonc.2026.1837047\n\n#非小細胞肺癌 #WCLC #IASLC #次世代定序 #PDL1",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "SABCS 二期視窗試驗",
-          "headline": "口服 SERD 藥物 Elacestrant\n用於停經前 ER+ 早期乳癌\n單藥達 29% 細胞週期停滯",
-          "subheadline": "SOLTI-2104-PREMIÈRE 試驗：解析術前單用或合併卵巢功能抑制之抗增殖效益",
-          "meta_badge": "研究設計：隨機機會之窗二期試驗 (Clin Cancer Res)",
-          "footer": "資料來源：Bellet et al. SABCS / Clinical cancer research : an offic"
+          "tag": "WCLC / IASLC 肺癌圖譜",
+          "headline": "前瞻性解析 271 例非小細胞肺癌\n串聯 IASLC 組織學亞型\n與 523 基因突變及 PD-L1 圖譜",
+          "subheadline": "LANTERN 2 多中心真實世界研究：整合 TSO500 全方位基因定序與免疫病理標記",
+          "meta_badge": "研究設計：前瞻性多中心真實世界觀察研究",
+          "footer": "資料來源：Sassorossi et al. WCLC / Frontiers in oncology (2026)"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "作用機制",
-          "headline": "口服 Elacestrant 如何在停經前\n高雌激素環境下阻斷腫瘤增殖？",
+          "tag": "多維度檢測",
+          "headline": "LANTERN 2 研究如何整合病理分型\n與高通量次世代基因體定序？",
           "points": [
-            "受體構型降解：Elacestrant 專一性結合雌激素受體 α（ERα），誘導受體構型改變並經由蛋白酶體途徑加速降解",
-            "抑制轉錄活性：徹底阻斷雌激素驅動的下游基因轉錄，使高度依賴荷爾蒙訊號的乳癌細胞停滯於 G1 細胞週期階段",
-            "評估卵巢抑制角色：透過對比單藥與合併 triptorelin（OFS），檢驗新型強效 SERD 是否能單獨克服停經前內生性雌激素競爭"
+            "基因面板：採用 TruSight Oncology 500 平台，全面檢測 523 個癌症相關基因之單核苷酸變異與重排",
+            "免疫指標：同步量化腫瘤突變負荷（TMB）、微衛星不穩定性（MSI）以及免疫組織化學 PD-L1 表現量",
+            "病理分級：依據國際肺癌研究協會（IASLC）標準，對肺腺癌進行細部組織學亞型與分化特徵分類"
           ],
-          "footer": "資料來源：Bellet et al. SABCS / Clinical cancer research : an offic"
+          "footer": "資料來源：Sassorossi et al. WCLC / Frontiers in oncology (2026)"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "臨床數據",
-          "headline": "SOLTI-2104-PREMIÈRE 試驗\n30 天術前治療 Ki67 抑制數據",
+          "tag": "隊列數據",
+          "headline": "涵蓋 271 名非小細胞肺癌患者\n之真實世界臨床與病理分布特徵",
           "points": [
-            "精準分層入組：納入 49 名 Ki67 介於 10-35% 的停經前 ER+/HER2- 早期乳癌患者，依 PAM50 分子亞型進行隨機分層",
-            "嚴格終點定義：主要終點為治療 30 天後腫瘤組織達到「完全細胞週期停滯（CCCA）」，即中央評估之 Ki67 降至 2.7% 以下",
-            "兩組療效相當：在 47 名可評估患者中，Elacestrant 單藥組 CCCA 率達 29%（95% CI 11-52%），合併 OFS 組為 27%（95% CI 12-48%）"
+            "收案結構：2023 至 2024 年間前瞻性納入 271 名 NSCLC 患者，隊列中位年齡為 69 歲",
+            "腺癌佔比：肺腺癌佔全體收案之大宗，共計 234 例（86.3%），反映真實世界非小細胞肺癌之主流組織型態",
+            "評估完整度：於 229 例腫瘤完成 PD-L1 定量評估，並於 140 例肺腺癌建立完整 IASLC 組織亞型對照"
           ],
-          "footer": "資料來源：Bellet et al. SABCS / Clinical cancer research : an offic"
+          "footer": "資料來源：Sassorossi et al. WCLC / Frontiers in oncology (2026)"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "臨床轉譯意義",
-          "headline": "展現停經前單藥抗增殖潛力\n挑戰傳統強制卵巢抑制典範",
-          "summary": "SOLTI-2104-PREMIÈRE 機會之窗試驗顯示，口服 SERD 藥物 elacestrant 在停經前 ER+/HER2- 早期乳癌患者中，單藥治療 30 天即可誘導 29% 患者達到完全細胞週期停滯，且短期抗增殖效果與合併 triptorelin 卵巢抑制相當。",
-          "cta": "後續觀察：長期給藥下之內生性雌二醇反饋變化、PAM50 基因表現譜轉變與停經前輔助治療三期試驗設計",
-          "footer": "資料來源：Bellet et al. SABCS / Clinical cancer research : an offic"
+          "headline": "打破傳統病理與分子檢測壁壘\n建立肺癌三維生物標記分層模型",
+          "summary": "LANTERN 2 研究展示了在真實世界臨床環境中，將 IASLC 形態學分類與 523 基因 CGP 定序、TMB 及 PD-L1 進行前瞻性整合的可行性。此多維度關聯圖譜有助於揭示特定組織學亞型背後的驅動突變與免疫微環境偏好。",
+          "cta": "後續觀察：不同 IASLC 肺腺癌組織亞型中特定共突變基因對一線免疫聯合標靶療效之預測力",
+          "footer": "資料來源：Sassorossi et al. WCLC / Frontiers in oncology (2026)"
         }
       ]
     }

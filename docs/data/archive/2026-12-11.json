@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T20:24:26.440430+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "局部降階治療",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1200/JCO-26-02543",
+      "original_title": "Omission of Surgery in Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer With Clinical Complete Response After Primary Systemic Therapy: The Single-Arm Confirmatory Trial JCOG1806 (AMATERAS-BC).",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【ASCO / JCO 臨床驗證：早期 HER2 陽性乳癌達臨床完全緩解後省略手術之精準治療策略（JCOG1806 / AMATERAS-BC）】\n發表於美國臨床腫瘤學會（ASCO）官方旗艦期刊《Journal of Clinical Oncology》（JCO）的多中心單臂確效性臨床試驗 JCOG1806（AMATERAS-BC），針對年齡 20 至 74 歲、臨床分期為 cT1-2N0M0 之早期第二型人類表皮生長因子受體（HER2）陽性乳癌患者，深入評估接受初級全身性治療（Primary Systemic Therapy, PST，即化學治療合併抗 HER2 標靶治療）達到臨床完全緩解（Clinical Complete Response, cCR）後，省略乳房與腋下淋巴結手術之有效性與安全性。\n\n■ 研究核心發現：\n1. 嚴格緩解判定：cCR 需透過理學檢查與乳房影像學評估；針對荷爾蒙受體（HR）陰性且影像疑似殘留病灶者進行粗針切片，而 HR 陽性患者則全面強制執行穿刺切片以確認病理上無殘存腫瘤。\n2. 局部替代策略：確認達成 cCR 的受試者完全省略乳房切除與腋下淋巴結手術，直接轉入全乳放射線治療（Whole-Breast Radiotherapy）並於腫瘤床追加劑量（Tumor Bed Boost），同時持續完成抗 HER2 標靶維持治療。\n3. 預設療效終點：全試驗共登錄 353 名患者，其中 342 名符合資格、195 名達成試驗定義之 cCR；主要評估終點設定為 3 年無遠端轉移存活率（3-year Distant Metastasis-Free Survival, DMFS），並以 93.0% 作為預設臨床療效門檻。\n\n■ 臨床轉譯與研究展望：\n此項試驗為早期高反應性 HER2 陽性乳癌提供了去手術化（De-escalation of Surgery）的嚴謹臨床框架，顯示在嚴密影像與穿刺切片篩選下，放療合併標靶維持有望取代傳統外科切除，大幅降低手術相關併發症並保留器官完整性。\n\n■ 資料來源 (References)：\n1. Shigematsu H, Fujisawa T, Kajikawa R, Hara F, Yoshimura M, Shikama N, et al. Omission of Surgery in Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer With Clinical Complete Response After Primary Systemic Therapy: The Single-Arm Confirmatory Trial JCOG1806 (AMATERAS-BC). Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-02543\n2. ASCO (美國臨床腫瘤學會) / JCO. Omission of Surgery in Early Human Epidermal Growth Factor Receptor 2-Positive Breast Cancer With Clinical Complete Response After Primary Systemic Therapy: The Single-Arm Confirmatory Trial JCOG1806 (AMATERAS-BC).. https://doi.org/10.1200/JCO-26-02543\n\n#HER2陽性乳癌 #JCOG1806 #ASCO #降階治療 #臨床完全緩解",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO 臨床試驗更新",
+          "headline": "早期 HER2 陽性乳癌\n術前標靶達完全緩解後\n省略乳房與腋下手術驗證",
+          "subheadline": "JCOG1806 (AMATERAS-BC) 多中心單臂確效性臨床試驗設計與降階局部治療解析",
+          "meta_badge": "研究設計：多中心單臂確效性臨床試驗",
+          "footer": "資料來源：Shigematsu et al. ASCO / Journal of clinical oncology : o"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "篩選與介入",
+          "headline": "如何精準界定臨床完全緩解\n以安全執行去手術化治療策略？",
+          "points": [
+            "研究族群：納入 20 至 74 歲 cT1-2N0M0 早期 HER2 陽性乳癌患者，先給予化療合併抗 HER2 標靶",
+            "分層切片：HR 陰性僅於影像疑似殘留時切片；HR 陽性患者則強制執行粗針穿刺切片確認無殘存癌細胞",
+            "放療替代：達成 cCR 者省略乳房與腋下手術，改以全乳放療加腫瘤床追加劑量並延續抗 HER2 治療"
+          ],
+          "footer": "資料來源：Shigematsu et al. ASCO / Journal of clinical oncology : o"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "JCOG1806 試驗收案規模\n與主要存活終點設定標準",
+          "points": [
+            "收案規模：試驗共登錄 353 名患者，其中 342 名符合納入試驗標準並接受初級全身性標靶化療",
+            "達標比例：在 342 名合格受試者中，共有 195 名成功達到試驗方案嚴格定義之臨床完全緩解",
+            "主要終點：以 3 年無遠端轉移存活率（DMFS）作為核心指標，預設確效門檻值定為 93.0%"
+          ],
+          "footer": "資料來源：Shigematsu et al. ASCO / Journal of clinical oncology : o"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從全面外科切除邁向\n高敏感亞群之精準局部免手術",
+          "summary": "JCOG1806 試驗建立了一套依賴荷爾蒙受體狀態分層的嚴格 cCR 驗證標準。對於抗 HER2 療法高度敏感的早期乳癌患者，透過影像學與強制性穿刺切片雙重把關，為臨床上以精準放療取代外科手術的降階治療模式奠定重要實證基礎。",
+          "cta": "後續觀察：追蹤 195 名省略手術患者之長期局部區域復發率與 5 年整體存活期數據",
+          "footer": "資料來源：Shigematsu et al. ASCO / Journal of clinical oncology : o"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "核醫診療一體",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1158/1078-0432.CCR-26-2518",
+      "original_title": "A MET-Targeted Variable New Antigen Receptor Theranostic for Non-Small Cell Lung Cancer.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【AACR / CCR 前瞻研發：靶向 MET 受體之鯊魚源單域抗體（VNAR）核醫診療一體化平台於非小細胞肺癌之應用】\n發表於美國癌症研究協會（AACR）旗下期刊《Clinical Cancer Research》的轉譯醫學研究，針對具有 MET 受體酪胺酸激酶（Receptor Tyrosine Kinase MET）表現與調控異常之高侵襲性非小細胞肺癌（NSCLC），開發出結合分子影像定量與靶向放射治療的「診療一體化（Theranostics）」創新平台。目前臨床上尚無核准用於 NSCLC 的放射藥物，且缺乏能精準定量全身 MET 表現的伴隨式診斷工具，本研究成功突破此雙重臨床瓶頸。\n\n■ 核心作用機制：\n1. 鯊魚源單域抗體：研究團隊以 MET 胞外結構域（Extracellular Domain）免疫護士鯊（Ginglymostoma cirratum），篩選出高親和力之單域可變新抗原受體（Variable New Antigen Receptor, VNAR），命名為 vMET1。\n2. 雙價融合蛋白工程：將先導分子 vMET1 嫁接至人類免疫球蛋白 Fc 結構域上，建構出具備雙價結合能力與理想藥物動力學半衰期的融合蛋白（vMET1-Fc）。\n3. 雙核種診療轉換：透過標記正子發射核種鋯-89（[89Zr]Zr-vMET1-Fc）作為高靈敏度正子斷層造影（PET）探針以定量腫瘤 MET 表現；並轉換標記β射線治療核種鎦-177（[177Lu]Lu-vMET1-Fc）進行靶向放射配體治療，於 MET 異常 NSCLC 臨床前模型與非人靈長類動物中驗證其生物分布與抗腫瘤活性。\n\n■ 臨床轉譯與研究展望：\n此項研究首創以鯊魚源 VNAR 工程化抗體作為肺癌放射診療載體，不僅能無創篩選高表現 MET 之受惠族群，更為標靶藥物產生抗藥性後的 MET 變異型肺癌提供全新的核醫精準放射打擊手段。\n\n■ 資料來源 (References)：\n1. Minne RL, West JL, Luo NY, Nickel KP, Gunaratne GS, Ott KL, et al. A MET-Targeted Variable New Antigen Receptor Theranostic for Non-Small Cell Lung Cancer. Clinical cancer research : an official journal of the American Association for Cancer Research (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/1078-0432.CCR-26-2518\n2. AACR (美國癌症研究協會) / Cancer Discovery. A MET-Targeted Variable New Antigen Receptor Theranostic for Non-Small Cell Lung Cancer.. https://doi.org/10.1158/1078-0432.CCR-26-2518\n\n#非小細胞肺癌 #MET突變 #核醫診療一體 #AACR #單域抗體",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 轉譯醫學突破",
+          "headline": "靶向 MET 鯊魚單域抗體\n開創非小細胞肺癌\n核醫影像與放射診療一體平台",
+          "subheadline": "vMET1-Fc 融合蛋白結合 [89Zr] 正子造影與 [177Lu] 靶向放射治療之臨床前驗證",
+          "meta_badge": "研究焦點：MET 變異非小細胞肺癌放射診療",
+          "footer": "資料來源：Minne et al. AACR / Clinical cancer research : an officia"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子工程",
+          "headline": "鯊魚源可變新抗原受體（VNAR）\n如何轉化為雙效核醫診療載體？",
+          "points": [
+            "免疫篩選：以 MET 胞外結構域免疫護士鯊，分離出具備極小分子量與高穿透力之單域抗體 vMET1",
+            "結構嫁接：將 vMET1 融合至人類 Fc 結構域形成雙價蛋白 vMET1-Fc，優化體內循環穩定度與親和力",
+            "核種置換：同源載體分別螯合診斷型核種 [89Zr] 與治療型核種 [177Lu]，實現精準定位與放射殺傷"
+          ],
+          "footer": "資料來源：Minne et al. AACR / Clinical cancer research : an officia"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "突破肺癌缺乏核醫藥物困境\n並完成非人靈長類生物分布評估",
+          "points": [
+            "無創定量：[89Zr]Zr-vMET1-Fc 解決過往缺乏診斷試劑以量化全身病灶 MET 表現量之分層難題",
+            "靶向放療：[177Lu]Lu-vMET1-Fc 在 MET 異常之非小細胞肺癌臨床前模型中展現特異性放射抑瘤活性",
+            "跨物種驗證：研究團隊同步完成非人靈長類動物實驗，確立該融合蛋白於大型動物體內的安全性與代謝特徵"
+          ],
+          "footer": "資料來源：Minne et al. AACR / Clinical cancer research : an officia"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "填補肺癌核醫放射配體空白\n克服傳統 MET 標靶治療抗藥性",
+          "summary": "針對 MET 訊號異常的晚期非小細胞肺癌，傳統小分子抑制劑容易面臨後天抗藥性。本研究利用獨特的鯊魚源單域抗體平台（vMET1-Fc），成功將正子影像生物標記分層與鎦-177 靶向放射治療合而為一，為實體腫瘤放射藥物開發開拓全新結構範式。",
+          "cta": "後續觀察：vMET1-Fc 平台進入人體一期臨床試驗之劑量限制毒性與病灶攝取標準化數值",
+          "footer": "資料來源：Minne et al. AACR / Clinical cancer research : an officia"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "免疫抗藥分型",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1016/j.ejca.2026.118209",
+      "original_title": "Recurrence timing after adjuvant anti-PD-1 therapy in melanoma by SITC criteria: Prognostic impact in a real-world multicenter study.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【SITC 標準真實世界驗證：黑色素瘤術後輔助抗 PD-1 治療之早期復發（原發性抗藥）顯著惡化整體存活期】\n這項涵蓋西班牙多中心的真實世界回溯性研究，針對第 IIB 至 IV 期完全切除後接受輔助性抗程序性細胞死亡蛋白-1（Anti-PD-1）免疫治療卻發生復發的黑色素瘤患者，驗證了癌症免疫治療學會（SITC）所定義之「早期復發／原發性抗藥（Early Relapse / Primary Resistance，即治療期間或完成治療後 12 週內復發）」對患者長期預後的臨床影響。\n\n■ 研究核心發現：\n1. 早期復發臨床特徵：在納入分析的 122 名復發患者中，高達 70 名（57%）屬於 SITC 定義之早期復發，且 51% 帶有 BRAF V600 突變；早期復發族群年齡顯著較長（中位數 62 歲 vs 54 歲）、更常發生肝臟轉移（17% vs 4%）以及同步局部區域合併遠端復發（29% vs 8%）。\n2. 整體存活期顯著縮短：儘管一線復發後的中位無惡化存活期（PFS）均為 8.0 個月且無組間差異，但早期復發組的中位整體存活期（OS）顯著短於晚期復發組（全體隊列：17.5 個月 vs 41.0 個月，p = 0.05）。\n3. 遠端轉移與再挑戰風險：在遠端或無法切除之復發亞群（n = 110）中，早期復發者的中位 OS 僅 16.0 個月，遠低於晚期復發者的 36.4 個月（風險比 HR 3.06，95% CI 1.62-5.77）；而在接受抗 PD-1 再次治療（Retreatment，n = 39）的亞群中，早期復發者的中位 OS 亦顯著較差（28.4 個月 vs 51.4 個月）。\n\n■ 臨床轉譯與研究展望：\n本研究證實 SITC 的 12 週復發時間切點能有效識別出具有高侵襲性轉移特徵（如肝轉移）且對免疫再挑戰反應不佳的原發性抗藥黑色素瘤患者，支持將 SITC 抗藥分型納入二線臨床試驗分層標準。\n\n■ 資料來源 (References)：\n1. Martinez-Recio S, Molina-Pérez MA, Muñoz-Couselo E, Sevillano-Tripero AR, Aya F, Arance A, et al. Recurrence timing after adjuvant anti-PD-1 therapy in melanoma by SITC criteria: Prognostic impact in a real-world multicenter study. European journal of cancer (Oxford, England : 1990) (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1016/j.ejca.2026.118209\n2. SITC (癌症免疫治療學會) / JITC. Recurrence timing after adjuvant anti-PD-1 therapy in melanoma by SITC criteria: Prognostic impact in a real-world multicenter study.. https://doi.org/10.1016/j.ejca.2026.118209\n\n#黑色素瘤 #SITC #免疫抗藥性 #PD1抑制劑 #術後輔助治療",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SITC 抗藥標準臨床驗證",
+          "headline": "黑色素瘤術後免疫輔助治療\n停藥 12 週內早期復發者\n整體存活期縮短超過五成",
+          "subheadline": "依循 SITC 原發性抗藥標準評估抗 PD-1 輔助治療失敗後之轉移特徵與預後影響",
+          "meta_badge": "研究設計：西班牙多中心真實世界回溯研究",
+          "footer": "資料來源：Martinez-Recio et al. SITC / European journal of cancer ("
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "抗藥表型",
+          "headline": "符合 SITC 早期復發定義之患者\n具備哪些高風險臨床與轉移特徵？",
+          "points": [
+            "時間切點：SITC 將治療期間或結束後 12 週內復發定義為原發性抗藥，佔全體復發隊列達 57%",
+            "肝臟轉移：早期復發組發生肝臟轉移的比例高達 17%，顯著高於晚期復發組的 4%，且年齡層偏高",
+            "同步復發：高達 29% 早期復發者呈現局部區域與遠端同步復發（晚期復發組僅 8%），疾病負荷極高"
+          ],
+          "footer": "資料來源：Martinez-Recio et al. SITC / European journal of cancer ("
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "存活數據",
+          "headline": "校正 BRAF 狀態與轉移負荷後\n早期復發對各亞群存活期之衝擊",
+          "points": [
+            "全體存活：早期復發組中位整體存活期（OS）僅 17.5 個月，顯著劣於晚期復發組的 41.0 個月",
+            "遠端轉移：於無法切除或遠端轉移亞群（n=110），早期復發死亡風險激增逾三倍（HR 3.06）",
+            "免疫再挑戰：於再度接受抗 PD-1 治療亞群（n=39），早期復發組中位 OS 為 28.4 個月（對照組 51.4 個月）"
+          ],
+          "footer": "資料來源：Martinez-Recio et al. SITC / European journal of cancer ("
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "確立 SITC 12 週抗藥分界點\n指導免疫失敗後之二線精準換藥",
+          "summary": "這項多中心研究證實，依據 SITC 標準定義的術後抗 PD-1 早期復發，代表著內在生物學高度惡性且易伴隨肝轉移的原發性抗藥表型。由於此族群對單純抗 PD-1 再挑戰的長期存活獲益有限，臨床試驗設計應據此進行嚴格預後分層。",
+          "cta": "後續觀察：原發性抗藥亞群轉用雙重免疫檢查點抑制劑或 BRAF/MEK 標靶之存活表現",
+          "footer": "資料來源：Martinez-Recio et al. SITC / European journal of cancer ("
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "骨髓免疫代謝",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-017622",
+      "original_title": "Separating metabolic signaling from complement protection in CD55-directed cancer immunotherapy.",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【SITC / JITC 機制剖析：解耦 CD55 介導之骨髓源性抑制細胞（MDSC）糖原代謝訊號與補體保護功能】\n發表於癌症免疫治療學會（SITC）官方期刊《Journal for Immunotherapy of Cancer》（JITC）的深度機制評論，探討補體調節蛋白 CD55（又稱衰變加速因子）如何透過與肝糖原磷酸化酶（Liver Glycogen Phosphorylase, PYGL）的潛在交互作用，重編程骨髓源性抑制細胞（Myeloid-Derived Suppressor Cells, MDSCs）之代謝途徑並驅動腫瘤免疫逃脫。文章系統性提出將此機制轉譯為安全癌症免疫療法的關鍵實驗驗證藍圖。\n\n■ 核心作用機制：\n1. 跨膜拓撲學難題：CD55 為一種透過糖基磷脂醯肌醇（GPI）錨定於細胞膜外葉的胞外蛋白，要釐清其如何跨越脂質雙層直接接觸位於細胞質內的代謝酵素 PYGL，必須依賴次細胞區室高解析定位（Compartment-Resolved Localization）與受控鄰近標記分析（Controlled Proximity Assays）。\n2. 代謝通量與因果驗證：為區分基因敲除或藥物介入是直接阻斷糖原動員（Glycogen Mobilization），抑或僅改變受質可用性（Substrate Availability），需結合生理性功能拯救實驗（Physiological Rescue）與穩定同位素代謝流追蹤（Isotope Tracing）。\n3. 功能分離變異體設計：由於 CD55 在正常組織中扮演保護宿主細胞免受自體補體系統攻擊的重要角色，開發「功能分離變異體（Separation-of-Function Variants）」以獨立阻斷 CD55-PYGL 免疫抑制代謝訊號、同時完整保留其補體調節活性，是避免全身性補體毒性之核心關鍵。\n\n■ 臨床轉譯與研究展望：\n針對近期報導能干擾 CD55-PYGL 結合的小分子化合物番茄鹼（Tomatidine），未來必須嚴格驗證其直接結合靶點與細胞內靶點接合度（Cellular Target Engagement），方能引導新一代高選擇性 MDSC 代謝免疫檢查點抑制劑的臨床開發。\n\n■ 資料來源 (References)：\n1. Chen Z, Tan J, Peng X. Separating metabolic signaling from complement protection in CD55-directed cancer immunotherapy. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-017622\n2. SITC (癌症免疫治療學會) / JITC. Separating metabolic signaling from complement protection in CD55-directed cancer immunotherapy.. https://doi.org/10.1136/jitc-2026-017622\n\n#SITC #骨髓源性抑制細胞 #腫瘤免疫代謝 #CD55 #免疫逃脫",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SITC 免疫代謝機制解析",
+          "headline": "解耦 CD55 糖原代謝訊號\n與正常細胞補體保護功能\n精準逆轉骨髓免疫抑制微環境",
+          "subheadline": "剖析 GPI 錨定蛋白 CD55 與胞質酵素 PYGL 交互作用於 MDSC 免疫逃脫之轉譯關鍵",
+          "meta_badge": "研究焦點：MDSC 代謝重編程與靶向免疫治療",
+          "footer": "資料來源：Chen et al. SITC / Journal for immunotherapy of cancer (2"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "胞外 GPI 錨定之 CD55 蛋白\n如何調控胞質內 PYGL 糖原代謝？",
+          "points": [
+            "膜拓撲學：解析胞外 GPI 錨定之 CD55 如何跨膜接觸胞質內肝糖原磷酸化酶（PYGL）之空間機制",
+            "代謝追蹤：運用次細胞區室定位、鄰近標記與同位素追蹤，確立糖原分解直接驅動 MDSC 免疫抑制",
+            "靶點確效：針對候選抑制劑番茄鹼（Tomatidine），需驗證其直接結合靶點與細胞內真實接合效率"
+          ],
+          "footer": "資料來源：Chen et al. SITC / Journal for immunotherapy of cancer (2"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "轉譯策略",
+          "headline": "如何避免靶向 CD55 引發溶血毒性\n並實現高選擇性免疫代謝重塑？",
+          "points": [
+            "功能解耦：建構功能分離突變體，在阻斷 PYGL 代謝訊號的同時，完整保留 CD55 抑制補體活化之功能",
+            "生理拯救：區分糖原動員受阻與受質耗竭之差異，透過生理條件救援實驗確立代謝抑制之因果關係",
+            "安全視窗：選擇性切斷腫瘤微環境中 MDSC 的免疫抑制代謝鏈，避免全身性補體過度激活導致正常組織損傷"
+          ],
+          "footer": "資料來源：Chen et al. SITC / Journal for immunotherapy of cancer (2"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從廣譜表面抗體阻斷邁向\n次細胞拓撲與功能解耦之精準免疫",
+          "summary": "靶向兼具正常生理保護功能與腫瘤免疫抑制雙重角色的表面分子（如 CD55），常因脫靶毒性而受限。本研究確立了透過解析膜拓撲結構與設計功能分離變異體的嚴謹實驗標準，為選擇性瓦解 MDSC 糖原代謝防線而不傷及宿主補體穩態指明方向。",
+          "cta": "後續觀察：具備補體保護保留特性之選擇性 CD55-PYGL 蛋白交互作用小分子抑制劑研發",
+          "footer": "資料來源：Chen et al. SITC / Journal for immunotherapy of cancer (2"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "肺癌分子圖譜",
+      "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+      "source_url": "https://doi.org/10.3389/fonc.2026.1837047",
+      "original_title": "LANTERN 2: inter relationship between PDL1 expression, gene mutations, and lung cancer histotype in a perspective real world population.",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【WCLC / IASLC 實證關聯：LANTERN 2 前瞻性真實世界研究揭示非小細胞肺癌組織學亞型、PD-L1 與 523 基因突變圖譜之交互關係】\n這項源自 LANTERN 計畫的前瞻性多中心觀察研究（LANTERN 2），針對非小細胞肺癌（NSCLC）患者整合了國際肺癌研究協會（IASLC）組織病理學亞型分類、免疫組織化學染色（PD-L1 表現量）以及次世代全方位基因體分析（Comprehensive Genomic Profiling, CGP），旨在釐清腫瘤突變特徵與組織學表型之間的深層生物學關聯。\n\n■ 研究核心發現：\n1. 前瞻性多中心隊列：研究於 2023 年 3 月至 2024 年 12 月間共前瞻性納入 271 名非小細胞肺癌患者，患者中位年齡為 69 歲；其中肺腺癌（Adenocarcinoma）佔絕大多數（234/271 例，約 86.3%）。\n2. 深度基因體定序：全數檢體採用 TruSight Oncology 500（TSO500）檢測平台，一次性全面剖析 523 個癌症相關基因之突變狀態、腫瘤突變負荷（Tumor Mutational Burden, TMB）以及微衛星不穩定性（Microsatellite Instability, MSI）。\n3. 病理與免疫標記整合：在 234 例肺腺癌隊列中，共有 140 例具備完整的 IASLC 組織學亞型分級資料，並於 229 例腫瘤中完成 PD-L1 免疫表現量評估，建構出橫跨微觀病理結構、驅動基因突變與免疫檢查點生物標記的三維真實世界資料庫。\n\n■ 臨床轉譯與研究展望：\nLANTERN 2 研究透過標準化 TSO500 大型基因面板與 IASLC 病理分型的結合，證明在真實世界臨床實踐中同步解析組織學分化等級、TMB 與 PD-L1 表現，能更精確描繪肺腺癌的分子異質性，優化標靶與免疫治療的個體化組合決策。\n\n■ 資料來源 (References)：\n1. Sassorossi C, De Paolis E, Dalfovo D, Cancellieri A, Carriero I, Campanella A, et al. LANTERN 2: inter relationship between PDL1 expression, gene mutations, and lung cancer histotype in a perspective real world population. Frontiers in oncology (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.3389/fonc.2026.1837047\n2. WCLC (世界肺癌大會 / IASLC) / JTO. LANTERN 2: inter relationship between PDL1 expression, gene mutations, and lung cancer histotype in a perspective real world population.. https://doi.org/10.3389/fonc.2026.1837047\n\n#非小細胞肺癌 #WCLC #IASLC #次世代定序 #PDL1",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "WCLC / IASLC 肺癌圖譜",
+          "headline": "前瞻性解析 271 例非小細胞肺癌\n串聯 IASLC 組織學亞型\n與 523 基因突變及 PD-L1 圖譜",
+          "subheadline": "LANTERN 2 多中心真實世界研究：整合 TSO500 全方位基因定序與免疫病理標記",
+          "meta_badge": "研究設計：前瞻性多中心真實世界觀察研究",
+          "footer": "資料來源：Sassorossi et al. WCLC / Frontiers in oncology (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "多維度檢測",
+          "headline": "LANTERN 2 研究如何整合病理分型\n與高通量次世代基因體定序？",
+          "points": [
+            "基因面板：採用 TruSight Oncology 500 平台，全面檢測 523 個癌症相關基因之單核苷酸變異與重排",
+            "免疫指標：同步量化腫瘤突變負荷（TMB）、微衛星不穩定性（MSI）以及免疫組織化學 PD-L1 表現量",
+            "病理分級：依據國際肺癌研究協會（IASLC）標準，對肺腺癌進行細部組織學亞型與分化特徵分類"
+          ],
+          "footer": "資料來源：Sassorossi et al. WCLC / Frontiers in oncology (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "隊列數據",
+          "headline": "涵蓋 271 名非小細胞肺癌患者\n之真實世界臨床與病理分布特徵",
+          "points": [
+            "收案結構：2023 至 2024 年間前瞻性納入 271 名 NSCLC 患者，隊列中位年齡為 69 歲",
+            "腺癌佔比：肺腺癌佔全體收案之大宗，共計 234 例（86.3%），反映真實世界非小細胞肺癌之主流組織型態",
+            "評估完整度：於 229 例腫瘤完成 PD-L1 定量評估，並於 140 例肺腺癌建立完整 IASLC 組織亞型對照"
+          ],
+          "footer": "資料來源：Sassorossi et al. WCLC / Frontiers in oncology (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "打破傳統病理與分子檢測壁壘\n建立肺癌三維生物標記分層模型",
+          "summary": "LANTERN 2 研究展示了在真實世界臨床環境中，將 IASLC 形態學分類與 523 基因 CGP 定序、TMB 及 PD-L1 進行前瞻性整合的可行性。此多維度關聯圖譜有助於揭示特定組織學亞型背後的驅動突變與免疫微環境偏好。",
+          "cta": "後續觀察：不同 IASLC 肺腺癌組織亞型中特定共突變基因對一線免疫聯合標靶療效之預測力",
+          "footer": "資料來源：Sassorossi et al. WCLC / Frontiers in oncology (2026)"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
