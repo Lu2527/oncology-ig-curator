@@ -719,6 +719,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-12",
+      "post_id": "post-4",
+      "picked_at": "2026-12-13T07:05:36.610Z",
+      "issue": null,
+      "post": {
+        "id": "post-4",
+        "category": "肺癌免疫治療",
+        "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+        "source_url": "https://doi.org/10.1016/j.jtho.2026.106256",
+        "original_title": "First-Line Pembrolizumab Plus Chemotherapy in Metastatic Non‒Small-Cell Lung Cancer: 8-Year Survival Outcomes in the Phase 3 KEYNOTE-189 and KEYNOTE-407 Studies.",
+        "theme_color": "#B45309",
+        "accent_color": "#F59E0B",
+        "caption": "【WCLC / JTO 重磅更新：第一線 Pembrolizumab 合併化療於轉移性非小細胞肺癌之 8 年長期存活數據（KEYNOTE-189 與 KEYNOTE-407）】\n\n發表於世界肺癌大會（WCLC / IASLC）官方旗艦期刊《Journal of Thoracic Oncology》（JTO）之研究，公布第三期臨床試驗 KEYNOTE-189（非鱗狀非小細胞肺癌）與 KEYNOTE-407（鱗狀非小細胞肺癌）長達 8 年以上中位追蹤期的長期存活結果。這兩項關鍵試驗奠定了無驅動基因突變之轉移性非小細胞肺癌（NSCLC）第一線 PD-1 免疫檢查點抑制劑合併化學治療的標準地位，本次透過延伸試驗 KEYNOTE-587 追蹤評估其超長期整體存活期（OS）與肺癌特異性存活期（LCSS）。\n\n■ 研究設計與長期追蹤數據：\n1. 雙試驗研究架構：納入未曾接受治療的轉移性非鱗狀（KEYNOTE-189，共 616 人）與鱗狀（KEYNOTE-407，共 559 人）NSCLC 患者，隨機分派接受最多 35 個週期（約 2 年）的 Pembrolizumab（200 mg Q3W）或安慰劑合併標準化療。\n2. 延伸世代轉移率：在完成主試驗後，KEYNOTE-189 免疫聯合組有 44 人（7.1%）、單純化療組有 12 人（1.9%）轉入 KEYNOTE-587 長期延伸試驗；KEYNOTE-407 則分別有 34 人（6.1%）與 15 人（2.7%）轉入持續追蹤。\n3. 多維度存活終點：研究除了評估主要終點整體存活期（OS）與次要終點修正後無惡化存活期（modified PFS）外，更納入事後分析（Post hoc）之肺癌特異性存活期（LCSS），並允許符合條件之惡化患者接受第二療程的 Pembrolizumab 治療。\n\n■ 臨床轉譯與研究展望：\n在免疫治療問世前，轉移性非小細胞肺癌的 5 年以上長期存活率極低。KEYNOTE-189 與 KEYNOTE-407 的 8 年追蹤數據證實，不論組織學型態為非鱗狀或鱗狀，第一線完成 35 週期 Pembrolizumab 合併化療皆能讓特定比例患者獲得長達 8 年以上的持久疾病控制與生存獲益。\n\n■ 資料來源 (References)：\n1. Garassino MC, Paz-Ares L, Novello S, Gadgeel SM, Hu J, Sugawara S, et al. First-Line Pembrolizumab Plus Chemotherapy in Metastatic Non‒Small-Cell Lung Cancer: 8-Year Survival Outcomes in the Phase 3 KEYNOTE-189 and KEYNOTE-407 Studies. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.1016/j.jtho.2026.106256\n2. WCLC (世界肺癌大會 / IASLC) / JTO. First-Line Pembrolizumab Plus Chemotherapy in Metastatic Non‒Small-Cell Lung Cancer: 8-Year Survival Outcomes in the Phase 3 KEYNOTE-189 and KEYNOTE-407 Studies.. https://doi.org/10.1016/j.jtho.2026.106256\n\n#非小細胞肺癌 #免疫檢查點抑制劑 #Pembrolizumab #WCLC #長期存活率",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "WCLC 晚期肺癌數據",
+            "headline": "一線免疫合併化學治療\n轉移性非小細胞肺癌\n長達 8 年存活追蹤結果公布",
+            "footer": "資料來源：Garassino et al. WCLC / Journal of thoracic oncology : of",
+            "subheadline": "JTO 發表 KEYNOTE-189 與 KEYNOTE-407 延伸試驗長期存活與持久反應解析",
+            "meta_badge": "研究設計：第三期隨機對照臨床試驗 8 年追蹤"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "試驗設計",
+            "headline": "KEYNOTE-189 與 407 試驗\n如何評估超長期免疫記憶效益？",
+            "footer": "資料來源：Garassino et al. WCLC / Journal of thoracic oncology : of",
+            "points": [
+              "雙組織學覆蓋：分別針對非鱗狀（189 試驗）與鱗狀（407 試驗）轉移性 NSCLC 進行一線治療評估",
+              "固定週期給藥：患者接受上限 35 個週期之 Pembrolizumab 合併化療，符合條件者可接受第二療程",
+              "特異性存活分析：除整體存活期（OS）與無惡化存活期外，額外剖析肺癌特異性存活期（LCSS）"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "跨越 8 年中位追蹤時間\n兩大試驗長期延伸世代表現為何？",
+            "footer": "資料來源：Garassino et al. WCLC / Journal of thoracic oncology : of",
+            "points": [
+              "非鱗狀癌世代：KEYNOTE-189 共 616 名患者中，免疫聯合組 7.1%（44 人）轉入長期延伸追蹤",
+              "鱗狀肺癌世代：KEYNOTE-407 共 559 名患者中，免疫聯合組 6.1%（34 人）進入延伸試驗世代",
+              "組間顯著差異：免疫合併化療組進入 KEYNOTE-587 長期存活追蹤之比例為單純化療組的 2 至 3 倍以上"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "重塑晚期肺癌存活曲線\n實現長達八年持久免疫控制",
+            "footer": "資料來源：Garassino et al. WCLC / Journal of thoracic oncology : of",
+            "summary": "KEYNOTE-189 與 KEYNOTE-407 的 8 年追蹤報告提供了晚期肺癌一線免疫合併化療迄今最長期的三期臨床實證，證明 PD-1 阻斷劑協同化療誘導之抗腫瘤免疫記憶，能為晚期患者帶來持久的長期生存。",
+            "cta": "後續觀察：達 8 年無惡化存活患者之基線腫瘤微環境特徵與生物標記分層分析"
+          }
+        ]
+      }
     }
   ]
 }
