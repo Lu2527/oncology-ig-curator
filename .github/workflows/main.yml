@@ -1,9 +1,10 @@
-name: Daily Oncology IG Curator (08:00 AM Taiwan Time)
+name: Daily Oncology IG Curator (08:17 AM Taiwan Time)
 
 on:
   schedule:
-    # 每天 UTC 00:00 自動執行（對應台灣時間 Asia/Taipei 早上 08:00）
-    - cron: '0 0 * * *'
+    # 台灣時間 08:17 首次執行，11:43 補跑尚未產出的每日貼文。
+    - cron: '17 0 * * *'
+    - cron: '43 3 * * *'
   workflow_dispatch: # 支援在 GitHub 網頁上手動一鍵觸發測試
 
 permissions:
@@ -21,13 +22,29 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # 排程工作取得 runner 後才讀取 main，以涵蓋排隊期間已完成的更新。
+          ref: ${{ github.event_name == 'schedule' && github.ref || '' }}
+
+      - name: Check whether daily cards need an update
+        id: daily_update
+        run: |
+          today=$(TZ=Asia/Taipei date +%F)
+          if [[ "$GITHUB_EVENT_NAME" == schedule && -f "docs/data/archive/$today.json" ]]; then
+            echo "needed=false" >> "$GITHUB_OUTPUT"
+            echo "Daily cards for $today are already on main."
+          else
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Set up Python
+        if: steps.daily_update.outputs.needed == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Fetch Oncology News & Curate 5 Posts via Claude / Gemini
+        if: steps.daily_update.outputs.needed == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -35,16 +52,19 @@ jobs:
           python3 cloud_curate.py
 
       - name: Archive Today's Posts (for history browsing & weekly newsletter)
+        if: steps.daily_update.outputs.needed == 'true'
         run: |
           python3 archive_daily.py
 
       - name: Render 20 High-Res 1080x1350 PNG Carousel Cards
+        if: steps.daily_update.outputs.needed == 'true'
         run: |
           mkdir -p docs/cards
           osascript -l JavaScript render_cards.js docs/data/daily_posts.json docs/cards
           sips -Z 1350 docs/cards/*.png
 
       - name: Commit & Push Updated Cards and Data to GitHub Pages
+        if: steps.daily_update.outputs.needed == 'true'
         run: |
           git config user.name "Oncology IG Curator Bot"
           git config user.email "bot@users.noreply.github.com"
