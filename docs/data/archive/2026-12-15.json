@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T13:57:27.740680+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "遺傳腫瘤基因體",
+      "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+      "source_url": "https://doi.org/10.1016/j.jtho.2026.106322",
+      "original_title": "Inherited genetic risk factors in young-onset lung cancer.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【WCLC / JTO 研究更新：早發性肺癌之罕見生殖細胞系突變與 DNA 損傷修復路徑關聯】\n\n發表於國際肺癌研究協會（IASLC / WCLC）官方旗艦期刊《Journal of Thoracic Oncology (JTO)》之大規模跨聯盟基因體研究，針對 171 名早發性肺癌患者進行全基因體定序（Whole-Genome Sequencing, WGS），並整合六大肺癌研究聯盟之全外顯子定序（Whole-Exome Sequencing, WES）數據，最終納入 6,545 名歐洲遺傳血統患者（包含 186 名年齡小於 45 歲之早發性患者與 6,359 名年長患者）。研究系統性比對罕見致病性與疑似致病性（Pathogenic/Likely Pathogenic, P/LP）生殖細胞系變異及多基因風險評分（Polygenic Risk Scores, PRS），揭示早發性肺癌獨特之先天遺傳易感基礎。\n\n■ 研究核心發現：\n1. DNA 損傷修復基因負荷：在聚焦於 DNA 損傷修復（DNA Damage Response, DDR）基因集之分析中，早發性肺癌患者帶有罕見生殖細胞系 P/LP 變異之風險顯著高於年長患者（OR = 1.66, p = 0.007）。\n2. 范可尼貧血路徑與性別差異：遺傳富集訊號於范可尼貧血（Fanconi Anemia）修復路徑中最為顯著（OR = 1.96, p = 0.02），且在女性早發性肺癌族群中呈現高度關聯性（OR = 1.96, p = 0.01）。\n3. 特定致病基因鑑定：在單一 DDR 基因層級分析中，研究進一步鑑定出 BRIP1、ERCC6 與 MSH5 為早發性肺癌中主要富集之罕見生殖細胞系突變基因。\n\n■ 臨床轉譯與研究展望：\n此項研究證實先天性 DDR 與范可尼貧血路徑缺陷在 45 歲以下早發性肺癌致病機轉中扮演關鍵角色，為非傳統高風險族群之遺傳風險分層與合成致死標靶策略提供分子基因體學依據。\n\n■ 資料來源 (References)：\n1. Selvan ME, Gould Rothberg BE, Patel AA, Sang J, Horowitz A, Christiani DC, et al. Inherited genetic risk factors in young-onset lung cancer. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.1016/j.jtho.2026.106322\n2. WCLC (世界肺癌大會 / IASLC) / JTO. Inherited genetic risk factors in young-onset lung cancer.. https://doi.org/10.1016/j.jtho.2026.106322\n\n#早發性肺癌 #生殖細胞系突變 #DNA損傷修復 #WCLC #JTO #腫瘤基因體學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "WCLC 基因體研究",
+          "headline": "早發性肺癌患者帶有\n罕見 DDR 生殖系突變\n風險顯著提升 1.66 倍",
+          "subheadline": "整合逾六千例全基因體與外顯子定序解析 45 歲以下肺癌遺傳易感性",
+          "meta_badge": "研究焦點：JTO 早發性肺癌生殖細胞系變異分析",
+          "footer": "資料來源：Selvan et al. WCLC / Journal of thoracic oncology : offic"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "先天遺傳基因變異如何驅動\n45 歲以下早發性肺癌發生？",
+          "points": [
+            "基因體整合：結合 171 例全基因體定序與六大聯盟外顯子數據，納入 6,545 例患者進行比對",
+            "修復路徑缺陷：聚焦分析 DNA 損傷修復（DDR）基因集之罕見致病性與疑似致病性生殖系變異",
+            "關鍵基因鑑定：鎖定范可尼貧血路徑以及 BRIP1、ERCC6 與 MSH5 等特定基因組穩定性調控因子"
+          ],
+          "footer": "資料來源：Selvan et al. WCLC / Journal of thoracic oncology : offic"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "早發性與年長肺癌族群之\n生殖細胞系突變負荷量化比對",
+          "points": [
+            "DDR 突變負荷：小於 45 歲患者攜帶罕見 DDR 致病變異之勝算比達 1.66（p = 0.007）",
+            "范可尼貧血路徑：該路徑之罕見生殖系變異於早發性族群中顯著富集，勝算比達 1.96（p = 0.02）",
+            "女性族群風險：女性早發性患者帶有致病性 DDR 變異之風險顯著高於年長組（OR = 1.96, p = 0.01）"
+          ],
+          "footer": "資料來源：Selvan et al. WCLC / Journal of thoracic oncology : offic"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "釐清早發性肺癌遺傳圖譜\n推進高風險基因風險分層",
+          "summary": "本研究透過大規模基因體定序證實，45 歲以下早發性肺癌具有顯著的先天性 DNA 損傷修復（DDR）與范可尼貧血路徑遺傳易感基礎，特別是在女性族群以及 BRIP1、ERCC6、MSH5 基因變異上呈現高度富集，突破過往對年輕肺癌病因未知的限制。",
+          "cta": "後續觀察：非歐洲血統早發性肺癌世代之生殖系變異驗證與多基因風險評分整合效益",
+          "footer": "資料來源：Selvan et al. WCLC / Journal of thoracic oncology : offic"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "轉錄體分子分型",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1016/j.ctarc.2026.101581",
+      "original_title": "Transcriptomic profiling of molecular features of SMARCA4-mutant non-small cell lung cancer.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【AACR 研究解析：SMARCA4 突變型非小細胞肺癌之轉錄體特徵與含鉑化療預後分析】\n\n發表於《Cancer Treatment and Research Communications》（整合 AACR-GENIE 資料庫分析）之研究，針對高侵襲性且預後不良之 SMARCA4 突變型非小細胞肺癌（Non-Small Cell Lung Cancer, NSCLC）進行臨床預後與靶向轉錄體特徵剖析。研究團隊回溯性分析台北榮民總醫院收治之 18 名 SMARCA4 突變型 NSCLC 患者，並與美國癌症研究協會 AACR-GENIE 資料庫中 679 名患者進行對照，同時結合 NanoString nCounter IO360 平台與順鉑（Cisplatin）處理之 A549 異種移植腫瘤模型進行生物學驗證。\n\n■ 研究核心發現：\n1. 含鉑化療臨床預後：接受含鉑化學治療（Platinum-based Chemotherapy）之 SMARCA4 突變型 NSCLC 患者，其中位無惡化存活期（Median PFS）為 3.03 個月，中位整體存活期（Median OS）為 12.06 個月。\n2. 傾向評分匹配對照：在獨立之 AACR-GENIE 世代中，經由 1:1 傾向評分匹配（Propensity-Score Matching）校正臨床變數後，單獨 SMARCA4 突變狀態與整體存活期並無顯著獨立關聯。\n3. 靶向轉錄體與異種移植模型：透過 NanoString nCounter IO360 基因表現量測（比較 9 例突變型與 3 例野生型檢體）及公開轉錄體數據、順鉑處理之 A549 異種移植模型，系統性界定該亞型對含鉑化療疾病控制反應（穩定疾病或更佳）之分子特徵。\n\n■ 臨床轉譯與研究展望：\n本研究結合真實世界臨床數據、AACR-GENIE 跨國資料庫與腫瘤免疫微環境轉錄體分析，釐清 SMARCA4 突變型 NSCLC 在標準含鉑化療下之療效基準與潛在抗藥分子基礎。\n\n■ 資料來源 (References)：\n1. Shen CI, Lin CY, Tseng YR, Yeh YC, Chiang CL, Huang HC, et al. Transcriptomic profiling of molecular features of SMARCA4-mutant non-small cell lung cancer. Cancer treatment and research communications (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1016/j.ctarc.2026.101581\n2. AACR (美國癌症研究協會) / Cancer Discovery. Transcriptomic profiling of molecular features of SMARCA4-mutant non-small cell lung cancer.. https://doi.org/10.1016/j.ctarc.2026.101581\n\n#非小細胞肺癌 #SMARCA4突變 #轉錄體分析 #AACR #含鉑化療 #分子腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 資料庫研究",
+          "headline": "解析 SMARCA4 突變肺癌\n含鉑化療中位存活 12 個月\n與靶向轉錄體分子特徵",
+          "subheadline": "結合台北榮總臨床世代與 AACR-GENIE 資料庫探討高侵襲性肺癌亞型",
+          "meta_badge": "研究焦點：SMARCA4 突變型 NSCLC 預後與轉錄體剖析",
+          "footer": "資料來源：Shen et al. AACR / Cancer treatment and research communic"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "如何透過多維度轉錄體分析\n界定 SMARCA4 突變型肺癌？",
+          "points": [
+            "免疫腫瘤圖譜：運用 NanoString nCounter IO360 平台分析突變型與野生型腫瘤組織基因表現",
+            "化療反應分群：依據含鉑化療後是否達到疾病控制（穩定疾病或更佳），比對轉錄體分子差異",
+            "實驗模型驗證：整合公開轉錄體數據集與順鉑處理之 A549 異種移植腫瘤模型進行生物學特徵對照"
+          ],
+          "footer": "資料來源：Shen et al. AACR / Cancer treatment and research communic"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "真實世界臨床世代與\nAACR-GENIE 資料庫預後數據",
+          "points": [
+            "無惡化存活期：接受標準含鉑化療之 SMARCA4 突變型患者，中位無惡化存活期為 3.03 個月",
+            "整體存活數據：該臨床世代患者接受含鉑化學治療後，中位整體存活期（OS）達 12.06 個月",
+            "跨國世代匹配：與 AACR-GENIE 資料庫 679 例患者進行 1:1 傾向評分匹配，評估突變對存活之影響"
+          ],
+          "footer": "資料來源：Shen et al. AACR / Cancer treatment and research communic"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "建立高侵襲性亞型化療基準\n指引轉錄體導向治療策略",
+          "summary": "SMARCA4 突變型非小細胞肺癌臨床病程具高度侵襲性，本研究透過臨床回溯世代與 AACR-GENIE 資料庫確立其於含鉑化療下之存活基準（中位 PFS 3.03 個月、OS 12.06 個月），並藉由 IO360 轉錄體圖譜揭示影響化療疾病控制之分子特徵。",
+          "cta": "後續觀察：SMARCA4 突變亞型中與鉑類化療抗藥性相關之轉錄體生物標記前瞻性驗證",
+          "footer": "資料來源：Shen et al. AACR / Cancer treatment and research communic"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "數位病理生物標記",
+      "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+      "source_url": "https://doi.org/10.1016/j.jtho.2026.106302",
+      "original_title": "PD-L1 Blueprint AI: Validation of an AI-powered PD-L1 scoring algorithm agreement with the IASLC Blueprint Phase 2B study consensus.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【WCLC / JTO 數位病理驗證：AI 驅動之 PD-L1 判讀演算法與 IASLC Blueprint Phase 2B 專家共識一致性分析】\n\n發表於國際肺癌研究協會（IASLC / WCLC）官方期刊《Journal of Thoracic Oncology (JTO)》之數位病理驗證研究，旨在解決非小細胞肺癌（NSCLC）免疫檢查點抑制劑治療中，PD-L1 免疫組織化學染色（Immunohistochemistry, IHC）因不同試劑平台染色差異及病理醫師間/醫師內判讀變異所帶來的臨床挑戰。研究團隊採用 IASLC 主導之 PD-L1 Blueprint Phase 2B（BP2B）研究原始玻片，全面評估人工智慧判讀工具 AIM-PD-L1 與國際專家病理醫師視覺共識評分之一致性。\n\n■ 研究核心發現：\n1. 標準化數位玻片掃描：研究納入 BP2B 研究中 93 例原始 PD-L1 染色組織玻片，透過 Leica GT450 數位玻片掃描儀轉化為高解析度全玻片影像（Whole Slide Images, WSI）。\n2. 跨五大 IHC 檢測平台部署：將預先訓練完成之數位病理演算法 AIM-PD-L1，部署於涵蓋 22C3、28-8、SP142、SP263 與 73-10 等五種伴隨式或互補式 PD-L1 IHC 試劑染色之腫瘤切片影像。\n3. 腫瘤比例評分量化比對：由 AIM-PD-L1 自動量化計算腫瘤比例評分（Tumor Proportion Scores, TPS）與腫瘤細胞（Tumor Cell, TC）評分，並與 IASLC BP2 研究建立之跨平台專家病理醫師視覺評分共識進行嚴格比對。\n\n■ 臨床轉譯與研究展望：\n此項驗證將 AI 數位病理演算法直接對接 IASLC Blueprint 國際標準世代，展現自動化定量工具在消除跨試劑與跨觀察者判讀差異、提升免疫治療生物標記精準度上的重要轉譯價值。\n\n■ 資料來源 (References)：\n1. Hirsch FR, Hueniken K, Wynes MW, Fahy D, Conway J, Krause E, et al. PD-L1 Blueprint AI: Validation of an AI-powered PD-L1 scoring algorithm agreement with the IASLC Blueprint Phase 2B study consensus. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2027. https://doi.org/10.1016/j.jtho.2026.106302\n2. WCLC (世界肺癌大會 / IASLC) / JTO. PD-L1 Blueprint AI: Validation of an AI-powered PD-L1 scoring algorithm agreement with the IASLC Blueprint Phase 2B study consensus.. https://doi.org/10.1016/j.jtho.2026.106302\n\n#數位病理 #PDL1檢測 #人工智慧醫療 #WCLC #JTO #非小細胞肺癌",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "WCLC 數位病理研究",
+          "headline": "AI 數位病理演算法驗證\n跨五種 PD-L1 檢測試劑\n對接 IASLC 國際專家共識",
+          "subheadline": "運用 AIM-PD-L1 演算法解析 Blueprint Phase 2B 研究 93 例標準玻片",
+          "meta_badge": "研究焦點：JTO 非小細胞肺癌 PD-L1 數位定量驗證",
+          "footer": "資料來源：Hirsch et al. WCLC / Journal of thoracic oncology : offic"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "評估限制",
+          "headline": "傳統 PD-L1 免疫組織化學染色\n面臨哪些臨床判讀瓶頸？",
+          "points": [
+            "試劑染色差異：不同 FDA 核准之伴隨式或互補式 PD-L1 IHC 檢測平台具備特異性染色表現差異",
+            "觀察者間變異：人工視覺判讀易受病理醫師個體內與醫師之間的主觀評分變異影響",
+            "數位演算法介入：透過預訓練之 AIM-PD-L1 演算法於全玻片數位影像進行客觀腫瘤比例評分（TPS）"
+          ],
+          "footer": "資料來源：Hirsch et al. WCLC / Journal of thoracic oncology : offic"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "AIM-PD-L1 演算法於 IASLC\nBP2B 世代之驗證設計",
+          "points": [
+            "標準世代樣本：納入 IASLC Blueprint Phase 2B 研究共 93 例原始 PD-L1 染色玻片進行數位化",
+            "涵蓋五大試劑：全面測試 22C3、28-8、SP142、SP263 及 73-10 五種臨床 IHC 染色規格",
+            "共識基準比對：將 AI 量化之 TPS/TC 分數與國際專家病理醫師團建立之視覺評分共識進行一致性驗證"
+          ],
+          "footer": "資料來源：Hirsch et al. WCLC / Journal of thoracic oncology : offic"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從主觀視覺判讀邁向\n標準化 AI 數位病理定量",
+          "summary": "PD-L1 表現量為非小細胞肺癌免疫檢查點抑制劑治療決策之核心生物標記。本研究藉由 IASLC Blueprint Phase 2B 國際權威世代，驗證 AIM-PD-L1 演算法於五種主流 IHC 試劑平台上之可靠性，有助於克服跨實驗室與跨醫師之判讀落差。",
+          "cta": "後續觀察：AI 輔助 PD-L1 評分於邊界閾值（如 TPS 1% 與 50%）對免疫治療反應預測之精準度",
+          "footer": "資料來源：Hirsch et al. WCLC / Journal of thoracic oncology : offic"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "腫瘤微環境代謝",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-016849",
+      "original_title": "ITGAV",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【SITC / JITC 免疫微環境研究：ITGAV 與脂肪前驅細胞脂質代謝重塑對三陰性乳癌免疫治療反應之調控】\n\n發表於癌症免疫治療學會（SITC）官方期刊《Journal for ImmunoTherapy of Cancer (JITC)》之基礎與轉譯研究，針對高侵襲性且對免疫治療反應不佳之三陰性乳癌（Triple-Negative Breast Cancer, TNBC），深入剖析腫瘤微環境（Tumor Microenvironment, TME）中基質細胞與免疫細胞之交互調控。研究團隊結合單細胞轉錄體定序（Single-Cell Transcriptomic Profiling）與臨床世代分析，首次釐清脂肪前驅細胞（Adipocyte Progenitor Cells, APCs）之異質性、脂質代謝特徵及其對 T 細胞抗腫瘤免疫之抑制機制。\n\n■ 核心作用機制：\n1. 單細胞圖譜與條件性基因剔除驗證：整合人類 TNBC 單細胞轉錄體數據鑑定新型基質細胞亞群，並建立體外共培養系統與 PdgfraCreItgavfl/fl 條件性基因剔除小鼠模型，驗證整合素亞基 ITGAV 於脂肪前驅細胞中之核心功能。\n2. 表觀遺傳與細胞毒性調控：研究透過染色質可及性（Chromatin Accessibility）、細胞激素分泌與 T 細胞細胞毒性（T Cell Cytotoxicity）檢測，確立 Magohb 在調控基質免疫抑制訊號中之分子角色。\n3. 脂質代謝路徑標靶干預：使用特異性脂質代謝抑制劑 Denifanstat 與 Trimetazidine 阻斷代謝重塑途徑，並在多個獨立之 TNBC 免疫治療臨床世代中評估該基質特徵之療效預測價值。\n\n■ 臨床轉譯與研究展望：\n此項研究揭示脂肪前驅細胞透過 ITGAV、Magohb 與脂質代謝路徑削弱 T 細胞毒殺功能，為三陰性乳癌結合脂質代謝抑制劑與免疫檢查點抑制劑之聯合療法提供具體靶點。\n\n■ 資料來源 (References)：\n1. Han B, Luo H, Han X, Chen C, Yang W, Nasir J, et al. ITGAV Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-016849\n2. SITC (癌症免疫治療學會) / JITC. ITGAV. https://doi.org/10.1136/jitc-2026-016849\n\n#三陰性乳癌 #腫瘤微環境 #脂肪前驅細胞 #SITC #JITC #癌症免疫治療",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SITC 腫瘤免疫研究",
+          "headline": "靶向三陰性乳癌微環境\n揭示 ITGAV 脂肪前驅細胞\n調控脂質代謝與免疫抗性",
+          "subheadline": "結合單細胞轉錄體與條件性基因剔除模型解析基質細胞對 T 細胞毒性之影響",
+          "meta_badge": "研究焦點：JITC 三陰性乳癌基質代謝與免疫調節機制",
+          "footer": "資料來源：Han et al. SITC / Journal for immunotherapy of cancer (20"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "脂肪前驅細胞如何透過代謝與\n表觀調控抑制抗腫瘤免疫？",
+          "points": [
+            "新型基質鑑定：整合人類三陰性乳癌單細胞轉錄體分析，界定具免疫調節功能之脂肪前驅細胞亞群",
+            "表觀與毒殺抑制：藉由染色質可及性與細胞激素分析，闡明 Magohb 對 T 細胞細胞毒性之調控機轉",
+            "基因剔除驗證：利用體外共培養與 PdgfraCreItgavfl/fl 條件性剔除小鼠模型確認 ITGAV 關鍵角色"
+          ],
+          "footer": "資料來源：Han et al. SITC / Journal for immunotherapy of cancer (20"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "脂質代謝抑制劑干預與\n跨世代免疫治療預測驗證",
+          "points": [
+            "代謝藥物標靶：運用特異性抑制劑 Denifanstat 與 Trimetazidine 靶向阻斷脂肪前驅細胞之脂質代謝路徑",
+            "免疫功能恢復：於實驗模型中評估阻斷基質脂質代謝與 ITGAV 訊號後，T 細胞抗腫瘤毒殺活性之變化",
+            "臨床世代驗證：納入多個獨立之三陰性乳癌免疫治療臨床世代，驗證該基質分子特徵之療效預測價值"
+          ],
+          "footer": "資料來源：Han et al. SITC / Journal for immunotherapy of cancer (20"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "解構基質脂肪前驅細胞網路\n開拓代謝協同免疫新策略",
+          "summary": "三陰性乳癌對單一免疫治療反應率受限於複雜的腫瘤微環境。本研究闡明脂肪前驅細胞透過 ITGAV 與 Magohb 介導脂質代謝及染色質重塑，進而抑制 T 細胞毒殺功能，並證實以 Denifanstat 等代謝抑制劑進行靶向干預之轉譯潛力。",
+          "cta": "後續觀察：脂質代謝抑制劑（如 Denifanstat）合併免疫檢查點抑制劑於三陰性乳癌之臨床協同效應",
+          "footer": "資料來源：Han et al. SITC / Journal for immunotherapy of cancer (20"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "雙特異性免疫療法",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EeHZsWkpkOXBpUERwMVpsY3hTYUFYMXlWSml3N2d3RGVPY3loN0R1M1I0NlNqWXh2WUY2V2tZdk1nWGsyVHRQRTAzT3hVNFk4QlpWRHBJeFZwN2FRSVNKakltZE9jVTlBYVk4cVJ4ZnpYa3drNEE?oc=5",
+      "original_title": "ESMO-IO 2026: Brenetafusp Plus Bevacizumab Achieves 10.8-Month Progression-Free Survival in Ovarian Cancer - Oncodaily",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【ESMO-IO 2026 臨床研究更新：Brenetafusp 合併 Bevacizumab 於卵巢癌達成 10.8 個月無惡化存活期】\n\n於歐洲腫瘤內科學會免疫腫瘤學大會（ESMO-IO 2026）公布之最新臨床試驗數據，評估新型免疫治療藥物 Brenetafusp 合併抗血管新生標靶藥物 Bevacizumab（貝伐珠單抗）應用於卵巢癌（Ovarian Cancer）患者之臨床療效。卵巢癌因腫瘤微環境具高度免疫抑制性，傳統免疫檢查點抑制劑單藥療效長期受限，結合靶向 T 細胞接合機制與血管微環境正常化成為重要臨床突破方向。\n\n■ 研究核心發現：\n1. 聯合治療臨床終點：在 ESMO-IO 2026 發表之卵巢癌臨床評估中，接受 Brenetafusp 合併 Bevacizumab 治療之患者，達成 10.8 個月之中位無惡化存活期（Progression-Free Survival, PFS）。\n2. 雙重機轉協同策略：該治療方案結合 Brenetafusp 之免疫導向作用與 Bevacizumab 對血管內皮生長因子（VEGF）之抑制，藉由改善腫瘤血管灌流與微環境免疫浸潤以延緩疾病惡化。\n3. 婦科腫瘤免疫突破：此數據為晚期或復發性卵巢癌之非化學治療導向聯合免疫標靶策略，提供了具臨床意義的疾病控制時間基準。\n\n■ 臨床轉譯與研究展望：\nESMO-IO 2026 公布之 10.8 個月無惡化存活期數據，顯示 Brenetafusp 合併抗血管新生療法在卵巢癌中具備潛在臨床活性，為後續隨機對照試驗與生物標記篩選奠定基礎。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). ESMO-IO 2026: Brenetafusp Plus Bevacizumab Achieves 10.8-Month Progression-Free Survival in Ovarian Cancer - Oncodaily. https://news.google.com/rss/articles/CBMidkFVX3lxTE1EeHZsWkpkOXBpUERwMVpsY3hTYUFYMXlWSml3N2d3RGVPY3loN0R1M1I0NlNqWXh2WUY2V2tZdk1nWGsyVHRQRTAzT3hVNFk4QlpWRHBJeFZwN2FRSVNKakltZE9jVTlBYVk4cVJ4ZnpYa3drNEE?oc=5\n\n#卵巢癌 #ESMOIO2026 #Brenetafusp #Bevacizumab #免疫聯合治療 #婦科腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO-IO 臨床更新",
+          "headline": "Brenetafusp 合併標靶治療\n於卵巢癌臨床試驗達成\n10.8 個月無惡化存活期",
+          "subheadline": "ESMO-IO 2026 公布新型免疫療法聯合抗血管新生藥物 Bevacizumab 最新數據",
+          "meta_badge": "研究焦點：ESMO-IO 2026 卵巢癌免疫聯合療法評估",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "治療策略",
+          "headline": "免疫療法合併抗血管新生標靶\n如何突破卵巢癌微環境限制？",
+          "points": [
+            "微環境重塑：卵巢癌傳統上對單一免疫療法反應有限，需結合多重機轉克服免疫抑制微環境",
+            "雙重藥物聯合：採用新型免疫藥物 Brenetafusp 搭配抗血管新生單株抗體 Bevacizumab 進行聯合干預",
+            "協同抗腫瘤效應：透過靶向腫瘤抗原免疫活化與調節腫瘤血管生成，共同延緩卵巢癌疾病進展"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "ESMO-IO 2026 大會公布之\n核心存活效益指標",
+          "points": [
+            "無惡化存活期：Brenetafusp 合併 Bevacizumab 治療組於卵巢癌患者中達成 10.8 個月之無惡化存活期（PFS）",
+            "適應症焦點：針對高未滿足醫療需求之卵巢癌族群，驗證免疫聯合抗血管新生方案之臨床可行性",
+            "國際會議驗證：研究成果於 2026 年歐洲腫瘤內科學會免疫腫瘤學大會（ESMO-IO）正式發表"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "拓展卵巢癌免疫聯合版圖\n驗證抗血管新生協同效益",
+          "summary": "在 ESMO-IO 2026 公布之研究中，Brenetafusp 合併 Bevacizumab 於卵巢癌患者展現 10.8 個月之無惡化存活期（PFS），突顯免疫導向藥物結合抗血管新生標靶在克服婦科腫瘤免疫冷腫瘤特性上的臨床轉譯潛力。",
+          "cta": "後續觀察：大規模隨機對照試驗中之整體存活期（OS）、客觀緩解率與生物標記次族群分析",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
