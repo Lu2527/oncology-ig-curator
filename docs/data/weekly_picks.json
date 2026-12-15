@@ -779,6 +779,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-15",
+      "post_id": "post-2",
+      "picked_at": "2026-12-15T06:08:25.954Z",
+      "issue": null,
+      "post": {
+        "id": "post-2",
+        "category": "轉錄體分子分型",
+        "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+        "source_url": "https://doi.org/10.1016/j.ctarc.2026.101581",
+        "original_title": "Transcriptomic profiling of molecular features of SMARCA4-mutant non-small cell lung cancer.",
+        "theme_color": "#1D4ED8",
+        "accent_color": "#3B82F6",
+        "caption": "【AACR 研究解析：SMARCA4 突變型非小細胞肺癌之轉錄體特徵與含鉑化療預後分析】\n\n發表於《Cancer Treatment and Research Communications》（整合 AACR-GENIE 資料庫分析）之研究，針對高侵襲性且預後不良之 SMARCA4 突變型非小細胞肺癌（Non-Small Cell Lung Cancer, NSCLC）進行臨床預後與靶向轉錄體特徵剖析。研究團隊回溯性分析台北榮民總醫院收治之 18 名 SMARCA4 突變型 NSCLC 患者，並與美國癌症研究協會 AACR-GENIE 資料庫中 679 名患者進行對照，同時結合 NanoString nCounter IO360 平台與順鉑（Cisplatin）處理之 A549 異種移植腫瘤模型進行生物學驗證。\n\n■ 研究核心發現：\n1. 含鉑化療臨床預後：接受含鉑化學治療（Platinum-based Chemotherapy）之 SMARCA4 突變型 NSCLC 患者，其中位無惡化存活期（Median PFS）為 3.03 個月，中位整體存活期（Median OS）為 12.06 個月。\n2. 傾向評分匹配對照：在獨立之 AACR-GENIE 世代中，經由 1:1 傾向評分匹配（Propensity-Score Matching）校正臨床變數後，單獨 SMARCA4 突變狀態與整體存活期並無顯著獨立關聯。\n3. 靶向轉錄體與異種移植模型：透過 NanoString nCounter IO360 基因表現量測（比較 9 例突變型與 3 例野生型檢體）及公開轉錄體數據、順鉑處理之 A549 異種移植模型，系統性界定該亞型對含鉑化療疾病控制反應（穩定疾病或更佳）之分子特徵。\n\n■ 臨床轉譯與研究展望：\n本研究結合真實世界臨床數據、AACR-GENIE 跨國資料庫與腫瘤免疫微環境轉錄體分析，釐清 SMARCA4 突變型 NSCLC 在標準含鉑化療下之療效基準與潛在抗藥分子基礎。\n\n■ 資料來源 (References)：\n1. Shen CI, Lin CY, Tseng YR, Yeh YC, Chiang CL, Huang HC, et al. Transcriptomic profiling of molecular features of SMARCA4-mutant non-small cell lung cancer. Cancer treatment and research communications (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1016/j.ctarc.2026.101581\n2. AACR (美國癌症研究協會) / Cancer Discovery. Transcriptomic profiling of molecular features of SMARCA4-mutant non-small cell lung cancer.. https://doi.org/10.1016/j.ctarc.2026.101581\n\n#非小細胞肺癌 #SMARCA4突變 #轉錄體分析 #AACR #含鉑化療 #分子腫瘤學",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "AACR 資料庫研究",
+            "headline": "解析 SMARCA4 突變肺癌\n含鉑化療中位存活 12 個月\n與靶向轉錄體分子特徵",
+            "footer": "資料來源：Shen et al. AACR / Cancer treatment and research communic",
+            "subheadline": "結合台北榮總臨床世代與 AACR-GENIE 資料庫探討高侵襲性肺癌亞型",
+            "meta_badge": "研究焦點：SMARCA4 突變型 NSCLC 預後與轉錄體剖析"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "如何透過多維度轉錄體分析\n界定 SMARCA4 突變型肺癌？",
+            "footer": "資料來源：Shen et al. AACR / Cancer treatment and research communic",
+            "points": [
+              "免疫腫瘤圖譜：運用 NanoString nCounter IO360 平台分析突變型與野生型腫瘤組織基因表現",
+              "化療反應分群：依據含鉑化療後是否達到疾病控制（穩定疾病或更佳），比對轉錄體分子差異",
+              "實驗模型驗證：整合公開轉錄體數據集與順鉑處理之 A549 異種移植腫瘤模型進行生物學特徵對照"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "真實世界臨床世代與\nAACR-GENIE 資料庫預後數據",
+            "footer": "資料來源：Shen et al. AACR / Cancer treatment and research communic",
+            "points": [
+              "無惡化存活期：接受標準含鉑化療之 SMARCA4 突變型患者，中位無惡化存活期為 3.03 個月",
+              "整體存活數據：該臨床世代患者接受含鉑化學治療後，中位整體存活期（OS）達 12.06 個月",
+              "跨國世代匹配：與 AACR-GENIE 資料庫 679 例患者進行 1:1 傾向評分匹配，評估突變對存活之影響"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "建立高侵襲性亞型化療基準\n指引轉錄體導向治療策略",
+            "footer": "資料來源：Shen et al. AACR / Cancer treatment and research communic",
+            "summary": "SMARCA4 突變型非小細胞肺癌臨床病程具高度侵襲性，本研究透過臨床回溯世代與 AACR-GENIE 資料庫確立其於含鉑化療下之存活基準（中位 PFS 3.03 個月、OS 12.06 個月），並藉由 IO360 轉錄體圖譜揭示影響化療疾病控制之分子特徵。",
+            "cta": "後續觀察：SMARCA4 突變亞型中與鉑類化療抗藥性相關之轉錄體生物標記前瞻性驗證"
+          }
+        ]
+      }
     }
   ]
 }
