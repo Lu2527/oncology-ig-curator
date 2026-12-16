@@ -839,6 +839,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-16",
+      "post_id": "post-5",
+      "picked_at": "2026-12-16T07:59:09.191Z",
+      "issue": null,
+      "post": {
+        "id": "post-5",
+        "category": "內分泌標靶治療",
+        "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+        "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnhoOW5iVkxOeW5takFWVW5Idy1RSVM0RVc0Q3B4SHdhQWU5dV82RUNyYnR0a2tQdWkwMXFicGJfTERyR3dNaE9TY2tVLTRuY1hLRFZWdzZFWUs3VjRKams3RDJJZjFXUEFtM3dPRTFGWnV6aFRiQTAxXzZ3c2NXbmNXU1lJYmRKalQxbWp6MGdVTUZJUV92YVZGaEg0Q1kzMC1JVTJVLWZlYk9XdUtVUGg5NUZVWDdLTVJ5R1I4dHZQOGU4dUFIOHloWDZxTXRuNzVv?oc=5",
+        "original_title": "SERENA-4 Trial: Camizestrant Fails to Improve PFS in ER+/HER2− Advanced Breast Cancer - Oncology News Central",
+        "theme_color": "#BE123C",
+        "accent_color": "#F43F5E",
+        "caption": "【乳癌三期臨床試驗速報：次世代口服 SERD 藥物 Camizestrant 於 SERENA-4 試驗未達主要終點】\n國際腫瘤學會議新聞最新公布之 SERENA-4 三期臨床試驗結果顯示，次世代口服選擇性雌激素受體降解劑（Selective Estrogen Receptor Degrader, SERD）Camizestrant 於雌激素受體陽性、第二型人類表皮生長因子受體陰性（ER+/HER2−）晚期乳癌患者中，未能顯著改善無惡化存活期（Progression-Free Survival, PFS）主要療效終點。\n\n■ 研究核心發現：\n1. 受試族群定位：SERENA-4 試驗鎖定 ER+/HER2− 晚期乳癌患者族群，評估新型口服雌激素受體降解劑 Camizestrant 於內分泌治療布局中之臨床效益。\n2. 分子作用類別：Camizestrant 屬於次世代口服 SERD，設計目的在於透過誘導雌激素受體（ER）構型改變與蛋白酶體降解，克服傳統內分泌治療之受體活化訊號。\n3. 主要終點結果：試驗最終分析顯示，Camizestrant 治療組在無惡化存活期（PFS）表現上未能達成統計學顯著改善，凸顯未經特定突變篩選族群之內分泌抗藥異質性。\n\n■ 臨床轉譯與研究展望：\n近年多項口服 SERD 三期試驗結果顯示，內分泌敏感度與 ESR1 突變狀態對療效具有高度決定性。SERENA-4 之陰性結果再次印證 ER+/HER2− 晚期乳癌需依賴精準分子分型與生物標記導引治療決策。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). SERENA-4 Trial: Camizestrant Fails to Improve PFS in ER+/HER2− Advanced Breast Cancer - Oncology News Central. https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnhoOW5iVkxOeW5takFWVW5Idy1RSVM0RVc0Q3B4SHdhQWU5dV82RUNyYnR0a2tQdWkwMXFicGJfTERyR3dNaE9TY2tVLTRuY1hLRFZWdzZFWUs3VjRKams3RDJJZjFXUEFtM3dPRTFGWnV6aFRiQTAxXzZ3c2NXbmNXU1lJYmRKalQxbWp6MGdVTUZJUV92YVZGaEg0Q1kzMC1JVTJVLWZlYk9XdUtVUGg5NUZVWDdLTVJ5R1I4dHZQOGU4dUFIOHloWDZxTXRuNzVv?oc=5\n\n#晚期乳癌 #口服SERD #Camizestrant #SERENA4 #內分泌標靶 #精準腫瘤學 #臨床三期試驗",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "晚期乳癌三期臨床速報",
+            "headline": "次世代口服降解劑藥物\nCamizestrant 三期試驗\n未改善晚期乳癌存活終點",
+            "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+            "subheadline": "SERENA-4 試驗於 ER+/HER2− 晚期乳癌無惡化存活期結果解析",
+            "meta_badge": "研究焦點：ER+/HER2− 晚期乳癌三期試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "藥物機制",
+            "headline": "次世代口服雌激素降解劑\n在晚期乳癌面臨哪些生物學挑戰？",
+            "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+            "points": [
+              "受體降解機制：Camizestrant 藉由專一結合並誘導雌激素受體降解，阻斷腫瘤細胞增殖訊號傳遞",
+              "非依賴型抗藥：部分 ER+/HER2− 腫瘤演化出非雌激素受體依賴之旁路活化機制，降低單純降解效益",
+              "分子異質性高：未經特定抗藥基因突變預篩選之晚期患者群體，對新型內分泌藥物反應存在顯著落差"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "試驗結果",
+            "headline": "SERENA-4 關鍵試驗終點\n揭示全面取代傳統內分泌之門檻",
+            "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+            "points": [
+              "主要終點未達：於整體受試之 ER+/HER2− 晚期乳癌族群中，未能顯著延長無惡化存活期（PFS）",
+              "亞群分析需求：需進一步釐清不同內分泌敏感度與分子生物標記次族群間是否存在差異化反應",
+              "研發策略校準：印證次世代口服 SERD 之臨床獲益高度仰賴治療線別設定與精準生物標記篩選"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "告別廣泛未篩選給藥模式\n回歸生物標記導引之精準內分泌治療",
+            "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+            "summary": "SERENA-4 三期試驗結果顯示 Camizestrant 未能在整體 ER+/HER2− 晚期乳癌顯著改善無惡化存活期，突顯晚期乳癌內分泌抗藥機轉之高度複雜性，強化以動態分子檢測導引標靶選擇之必要性。",
+            "cta": "後續觀察：完整次族群生物標記分析數據與液態切片動態監測導引治療試驗之對照結果"
+          }
+        ]
+      }
     }
   ]
 }
