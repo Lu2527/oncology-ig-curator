@@ -1,9 +1,9 @@
-name: Daily Oncology IG Curator (08:17 AM Taiwan Time)
+name: Daily Oncology IG Curator (00:17 AM Taiwan Time)
 
 on:
   schedule:
-    # 台灣時間 08:17 首次執行，11:43 補跑尚未產出的每日貼文。
-    - cron: '17 0 * * *'
+    # 台灣時間 00:17 首次執行（GitHub 排程常延遲數小時，故提早），11:43 補跑尚未產出的每日貼文。
+    - cron: '17 16 * * *'
     - cron: '43 3 * * *'
   workflow_dispatch: # 支援在 GitHub 網頁上手動一鍵觸發測試
 
