@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T15:40:40.946032+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "多發性骨髓瘤",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1158/2159-8290.CD-NW2026-0114",
+      "original_title": "\"Explosion of Therapy\" for Multiple Myeloma Reported at ASH.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【AACR 旗艦期刊聚焦多發性骨髓瘤突破：CELMoD 與多特異性抗體重塑治療版圖】\n美國癌症研究協會（AACR）官方期刊《Cancer Discovery》深度解析近期發表之多項多發性骨髓瘤（Multiple Myeloma, MM）重大臨床試驗數據。涵蓋新型腦蛋白 E3 連接酶調節劑（CELMoD）、雙特異性抗體合併療法以及三特異性抗體（Trispecific Antibody），在無惡化存活期（PFS）與微量殘存疾病（MRD）陰性率皆展現突破性臨床效益。\n\n■ 研究核心發現：\n1. 新型免疫調節（EXCALIBER-RRMM 三期試驗）：既往接受過治療之患者採用首創藥物 Iberdomide 三藥合併方案，中位無惡化存活期達 42.1 個月，較標準治療組之 19.7 個月延長逾兩倍。\n2. 雙抗協同阻斷（MonumenTAL-6 三期試驗）：難治型多發性骨髓瘤患者接受 Teclistamab 合併 Talquetamab 雙特異性抗體治療，較標準化學治療降低達 89% 之疾病惡化或死亡風險。\n3. 三特異性抗體（MajecTEC-5 二期試驗）：接受新型三特異性抗體 Ramantamig 治療之 21 位受試患者中，全數達成完全緩解（Complete Response, CR）並實現 MRD 陰性狀態。\n\n■ 臨床轉譯與研究展望：\n多發性骨髓瘤之免疫標靶策略已由單一抗原導向邁入多靶點協同與T細胞精準接合時代，大幅提升復發或難治型患者之深度分子緩解率，為無化療（Chemo-free）標準治療奠定堅實實證基礎。\n\n■ 資料來源 (References)：\n1. . \"Explosion of Therapy\" for Multiple Myeloma Reported at ASH. Cancer discovery (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2159-8290.CD-NW2026-0114\n2. AACR (美國癌症研究協會) / Cancer Discovery. \"Explosion of Therapy\" for Multiple Myeloma Reported at ASH.. https://doi.org/10.1158/2159-8290.CD-NW2026-0114\n\n#多發性骨髓瘤 #AACR #雙特異性抗體 #三特異性抗體 #Iberdomide #腫瘤免疫治療 #血液腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 臨床突破解析",
+          "headline": "新型標靶與多特異抗體\n大幅延長多發性骨髓瘤\n無惡化存活達 42 個月",
+          "subheadline": "Iberdomide 與雙／三特異性抗體於多項臨床試驗之深度緩解解析",
+          "meta_badge": "研究焦點：復發難治型多發性骨髓瘤臨床試驗",
+          "footer": "資料來源：AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "作用策略",
+          "headline": "次世代骨髓瘤免疫療法\n如何突破單一標靶抗藥瓶頸？",
+          "points": [
+            "蛋白降解調節：首創藥物 Iberdomide 結合三藥方案，強化骨髓瘤細胞降解與免疫微環境重塑",
+            "雙抗協同攻擊：Teclistamab 合併 Talquetamab 同時鎖定雙重腫瘤抗原，降低抗原逃逸機率",
+            "三特異性接合：Ramantamig 透過單一分子實現多靶點結合，高效清除骨髓內微量殘存癌細胞"
+          ],
+          "footer": "資料來源：AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "三項關鍵臨床試驗數據\n量化新型療法之存活與緩解優勢",
+          "points": [
+            "EXCALIBER 三期：Iberdomide 組無惡化存活期達 42.1 個月，顯著優於對照組之 19.7 個月",
+            "MonumenTAL-6：雙特異性抗體合併療法較標準化療大幅降低 89% 疾病惡化或死亡風險",
+            "MajecTEC-5：接受 Ramantamig 治療之 21 名患者全數達成完全緩解與 MRD 陰性"
+          ],
+          "footer": "資料來源：AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從傳統化療邁向多靶點\n無化療深度分子緩解新典範",
+          "summary": "多項二期與三期臨床試驗證實，新一代腦蛋白調節劑與雙／三特異性抗體能顯著延長復發難治型多發性骨髓瘤患者之疾病控制時間，並誘導極高比例的 MRD 陰性深度緩解，加速改寫臨床治療指引。",
+          "cta": "後續觀察：雙抗與三特異性抗體於前線治療之長期整體存活期（OS）與感染安全性數據",
+          "footer": "資料來源：AACR / Cancer discovery (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "骨轉移支持治療",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1200/JCO-26-00204",
+      "original_title": "Rethinking Clinical Trials (REaCT)-Hold Bone-Modifying Agent (BMA): A Randomized Trial of Continuing Versus De-Escalating BMAs After More Than 2 Years for Bone Metastases From Breast or Castration-Resistant Prostate Cancer.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【ASCO 臨床腫瘤學期刊：乳癌與攝護腺癌骨轉移超過兩年後之骨修飾劑降階隨機試驗】\n發表於美國臨床腫瘤學會（ASCO）官方旗艦期刊《Journal of Clinical Oncology》（JCO）之 REaCT-Hold BMA 多中心開放標籤隨機對照臨床試驗，針對已接受至少兩年骨修飾劑（Bone-Modifying Agents, BMAs）治療之乳癌或去勢抗性攝護腺癌（CRPC）骨轉移患者，嚴謹評估將給藥頻率降階至每 24 週一次相較於維持標準每 4 或 12 週給藥之非劣效性表現。\n\n■ 研究核心發現：\n1. 隨機降階設計：納入持續接受 BMA 治療滿兩年以上之乳癌與去勢抗性攝護腺癌骨轉移患者，以 1:1 比例隨機分派至標準給藥組（每 4 或 12 週）或降階給藥組（每 24 週）。\n2. 雙重主要終點：採用歐洲癌症研究與治療組織生活品質核心問卷（EORTC QLQ-C30）之身體功能（PF）與骨轉移模組（QLQ-BM22）之功能干擾（FI），追蹤基線至隨機分派後 48 週之變化。\n3. 嚴謹統計邊界：試驗預設身體功能（PF）非劣效性邊界為 -4.3 分、功能干擾（FI）非劣效性邊界為 -6.1 分，並同步評估症狀性骨骼事件（SSE）發生率與無 SSE 存活期。\n\n■ 臨床轉譯與研究展望：\n現行國際指引建議每 4 或 12 週給予 BMA 以降低症狀性骨骼事件，然長期用藥逾兩年後之最佳給藥間距過去缺乏隨機試驗實證。本研究填補了長期骨轉移支持治療在維持骨骼保護與減輕醫療負擔間的關鍵證據空白。\n\n■ 資料來源 (References)：\n1. Ng TL, Pond GR, Sienkiewicz M, Rushton M, Hilton JF, Srikanthan A, et al. Rethinking Clinical Trials (REaCT)-Hold Bone-Modifying Agent (BMA): A Randomized Trial of Continuing Versus De-Escalating BMAs After More Than 2 Years for Bone Metastases From Breast or Castration-Resistant Prostate Cancer. Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-00204\n2. ASCO (美國臨床腫瘤學會) / JCO. Rethinking Clinical Trials (REaCT)-Hold Bone-Modifying Agent (BMA): A Randomized Trial of Continuing Versus De-Escalating BMAs After More Than 2 Years for Bone Metastases From Breast or Castration-Resistant Prostate Cancer.. https://doi.org/10.1200/JCO-26-00204\n\n#ASCO #JCO #乳癌骨轉移 #去勢抗性攝護腺癌 #骨修飾劑 #治療降階 #支持性癌症照護",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO 隨機臨床試驗",
+          "headline": "乳癌與攝護腺癌骨轉移\n骨修飾劑治療滿兩年後\n延長至 24 週降階評估",
+          "subheadline": "REaCT-Hold BMA 多中心隨機非劣效性試驗之研究設計與終點解析",
+          "meta_badge": "研究設計：多中心開放標籤隨機非劣效性試驗",
+          "footer": "資料來源：Ng et al. ASCO / Journal of clinical oncology : official "
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "臨床痛點",
+          "headline": "長期使用骨修飾劑逾兩年\n為何需要評估給藥頻率降階？",
+          "points": [
+            "指引證據缺口：現行指引建議每 4 或 12 週給藥預防骨骼事件，但缺乏兩年後之隨機試驗實證",
+            "藥物累積暴露：長期頻繁施打骨修飾劑增加患者往返醫療院所負擔與潛在累積藥物相關毒性",
+            "降階對照設計：以 1:1 隨機分派比較維持標準每 4 至 12 週給藥與延長至每 24 週給藥方案"
+          ],
+          "footer": "資料來源：Ng et al. ASCO / Journal of clinical oncology : official "
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "評估指標",
+          "headline": "雙重功能量表與骨骼事件\n建構 48 週嚴謹非劣效性驗證",
+          "points": [
+            "身體功能評估：採用 EORTC QLQ-C30 身體功能量表，預設非劣效性統計邊界為 -4.3 分",
+            "骨轉移干擾度：結合 QLQ-BM22 骨轉移專屬模組評估功能干擾，預設非劣效性邊界為 -6.1 分",
+            "次要骨骼終點：全面追蹤 48 週內症狀性骨骼事件（SSE）發生率、首次發生時間與骨骼發病率"
+          ],
+          "footer": "資料來源：Ng et al. ASCO / Journal of clinical oncology : official "
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "以患者功能與實證為核心\n優化長期骨轉移支持治療策略",
+          "summary": "REaCT-Hold BMA 試驗首度針對接受骨修飾劑超過兩年之晚期乳癌與去勢抗性攝護腺癌患者建立隨機對照實證框架，透過量化生活品質與症狀性骨骼事件，推動長期支持性療法邁向精準個人化降階。",
+          "cta": "後續觀察：延長給藥間距超過 48 週後之長期症狀性骨骼事件發生率與累積顎骨壞死風險",
+          "footer": "資料來源：Ng et al. ASCO / Journal of clinical oncology : official "
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "雙特異性抗體",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-016600",
+      "original_title": "Ivonescimab versus separately administered PD-(L)1 inhibitor and anti-angiogenic combinations in phase III non-small cell lung cancer trials: a systematic review and mirrored-trial meta-analysis.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【SITC 癌症免疫治療期刊：Ivonescimab 對比 PD-(L)1 合併抗血管新生療法之三期鏡像統合分析】\n發表於癌症免疫治療學會（SITC）官方期刊《Journal for Immunotherapy of Cancer》（JITC）之最新系統性文獻回顧與鏡像試驗統合分析（Mirrored-Trial Meta-Analysis），針對非小細胞肺癌（NSCLC）三期隨機對照臨床試驗，透過重建個別患者數據（Reconstructed IPD）比較 PD-1×VEGF 雙特異性抗體 Ivonescimab 與分開給藥之免疫檢查點抑制劑（ICI）合併抗血管新生療法之療效與安全性。\n\n■ 核心作用機制與分析方法：\n1. 雙靶點單一分子：PD-1×VEGF 雙特異性抗體能於同一分子結構中同步阻斷免疫檢查點 PD-1 與血管內皮生長因子（VEGF），惟過去缺乏與雙藥分開投予方案之直接頭對頭比較。\n2. 鏡像試驗配對：檢索 2000 年 1 月至 2026 年 10 月發表之三期隨機試驗，嚴格配對疾病部位、分期、病理型態、治療適應症與對照組方案皆對等之雙特異性抗體與合併治療試驗組。\n3. 個別數據重建：數位化重建各三期試驗之 Kaplan-Meier 存活曲線以還原個別患者時間事件數據，精準比對整體存活期（OS）、無惡化存活期（PFS）及治療相關毒性差異。\n\n■ 臨床轉譯與研究展望：\n在缺乏直接頭對頭三期隨機試驗的情況下，此項鏡像試驗統合分析為非小細胞肺癌中「雙特異性抗體協同效應」對比「雙藥聯合投予」提供了高階量化方法學與臨床決策參考基準。\n\n■ 資料來源 (References)：\n1. Hsu EJ, Wu DJ, Sherry AD, Ludmir EB, Msaouel P. Ivonescimab versus separately administered PD-(L)1 inhibitor and anti-angiogenic combinations in phase III non-small cell lung cancer trials: a systematic review and mirrored-trial meta-analysis. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-016600\n2. SITC (癌症免疫治療學會) / JITC. Ivonescimab versus separately administered PD-(L)1 inhibitor and anti-angiogenic combinations in phase III non-small cell lung cancer trials: a systematic review and mirrored-trial meta-analysis.. https://doi.org/10.1136/jitc-2026-016600\n\n#SITC #JITC #非小細胞肺癌 #Ivonescimab #雙特異性抗體 #抗血管新生 #腫瘤免疫學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SITC 統合分析研究",
+          "headline": "PD-1×VEGF 雙特異抗體\n對比雙藥分開合併治療\n晚期非小細胞肺癌解析",
+          "subheadline": "Ivonescimab 與 PD-(L)1 合併抗血管新生療法之三期鏡像統合分析",
+          "meta_badge": "研究焦點：非小細胞肺癌 (NSCLC) 三期試驗",
+          "footer": "資料來源：Hsu et al. SITC / Journal for immunotherapy of cancer (20"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分析架構",
+          "headline": "缺乏頭對頭隨機試驗下\n如何客觀驗證雙特異性抗體優勢？",
+          "points": [
+            "雙重路徑阻斷：同時靶向 PD-1 免疫檢查點與 VEGF 促血管新生路徑，重塑抗腫瘤免疫微環境",
+            "鏡像配對設計：嚴格篩選病理分期、適應症與對照組療法完全對等之三期隨機對照臨床試驗",
+            "存活曲線重建：數位化解析並重建個別患者存活數據（IPD），消除傳統彙總數據分析之偏差"
+          ],
+          "footer": "資料來源：Hsu et al. SITC / Journal for immunotherapy of cancer (20"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究規模",
+          "headline": "橫跨二十六年資料庫檢索\n系統性比對存活終點與毒性特徵",
+          "points": [
+            "全面文獻檢索：系統性涵蓋 PubMed、EMBASE 與 Cochrane 截至 2026 年 10 月之三期試驗",
+            "雙重存活終點：同步量化比對雙特異性抗體組與雙藥分開給藥組之無惡化存活期與整體存活期",
+            "安全性與毒性：平行評估單一雙特異性分子與雙藥聯合方案在免疫及血管相關不良事件之表現"
+          ],
+          "footer": "資料來源：Hsu et al. SITC / Journal for immunotherapy of cancer (20"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "釐清雙特異性分子協同性\n樹立跨試驗療效比對方法學典範",
+          "summary": "本研究運用重建個別患者數據與鏡像試驗配對策略，嚴謹剖析 Ivonescimab 與傳統 ICI 合併抗血管新生藥物在非小細胞肺癌三期試驗中之相對效益與毒性輪廓，為次世代雙抗藥物研發提供關鍵參照。",
+          "cta": "後續觀察：前瞻性頭對頭三期隨機試驗之長期整體存活期（OS）與跨族群生物標記驗證",
+          "footer": "資料來源：Hsu et al. SITC / Journal for immunotherapy of cancer (20"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "免疫不良反應",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-016586",
+      "original_title": "Localized delivery of",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【SITC 免疫治療期刊：單細胞空間轉錄組揭示免疫相關結腸炎機制與水凝膠局部遞送療法】\n發表於癌症免疫治療學會（SITC）官方期刊《Journal for Immunotherapy of Cancer》（JITC）之轉譯醫學研究，結合患者結腸切片之單細胞 RNA 定序（scRNA-seq）與空間轉錄組學（Spatial Transcriptomics），深入剖析免疫檢查點抑制劑（ICI）誘發免疫相關結腸炎（irColitis）之分子致病機制，並驗證局部水凝膠遞送益生菌衍生蛋白 p40 在緩解腸道發炎同時保留全身抗腫瘤免疫之突破性潛力。\n\n■ 核心作用機制：\n1. 調節 T 細胞失調：irColitis 患者腸道組織呈現干擾素（IFN）相關發炎轉錄程式異常活化，調節性 T 細胞（Treg）之抑制性檢查點受體表現下降，且骨髓系細胞與 Treg 間之細胞通訊顯著改變。\n2. 菌源蛋白調控：鼠李糖乳桿菌（Lactobacillus rhamnosus GG, LGG）分泌之功能蛋白 p40，能在體外實驗與 ICI 加劇結腸炎小鼠模型中調控腸道發炎並恢復 Treg 免疫抑制活性。\n3. 水凝膠局部遞送：利用陽離子宿主防禦胜肽（CHDP）水凝膠於腸道局部精準遞送 p40，在黑色素瘤荷瘤小鼠模型中有效緩解結腸炎，且不削弱全身抗腫瘤免疫療效。\n\n■ 臨床轉譯與研究展望：\n目前臨床針對 irColitis 主要依賴全身性皮質類固醇治療，常面臨削弱抗腫瘤免疫反應之兩難。局部遞送 p40 水凝膠策略實現了「腸道黏膜精準消炎」與「全身抗癌免疫保留」之空間解耦。\n\n■ 資料來源 (References)：\n1. Zhou Q, Liu J, Xu Z, Liu X, Tang H, Sun X, et al. Localized delivery of Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-016586\n2. SITC (癌症免疫治療學會) / JITC. Localized delivery of. https://doi.org/10.1136/jitc-2026-016586\n\n#SITC #JITC #免疫檢查點抑制劑 #免疫相關不良反應 #空間轉錄組學 #調節性T細胞 #腫瘤微環境",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SITC 轉譯免疫研究",
+          "headline": "單細胞空間轉錄組揭示\n免疫相關結腸炎機制與\n局部水凝膠精準消炎策略",
+          "subheadline": "陽離子胜肽水凝膠遞送菌源蛋白 p40 兼顧腸道保護與抗腫瘤免疫",
+          "meta_badge": "研究方法：單細胞空間轉錄組與荷瘤小鼠模型",
+          "footer": "資料來源：Zhou et al. SITC / Journal for immunotherapy of cancer (2"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "免疫檢查點抑制劑治療\n為何會破壞腸道黏膜免疫耐受？",
+          "points": [
+            "轉錄程式重塑：單細胞與空間轉錄組證實患者結腸 Treg 細胞出現干擾素相關發炎轉錄活化",
+            "檢查點表現下降：腸道調節性 T 細胞表面抑制性受體減少，削弱其對黏膜過度發炎之煞車功能",
+            "細胞通訊異常：干擾素誘導之骨髓系細胞表型改變，進一步擾亂骨髓系細胞與 Treg 之調控網絡"
+          ],
+          "footer": "資料來源：Zhou et al. SITC / Journal for immunotherapy of cancer (2"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "陽離子胜肽水凝膠遞送\n如何在消炎同時保留抗癌療效？",
+          "points": [
+            "體外功能修復：益生菌 LGG 分泌蛋白 p40 經體外實驗與結腸炎模型驗證可重啟人類 Treg 抑制活性",
+            "靶向局部釋放：採用陽離子宿主防禦胜肽（CHDP）水凝膠載體，將 p40 精準滯留於發炎結腸黏膜",
+            "保留抗癌免疫：於黑色素瘤荷瘤小鼠模型中有效控制 ICI 結腸炎，同時完整維持全身抗腫瘤活性"
+          ],
+          "footer": "資料來源：Zhou et al. SITC / Journal for immunotherapy of cancer (2"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "解耦黏膜毒性與全身療效\n開創免類固醇局部免疫調控策略",
+          "summary": "本研究透過多體學圖譜精準鎖定干擾素路徑驅動之 Treg 與骨髓系細胞失調為 irColitis 核心機轉，並藉由水凝膠局部遞送 p40 克服傳統全身性類固醇抑制抗癌免疫之臨床限制。",
+          "cta": "後續觀察：CHDP-p40 口服或局部水凝膠製劑於人體早期臨床試驗之藥動學與黏膜修復數據",
+          "footer": "資料來源：Zhou et al. SITC / Journal for immunotherapy of cancer (2"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "內分泌標靶治療",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnhoOW5iVkxOeW5takFWVW5Idy1RSVM0RVc0Q3B4SHdhQWU5dV82RUNyYnR0a2tQdWkwMXFicGJfTERyR3dNaE9TY2tVLTRuY1hLRFZWdzZFWUs3VjRKams3RDJJZjFXUEFtM3dPRTFGWnV6aFRiQTAxXzZ3c2NXbmNXU1lJYmRKalQxbWp6MGdVTUZJUV92YVZGaEg0Q1kzMC1JVTJVLWZlYk9XdUtVUGg5NUZVWDdLTVJ5R1I4dHZQOGU4dUFIOHloWDZxTXRuNzVv?oc=5",
+      "original_title": "SERENA-4 Trial: Camizestrant Fails to Improve PFS in ER+/HER2− Advanced Breast Cancer - Oncology News Central",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【乳癌三期臨床試驗速報：次世代口服 SERD 藥物 Camizestrant 於 SERENA-4 試驗未達主要終點】\n國際腫瘤學會議新聞最新公布之 SERENA-4 三期臨床試驗結果顯示，次世代口服選擇性雌激素受體降解劑（Selective Estrogen Receptor Degrader, SERD）Camizestrant 於雌激素受體陽性、第二型人類表皮生長因子受體陰性（ER+/HER2−）晚期乳癌患者中，未能顯著改善無惡化存活期（Progression-Free Survival, PFS）主要療效終點。\n\n■ 研究核心發現：\n1. 受試族群定位：SERENA-4 試驗鎖定 ER+/HER2− 晚期乳癌患者族群，評估新型口服雌激素受體降解劑 Camizestrant 於內分泌治療布局中之臨床效益。\n2. 分子作用類別：Camizestrant 屬於次世代口服 SERD，設計目的在於透過誘導雌激素受體（ER）構型改變與蛋白酶體降解，克服傳統內分泌治療之受體活化訊號。\n3. 主要終點結果：試驗最終分析顯示，Camizestrant 治療組在無惡化存活期（PFS）表現上未能達成統計學顯著改善，凸顯未經特定突變篩選族群之內分泌抗藥異質性。\n\n■ 臨床轉譯與研究展望：\n近年多項口服 SERD 三期試驗結果顯示，內分泌敏感度與 ESR1 突變狀態對療效具有高度決定性。SERENA-4 之陰性結果再次印證 ER+/HER2− 晚期乳癌需依賴精準分子分型與生物標記導引治療決策。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). SERENA-4 Trial: Camizestrant Fails to Improve PFS in ER+/HER2− Advanced Breast Cancer - Oncology News Central. https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnhoOW5iVkxOeW5takFWVW5Idy1RSVM0RVc0Q3B4SHdhQWU5dV82RUNyYnR0a2tQdWkwMXFicGJfTERyR3dNaE9TY2tVLTRuY1hLRFZWdzZFWUs3VjRKams3RDJJZjFXUEFtM3dPRTFGWnV6aFRiQTAxXzZ3c2NXbmNXU1lJYmRKalQxbWp6MGdVTUZJUV92YVZGaEg0Q1kzMC1JVTJVLWZlYk9XdUtVUGg5NUZVWDdLTVJ5R1I4dHZQOGU4dUFIOHloWDZxTXRuNzVv?oc=5\n\n#晚期乳癌 #口服SERD #Camizestrant #SERENA4 #內分泌標靶 #精準腫瘤學 #臨床三期試驗",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "晚期乳癌三期臨床速報",
+          "headline": "次世代口服降解劑藥物\nCamizestrant 三期試驗\n未改善晚期乳癌存活終點",
+          "subheadline": "SERENA-4 試驗於 ER+/HER2− 晚期乳癌無惡化存活期結果解析",
+          "meta_badge": "研究焦點：ER+/HER2− 晚期乳癌三期試驗",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "藥物機制",
+          "headline": "次世代口服雌激素降解劑\n在晚期乳癌面臨哪些生物學挑戰？",
+          "points": [
+            "受體降解機制：Camizestrant 藉由專一結合並誘導雌激素受體降解，阻斷腫瘤細胞增殖訊號傳遞",
+            "非依賴型抗藥：部分 ER+/HER2− 腫瘤演化出非雌激素受體依賴之旁路活化機制，降低單純降解效益",
+            "分子異質性高：未經特定抗藥基因突變預篩選之晚期患者群體，對新型內分泌藥物反應存在顯著落差"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "試驗結果",
+          "headline": "SERENA-4 關鍵試驗終點\n揭示全面取代傳統內分泌之門檻",
+          "points": [
+            "主要終點未達：於整體受試之 ER+/HER2− 晚期乳癌族群中，未能顯著延長無惡化存活期（PFS）",
+            "亞群分析需求：需進一步釐清不同內分泌敏感度與分子生物標記次族群間是否存在差異化反應",
+            "研發策略校準：印證次世代口服 SERD 之臨床獲益高度仰賴治療線別設定與精準生物標記篩選"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "告別廣泛未篩選給藥模式\n回歸生物標記導引之精準內分泌治療",
+          "summary": "SERENA-4 三期試驗結果顯示 Camizestrant 未能在整體 ER+/HER2− 晚期乳癌顯著改善無惡化存活期，突顯晚期乳癌內分泌抗藥機轉之高度複雜性，強化以動態分子檢測導引標靶選擇之必要性。",
+          "cta": "後續觀察：完整次族群生物標記分析數據與液態切片動態監測導引治療試驗之對照結果",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
