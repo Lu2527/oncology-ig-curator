@@ -1,213 +1,268 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T07:03:02.629442+08:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T04:33:48.567474+08:00",
   "posts": [
     {
       "id": "post-1",
       "selected": true,
-      "category": "術前免疫聯合",
-      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
-      "source_url": "https://doi.org/10.1158/1078-0432.CCR-26-1913",
-      "original_title": "Neoadjuvant famitinib plus immunotherapy with either trastuzumab rezetecan or chemotherapy in triple negative breast cancer: efficacy and safety results from the FASCINATE‑N platform trial.",
+      "category": "乳癌標靶分層",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1016/j.ctarc.2026.101591",
+      "original_title": "Clinical outcomes of HER2-low versus HER2-0 in patients with endocrine-responsive metastatic breast cancer in the CDK4/6 era.",
       "theme_color": "#0F766E",
       "accent_color": "#14B8A6",
-      "caption": "【AACR 臨床研究：FASCINATE-N 傘狀二期試驗揭示三陰性乳癌術前抗血管新生聯合免疫與 ADC 新策略】\n\n發表於美國癌症研究協會（AACR）旗下旗艦期刊《Clinical Cancer Research》之 FASCINATE-N 開放標籤傘狀二期臨床試驗，針對三陰性乳癌（Triple-Negative Breast Cancer, TNBC）術前前導性治療（Neoadjuvant Therapy）進行多臂探索。研究納入 101 名受試者（中位年齡 46 歲，81.1% 為第三期高風險患者），評估在免疫檢查點抑制劑基礎上加入抗血管新生酪胺酸激酶抑制劑（TKI）Famitinib，並比較傳統化療與抗體藥物複合體（Antibody-Drug Conjugate, ADC）Trastuzumab Rezetecan 作為細胞毒殺骨幹之病理完全緩解率（Pathological Complete Response, pCR）。\n\n■ 研究核心發現：\n1. 三臂傘狀設計：第一臂採用白蛋白紫杉醇與卡鉑合併抗 PD-1 抗體 Camrelizumab（PCb+Camre，40 人）；第二臂疊加抗血管新生標靶 Famitinib（PCb+Camre+Fami，41 人）；第三臂則以 HER2 導向 ADC 藥物 Trastuzumab Rezetecan 聯合抗 PD-L1 抗體 Adebrelimab 與 Famitinib（Reze+Adebre+Fami，20 人）。\n2. 病理完全緩解提升：傳統化療免疫組（PCb+Camre）之 pCR 率為 57.5%（90% CI 43.3–70.8）；加入 Famitinib 之四藥聯合組（PCb+Camre+Fami）將 pCR 率提升至 65.9%（95% CI 51.9–78.0）；而無傳統化療之 ADC 三聯組（Reze+Adebre+Fami）亦達到 65.0%（95% CI 44.2–82.3）之高緩解表現。\n3. 微環境冷腫瘤轉化：生物標記次族群分析顯示，在腫瘤浸潤 CD8 陽性 T 細胞偏低（CD8-low）之免疫冷腫瘤亞群中，外加抗血管新生藥物 Famitinib 能顯著提高病理完全緩解表現，展現重塑免疫微環境之協同潛力。\n\n■ 臨床轉譯與研究展望：\nFASCINATE-N 平台試驗不僅證實抗血管新生 TKI 與免疫檢查點阻斷劑在局部晚期三陰性乳癌中的協同增效，更初步驗證以新型 ADC 取代傳統鉑類紫杉醇化療骨幹的可行性，為後續依循免疫表型分層之精準前導性治療奠定關鍵臨床依據。\n\n■ 資料來源 (References)：\n1. Yu TJ, Wang RQ, Chen L, Liu GY, Wu J, Hou YF, et al. Neoadjuvant famitinib plus immunotherapy with either trastuzumab rezetecan or chemotherapy in triple negative breast cancer: efficacy and safety results from the FASCINATE‑N platform trial. Clinical cancer research : an official journal of the American Association for Cancer Research (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/1078-0432.CCR-26-1913\n2. AACR (美國癌症研究協會) / Cancer Discovery. Neoadjuvant famitinib plus immunotherapy with either trastuzumab rezetecan or chemotherapy in triple negative breast cancer: efficacy and safety results from the FASCINATE‑N platform trial.. https://doi.org/10.1158/1078-0432.CCR-26-1913\n\n#三陰性乳癌 #TNBC #前導性治療 #抗體藥物複合體 #AACR #腫瘤免疫治療",
+      "caption": "【ASCO 臨床研究解析：CDK4/6 抑制劑時代下 HER2-low 與 HER2-0 轉移性乳癌之長期預後比較】\n\n根據美國臨床腫瘤學會（ASCO）相關學術體系與《Cancer Treatment and Research Communications》發表之大型世代研究，研究團隊針對荷爾蒙受體陽性（HR+）轉移性乳癌（mBC）患者，在抗體藥物複合體 trastuzumab deruxtecan 普及前接受內分泌治療合併 CDK4/6 抑制劑（CDK4/6i）之真實世界臨床結果進行深度剖析。本研究納入 983 名成年患者並追蹤至 2026 年 6 月，中位追蹤期達 69.6 個月，依據 2023 年 ASCO/CAP 指引將腫瘤精準區分為 HER2 低表現（HER2-low）與 HER2 零表現（HER2-0），探討不同生物標記亞型對治療持續時間（TOT）與整體存活期（OS）之影響。\n\n■ 研究核心發現：\n1. 世代亞型分布：於 983 名 HR+ 轉移性乳癌患者中（中位年齡 63 歲），高達 65.9% 屬於 HER2-low 亞型，34.1% 為 HER2-0 亞型；其中 67.0%（659 人）接受第一線 CDK4/6i 合併芳香環酶抑制劑（AI），33.0%（324 人）接受 CDK4/6i 合併 fulvestrant。\n2. 治療持續時間：在第一線接受 CDK4/6i 合併芳香環酶抑制劑之患者群中，HER2-low 亞型的中位治療持續時間（TOT）為 28.3 個月，優於 HER2-0 亞型的 22.6 個月，顯示兩者在內分泌標靶聯合治療下具有差異化反應趨勢。\n3. 長期存活分析：第一線 CDK4/6i 合併 AI 治療組中，HER2-low 與 HER2-0 患者之中位整體存活期（OS）分別達 66.8 個月與 54.9 個月（P = 0.14），多變量分析亦指出 HER2-low 狀態與較佳的臨床預後表現相關。\n\n■ 臨床轉譯與研究展望：\n本研究確立了在單純 CDK4/6 抑制劑聯合內分泌治療基準線下，HER2-low 與 HER2-0 轉移性乳癌的長期自然病程與療效差異，為後續評估新型 HER2 標靶抗體藥物複合體介入時機提供了關鍵的真實世界對照基準。\n\n■ 資料來源 (References)：\n1. Sharman Moser S, Horowitz B, Ginsburg R, Luria G, Livnat I, Hoshen M, et al. Clinical outcomes of HER2-low versus HER2-0 in patients with endocrine-responsive metastatic breast cancer in the CDK4/6 era. Cancer treatment and research communications (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1016/j.ctarc.2026.101591\n2. ASCO (美國臨床腫瘤學會) / JCO. Clinical outcomes of HER2-low versus HER2-0 in patients with endocrine-responsive metastatic breast cancer in the CDK4/6 era.. https://doi.org/10.1016/j.ctarc.2026.101591\n\n#ASCO #轉移性乳癌 #HER2Low #CDK46抑制劑 #內分泌治療 #腫瘤生物標記 #精準腫瘤學",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "AACR 傘狀二期試驗",
-          "headline": "三陰性乳癌術前標靶免疫\n聯合抗血管新生或 ADC\n病理完全緩解率達 65%",
-          "subheadline": "FASCINATE-N 試驗解析 Famitinib 協同免疫與 ADC 療效",
-          "meta_badge": "研究設計：101 例開放標籤傘狀二期試驗",
-          "footer": "資料來源：Yu et al. AACR / Clinical cancer research : an official j"
+          "tag": "ASCO 臨床世代研究",
+          "headline": "CDK4/6 抑制劑時代\nHER2-low 轉移性乳癌\n中位存活達 66.8 個月",
+          "subheadline": "983 例 HR+ 轉移性乳癌患者近六年長期追蹤之 HER2 亞型預後解析",
+          "meta_badge": "研究焦點：HR+ 轉移性乳癌 HER2 表現分層",
+          "footer": "資料來源：Sharman et al. ASCO / Cancer treatment and research commu"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "治療設計",
-          "headline": "抗血管新生標靶聯合免疫\n如何突破三陰性乳癌治療瓶頸？",
+          "tag": "研究設計",
+          "headline": "依據 ASCO/CAP 指引分層\n評估內分泌標靶治療基準線",
           "points": [
-            "化療免疫基準：對照臂以白蛋白紫杉醇與卡鉑合併抗 PD-1 抗體建立標準前導治療骨架",
-            "血管微環境重塑：第二臂疊加抗血管新生抑制劑 Famitinib，改善 CD8 偏低腫瘤反應",
-            "新型載體替換：第三臂以 HER2 導向 ADC 聯合抗 PD-L1 抗體與標靶取代傳統化療"
+            "標準病理分層：依循 2023 ASCO/CAP 指引將 HR+ 腫瘤嚴格界定為 HER2-low 與 HER2-0 兩組",
+            "排除後線干擾：收錄 trastuzumab deruxtecan 普及前世代，純化 CDK4/6i 聯合療法之獨立效應",
+            "雙重療程涵蓋：完整納入第一線合併芳香環酶抑制劑與後線合併 fulvestrant 之真實世界治療軌跡"
           ],
-          "footer": "資料來源：Yu et al. AACR / Clinical cancer research : an official j"
+          "footer": "資料來源：Sharman et al. ASCO / Cancer treatment and research commu"
         },
         {
           "slide_num": 3,
           "type": "points",
           "tag": "臨床數據",
-          "headline": "逾八成第三期高風險患者中\n三組前導性處方緩解表現為何？",
+          "headline": "近七十個月中位追蹤期\n揭示兩大亞型治療反應差異",
           "points": [
-            "標準免疫化療：PCb 合併 Camrelizumab 組（40 例）病理完全緩解率為 57.5%",
-            "四藥協同增效：加入 Famitinib 組（41 例）病理完全緩解率提升至 65.9%",
-            "無化療新骨幹：Trastuzumab Rezetecan 三聯組（20 例）亦達 65.0% 緩解率"
+            "亞型比例結構：983 名患者中 HER2-low 佔 65.9%、HER2-0 佔 34.1%，中位追蹤達 69.6 個月",
+            "治療持續時間：一線 CDK4/6i 合併 AI 組中，HER2-low 中位治療時間達 28.3 個月（對照組 22.6 個月）",
+            "整體存活表現：一線治療之 HER2-low 中位整體存活期為 66.8 個月，數值高於 HER2-0 之 54.9 個月"
           ],
-          "footer": "資料來源：Yu et al. AACR / Clinical cancer research : an official j"
+          "footer": "資料來源：Sharman et al. ASCO / Cancer treatment and research commu"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "臨床轉譯意義",
-          "headline": "從標準化療免疫骨幹邁向\n生物標記導引之多模態術前處方",
-          "summary": "FASCINATE-N 證實在高比例第三期三陰性乳癌族群中，抗血管新生 TKI 可強化免疫檢查點抑制劑療效，特別改善 CD8 低表現亞群反應；同時新型 ADC 聯合方案展現與強化化療相當之病理緩解潛力。",
-          "cta": "後續觀察：三組處方之長期無事件存活期（EFS）與 CD8 分層驗證數據",
-          "footer": "資料來源：Yu et al. AACR / Clinical cancer research : an official j"
+          "headline": "建立內分泌標靶時代下\nHER2 低表現乳癌預後基準",
+          "summary": "此項長達近六年的大型世代研究證實，在未受新型抗體藥物複合體干擾的基準條件下，接受 CDK4/6 抑制劑合併內分泌治療的 HER2-low 轉移性乳癌患者具備良好的長期存活與治療持續時間，為轉移性乳癌序貫治療策略提供實證依據。",
+          "cta": "後續觀察：HER2-low 亞型於 CDK4/6i 惡化後銜接抗體藥物複合體之跨線別整體存活效益",
+          "footer": "資料來源：Sharman et al. ASCO / Cancer treatment and research commu"
         }
       ]
     },
     {
       "id": "post-2",
       "selected": true,
-      "category": "染色體外基因",
-      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
-      "source_url": "https://doi.org/10.1158/1078-0432.CCR-26-2473",
-      "original_title": "Extrachromosomal DNA Drives Oncogene Amplification in Pediatric Rhabdomyosarcoma and Predicts Inferior Survival in Embryonal Subtype.",
+      "category": "影像免疫分型",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-016058",
+      "original_title": "Non-invasive CT-based deep learning prediction of tumor-immune subtypes and their association with neoadjuvant chemoimmunotherapy outcomes in bladder cancer: a multicenter cohort study.",
       "theme_color": "#1D4ED8",
       "accent_color": "#3B82F6",
-      "caption": "【AACR 基因體學突破：染色體外 DNA（ecDNA）驅動兒童橫紋肌肉瘤致癌基因擴增並預測胚胎型不良預後】\n\n發表於美國癌症研究協會（AACR）期刊《Clinical Cancer Research》的最新整合基因體學研究，系統性剖析染色體外 DNA（Extrachromosomal DNA, ecDNA）在兒童橫紋肌肉瘤（Pediatric Rhabdomyosarcoma, RMS）中的發生率、縱向演化與臨床預後價值。研究團隊針對 82 名患童共 101 份全基因體定序（Whole-Genome Sequencing, WGS）檢體進行圖譜分析（包含 10 名患者之縱向追蹤檢體），並結合機器學習演算法於 131 名 MSK-IMPACT 臨床世代中進行獨立推論與存活關聯驗證。\n\n■ 研究核心發現：\n1. 跨亞型分布圖譜：在 63 份檢出擴增子（62.4%）的橫紋肌肉瘤樣本中，共鑑定出 126 個擴增區域，其中 48 個（38.1%）歸類為環狀 ecDNA；ecDNA 在肺泡型橫紋肌肉瘤（ARMS）檢出率達 45.2%，於胚胎型橫紋肌肉瘤（ERMS）亦達 28.3%。\n2. 致癌與融合基因載體：ecDNA 高度富集典型致癌基因，最常擴增者為 MYCN 與 12q13-15 擴增簇基因群（涵蓋 MDM2、CDK4、GLI1、DDIT3、YEATS4）；在肺泡型中，ecDNA 更直接充當驅動融合致癌基因的擴增載體，包含 7 例中有 6 例攜帶 PAX7::FOXO1，另有 1 例為 PAX3::NCOA1。\n3. 動態演化與預後預測：縱向全基因體追蹤證實 ecDNA 在病程中呈現高度動態演化特徵，且結合臨床註釋世代分析顯示，ecDNA 的存在能顯著預測胚胎型橫紋肌肉瘤（ERMS）患者較差的存活預後。\n\n■ 臨床轉譯與研究展望：\n此項研究首度確立 ecDNA 為兒童橫紋肌肉瘤致癌基因與融合轉錄因子擴增的關鍵分子引擎，未來將 ecDNA 納入兒童肉瘤分子風險分層，有助於識別高惡性度胚胎型亞群並開發針對環狀染色體外擴增的標靶策略。\n\n■ 資料來源 (References)：\n1. Saoud C, Vanoli F, Vanderbilt C, Wang HM, Cimera R, Shukla NN, et al. Extrachromosomal DNA Drives Oncogene Amplification in Pediatric Rhabdomyosarcoma and Predicts Inferior Survival in Embryonal Subtype. Clinical cancer research : an official journal of the American Association for Cancer Research (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/1078-0432.CCR-26-2473\n2. AACR (美國癌症研究協會) / Cancer Discovery. Extrachromosomal DNA Drives Oncogene Amplification in Pediatric Rhabdomyosarcoma and Predicts Inferior Survival in Embryonal Subtype.. https://doi.org/10.1158/1078-0432.CCR-26-2473\n\n#染色體外DNA #ecDNA #橫紋肌肉瘤 #兒童腫瘤學 #全基因體定序 #AACR",
+      "caption": "【SITC 免疫治療研究：整合單細胞轉錄體與 CT 深度學習模型非侵入性預測膀胱癌術前化免療效】\n\n發表於癌症免疫治療學會（SITC）官方旗艦期刊《Journal for ImmunoTherapy of Cancer》（JITC）的多中心世代研究，針對膀胱癌術前前導性化學免疫合併治療（Neoadjuvant Chemoimmunotherapy, NACI）缺乏非侵入性療效預測工具的臨床瓶頸，開發出一套結合單細胞生物學、數位病理學與電腦斷層（CT）深度學習的跨尺度預測架構。研究團隊透過多中心超過兩千例病理樣本與上千例術前顯影 CT 影像，成功在治療前以非侵入性方式識別腫瘤免疫微環境亞型，並精準對應術前化免治療反應。\n\n■ 核心作用機制：\n1. 單細胞抗藥解析：研究首先運用單細胞 RNA 定序（scRNA-seq）技術剖析膀胱癌組織，鑑定出驅動前導性治療抗藥性的關鍵分子維度與微環境特徵，奠定生物學分型基礎。\n2. 病理微環境框架：於 2,113 名患者組成的多中心世代中，結合腫瘤出芽（Tumor Budding, TB）與腫瘤浸潤淋巴細胞（TILs）兩大空間指標，建立具臨床預後意義的 TB-TILs 四大病理免疫亞型。\n3. 深度學習影像預測：基於 1,144 名患者的術前顯影增強 CT 影像訓練並驗證深度學習模型，並於 50 名接受 NACI 的獨立驗證世代中評估，證實影像預測之 TB-TILs 亞型與實際化免治療病理反應高度相關。\n\n■ 臨床轉譯與研究展望：\n此項多中心研究打通了從微觀單細胞轉錄體、組織病理空間結構到巨觀放射影像的轉譯橋樑，展現人工智慧輔助非侵入性影像生物標記於膀胱癌術前精準分層的臨床潛力。\n\n■ 資料來源 (References)：\n1. Lin Y, Zou C, Wu D, Chen X, Liang S, Zheng H, et al. Non-invasive CT-based deep learning prediction of tumor-immune subtypes and their association with neoadjuvant chemoimmunotherapy outcomes in bladder cancer: a multicenter cohort study. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-016058\n2. SITC (癌症免疫治療學會) / JITC. Non-invasive CT-based deep learning prediction of tumor-immune subtypes and their association with neoadjuvant chemoimmunotherapy outcomes in bladder cancer: a multicenter cohort study.. https://doi.org/10.1136/jitc-2026-016058\n\n#SITC #JITC #膀胱癌 #化學免疫治療 #腫瘤微環境 #深度學習 #單細胞定序",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "AACR 基因體學研究",
-          "headline": "染色體外 DNA 驅動擴增\n主導兒童橫紋肌肉瘤演化\n並預測胚胎型不良存活",
-          "subheadline": "整合全基因體定序與機器學習解析 ecDNA 致癌圖譜與預後價值",
-          "meta_badge": "研究規模：101 份 WGS 與 131 例臨床世代",
-          "footer": "資料來源：Saoud et al. AACR / Clinical cancer research : an officia"
+          "tag": "SITC 多中心轉譯研究",
+          "headline": "非侵入性 CT 深度學習\n精準預測膀胱癌免疫亞型\n與術前化免合併治療反應",
+          "subheadline": "整合單細胞轉錄體、TB-TILs 病理架構與千例顯影影像之跨尺度模型",
+          "meta_badge": "研究設計：多中心世代與獨立前導化免驗證研究",
+          "footer": "資料來源：Lin et al. SITC / Journal for immunotherapy of cancer (20"
         },
         {
           "slide_num": 2,
           "type": "points",
           "tag": "分子機制",
-          "headline": "環狀染色體外 DNA 如何成為\n兒童橫紋肌肉瘤的致癌擴增引擎？",
+          "headline": "從單細胞抗藥特徵出發\n如何建構非侵入性影像預測模型？",
           "points": [
-            "高頻致癌簇集：特異性富集 MYCN 與 12q13-15 區段之 MDM2 及 CDK4 等致癌基因",
-            "融合基因載體：於肺泡型亞群中直接承載 PAX7::FOXO1 與 PAX3::NCOA1 融合基因擴增",
-            "腫瘤動態演化：縱向時序檢體分析揭示 ecDNA 隨疾病進展產生動態拷貝數重塑"
+            "單細胞轉錄解析：透過單細胞 RNA 定序鎖定治療抗性維度，確立腫瘤與免疫交互作用之核心特徵",
+            "病理空間雙指標：整合腫瘤出芽（TB）與腫瘤浸潤淋巴細胞（TILs），定義具生物學基礎之四大免疫亞型",
+            "跨尺度影像映射：將微觀組織之 TB-TILs 免疫狀態轉譯至術前顯影 CT 特徵，實現無創術前分層"
           ],
-          "footer": "資料來源：Saoud et al. AACR / Clinical cancer research : an officia"
+          "footer": "資料來源：Lin et al. SITC / Journal for immunotherapy of cancer (20"
         },
         {
           "slide_num": 3,
           "type": "points",
           "tag": "研究數據",
-          "headline": "全基因體定序與機器學習世代\n揭示哪些定量分布與預後指標？",
+          "headline": "逾三千例多中心樣本驗證\n確立術前分層之臨床預測效力",
           "points": [
-            "擴增子高占比：全世代鑑定 126 個基因擴增子，其中高達 38.1%（48 個）屬於 ecDNA",
-            "亞型檢出差異：肺泡型（ARMS）檢出率達 45.2%，胚胎型（ERMS）檢出率亦達 28.3%",
-            "預後獨立預測：結合 MSK-IMPACT 世代驗證，ecDNA 陽性預示胚胎型亞群較差存活期"
+            "大型病理世代：於 2,113 例多中心膀胱癌世代中建立並確立 TB-TILs 病理免疫分型標準框架",
+            "千例影像建模：納入 1,144 例具備術前顯影增強 CT 之患者完成深度學習模型開發與外部驗證",
+            "化免療效對應：於 50 例接受術前前導性化學免疫治療（NACI）獨立世代中成功區辨各亞型治療反應"
           ],
-          "footer": "資料來源：Saoud et al. AACR / Clinical cancer research : an officia"
+          "footer": "資料來源：Lin et al. SITC / Journal for immunotherapy of cancer (20"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "學術意義與展望",
-          "headline": "從線性染色體突變視角邁向\n環狀 ecDNA 驅動之肉瘤風險分層",
-          "summary": "本研究闡明 ecDNA 不僅驅動 MYCN 與 CDK4/MDM2 等經典基因擴增，更能放大 PAX7::FOXO1 融合致癌訊號，確立其在胚胎型橫紋肌肉瘤中的不良預後生物標記地位，填補兒童軟組織肉瘤基因體學關鍵空白。",
-          "cta": "後續觀察：臨床常規次世代定序推論 ecDNA 演算法於兒童肉瘤分期之驗證",
-          "footer": "資料來源：Saoud et al. AACR / Clinical cancer research : an officia"
+          "headline": "跨越微觀病理與巨觀影像\n開啟無創免疫微環境評估新典範",
+          "summary": "傳統組織切片難以全面反映腫瘤空間異質性，本研究藉由單細胞定序引導病理分型，再以深度學習從常規術前 CT 擷取免疫微環境訊號，為膀胱癌前導性化學免疫合併治療提供了可重複且非侵入性的精準評估工具。",
+          "cta": "後續觀察：前瞻性隨機臨床試驗中以 CT 免疫分型指導膀胱保留或強化術前治療之長期存活終點",
+          "footer": "資料來源：Lin et al. SITC / Journal for immunotherapy of cancer (20"
         }
       ]
     },
     {
       "id": "post-3",
       "selected": true,
-      "category": "前哨淋巴分期",
-      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
-      "source_url": "https://doi.org/10.1002/jso.70481",
-      "original_title": "Sentinel Lymph Node Biopsy in Special and Understudied Populations With Cutaneous Melanoma: A Scoping Review.",
+      "category": "細胞工程免疫",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-015819",
+      "original_title": "Paradox of non-conformity: a review of out-of-specification commercial CAR T-cell products.",
       "theme_color": "#6D28D9",
       "accent_color": "#8B5CF6",
-      "caption": "【ASCO 相關外科腫瘤學綜述：皮膚黑色素瘤特殊與低度研究族群之前哨淋巴結切片（SLNB）實證評估】\n\n前哨淋巴結切片（Sentinel Lymph Node Biopsy, SLNB）為皮膚黑色素瘤（Cutaneous Melanoma）區域淋巴分期的標準術式，現行國際臨床指引（包含 ASCO/SSO、NCCN 與 ESMO）主要依據腫瘤垂直厚度（Breslow Thickness）與潰瘍狀態（Ulceration）訂定手術適應症。然而上述閾值多建立於標準風險、免疫功能正常之一般成年族群。發表於《Journal of Surgical Oncology》之最新範疇界定綜述（Scoping Review），依循 Joanna Briggs Institute 方法學與 PRISMA-ScR 規範，系統性檢索截至 2026 年 8 月之四大醫學資料庫，納入 20 項研究針對特殊族群進行實證彙整。\n\n■ 研究核心發現：\n1. 高齡患者族群：擁有最豐富的實證基礎（共納入 8 項研究），綜合分析顯示前哨淋巴結切片在高齡黑色素瘤患者中仍具備良好的手術技術可行性，並能提供具臨床參考價值的區域分期與預後評估資訊。\n2. 兒童與青少年族群：共納入 6 項研究進行分析，數據顯示兒童與青少年黑色素瘤患者的前哨淋巴結陽性率與成人相當、甚至高於成人族群，但現有文獻尚未觀察到一致的整體存活效益（Survival Benefit）。\n3. 妊娠期與特殊亞群：針對懷孕患者（納入 5 項研究）及其他免疫或生理特殊族群，現行基於一般成人推導之 Breslow 厚度與潰瘍切點在臨床外推上仍存在顯著實證落差，需個別審視病理生物學差異。\n\n■ 臨床轉譯與研究展望：\n本研究凸顯現行 ASCO/SSO、NCCN 與 ESMO 指引在極端年齡層與特殊生理狀態黑色素瘤患者的實證缺口，提示兒童高淋巴結陽性率卻缺乏存活差異之獨特生物學行為，亟待前瞻性多中心登錄研究建立差異化分期準則。\n\n■ 資料來源 (References)：\n1. Matteucci M, Cirocchi R, Cirillo B, Pesce A, Brachini G, Sapienza P, et al. Sentinel Lymph Node Biopsy in Special and Understudied Populations With Cutaneous Melanoma: A Scoping Review. Journal of surgical oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1002/jso.70481\n2. ASCO (美國臨床腫瘤學會) / JCO. Sentinel Lymph Node Biopsy in Special and Understudied Populations With Cutaneous Melanoma: A Scoping Review.. https://doi.org/10.1002/jso.70481\n\n#黑色素瘤 #前哨淋巴結切片 #SLNB #外科腫瘤學 #ASCO指引 #癌症分期",
+      "caption": "【SITC 細胞治療解析：未達放行標準之規格外（OOS）自體 CAR-T 細胞產品的臨床活性與安全性探討】\n\n根據癌症免疫治療學會（SITC）官方期刊《Journal for ImmunoTherapy of Cancer》（JITC）發表的最新綜述研究，研究團隊深入探討當前商業化自體嵌合抗原受體 T 細胞（CAR-T）療法在個體化製造過程中面臨的「規格外產品」（Out-of-Specification, OOS，亦稱不符合放行標準產品）悖論。由於自體 CAR-T 仰賴患者自身 T 細胞進行體外工程改造，部分批次可能因些微差距未能通過預設的品管放行閾值；本研究系統性比對已發表之臨床數據，剖析 OOS 產品之未達標成因及其與標準商業化產品的療效與毒性差異。\n\n■ 研究核心發現：\n1. 個體化製造限制：自體 CAR-T 細胞產品受限於患者先前多線治療與細胞品質差異，具有無法滿足一項或多項預設品質放行標準（Release Criteria）的固有製造風險，而部分放行切點本身帶有人為設定之任意性。\n2. 生物活性保留：些微低於放行閾值的 OOS 非合規 CAR-T 產品在臨床試驗架構下輸注後，仍展現出明確的體內生物學活性與臨床抗腫瘤反應，並未因些微規格落差而喪失治療效能。\n3. 安全與療效對等：綜合現有臨床數據與對應之標準商業化放行產品相比，接受 OOS CAR-T 治療之患者未出現額外令人擔憂的安全性訊號，其客觀緩解率與毒性發生率往往與合規上市產品相當。\n\n■ 臨床轉譯與研究展望：\n此項分析揭示了現行細胞治療品管切點與真實臨床生物活性之間的落差，為未來優化自體 CAR-T 放行標準科學實證化、減少急重症患者因製造微幅未達標而錯失治療時機提供了重要參考依據。\n\n■ 資料來源 (References)：\n1. Wuliji N, Otegbeye F, Till BG. Paradox of non-conformity: a review of out-of-specification commercial CAR T-cell products. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-015819\n2. SITC (癌症免疫治療學會) / JITC. Paradox of non-conformity: a review of out-of-specification commercial CAR T-cell products.. https://doi.org/10.1136/jitc-2026-015819\n\n#SITC #JITC #CART細胞治療 #細胞工程 #腫瘤免疫治療 #品質放行標準 #轉譯醫學",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "ASCO 指引實證綜述",
-          "headline": "皮膚黑色素瘤前哨淋巴切片\n於高齡與兒童等特殊族群\n分期價值與存活效益解析",
-          "subheadline": "依循 PRISMA-ScR 檢視現行 ASCO 與 ESMO 指引於特殊族群適用性",
-          "meta_badge": "研究設計：涵蓋 20 項研究之範疇界定綜述",
-          "footer": "資料來源：Matteucci et al. ASCO / Journal of surgical oncology (202"
+          "tag": "SITC 細胞免疫工程綜述",
+          "headline": "突破製造放行標準悖論\n規格外自體 CAR-T 產品\n展現相當臨床緩解與安全性",
+          "subheadline": "深度剖析商業化自體 CAR-T 未達預設品管閾值產品之生物活性與預後",
+          "meta_badge": "研究焦點：商業化自體 CAR-T 品質放行與臨床結果",
+          "footer": "資料來源：Wuliji et al. SITC / Journal for immunotherapy of cancer "
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "評估限制",
-          "headline": "現行國際指引的分期切點\n為何難以直接外推至特殊族群？",
+          "tag": "製造機制",
+          "headline": "為何個體化 CAR-T 製造\n會產生規格外（OOS）細胞產品？",
           "points": [
-            "傳統適應基準：ASCO/SSO、NCCN 與 ESMO 主要依賴 Breslow 厚度與潰瘍決定切片",
-            "常模抽樣偏誤：既有風險閾值多衍生自免疫功能健全且平均年齡分布之標準風險世代",
-            "生物行為異質：極端年齡層與妊娠狀態之淋巴引流生理及腫瘤免疫監控與一般成人不同"
+            "自體細胞異質性：每位患者 T 細胞基線狀態各異，使高度個人化製程存在無法滿足預設品管的固有風險",
+            "閾值設定任意性：部分品質放行標準之數值切點具人為界定特性，些微未達標未必代表喪失免疫殺傷功能",
+            "臨床試驗評估機制：透過特定臨床試驗架構輸注非合規產品，得以系統性收集其真實體內活性與毒性數據"
           ],
-          "footer": "資料來源：Matteucci et al. ASCO / Journal of surgical oncology (202"
+          "footer": "資料來源：Wuliji et al. SITC / Journal for immunotherapy of cancer "
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "實證彙整",
-          "headline": "橫跨四大資料庫 20 項研究\n揭示各特殊亞群哪些關鍵差異？",
+          "tag": "臨床數據",
+          "headline": "比對標準商業化放行批次\n規格外產品是否影響療效與安全？",
           "points": [
-            "高齡患者可行：8 項研究支持手術於高齡族群具技術可行性，並能提供關鍵預後分期資訊",
-            "兒少高陽性率：6 項研究顯示兒少前哨淋巴結陽性率不亞於或高於成人，惟未見一致存活獲益",
-            "妊娠實證有限：5 項研究涵蓋懷孕患者，顯示特殊生理狀態下之標準化處置證據仍待擴充"
+            "臨床抗癌活性：綜合已發表臨床證據顯示，些微未達放行切點之 OOS CAR-T 仍具備實質臨床抗腫瘤活性",
+            "安全性訊號平穩：輸注 OOS 非合規細胞產品之患者群體中，並未觀察到異常升高或額外的新興安全性警訊",
+            "反應率高度相當：與符合商業標籤規範放行之標準產品相比，OOS 產品之治療反應率與毒性發生率表現相當"
           ],
-          "footer": "資料來源：Matteucci et al. ASCO / Journal of surgical oncology (202"
+          "footer": "資料來源：Wuliji et al. SITC / Journal for immunotherapy of cancer "
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "臨床轉譯意義",
-          "headline": "從單一厚度閾值分期邁向\n考量年齡與生理異質之精準外科",
-          "summary": "此綜述揭示高齡患者執行 SLNB 仍具預後判讀價值，而兒童與青少年雖呈現高前哨淋巴結轉移率卻未轉化為一致的存活差異，反映出不同年齡層黑色素瘤截然不同的轉移生物學特性。",
-          "cta": "後續觀察：前瞻性跨國登錄研究針對兒少與高齡黑色素瘤之長期存活追蹤分析",
-          "footer": "資料來源：Matteucci et al. ASCO / Journal of surgical oncology (202"
+          "headline": "從僵化數值切點邁向\n以生物功能為核心之細胞品管規範",
+          "summary": "自體 CAR-T 療法的製造週期緊迫，若僅因微幅偏離經驗性放行閾值而廢棄產品，將嚴重影響晚期患者治療時程。本研究證實規格外產品具備相當的反應率與安全性，支持以真實臨床數據重新校準細胞產品放行科學標準。",
+          "cta": "後續觀察：各國法規機構針對自體細胞治療關鍵品質屬性（CQA）放行閾值彈性化之實證修訂進展",
+          "footer": "資料來源：Wuliji et al. SITC / Journal for immunotherapy of cancer "
         }
       ]
     },
     {
       "id": "post-4",
       "selected": true,
-      "category": "標靶免疫聯合",
-      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
-      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHhIaEZ2dUVDZjl1TENqbS00OWpSemFTaDdFRmpfWjRXdHdtSmlsUmJBWVhjOE5rS0d5NGN6bkQzRkxyQkNiaTZHZ2tpWGRjVjQxYV9tNHVtbVhEaE52Mk9zTFAwaGNUckJtY1BIanlWd1JzVDFnWVFBdWJYNGRNaFJQbElYU0ZvdXFMTTRxV2FoRGk1cTZSMjNwVmVJdnFndWwwZTRrSjI0RmFudlhuOVR2ZGtUSHFv?oc=5",
-      "original_title": "Advanced RCC: Fruquintinib Plus Sintilimab Outperforms TKI Monotherapy - The ASCO Post",
+      "category": "液態切片檢測",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1158/2159-8290.CD-NW2026-0115",
+      "original_title": "First Multi-Cancer Screening Test Gets FDA Nod.",
       "theme_color": "#B45309",
       "accent_color": "#F59E0B",
-      "caption": "【ASCO 臨床研究動態：Fruquintinib 聯合抗 PD-1 抗體 Sintilimab 於晚期腎細胞癌表現優於 TKI 單藥治療】\n\n根據美國臨床腫瘤學會《The ASCO Post》發布之最新臨床腫瘤學報導，針對晚期腎細胞癌（Advanced Renal Cell Carcinoma, RCC）的系統性治療評估中，高選擇性血管內皮生長因子受體（VEGFR）酪胺酸激酶抑制劑 Fruquintinib 聯合重組全人源抗 PD-1 單株抗體 Sintilimab 之雙藥組合方案，在臨床療效表現上優於傳統酪胺酸激酶抑制劑（TKI）單藥治療。\n\n■ 核心作用機制：\n1. 高選擇性抗血管新生：Fruquintinib 為針對 VEGFR-1、VEGFR-2 與 VEGFR-3 之高選擇性小分子抑制劑，能精準阻斷腎細胞癌高度依賴的新生血管訊號傳導並降低脫靶毒性。\n2. 免疫檢查點阻斷：Sintilimab 透過專一性結合 T 細胞表面之 PD-1 受體，阻斷腫瘤微環境中 PD-L1/PD-L2 介導之免疫抑制路徑，恢復腫瘤特異性細胞毒殺 T 細胞活性。\n3. 血管正常化與免疫協同：抗血管新生標靶與 PD-1 抑制劑聯合應用，能藉由改善腫瘤異常血管通透性與緩解缺氧微環境，促進效應免疫細胞浸潤，從而突破單一 TKI 治療之抗藥瓶頸。\n\n■ 臨床轉譯與研究展望：\n晚期腎細胞癌的標準治療已高度聚焦於抗血管新生標靶聯合免疫檢查點抑制劑（IO+TKI），Fruquintinib 合併 Sintilimab 相較於 TKI 單藥展現的優勢，進一步強化高選擇性 VEGFR 抑制劑在泌尿腫瘤免疫聯合策略中的臨床角色。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). Advanced RCC: Fruquintinib Plus Sintilimab Outperforms TKI Monotherapy - The ASCO Post. https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOHhIaEZ2dUVDZjl1TENqbS00OWpSemFTaDdFRmpfWjRXdHdtSmlsUmJBWVhjOE5rS0d5NGN6bkQzRkxyQkNiaTZHZ2tpWGRjVjQxYV9tNHVtbVhEaE52Mk9zTFAwaGNUckJtY1BIanlWd1JzVDFnWVFBdWJYNGRNaFJQbElYU0ZvdXFMTTRxV2FoRGk1cTZSMjNwVmVJdnFndWwwZTRrSjI0RmFudlhuOVR2ZGtUSHFv?oc=5\n\n#腎細胞癌 #RCC #Fruquintinib #Sintilimab #標靶免疫治療 #ASCO",
+      "caption": "【AACR 研究動態解析：首款多癌種血液篩檢檢測獲 FDA 核准及其隨機試驗臨床效益爭議】\n\n根據美國癌症研究協會（AACR）旗艦期刊《Cancer Discovery》報導，美國食品藥物管理局（FDA）於 12 月 15 日正式核准 Grail 開發的 Galleri 檢測，成為全球首款獲准用於 50 歲及以上成人同時篩檢多種癌症的血液液態切片檢測。此項核准主要基於臨床研究顯示其陽性檢測結果具有較高的準確性；然而，在唯一一項隨機對照臨床試驗中，該檢測並未能顯著降低晚期癌症的診斷率，引發腫瘤學界對其實際臨床效用（Clinical Utility）的嚴謹審視。\n\n■ 研究核心發現：\n1. 首創多癌篩檢核准：FDA 核准該款血液檢測適用於 50 歲以上成人進行多癌種同步篩檢（Multi-Cancer Screening），標誌著液態切片技術從晚期伴隨式診斷正式跨足無症狀群體篩檢法規門檻。\n2. 陽性預測與敏感度權衡：支持核准的研究數據指出，當檢測呈現陽性結果時通常能正確指向癌症存在；但同時研究亦揭示該檢測仍會漏檢許多癌症個案，顯示整體敏感度仍存在固有技術限制。\n3. 隨機試驗終點挑戰：在目前唯一完成的隨機對照試驗中，導入該多癌種血液篩檢並未顯著減少晚期癌症（Late-stage diagnoses）的發生比例，促使部分腫瘤學專家對其能否轉化為實質存活效益提出質疑。\n\n■ 臨床轉譯與研究展望：\n多癌種早期檢測（MCED）技術的法規獲准開啟了分子腫瘤篩檢的新篇章，但如何跨越「檢出訊號」至「降低晚期發生率與癌症死亡率」的實證鴻溝，仍是液態切片領域亟待解決的核心科學課題。\n\n■ 資料來源 (References)：\n1. . First Multi-Cancer Screening Test Gets FDA Nod. Cancer discovery (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2159-8290.CD-NW2026-0115\n2. AACR (美國癌症研究協會) / Cancer Discovery. First Multi-Cancer Screening Test Gets FDA Nod.. https://doi.org/10.1158/2159-8290.CD-NW2026-0115\n\n#AACR #CancerDiscovery #液態切片 #多癌種篩檢 #分子診斷 #臨床試驗終點 #精準醫學",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "ASCO 泌尿腫瘤動態",
-          "headline": "晚期腎細胞癌標靶免疫聯合\nFruquintinib 合併 PD-1\n臨床表現優於 TKI 單藥",
-          "subheadline": "高選擇性 VEGFR 抑制劑聯合 Sintilimab 對比單一標靶療效解析",
-          "meta_badge": "研究焦點：晚期腎細胞癌 (RCC) 標靶免疫治療",
+          "tag": "AACR 分子診斷動態",
+          "headline": "首款多癌種血液篩檢獲准\n陽性結果具高度指向性\n惟隨機試驗未減晚期診斷",
+          "subheadline": "《Cancer Discovery》剖析 50 歲以上成人多癌血液檢測之法規突破與臨床爭議",
+          "meta_badge": "研究焦點：多癌種早期血液篩檢（MCED）實證評估",
+          "footer": "資料來源：AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "評估限制",
+          "headline": "多癌種血液篩檢獲准背後\n面臨哪些診斷效能與臨床挑戰？",
+          "points": [
+            "適用族群界定：FDA 於 12 月 15 日核准該血液檢測用於 50 歲及以上成人，實現單次抽血同步篩檢多種惡性腫瘤",
+            "陽性準確度優勢：既有臨床研究證實檢測呈陽性反應時通常準確反映癌症訊號，有助於縮小後續確診檢查方向",
+            "偽陰性漏檢瓶頸：儘管陽性預測表現穩定，數據顯示該檢測仍會漏檢相當比例的癌症，早期微量訊號捕捉受限"
+          ],
+          "footer": "資料來源：AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "審視隨機對照試驗表現\n為何腫瘤學界質疑其實際臨床效用？",
+          "points": [
+            "晚期診斷未顯著下降：在唯一一項隨機對照試驗中，介入篩檢並未能顯著降低晚期癌症的診斷比例",
+            "分期轉移證據不足：篩檢核心目標在於將晚期診斷前移至早期可治癒階段，目前隨機試驗尚未達成此關鍵指標",
+            "臨床效用學術辯論：因缺乏晚期癌症減少之隨機試驗證據，部分腫瘤學家對其能否真正改善群體預後持保留態度"
+          ],
+          "footer": "資料來源：AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "法規核准僅為首道門檻\n隨機試驗存活效益方為篩檢黃金標準",
+          "summary": "首款多癌種血液篩檢獲得 FDA 核准代表液態切片技術的重大里程碑，但《Cancer Discovery》點出其漏檢率與隨機試驗未能顯著降低晚期癌症診斷率的現實限制，凸顯診斷準確度不等同於實質臨床篩檢效益。",
+          "cta": "後續觀察：大型前瞻性群體追蹤研究中癌症特異性死亡率（Cancer-specific mortality）與過度診斷率數據",
+          "footer": "資料來源：AACR / Cancer discovery (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "胰臟癌新藥",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQRjI4Tlloa2x1VkFDM1FCcWlBTXhoMkJ5RDBxYk1hN2Q0NXJSSnlGRWRXbFc1bVBUUWVpRnY0SkNXOFgyMnl2bXB3bVVYN1FYOEQwMFc3RkswSy1ZbldqQnhvVFBkWlYxZWVjR28xNWxjY21jT21tTHExT2Y2TEVhNlNnRDFmT3hIWnk3TEdhY0N2TVU3ZkQzWWVrMHRaRm84cEJKejJMU3BmRVRDLTVOU3ZxNV9oNHZJOU52anE1UWdRa3JRbWpNd2NoUVlpVzBLemV4b3ZBbnd3ZjdERzhlRkIzMWh2Ym1idkM2bHhlOGotalpCTTRsX2xWNm9reHJmckRmZmY5a0NHN2o1dDgyT09HYjI0NktnVzhkV245S0tEVmVwWF9URnkzb1dIZllCemNEM0VkUEdfUi1ZTFJ1YnBqOVJ3SGNEZmZZTzltZWIzVzdBWjZINGN2aGNSOERI?oc=5",
+      "original_title": "PanTher Therapeutics Completes Enrollment Ahead of Schedule in Phase 1b Trial of PTM-101 in Newly Diagnosed Non-Metastatic Pancreatic Cancer; Clinical Data to be Presented at ASCO GI 2027 - Business Wire",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【ASCO GI 臨床試驗動態：非轉移性新診斷胰臟癌第 1b 期 PTM-101 試驗提前完成收案】\n\n根據近期國際腫瘤醫學會議臨床研究動態，針對新診斷、非轉移性胰臟癌（Newly Diagnosed Non-Metastatic Pancreatic Cancer）患者的第 1b 期臨床試驗（評估研究藥物 PTM-101）已較原訂時程提前完成受試者收案，相關臨床數據預計將於 2027 年美國臨床腫瘤學會胃腸道癌症研討會（ASCO GI 2027）正式發表。由於胰臟癌局部晚期或可切除階段仍面臨極高的局部復發與微轉移風險，早期臨床試驗的快速推進備受胃腸道腫瘤學界關注。\n\n■ 研究核心發現：\n1. 鎖定非轉移性病程：本項第 1b 期臨床試驗聚焦於新診斷且尚未發生遠端轉移之胰臟癌患者群體，探索於疾病早期階段介入新型治療策略的可行性與安全性。\n2. 收案進度超前達標：PanTher Therapeutics 宣布該項 PTM-101 第 1b 期試驗提前完成所有受試者招募，反映臨床端對非轉移性胰臟癌創新治療方案的高度未滿足需求。\n3. 國際會議數據排程：該試驗累積之初步安全性、耐受性與早期臨床活性數據，已排定於 ASCO GI 2027 胃腸道腫瘤盛會中向全球腫瘤學界公開揭示。\n\n■ 臨床轉譯與研究展望：\n非轉移性胰臟癌的早期藥物開發長期面臨收案與微環境障壁挑戰，PTM-101 第 1b 期試驗順利提前完成招募，將為後續推進至第二期療效驗證試驗及探索最佳多專科聯合治療時機提供關鍵臨床依據。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). PanTher Therapeutics Completes Enrollment Ahead of Schedule in Phase 1b Trial of PTM-101 in Newly Diagnosed Non-Metastatic Pancreatic Cancer; Clinical Data to be Presented at ASCO GI 2027 - Business Wire. https://news.google.com/rss/articles/CBMi4AJBVV95cUxQRjI4Tlloa2x1VkFDM1FCcWlBTXhoMkJ5RDBxYk1hN2Q0NXJSSnlGRWRXbFc1bVBUUWVpRnY0SkNXOFgyMnl2bXB3bVVYN1FYOEQwMFc3RkswSy1ZbldqQnhvVFBkWlYxZWVjR28xNWxjY21jT21tTHExT2Y2TEVhNlNnRDFmT3hIWnk3TEdhY0N2TVU3ZkQzWWVrMHRaRm84cEJKejJMU3BmRVRDLTVOU3ZxNV9oNHZJOU52anE1UWdRa3JRbWpNd2NoUVlpVzBLemV4b3ZBbnd3ZjdERzhlRkIzMWh2Ym1idkM2bHhlOGotalpCTTRsX2xWNm9reHJmckRmZmY5a0NHN2o1dDgyT09HYjI0NktnVzhkV245S0tEVmVwWF9URnkzb1dIZllCemNEM0VkUEdfUi1ZTFJ1YnBqOVJ3SGNEZmZZTzltZWIzVzdBWjZINGN2aGNSOERI?oc=5\n\n#ASCOGI #胰臟癌 #臨床試驗 #非轉移性胰臟癌 #胃腸道腫瘤 #新藥研發 #腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO GI 臨床研究動態",
+          "headline": "新診斷非轉移性胰臟癌\nPTM-101 第 1b 期臨床試驗\n提前完成受試者收案目標",
+          "subheadline": "聚焦局部階段胰臟癌早期介入策略，完整臨床數據將於 ASCO GI 2027 發表",
+          "meta_badge": "研究設計：新診斷非轉移性胰臟癌第 1b 期試驗",
           "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "分子機制",
-          "headline": "高選擇性 VEGFR 標靶聯合免疫\n如何發揮抗腎細胞癌協同效應？",
+          "tag": "試驗設計",
+          "headline": "聚焦新診斷非轉移階段\n探索胰臟癌早期治療介入契機",
           "points": [
-            "精準血管阻斷：Fruquintinib 專一性抑制 VEGFR 家族激酶活性以截斷腫瘤血液供應",
-            "解除免疫煞車：Sintilimab 阻斷 PD-1 抑制性受體訊號以重啟抗腫瘤 T 細胞反應",
-            "微環境正回饋：血管正常化效應有助減少免疫抑制細胞浸潤並提升免疫檢查點阻斷敏感度"
+            "精準收案族群：專注納入新診斷且無遠端轉移之胰臟癌患者，於全身性擴散前評估新型藥物介入潛力",
+            "早期劑量與安全評估：透過第 1b 期臨床試驗架構，系統性確立 PTM-101 於目標患者群體之安全性與耐受特徵",
+            "契合臨床迫切需求：非轉移性胰臟癌術後與局部控制瓶頸顯著，促使多中心臨床端加速完成受試者招募"
           ],
           "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "臨床焦點",
-          "headline": "對比傳統單一酪胺酸激酶抑制劑\n雙藥聯合方案展現哪些治療優勢？",
+          "tag": "研究進程",
+          "headline": "招募時程提前順利達標\n關鍵臨床數據即將登陸國際盛會",
           "points": [
-            "雙重路徑壓制：同時針對腎細胞癌核心之血管新生與免疫逃脫兩大惡性表徵進行雙向干預",
-            "超越單藥極限：ASCO 報導指出 Fruquintinib 聯合 Sintilimab 整體表現優於 TKI 單藥",
-            "優化耐受潛力：高激酶選擇性設計有助於在維持標靶免疫協同強度下兼顧長期用藥安全性"
+            "收案時程超前：試驗團隊較原訂計畫提前完成第 1b 期所有患者入組，展現臨床執行效率與高度參與度",
+            "數據鎖定與追蹤：隨著全數受試者完成收案，研究正式進入安全性觀察與初步腫瘤反應評估之數據彙整階段",
+            "ASCO GI 發表規劃：首波完整第 1b 期臨床研究結果已確立將於 2027 年 ASCO 胃腸道癌症研討會正式公布"
           ],
           "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
         },
@@ -215,64 +270,9 @@
           "slide_num": 4,
           "type": "takeaway",
           "tag": "臨床轉譯意義",
-          "headline": "鞏固晚期腎細胞癌治療典範\n高選擇性 TKI 拓展免疫聯合版圖",
-          "summary": "晚期腎細胞癌具有高度血管化與免疫原性雙重特徵，Fruquintinib 聯合 Sintilimab 優於 TKI 單藥的臨床表現，再次驗證精準 VEGFR 阻斷與抗 PD-1 免疫療法協同增效的轉譯價值。",
-          "cta": "後續觀察：完整無惡化存活期（PFS）、整體存活期與風險分層次族群數據",
-          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
-        }
-      ]
-    },
-    {
-      "id": "post-5",
-      "selected": true,
-      "category": "胰臟癌雙標靶",
-      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
-      "source_url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNQnJya25DOFQ4X0dKOUp6dHJOUlpza1BNak5VdU1lWGdjNGF3TndYSERIWmxSRGg4MkhEaENCZjZTZmZNSmN3dHoyQ2o4UUhlaVdDSUdFci05amh0NDNuRW4xV19LMElPQjc2MzMyME1lWDFuOHFPcTNJZTExUXc1VDRqX3A1TVVsNEs5c3ZrOGw5ZWFzaFdid3pRQkNCenNSZThLdHJSWjdCRGtjM3VxR2FRX0VqV3V2RWUwZE9SYmJVdmdIUUhlT2Z1Q3B6enRyR21ZalF5MnlWWDFZcllocllkR2NkbVNHeW53Vkwtc0dmUHlkYkdvTWhMSUltcXJXbDlWTFpHNkxpUmZOX1VHajVMOVFoNHRTTERRZzdxTHc0VHFGekdhTG1QRXJxSDQ0QjBVOGk4UkttT0tqN3ItUkt4d2k5SUNCTERyU0hLd3lmTVIxY0xKY29FenZsUU1LTkoxbk53?oc=5",
-      "original_title": "Verastem Oncology to Present Updated Data at 2027 ASCO GI Symposium from its TARGET-D and RAMP 205 Clinical Development Programs Highlighting Multiple Approaches to Treating RAS/MAPK-Driven Pancreatic Cancer - BioSpace",
-      "theme_color": "#BE123C",
-      "accent_color": "#F43F5E",
-      "caption": "【ASCO GI 研討會前瞻：TARGET-D 與 RAMP 205 臨床計畫聚焦 RAS/MAPK 驅動型胰臟癌多途徑標靶策略】\n\n針對致死率極高且長期缺乏有效標靶藥物的 RAS/MAPK 訊號路徑驅動型胰臟癌（Pancreatic Cancer），最新臨床開發動態指出，將於美國臨床腫瘤學會胃腸道癌症研討會（ASCO GI Symposium）發表 TARGET-D 與 RAMP 205 兩項臨床開發計畫之更新數據，重點探討透過多重分子途徑阻斷 RAS/MAPK 致癌網路的治療策略。\n\n■ 核心作用機制：\n1. RAS/MAPK 核心驅動：超過九成胰管腺癌帶有 KRAS 致癌突變，持續活化下游 RAF/MEK/ERK（MAPK）磷酸化級聯反應，驅動癌細胞無限制增殖與代謝重編程。\n2. 克服單點阻斷回饋：單一抑制 MAPK 路徑節點常誘發上游受體酪胺酸激酶或平行路徑之代償性再活化，導致原發性或獲得性抗藥，亟需垂直或水平多點聯合阻斷。\n3. 多途徑臨床平台佈局：透過 TARGET-D 與 RAMP 205 兩項平行臨床試驗計畫，分別針對 RAS/MAPK 依賴型胰臟癌評估不同聯合給藥模式與路徑抑制深度，尋求突破基質屏障與訊號逃逸的最適組合。\n\n■ 臨床轉譯與研究展望：\n隨著針對 RAS/MAPK 軸線的新一代標靶藥物進入臨床驗證，TARGET-D 與 RAMP 205 於 ASCO GI 公布的更新結果，將為評估多重訊號阻斷在晚期胰臟癌之臨床活性與耐受性提供重要參考指標。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). Verastem Oncology to Present Updated Data at 2027 ASCO GI Symposium from its TARGET-D and RAMP 205 Clinical Development Programs Highlighting Multiple Approaches to Treating RAS/MAPK-Driven Pancreatic Cancer - BioSpace. https://news.google.com/rss/articles/CBMi5gJBVV95cUxNQnJya25DOFQ4X0dKOUp6dHJOUlpza1BNak5VdU1lWGdjNGF3TndYSERIWmxSRGg4MkhEaENCZjZTZmZNSmN3dHoyQ2o4UUhlaVdDSUdFci05amh0NDNuRW4xV19LMElPQjc2MzMyME1lWDFuOHFPcTNJZTExUXc1VDRqX3A1TVVsNEs5c3ZrOGw5ZWFzaFdid3pRQkNCenNSZThLdHJSWjdCRGtjM3VxR2FRX0VqV3V2RWUwZE9SYmJVdmdIUUhlT2Z1Q3B6enRyR21ZalF5MnlWWDFZcllocllkR2NkbVNHeW53Vkwtc0dmUHlkYkdvTWhMSUltcXJXbDlWTFpHNkxpUmZOX1VHajVMOVFoNHRTTERRZzdxTHc0VHFGekdhTG1QRXJxSDQ0QjBVOGk4UkttT0tqN3ItUkt4d2k5SUNCTERyU0hLd3lmTVIxY0xKY29FenZsUU1LTkoxbk53?oc=5\n\n#胰臟癌 #RAS突變 #MAPK路徑 #ASCOGI #精準標靶治療 #胃腸道腫瘤",
-      "slides": [
-        {
-          "slide_num": 1,
-          "type": "cover",
-          "tag": "ASCO GI 臨床前瞻",
-          "headline": "鎖定 RAS 與 MAPK 驅動軸線\n兩項胰臟癌標靶臨床計畫\n探索多途徑阻斷新策略",
-          "subheadline": "TARGET-D 與 RAMP 205 計畫聚焦克服胰臟癌訊號代償抗藥機制",
-          "meta_badge": "研究焦點：RAS/MAPK 驅動型胰臟癌臨床試驗",
-          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
-        },
-        {
-          "slide_num": 2,
-          "type": "points",
-          "tag": "分子機制",
-          "headline": "為何針對 RAS/MAPK 驅動胰臟癌\n需要發展多途徑協同標靶策略？",
-          "points": [
-            "高頻突變依賴：胰臟癌高度依賴異常活化的 RAS/MAPK 訊號軸線維持腫瘤生長與存活",
-            "代償回饋逃逸：單一節點抑制易觸發細胞內負回饋解除與旁路訊號活化而削弱標靶療效",
-            "多重途徑攔截：藉由垂直串聯或協同組合策略同步壓制核心致癌軸線以延緩抗藥性演化"
-          ],
-          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
-        },
-        {
-          "slide_num": 3,
-          "type": "points",
-          "tag": "試驗佈局",
-          "headline": "即將於 ASCO GI 發表之更新\n涵蓋哪些核心臨床開發計畫？",
-          "points": [
-            "雙軌臨床驗證：同步推進 TARGET-D 與 RAMP 205 兩項針對胰臟癌之臨床開發專案",
-            "精準族群鎖定：聚焦於分子病理學上由 RAS/MAPK 致癌訊號直接驅動之胰臟癌患者群",
-            "多元組合評估：系統性檢視不同給藥策略於高難度實體腫瘤中之抗腫瘤活性與安全性表現"
-          ],
-          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
-        },
-        {
-          "slide_num": 4,
-          "type": "takeaway",
-          "tag": "學術意義與展望",
-          "headline": "突破傳統細胞毒殺化療瓶頸\n邁向胰臟癌致癌訊號網路精準阻斷",
-          "summary": "長期以來胰臟癌治療受限於對傳統化療反應率低且缺乏可用標靶，TARGET-D 與 RAMP 205 針對 RAS/MAPK 路徑的多途徑干預設計，代表晚期胰臟癌從單純化療邁向分子路徑聯合標靶的重要轉譯探索。",
-          "cta": "後續觀察：ASCO GI 公布之客觀緩解率（ORR）、疾病控制率與劑量耐受數據",
+          "headline": "加速胰臟癌早期臨床轉譯\n為局部疾病控制注入研發新動能",
+          "summary": "胰臟癌為預後最嚴峻的實體腫瘤之一，在尚未發生遠端轉移的新診斷階段強化治療控制是提升長期存活的關鍵。PTM-101 第 1b 期試驗提前完成收案，標誌著針對非轉移性胰臟癌的創新療法正穩步邁向臨床驗證。",
+          "cta": "後續觀察：ASCO GI 2027 公布之第 1b 期劑量限制毒性（DLT）、客觀反應率與手術轉化率數據",
           "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
         }
       ]
