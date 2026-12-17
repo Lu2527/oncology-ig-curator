@@ -1,9 +1,10 @@
-name: Weekly Oncology Deep Dive Newsletter (Sun 21:00 Taiwan Time)
+name: Weekly Oncology Deep Dive Newsletter (Sun 08:00 Taiwan Time)
 
 on:
   schedule:
-    # 每週日 UTC 13:00（台灣時間週日晚上 21:00）
-    - cron: '0 13 * * 0'
+    # 每週日 UTC 00:00（台灣時間週日早上 08:00）。GitHub 排程常延遲數小時，
+    # 逾時未產出時由 Claude 排程以 workflow_dispatch 觸發。
+    - cron: '0 0 * * 0'
   workflow_dispatch: # 可隨時在 GitHub Actions 頁面手動觸發
 
 permissions:
@@ -19,13 +20,34 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # 排程工作取得 runner 後才讀取 main，以涵蓋排隊期間已完成的更新。
+          ref: ${{ github.event_name == 'schedule' && github.ref || '' }}
+
+      - name: Check whether this week's issue already exists
+        id: weekly_issue
+        run: |
+          # 排程延遲抵達時，若當期已由手動觸發產出就略過，避免同日重跑覆蓋已發刊內容。
+          needed=true
+          if [[ "$GITHUB_EVENT_NAME" == schedule ]]; then
+            for day in today yesterday; do
+              d=$(TZ=Asia/Taipei date -d "$day" +%F)
+              if [[ -f "docs/newsletter/$d.json" ]]; then
+                needed=false
+                echo "Issue $d is already on main."
+              fi
+            done
+          fi
+          echo "needed=$needed" >> "$GITHUB_OUTPUT"
 
       - name: Set up Python
+        if: steps.weekly_issue.outputs.needed == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Generate Deep Clinical Analysis for This Week's Picks
+        if: steps.weekly_issue.outputs.needed == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -33,6 +55,7 @@ jobs:
           python3 curate_weekly_newsletter.py
 
       - name: Commit & Push Newsletter to GitHub Pages
+        if: steps.weekly_issue.outputs.needed == 'true'
         run: |
           git config user.name "Oncology IG Curator Bot"
           git config user.email "bot@users.noreply.github.com"
