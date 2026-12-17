@@ -95,14 +95,14 @@
 
 ## 5. 📰 每週腫瘤臨床深度週報（模式 B）
 
-**流程**：每天在看板挑 1–3 篇發 IG → 按 **「☆ 加入本週週報」** → 每週日 21:00（台灣時間）自動針對這些貼文產出深度臨床分析。
+**流程**：每天在看板挑 1–3 篇發 IG → 按 **「☆ 加入本週週報」** → 每週日 08:00（台灣時間）自動針對這些貼文產出深度臨床分析。
 
 | 元件 | 說明 |
 | :--- | :--- |
 | `archive_daily.py` | 每日排程歸檔當天 5 篇至 `docs/data/archive/YYYY-MM-DD.json`；看板右上「📅」可切換瀏覽過去日期並補挑選 |
 | `docs/data/weekly_picks.json` | 網頁按 ⭐ 時透過 GitHub API 寫入（存當下完整貼文內容，含編輯器微調）；`issue` 欄位為 `null` 表示待收錄 |
 | `curate_weekly_newsletter.py` | 以 DOI 向 PubMed 取回原始摘要作為事實依據 → AI 撰寫：試驗設計與族群／療效與安全性／與標準治療及 NCCN·ESMO 比較／台灣 TFDA·健保意涵／進行中試驗 → 主編導讀 |
-| `.github/workflows/weekly_newsletter.yml` | 每週日 UTC 13:00 執行，亦可手動 `Run workflow` |
+| `.github/workflows/weekly_newsletter.yml` | 每週日 UTC 00:00 執行，亦可手動 `Run workflow` |
 | 產出 | `docs/newsletter/YYYY-MM-DD.html`（可貼入 Gmail/Outlook）、`.md`（可貼入 Substack/Beehiiv）、歷期目錄 `https://lu2527.github.io/oncology-ig-curator/newsletter/` |
 
 **一次性設定（⭐ 按鈕寫入權限）**：至 `https://github.com/settings/personal-access-tokens/new` 建立 Fine-grained token → Repository access 只選 `oncology-ig-curator` → Permissions：**Contents: Read and write** → 在看板點「🔑 週報 GitHub 設定」貼上（只存在該裝置瀏覽器）。手機與電腦需各設定一次。
