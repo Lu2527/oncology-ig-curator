@@ -1,0 +1,274 @@
+{
+  "number": 5,
+  "date": "2026-12-17",
+  "editorial": {
+    "issue_title": "精準分型與標記篩選的臨床反思：從乳癌 SERD 到肺癌轉錄體",
+    "editor_note": "本期收錄兩篇研究，共同呼應當代腫瘤治療中「精準分層與生物標記驗證」的核心挑戰。在晚期 ER+/HER2- 乳癌領域，SERENA-4 三期試驗結果顯示，次世代口服 SERD Camizestrant 若未經特定突變（如 ESR1）篩選而廣泛應用，並未能顯著延長無惡化存活期，再次提醒新藥開發與臨床應用無法脫離精準標記的導引。另一方面，台北榮總結合 AACR-GENIE 資料庫針對 SMARCA4 突變非小細胞肺癌進行剖析，儘管本土世代接受含鉑化療預後不佳，跨資料庫匹配後該突變卻非獨立預後因子，進一步透過轉錄體揭示 BIRC5 高表現等增殖訊號可能是潛在抗藥機轉。兩項研究分別從陰性臨床試驗與跨族群轉譯醫學出發，凸顯單一基因變異或未分層治療的侷限，唯有深化分子特徵解析，方能釐清真實的臨床效益。",
+    "themes": [
+      "生物標記篩選",
+      "SMARCA4突變肺癌",
+      "口服SERD",
+      "轉錄體抗藥機轉"
+    ]
+  },
+  "articles": [
+    {
+      "date": "2026-12-15",
+      "post_id": "post-2",
+      "doi": "10.1016/j.ctarc.2026.101581",
+      "pubmed": {
+        "pmid": "43186441",
+        "title": "Transcriptomic profiling of molecular features of SMARCA4-mutant non-small cell lung cancer.",
+        "journal": "Cancer treatment and research communications",
+        "publication_types": [
+          "Journal Article"
+        ]
+      },
+      "post": {
+        "id": "post-2",
+        "category": "轉錄體分子分型",
+        "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+        "source_url": "https://doi.org/10.1016/j.ctarc.2026.101581",
+        "original_title": "Transcriptomic profiling of molecular features of SMARCA4-mutant non-small cell lung cancer.",
+        "theme_color": "#1D4ED8",
+        "accent_color": "#3B82F6",
+        "caption": "【AACR 研究解析：SMARCA4 突變型非小細胞肺癌之轉錄體特徵與含鉑化療預後分析】\n\n發表於《Cancer Treatment and Research Communications》（整合 AACR-GENIE 資料庫分析）之研究，針對高侵襲性且預後不良之 SMARCA4 突變型非小細胞肺癌（Non-Small Cell Lung Cancer, NSCLC）進行臨床預後與靶向轉錄體特徵剖析。研究團隊回溯性分析台北榮民總醫院收治之 18 名 SMARCA4 突變型 NSCLC 患者，並與美國癌症研究協會 AACR-GENIE 資料庫中 679 名患者進行對照，同時結合 NanoString nCounter IO360 平台與順鉑（Cisplatin）處理之 A549 異種移植腫瘤模型進行生物學驗證。\n\n■ 研究核心發現：\n1. 含鉑化療臨床預後：接受含鉑化學治療（Platinum-based Chemotherapy）之 SMARCA4 突變型 NSCLC 患者，其中位無惡化存活期（Median PFS）為 3.03 個月，中位整體存活期（Median OS）為 12.06 個月。\n2. 傾向評分匹配對照：在獨立之 AACR-GENIE 世代中，經由 1:1 傾向評分匹配（Propensity-Score Matching）校正臨床變數後，單獨 SMARCA4 突變狀態與整體存活期並無顯著獨立關聯。\n3. 靶向轉錄體與異種移植模型：透過 NanoString nCounter IO360 基因表現量測（比較 9 例突變型與 3 例野生型檢體）及公開轉錄體數據、順鉑處理之 A549 異種移植模型，系統性界定該亞型對含鉑化療疾病控制反應（穩定疾病或更佳）之分子特徵。\n\n■ 臨床轉譯與研究展望：\n本研究結合真實世界臨床數據、AACR-GENIE 跨國資料庫與腫瘤免疫微環境轉錄體分析，釐清 SMARCA4 突變型 NSCLC 在標準含鉑化療下之療效基準與潛在抗藥分子基礎。\n\n■ 資料來源 (References)：\n1. Shen CI, Lin CY, Tseng YR, Yeh YC, Chiang CL, Huang HC, et al. Transcriptomic profiling of molecular features of SMARCA4-mutant non-small cell lung cancer. Cancer treatment and research communications (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1016/j.ctarc.2026.101581\n2. AACR (美國癌症研究協會) / Cancer Discovery. Transcriptomic profiling of molecular features of SMARCA4-mutant non-small cell lung cancer.. https://doi.org/10.1016/j.ctarc.2026.101581\n\n#非小細胞肺癌 #SMARCA4突變 #轉錄體分析 #AACR #含鉑化療 #分子腫瘤學",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "AACR 資料庫研究",
+            "headline": "解析 SMARCA4 突變肺癌\n含鉑化療中位存活 12 個月\n與靶向轉錄體分子特徵",
+            "footer": "資料來源：Shen et al. AACR / Cancer treatment and research communic",
+            "subheadline": "結合台北榮總臨床世代與 AACR-GENIE 資料庫探討高侵襲性肺癌亞型",
+            "meta_badge": "研究焦點：SMARCA4 突變型 NSCLC 預後與轉錄體剖析"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "如何透過多維度轉錄體分析\n界定 SMARCA4 突變型肺癌？",
+            "footer": "資料來源：Shen et al. AACR / Cancer treatment and research communic",
+            "points": [
+              "免疫腫瘤圖譜：運用 NanoString nCounter IO360 平台分析突變型與野生型腫瘤組織基因表現",
+              "化療反應分群：依據含鉑化療後是否達到疾病控制（穩定疾病或更佳），比對轉錄體分子差異",
+              "實驗模型驗證：整合公開轉錄體數據集與順鉑處理之 A549 異種移植腫瘤模型進行生物學特徵對照"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "真實世界臨床世代與\nAACR-GENIE 資料庫預後數據",
+            "footer": "資料來源：Shen et al. AACR / Cancer treatment and research communic",
+            "points": [
+              "無惡化存活期：接受標準含鉑化療之 SMARCA4 突變型患者，中位無惡化存活期為 3.03 個月",
+              "整體存活數據：該臨床世代患者接受含鉑化學治療後，中位整體存活期（OS）達 12.06 個月",
+              "跨國世代匹配：與 AACR-GENIE 資料庫 679 例患者進行 1:1 傾向評分匹配，評估突變對存活之影響"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "建立高侵襲性亞型化療基準\n指引轉錄體導向治療策略",
+            "footer": "資料來源：Shen et al. AACR / Cancer treatment and research communic",
+            "summary": "SMARCA4 突變型非小細胞肺癌臨床病程具高度侵襲性，本研究透過臨床回溯世代與 AACR-GENIE 資料庫確立其於含鉑化療下之存活基準（中位 PFS 3.03 個月、OS 12.06 個月），並藉由 IO360 轉錄體圖譜揭示影響化療疾病控制之分子特徵。",
+            "cta": "後續觀察：SMARCA4 突變亞型中與鉑類化療抗藥性相關之轉錄體生物標記前瞻性驗證"
+          }
+        ]
+      },
+      "analysis": {
+        "title_zh": "台北榮總與 GENIE 資料庫解析 SMARCA4 突變肺癌含鉑化療預後與轉錄體特徵",
+        "study_type": "回溯性臨床世代暨轉譯生物學研究",
+        "bottom_line": "針對 SMARCA4 突變型非小細胞肺癌（NSCLC），台灣單一中心回溯顯示含鉑化療中位無惡化存活期（PFS）僅 3.03 個月、中位整體存活期（OS）12.06 個月；然於 AACR-GENIE 匹配世代中該突變未呈現獨立存活差異。轉錄體分析揭示 BIRC5 高表現與細胞增殖訊號可能與化療抗藥相關。",
+        "trial_design": {
+          "phase_design": "回溯性單一醫學中心臨床世代結合 AACR-GENIE 跨國資料庫 1:1 傾向評分匹配（PSM）分析，並輔以靶向轉錄體與異種移植模型驗證。",
+          "population": "台北榮民總醫院收治之 SMARCA4 突變型 NSCLC 患者（n = 18），以及 AACR-GENIE 資料庫對照世代（n = 679）。",
+          "intervention": "臨床世代接受含鉑化學治療（Platinum-based chemotherapy）；轉譯組進行 NanoString nCounter IO360 轉錄體分析（突變型 n = 9）與順鉑處理 A549 異種移植實驗。",
+          "comparator": "AACR-GENIE 資料庫匹配世代；轉錄體組對照野生型 NSCLC 檢體（n = 3），並依含鉑化療是否達疾病控制（DC：穩定疾病 SD 或更佳，n = 3 vs 無控制 n = 5）分群比較。",
+          "primary_endpoint": "非隨機對照試驗，主要評估指標為含鉑化療後之 OS、PFS，以及與疾病控制相關之差異表現基因（DEGs）與訊息傳遞路徑。",
+          "key_criteria": [
+            "臨床組納入於台北榮民總醫院接受治療之 SMARCA4 突變型 NSCLC 患者共 18 例，詳細期別、體能狀態與合併突變條件於摘要未揭露。",
+            "外部驗證組擷取自 AACR-GENIE 資料庫共 679 例患者，採用 1:1 傾向評分匹配校正臨床變數以比較存活預後（匹配變數細節摘要未揭露）。",
+            "轉錄體探索組以含鉑化療後達到穩定疾病（SD）或更佳反應定義為疾病控制（DC），藉此分群比對腫瘤微環境與基因表現差異。"
+          ]
+        },
+        "efficacy_safety": {
+          "key_results": [
+            {
+              "endpoint": "中位整體存活期（Median OS，北榮世代）",
+              "result": "12.06 個月（95% CI 摘要未揭露）"
+            },
+            {
+              "endpoint": "中位無惡化存活期（Median PFS，北榮世代含鉑化療）",
+              "result": "3.03 個月（95% CI 摘要未揭露）"
+            },
+            {
+              "endpoint": "客觀緩解率（ORR）",
+              "result": "摘要未揭露（僅述反應率不佳，轉錄體組 8 例評估者中 3 例達疾病控制）"
+            },
+            {
+              "endpoint": "AACR-GENIE 1:1 PSM 世代存活關聯",
+              "result": "SMARCA4 突變與 OS 無顯著關聯（p = 0.539），與含鉑治療 PFS 亦無顯著關聯（p = 0.855）；HR 與 95% CI 摘要未揭露"
+            },
+            {
+              "endpoint": "含鉑化療達疾病控制（n=3）vs 未達控制（n=5）轉錄體差異",
+              "result": "達控制組具較低細胞增殖路徑分數（nominal p = 0.005）及較低 BIRC5 表現量（nominal p = 0.008）"
+            },
+            {
+              "endpoint": "跨平台轉錄體與異種移植模型驗證",
+              "result": "鑑定出 317 個一致性差異表現基因，富集於 EMT 與 PI3K-Akt 路徑；順鉑處理 A549 異種移植腫瘤之 BIRC5 顯著下降（fold change = 0.59, p = 0.002）"
+            }
+          ],
+          "safety": [
+            "本研究為回溯性臨床預後與轉錄體分析，關於含鉑化學治療之 ≥3 級不良事件發生率、劑量調降或停藥比例等安全性數據，摘要未揭露。"
+          ],
+          "interpretation": [
+            "北榮真實世界數據顯示 SMARCA4 突變 NSCLC 接受含鉑化療之中位 PFS 僅約 3 個月，凸顯單純化療對此高侵襲性亞型之疾病控制時間相當有限。",
+            "AACR-GENIE 經傾向評分匹配後未見 SMARCA4 突變對 OS 或含鉑 PFS 有顯著獨立影響，暗示過往觀察到的不良預後可能受共突變（如 KRAS、STK11、KEAP1）或臨床因子干擾。",
+            "轉錄體分析因樣本數極小（n = 3 vs n = 5）且僅報告未校正多重檢定之名目 p 值（nominal p），BIRC5、EMT 與 PI3K-Akt 路徑之發現屬探索性假說生成，尚待大樣本驗證。"
+          ]
+        },
+        "soc_comparison": [
+          "現行 NCCN 與 ESMO 指引中，針對無可標靶驅動基因（Actionable driver mutations）之晚期 NSCLC，第一線標準治療為免疫檢查點抑制劑（ICI）單用或合併含鉑雙藥化療，而非單純含鉑化療。",
+          "SMARCA4 突變目前在國際指引中尚未被列為核准標靶用藥之生物標記；本研究提供單純含鉑化療之歷史基準數據，但未涵蓋現行主流「免疫合併化療」之療效表現。",
+          "病理與臨床上需區分 SMARCA4 基因突變（Missense vs Truncating/Class 1）與蛋白缺失（BRG1-deficient），兩者生物學行為與對免疫治療之反應可能不同，摘要未細分突變亞型。"
+        ],
+        "taiwan_implications": [
+          "本研究臨床檢體源自台北榮民總醫院，直接反映台灣本土 SMARCA4 突變 NSCLC 接受含鉑化療之真實世界預後；台灣肺腺癌以 EGFR 突變高盛行率為主，SMARCA4 突變多見於吸菸或驅動基因陰性族群。",
+          "台灣健保目前已將次世代定序（NGS）納入部分晚期 NSCLC 給付，但給付面板涵蓋基因數依套組而異；臨床欲常規檢出 SMARCA4 突變常需仰賴廣泛型大面板（CGP）檢測，須留意健保申報規範與自費差額。",
+          "截至撰稿時 TFDA 尚無核准專門針對 SMARCA4 突變之標靶藥物；於台灣健保體系下，若無常見驅動基因突變，臨床實務仍依 PD-L1 表現量與事前審查規範評估免疫治療或含鉑化療給付資格。"
+        ],
+        "ongoing_trials": [
+          "合成致死（Synthetic lethality）為核心研發方向：SMARCA4（BRG1）缺失腫瘤高度依賴同源蛋白 SMARCA2（BRM），多款選擇性 SMARCA2 蛋白降解劑（PROTAC，如 PRT3789 等）正於早期臨床試驗評估中。",
+          "表觀遺傳與細胞週期調控策略：針對 SWI/SNF 複合體缺陷腫瘤探索 EZH2 抑制劑、CDK4/6 抑制劑或 ATR 抑制劑之早期試驗持續進行，惟於 NSCLC 之確切臨床效益截至撰稿時資訊有限，需再確認。",
+          "針對本研究揭示之 BIRC5（Survivin）、PI3K-Akt 路徑與 EMT 特徵，未來需進一步於前瞻性世代釐清 SMARCA4 合併 STK11/KEAP1 共突變在「含鉑化療合併免疫治療」時代下之預測與預後價值。"
+        ],
+        "limitations_note": "本深度分析僅依據 PubMed 公開摘要與隨附貼文資訊撰寫，缺乏全文中之患者基線特徵、治療線別、合併免疫治療比例、共突變圖譜及多變項存活風險比（HR）等關鍵細節。"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "post_id": "post-5",
+      "doi": "",
+      "pubmed": {},
+      "post": {
+        "id": "post-5",
+        "category": "內分泌標靶治療",
+        "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+        "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnhoOW5iVkxOeW5takFWVW5Idy1RSVM0RVc0Q3B4SHdhQWU5dV82RUNyYnR0a2tQdWkwMXFicGJfTERyR3dNaE9TY2tVLTRuY1hLRFZWdzZFWUs3VjRKams3RDJJZjFXUEFtM3dPRTFGWnV6aFRiQTAxXzZ3c2NXbmNXU1lJYmRKalQxbWp6MGdVTUZJUV92YVZGaEg0Q1kzMC1JVTJVLWZlYk9XdUtVUGg5NUZVWDdLTVJ5R1I4dHZQOGU4dUFIOHloWDZxTXRuNzVv?oc=5",
+        "original_title": "SERENA-4 Trial: Camizestrant Fails to Improve PFS in ER+/HER2− Advanced Breast Cancer - Oncology News Central",
+        "theme_color": "#BE123C",
+        "accent_color": "#F43F5E",
+        "caption": "【乳癌三期臨床試驗速報：次世代口服 SERD 藥物 Camizestrant 於 SERENA-4 試驗未達主要終點】\n國際腫瘤學會議新聞最新公布之 SERENA-4 三期臨床試驗結果顯示，次世代口服選擇性雌激素受體降解劑（Selective Estrogen Receptor Degrader, SERD）Camizestrant 於雌激素受體陽性、第二型人類表皮生長因子受體陰性（ER+/HER2−）晚期乳癌患者中，未能顯著改善無惡化存活期（Progression-Free Survival, PFS）主要療效終點。\n\n■ 研究核心發現：\n1. 受試族群定位：SERENA-4 試驗鎖定 ER+/HER2− 晚期乳癌患者族群，評估新型口服雌激素受體降解劑 Camizestrant 於內分泌治療布局中之臨床效益。\n2. 分子作用類別：Camizestrant 屬於次世代口服 SERD，設計目的在於透過誘導雌激素受體（ER）構型改變與蛋白酶體降解，克服傳統內分泌治療之受體活化訊號。\n3. 主要終點結果：試驗最終分析顯示，Camizestrant 治療組在無惡化存活期（PFS）表現上未能達成統計學顯著改善，凸顯未經特定突變篩選族群之內分泌抗藥異質性。\n\n■ 臨床轉譯與研究展望：\n近年多項口服 SERD 三期試驗結果顯示，內分泌敏感度與 ESR1 突變狀態對療效具有高度決定性。SERENA-4 之陰性結果再次印證 ER+/HER2− 晚期乳癌需依賴精準分子分型與生物標記導引治療決策。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). SERENA-4 Trial: Camizestrant Fails to Improve PFS in ER+/HER2− Advanced Breast Cancer - Oncology News Central. https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRnhoOW5iVkxOeW5takFWVW5Idy1RSVM0RVc0Q3B4SHdhQWU5dV82RUNyYnR0a2tQdWkwMXFicGJfTERyR3dNaE9TY2tVLTRuY1hLRFZWdzZFWUs3VjRKams3RDJJZjFXUEFtM3dPRTFGWnV6aFRiQTAxXzZ3c2NXbmNXU1lJYmRKalQxbWp6MGdVTUZJUV92YVZGaEg0Q1kzMC1JVTJVLWZlYk9XdUtVUGg5NUZVWDdLTVJ5R1I4dHZQOGU4dUFIOHloWDZxTXRuNzVv?oc=5\n\n#晚期乳癌 #口服SERD #Camizestrant #SERENA4 #內分泌標靶 #精準腫瘤學 #臨床三期試驗",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "晚期乳癌三期臨床速報",
+            "headline": "次世代口服降解劑藥物\nCamizestrant 三期試驗\n未改善晚期乳癌存活終點",
+            "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+            "subheadline": "SERENA-4 試驗於 ER+/HER2− 晚期乳癌無惡化存活期結果解析",
+            "meta_badge": "研究焦點：ER+/HER2− 晚期乳癌三期試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "藥物機制",
+            "headline": "次世代口服雌激素降解劑\n在晚期乳癌面臨哪些生物學挑戰？",
+            "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+            "points": [
+              "受體降解機制：Camizestrant 藉由專一結合並誘導雌激素受體降解，阻斷腫瘤細胞增殖訊號傳遞",
+              "非依賴型抗藥：部分 ER+/HER2− 腫瘤演化出非雌激素受體依賴之旁路活化機制，降低單純降解效益",
+              "分子異質性高：未經特定抗藥基因突變預篩選之晚期患者群體，對新型內分泌藥物反應存在顯著落差"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "試驗結果",
+            "headline": "SERENA-4 關鍵試驗終點\n揭示全面取代傳統內分泌之門檻",
+            "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+            "points": [
+              "主要終點未達：於整體受試之 ER+/HER2− 晚期乳癌族群中，未能顯著延長無惡化存活期（PFS）",
+              "亞群分析需求：需進一步釐清不同內分泌敏感度與分子生物標記次族群間是否存在差異化反應",
+              "研發策略校準：印證次世代口服 SERD 之臨床獲益高度仰賴治療線別設定與精準生物標記篩選"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "告別廣泛未篩選給藥模式\n回歸生物標記導引之精準內分泌治療",
+            "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+            "summary": "SERENA-4 三期試驗結果顯示 Camizestrant 未能在整體 ER+/HER2− 晚期乳癌顯著改善無惡化存活期，突顯晚期乳癌內分泌抗藥機轉之高度複雜性，強化以動態分子檢測導引標靶選擇之必要性。",
+            "cta": "後續觀察：完整次族群生物標記分析數據與液態切片動態監測導引治療試驗之對照結果"
+          }
+        ]
+      },
+      "analysis": {
+        "title_zh": "SERENA-4試驗：口服SERD未顯著改善晚期乳癌無惡化存活期",
+        "study_type": "第三期臨床試驗（Phase III Clinical Trial）",
+        "bottom_line": "SERENA-4 三期試驗顯示，次世代口服 SERD Camizestrant 用於未經特定突變篩選之 ER+/HER2− 晚期乳癌患者，未能顯著改善無惡化存活期（PFS），凸顯精準生物標記導引之必要性。",
+        "trial_design": {
+          "phase_design": "第三期臨床試驗（隨機分配比例、盲性設計與總樣本數於摘要未揭露）",
+          "population": "雌激素受體陽性、第二型人類表皮生長因子受體陰性（ER+/HER2−）晚期乳癌患者（未經特定突變預篩選；受試人數摘要未揭露）",
+          "intervention": "次世代口服選擇性雌激素受體降解劑（SERD）Camizestrant 治療組（具體劑量與是否併用其他藥物於摘要未揭露）",
+          "comparator": "摘要未揭露（對照組具體標準內分泌治療處方未於現有摘要說明）",
+          "primary_endpoint": "無惡化存活期（Progression-Free Survival, PFS）",
+          "key_criteria": [
+            "納入確診為 ER+/HER2− 之晚期乳癌患者，旨在評估新型口服 SERD 於內分泌治療布局中之臨床效益。",
+            "受試群體未強制以特定抗藥基因突變（如 ESR1 突變）作為預篩選條件，涵蓋分子異質性較高之廣泛晚期族群。",
+            "詳細既往治療線別限制、體能狀態（ECOG PS）及器官功能排除條件於現有新聞摘要未揭露。"
+          ]
+        },
+        "efficacy_safety": {
+          "key_results": [
+            {
+              "endpoint": "主要終點：無惡化存活期（PFS）",
+              "result": "未達統計學顯著改善（具體中位數、HR、95% CI 與 p 值摘要未揭露）"
+            },
+            {
+              "endpoint": "整體存活期（OS）",
+              "result": "摘要未揭露"
+            },
+            {
+              "endpoint": "客觀緩解率（ORR）",
+              "result": "摘要未揭露"
+            },
+            {
+              "endpoint": "生物標記次族群分析（如 ESR1 突變）",
+              "result": "摘要未揭露"
+            }
+          ],
+          "safety": [
+            "現有會議新聞速報摘要未揭露整體不良事件發生率、≥3 級毒性比例或因不良反應停藥之具體數據。",
+            "同類別口服 SERD 常見之心搏過緩、視覺異常或腸胃道反應於本試驗之實際安全性表現仍待完整報告公布。"
+          ],
+          "interpretation": [
+            "未經生物標記篩選之 ER+/HER2− 晚期乳癌高度異質，部分腫瘤具非 ER 依賴型旁路活化，削弱單純降解受體之邊際效益。",
+            "本試驗陰性結果顯示次世代口服 SERD 欲全面取代廣泛族群傳統內分泌骨幹具高度門檻，治療線別與內分泌敏感度至關重要。",
+            "臨床研發需回歸動態分子檢測（如液態切片追蹤 ESR1 突變），鎖定真正依賴 ER 訊號傳遞之抗藥亞群以最大化獲益。"
+          ]
+        },
+        "soc_comparison": [
+          "依現行 NCCN 與 ESMO 指引，ER+/HER2− 晚期乳癌第一線標準治療仍為芳香環酶抑制劑（AI）或 Fulvestrant 合併 CDK4/6 抑制劑。",
+          "在二線以後，口服 SERD（如 Elacestrant）於國際指引中主要獲推薦用於經 CDK4/6 抑制劑治療後惡化且具 ESR1 突變之精準族群。",
+          "SERENA-4 未達主要終點意味著廣泛未篩選族群之內分泌標準骨幹暫不改變，更加確立後線依 ESR1、PIK3CA 等基因分流之治療策略。"
+        ],
+        "taiwan_implications": [
+          "截至撰稿時 Camizestrant 尚未取得台灣食藥署（TFDA）核准上市，後續查驗登記將視其他精準族群或早期輔助三期試驗結果而定。",
+          "台灣健保已給付多種 CDK4/6 抑制劑合併傳統內分泌藥物於 ER+/HER2− 晚期乳癌，事前審查須留意線別、停經狀態及無病間期規範。",
+          "次世代口服 SERD 與伴隨式 ESR1 液態切片檢測（ctDNA）在台灣健保給付資訊有限且尚未普及，實務上多需評估自費基因檢測以導引後線用藥。"
+        ],
+        "ongoing_trials": [
+          "SERENA-6（NCT04964934）三期試驗採用 ctDNA 動態監測，評估於影像惡化前偵測到 ESR1 突變時提早換用 Camizestrant 之效益。",
+          "CAMBRIA-1 與 CAMBRIA-2 三期試驗正評估 Camizestrant 用於早期 ER+/HER2− 乳癌輔助內分泌治療之預防復發潛力。",
+          "其他新型 ER 標靶藥物（如口服 SERD Imlunestrant、PROTAC 降解劑 Vepdegestrant）亦持續探索於 ESR1 突變族群之最佳定位。"
+        ],
+        "limitations_note": "本分析僅依據國際腫瘤會議新聞速報與本站摘要資訊撰寫（目前查無 PubMed 正式發表摘要），具體對照處方、受試人數、統計數值及安全性細節均未揭露，臨床解讀應待正式論文發表後再行確認。"
+      }
+    }
+  ]
+}
