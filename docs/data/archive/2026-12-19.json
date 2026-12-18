@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T04:30:49.271202+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "術後雙重免疫",
+      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+      "source_url": "https://doi.org/10.1016/j.annonc.2026.12.004",
+      "original_title": "Adjuvant Durvalumab with or without Tremelimumab in Renal Cell Carcinoma: The RAMPART Trial.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【RAMPART 三期臨床試驗：術後雙重免疫檢查點阻斷顯著延長中高風險腎細胞癌無病存活期】\n\n發表於歐洲腫瘤內科學會（ESMO）官方旗艦期刊《Annals of Oncology》的 RAMPART 開放標籤隨機對照三期臨床試驗，針對接受腎切除術後具中高復發風險（依 Leibovich 評分判定），或術後 6 至 24 個月內切除轉移病灶之腎細胞癌（RCC）患者，系統性評估 PD-L1 抑制劑 Durvalumab 單用或合併 CTLA-4 抑制劑 Tremelimumab 作為術後輔助免疫治療之臨床效益。研究共納入 790 名受試者，主要終點為無病存活期（DFS）。結果顯示，Durvalumab 合併 Tremelimumab 雙重免疫組相較於積極監測組，顯著改善無病存活期（風險比 HR 為 0.65）。\n\n■ 研究核心發現：\n1. 試驗分組設計：790 名患者隨機分配至雙重免疫組（225 人）、Durvalumab 單藥組（225 人）與積極監測組（340 人），依預設階層檢定策略評估療效。\n2. 雙靶給藥時程：Durvalumab 採每四週靜脈輸注 1500 mg 至多 13 個療程，Tremelimumab（75 mg）則僅於前兩次給藥時合併投予，以兼顧免疫啟動與耐受性。\n3. 復發風險降低：雙重免疫輔助治療組相較於積極監測組，顯著降低疾病復發或死亡風險達 35%（HR 0.65），證實雙重檢查點阻斷於微殘存病灶控制之優勢。\n\n■ 臨床轉譯與研究展望：\nRAMPART 試驗確立短期低劑量 CTLA-4 阻斷合併維持性 PD-L1 抑制於腎細胞癌術後輔助治療的協同價值，後續依復發風險分層之次族群效益與長期存活數據將進一步指引臨床精準選患。\n\n■ 資料來源 (References)：\n1. Larkin J, Powles T, Frangou E, Stewart GD, Albiges L, Davis ID, et al. Adjuvant Durvalumab with or without Tremelimumab in Renal Cell Carcinoma: The RAMPART Trial. Annals of oncology : official journal of the European Society for Medical Oncology (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.annonc.2026.12.004\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Adjuvant Durvalumab with or without Tremelimumab in Renal Cell Carcinoma: The RAMPART Trial.. https://doi.org/10.1016/j.annonc.2026.12.004\n\n#ESMO #腎細胞癌 #RAMPART試驗 #輔助免疫治療 #Durvalumab #Tremelimumab #腫瘤內科學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO 三期臨床突破",
+          "headline": "腎細胞癌術後雙重免疫\n顯著延長無病存活期並\n降低復發風險達 35%",
+          "subheadline": "RAMPART 試驗解析 Durvalumab 合併 Tremelimumab 輔助治療效益",
+          "meta_badge": "研究設計：790 人隨機對照三期臨床試驗",
+          "footer": "資料來源：Larkin et al. ESMO / Annals of oncology : official journa"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "治療機制",
+          "headline": "短期雙重免疫檢查點阻斷\n如何強化術後微殘存病灶清除？",
+          "points": [
+            "風險分層收案：納入依 Leibovich 評分屬中高復發風險，或術後 6 至 24 個月內完成轉移灶切除之腎細胞癌患者",
+            "雙靶協同給藥：每四週投予 Durvalumab 1500 mg 共 13 週期，並於前兩劑合併 Tremelimumab 75 mg 強化免疫啟動",
+            "階層統計檢定：採用預設階層檢定策略比較實驗組與積極監測組之無病存活期，同時針對不同復發風險進行次族群分析"
+          ],
+          "footer": "資料來源：Larkin et al. ESMO / Annals of oncology : official journa"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "RAMPART 三期隨機試驗\n主要終點與隊列分配核心數據",
+          "points": [
+            "大型隊列規模：共 790 名受試者隨機分派至雙重免疫組 225 人、單藥組 225 人以及術後積極監測對照組 340 人",
+            "主要終點達標：Durvalumab 合併 Tremelimumab 相較積極監測顯著改善無病存活期，風險比（HR）達 0.65",
+            "精簡誘導策略：僅於前兩個療程結合低劑量 CTLA-4 抑制劑，即可在術後輔助階段發揮顯著的抗腫瘤免疫保護效應"
+          ],
+          "footer": "資料來源：Larkin et al. ESMO / Annals of oncology : official journa"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從單藥輔助邁向雙靶協同\n重塑高風險腎細胞癌術後管理",
+          "summary": "RAMPART 三期試驗證實，在腎細胞癌切除術後導入短期 Tremelimumab 合併維持性 Durvalumab，能較積極監測顯著延長無病存活期（HR 0.65），為中高復發風險及寡轉移切除後患者提供具高度實證基礎的雙重免疫輔助策略。",
+          "cta": "後續觀察：Durvalumab 單藥組階層分析結果、不同風險分層獲益差異及長期整體存活期（OS）數據",
+          "footer": "資料來源：Larkin et al. ESMO / Annals of oncology : official journa"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "精準放射消融",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1200/JCO-26-01003",
+      "original_title": "Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【STEREO 隨機對照三期試驗：立體定位身體放射治療對比射頻消融於小型肝細胞癌之非劣效性評估】\n\n發表於美國臨床腫瘤學會（ASCO）官方旗艦期刊《Journal of Clinical Oncology》（JCO）的 STEREO 多中心隨機對照三期非劣效性試驗，針對腫瘤直徑 1 至 3 公分且無法手術切除之初發或復發型肝細胞癌（HCC）成人患者，直接比較立體定位身體放射治療（SBRT）與標準射頻消融術（RFA）之臨床可行性與局部控制效益。研究共隨機納入 178 名受試者，預設主要分析終點為兩年局部無惡化存活期（LPFS），非劣效性界值設定為 -15%。\n\n■ 研究核心發現：\n1. 解剖限制突破：射頻消融雖為小型肝癌根治性療法，但面對特殊解剖位置或超音波病灶顯影不佳時常面臨技術困難，SBRT 則具備非侵入性精準照射優勢。\n2. 預設交叉設計：178 名受試者以 1:1 隨機分配至 SBRT 或 RFA 組，於治療啟動前評估技術可行性，若原分配療法技術上不可行則允許依預設條件交叉轉換。\n3. 雙重族群分析：以依計畫書群體（PP）作為主要分析隊列，並同步評估所有接受目標病灶治療之修正意向治療群體（mITT），全面檢視局部控制、肝內無惡化存活期與整體存活期（OS）。\n\n■ 臨床轉譯與研究展望：\nSTEREO 試驗補齊了 3 公分以下小型肝細胞癌隨機對照證據的關鍵缺口，為解剖位置受限而不利於侵入性熱消融之患者，確立高精準度立體定位放療在根治性局部治療版圖中的定位。\n\n■ 資料來源 (References)：\n1. Jung J, Kim SY, Lee SJ, Won HJ, Shin YM, Chung SW, et al. Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial. Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-01003\n2. ASCO (美國臨床腫瘤學會) / JCO. Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial.. https://doi.org/10.1200/JCO-26-01003\n\n#ASCO #JCO #肝細胞癌 #立體定位放療 #SBRT #射頻消融 #放射腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO 三期臨床試驗",
+          "headline": "立體定位身體放射治療\n對決射頻消融術於小型\n肝細胞癌三期隨機驗證",
+          "subheadline": "STEREO 試驗評估 1 至 3 公分無法切除肝癌之局部控制與可行性",
+          "meta_badge": "研究設計：178 人隨機非劣效性三期試驗",
+          "footer": "資料來源：Jung et al. ASCO / Journal of clinical oncology : officia"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "研究設計",
+          "headline": "針對解剖位置受限之小型肝癌\nSTEREO 試驗如何嚴謹對比兩大療法？",
+          "points": [
+            "精準收案標準：納入腫瘤介於 1 至 3 公分、無法手術切除之初發或復發性肝細胞癌成人患者進行 1:1 隨機分派",
+            "技術可行評估：隨機分配後於治療前進行技術可行性審查，針對解剖位置或顯影受限無法執行原療法者允許預設交叉",
+            "嚴謹非劣效界值：以兩年局部無惡化存活期（LPFS）為主要終點，設定 -15% 非劣效性邊界並以依計畫書群體為主分析"
+          ],
+          "footer": "資料來源：Jung et al. ASCO / Journal of clinical oncology : officia"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "評估指標",
+          "headline": "從局部腫瘤控制到整體存活\n全方位檢視非侵入性放療臨床價值",
+          "points": [
+            "隨機隊列規模：共納入 178 名小型肝細胞癌受試者，真實反映臨床實務中因技術不可行而產生之跨組轉換情境",
+            "雙重統計驗證：同時涵蓋依計畫書（PP）主要分析群體與修正意向治療（mITT）群體，確保局部療效推論之穩健性",
+            "多元次要終點：同步追蹤局部控制率、肝內無惡化存活期、整體無惡化存活期（PFS）及整體存活期（OS）等核心指標"
+          ],
+          "footer": "資料來源：Jung et al. ASCO / Journal of clinical oncology : officia"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "克服超音波顯影與解剖死角\n拓展小型肝細胞癌根治性治療選擇",
+          "summary": "過去針對 3 公分以下小型肝細胞癌，立體定位身體放射治療（SBRT）與射頻消融（RFA）缺乏頭對頭三期隨機實證。STEREO 試驗透過嚴謹的非劣效性與可行性交叉設計，為侵入性消融受限病灶奠定非侵入性精準放療的高等級實證基礎。",
+          "cta": "後續觀察：跨組轉換患者之解剖特徵分布、長期肝功能保留程度與五年整體存活期追蹤結果",
+          "footer": "資料來源：Jung et al. ASCO / Journal of clinical oncology : officia"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "單細胞免疫譜",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1158/2159-8290.CD-26-0918",
+      "original_title": "Phenotype not abundance of intratumoral HPV16-reactive CD8+ T cells associates with response to induction immune checkpoint blockade.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【AACR 癌症免疫新發現：腫瘤內 HPV16 特異性 CD8+ T 細胞之功能表型而非數量決定前導性免疫治療反應】\n\n發表於美國癌症研究協會（AACR）旗艦期刊《Cancer Discovery》的最新轉譯研究，結合體外抗原反應性驗證與單細胞腫瘤圖譜定序技術，深入剖析 HPV16 陽性口咽癌患者接受前導性免疫檢查點阻斷（iICB）治療後，達成主要組織病理學反應（MHR）與未達成反應（nMHR）兩組間之腫瘤內 HPV16 反應性 CD8+ T 細胞受體（TCR）圖譜差異。研究證實，決定免疫治療成敗的關鍵並非腫瘤特異性 T 細胞的豐度，而是其分化功能表型。\n\n■ 核心作用機制：\n1. 特異性毒殺驗證：多數經特異性與人類白血球抗原（HLA）限制性驗證之腫瘤內 HPV16 特異性 TCR 皆具備體外細胞毒殺活性，且反應組與無反應組間的 TCR 豐度並無顯著差異。\n2. 耗竭狀態逆轉：達成主要病理反應（MHR）患者之 HPV16 反應性 CD8+ T 細胞耗竭程度較低，並在免疫阻斷誘導下轉化為記憶型與效應型表型；反之無反應組則維持終末耗竭狀態。\n3. 微環境訊號重塑：反應組之淋巴、基質與惡性細胞富集干擾素（IFN）訊號路徑且癌細胞高表達 HLA-A；無反應組則顯著富集上皮間質轉化（EMT）抗性訊號。\n\n■ 臨床轉譯與研究展望：\n此研究翻轉單純以腫瘤浸潤 T 細胞數量預測療效的傳統觀點，揭示逆轉終末耗竭與阻斷 EMT 微環境訊號才是提升病毒相關頭頸癌前導免疫療效的核心靶點。\n\n■ 資料來源 (References)：\n1. Jiang X, Sanber K, Jiang B, Rudqvist NP, Zhang L, Nie H, et al. Phenotype not abundance of intratumoral HPV16-reactive CD8+ T cells associates with response to induction immune checkpoint blockade. Cancer discovery (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2159-8290.CD-26-0918\n2. AACR (美國癌症研究協會) / Cancer Discovery. Phenotype not abundance of intratumoral HPV16-reactive CD8+ T cells associates with response to induction immune checkpoint blockade.. https://doi.org/10.1158/2159-8290.CD-26-0918\n\n#AACR #CancerDiscovery #口咽癌 #HPV16 #單細胞定序 #T細胞耗竭 #免疫檢查點抑制劑",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 免疫轉譯突破",
+          "headline": "決定前導免疫療效關鍵\n在於病毒特異 T 細胞表型\n而非腫瘤內浸潤總數量",
+          "subheadline": "單細胞圖譜解析 HPV16 陽性口咽癌達成主要病理反應之免疫微環境機制",
+          "meta_badge": "研究焦點：HPV16 陽性口咽癌單細胞 TCR 圖譜",
+          "footer": "資料來源：Jiang et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "同樣具備病毒特異性 TCR\n為何前導免疫治療反應卻截然不同？",
+          "points": [
+            "豐度並非關鍵：經體外驗證具 HLA 限制性與毒殺活性之 HPV16 特異性 TCR，在病理反應組與無反應組間豐度無差異",
+            "表型動態轉換：主要病理反應組之 CD8+ T 細胞耗竭程度輕，於免疫治療後順利轉向記憶型與效應型功能表型",
+            "終末耗竭受阻：未達成主要病理反應之患者，其腫瘤內病毒特異性 CD8+ T 細胞於治療期間仍持續處於終末耗竭狀態"
+          ],
+          "footer": "資料來源：Jiang et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "微環境圖譜",
+          "headline": "從抗原呈現到基質訊號網路\n單細胞解析反應組與抗性組核心差異",
+          "points": [
+            "干擾素路徑富集：反應組腫瘤內的淋巴細胞、基質細胞與惡性腫瘤細胞皆顯著活化經典干擾素（IFN）免疫訊號通路",
+            "抗原呈現增強：達成主要病理反應之惡性細胞展現更高的 HLA-A 分子表現量，並伴隨更緊密的腫瘤內 CD8+ T 細胞接合",
+            "間質轉化抗性：無反應組之腫瘤微環境則高度富集上皮間質轉化（EMT）訊號路徑，構成阻礙效應 T 細胞作用之屏障"
+          ],
+          "footer": "資料來源：Jiang et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "超越免疫細胞浸潤數量迷思\n精準鎖定 T 細胞表型與耗竭逆轉",
+          "summary": "本研究整合單細胞定序與體外抗原功能驗證，證明 HPV16 陽性口咽癌對前導性免疫檢查點抑制劑之病理緩解，取決於病毒特異性 CD8+ T 細胞能否擺脫終末耗竭並協同 HLA-A 高表達與干擾素微環境，為新世代生物標記開發指明方向。",
+          "cta": "後續觀察：結合抗終末耗竭細胞激素或抑制 EMT 路徑藥物之前導免疫聯合療法臨床驗證",
+          "footer": "資料來源：Jiang et al. AACR / Cancer discovery (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "代謝免疫抗性",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-015936",
+      "original_title": "NAGS-VISTA axis promotes neutrophil recruitment and CD8+ T-cell suppression to drive resistance to PD-1 blockade in hepatocellular carcinoma.",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【SITC 肝癌免疫抗性機制：尿素循環限速酶 NAGS 透過 VISTA 軸招募嗜中性球驅動 PD-1 阻斷治療抗藥性】\n\n發表於癌症免疫治療學會（SITC）官方期刊《Journal for ImmunoTherapy of Cancer》（JITC）的基礎與轉譯研究，深入探討肝細胞癌（HCC）代謝重編程如何導致抗 PD-1 免疫檢查點抑制劑治療失效。研究團隊透過接受抗 PD-1 治療之肝癌患者檢體 RNA 定序、多重免疫螢光與質譜流式細胞儀（CyTOF），結合原位及自發性肝癌小鼠模型與體外共培養系統，首次揭示尿素循環限速酶 N-乙醯麩胺酸合成酶（NAGS）透過 NAGS-VISTA 訊號軸驅動免疫抑制微環境之關鍵機制。\n\n■ 核心作用機制：\n1. 代謝酵素異常上調：在對抗 PD-1 免疫治療產生抗藥性之肝細胞癌組織中，尿素循環限速酶 NAGS 呈現特異性高表達，且與腫瘤內 CD8+ T 細胞浸潤減少及不良臨床預後強烈相關。\n2. 招募抑制性嗜中性球：NAGS-VISTA 作用軸促使大量嗜中性球被招募至腫瘤微環境中，透過細胞間交互作用形成抑制效應 T 細胞之免疫屏障。\n3. 削弱毒殺功能致抗藥：於免疫健全之原位與自發性肝癌小鼠模型中，NAGS 過度表現會直接損害 CD8+ T 細胞毒殺功能，進而完全抵銷抗 PD-1 抗體之抗腫瘤療效。\n\n■ 臨床轉譯與研究展望：\n此研究將腫瘤內尿素循環代謝異常與髓系免疫檢查點 VISTA 緊密連結，揭示靶向 NAGS-VISTA 軸作為逆轉肝細胞癌 PD-1 免疫抗藥性之全新雙重干預策略。\n\n■ 資料來源 (References)：\n1. Gao X, Han Z, Su Y, Xiao H, Gao D, Qiu SJ, et al. NAGS-VISTA axis promotes neutrophil recruitment and CD8+ T-cell suppression to drive resistance to PD-1 blockade in hepatocellular carcinoma. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-015936\n2. SITC (癌症免疫治療學會) / JITC. NAGS-VISTA axis promotes neutrophil recruitment and CD8+ T-cell suppression to drive resistance to PD-1 blockade in hepatocellular carcinoma.. https://doi.org/10.1136/jitc-2026-015936\n\n#SITC #JITC #肝細胞癌 #免疫抗藥性 #尿素循環 #VISTA #腫瘤代謝",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SITC 免疫抗藥機制",
+          "headline": "尿素循環酵素 NAGS\n驅動嗜中性球招募並削弱\n肝癌 PD-1 免疫治療",
+          "subheadline": "解析 NAGS-VISTA 代謝免疫軸抑制 CD8+ T 細胞毒殺活性之分子路徑",
+          "meta_badge": "研究設計：臨床檢體多體學與自發肝癌小鼠驗證",
+          "footer": "資料來源：Gao et al. SITC / Journal for immunotherapy of cancer (20"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "肝癌細胞的尿素循環代謝酵素\n如何跨界癱瘓抗腫瘤免疫微環境？",
+          "points": [
+            "限速酶高表達：RNA 定序證實抗 PD-1 抗藥肝癌特異性上調尿素循環限速酶 N-乙醯麩胺酸合成酶（NAGS）",
+            "啟動 VISTA 軸：腫瘤透過 NAGS-VISTA 訊號軸重塑趨化環境，誘導大量免疫抑制型嗜中性球浸潤至肝癌病灶",
+            "癱瘓毒殺 T 細胞：體外三方共培養與動物模型顯示，腫瘤細胞與嗜中性球協同抑制 CD8+ T 細胞浸潤及細胞毒殺活性"
+          ],
+          "footer": "資料來源：Gao et al. SITC / Journal for immunotherapy of cancer (20"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "整合質譜流式細胞技術與動物模型\n確立 NAGS 作為免疫抗性預測標記",
+          "points": [
+            "多維度臨床驗證：運用 10 例抗 PD-1 治療肝癌檢體定序，結合免疫組化、多重螢光與 CyTOF 描繪空間免疫圖譜",
+            "預後高度相關：臨床佇列分析證實 NAGS 高表現與腫瘤內 CD8+ T 細胞匱乏及患者不良存活預後呈顯著相關",
+            "動物體內逆轉：於免疫健全之原位與自發性肝癌小鼠模型中，過度表現 NAGS 直接廢除抗 PD-1 單株抗體之抑瘤效果"
+          ],
+          "footer": "資料來源：Gao et al. SITC / Journal for immunotherapy of cancer (20"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "連結尿素循環與髓系檢查點\n開拓逆轉肝癌免疫抗性新靶點",
+          "summary": "肝細胞癌對免疫檢查點抑制劑反應率受限於複雜的代謝與髓系抑制網路。本研究首度闡明尿素循環關鍵酶 NAGS 透過 VISTA 軸招募嗜中性球以壓制 CD8+ T 細胞，建立從肝臟特異代謝途徑切入克服 PD-1 抗藥性的轉譯新典範。",
+          "cta": "後續觀察：VISTA 阻斷抗體或 NAGS 代謝抑制劑合併抗 PD-1 療法於臨床前及早期試驗之協同療效",
+          "footer": "資料來源：Gao et al. SITC / Journal for immunotherapy of cancer (20"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "肺癌專家共識",
+      "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+      "source_url": "https://doi.org/10.1016/j.jtho.2026.106327",
+      "original_title": "Consensus Recommendations from the First Bridging the Gaps in Global Lung Cancer: Recent Evidence and Expert Perspectives on the Management of Lung Cancer.",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【WCLC / IASLC 全球肺癌共識：彌合真實世界臨床實證缺口之 24 項專家處置建議】\n\n發表於世界肺癌大會（WCLC）暨國際肺癌研究協會（IASLC）官方旗艦期刊《Journal of Thoracic Oncology》（JTO）的全球專家共識報告，由首屆「彌合全球肺癌落差共識會議」（BTG GLCCC）跨領域專家委員會共同制定。針對非小細胞肺癌（NSCLC）與小細胞肺癌（SCLC）在真實世界臨床實務中缺乏第一級或第二級前瞻性試驗實證的複雜臨床情境，專家團隊歷經六個月議題篩選並運用改良式德爾菲法（Modified Delphi process），正式確立 24 項全球共識聲明。\n\n■ 研究核心發現：\n1. 小細胞癌與早期免疫：涵蓋小細胞肺癌（SCLC）第一線治療後之疾病監測與復發處置策略，以及早期可切除性非小細胞肺癌導入圍手術期免疫腫瘤藥物之實務指引。\n2. 罕見驅動基因標靶：針對 EGFR 突變以外之 ALK 與 RET 基因重組、KRAS/BRAF/MET 突變、NRG1 融合及 ERBB2 外顯子 20 插入突變等複雜分子亞型提供精準治療建議。\n3. 晚期免疫與 AI 應用：系統性規範晚期或轉移性 NSCLC 免疫治療轉換時機，並前瞻性納入人工智慧（AI）輔助肺癌臨床決策與管理之專家共識。\n\n■ 臨床轉譯與研究展望：\n此 24 項共識聲明有效銜接標準臨床指引與真實世界複雜個案間的決策斷層，為罕見基因變異與新興科技導入提供具全球一致性的學術參考架構。\n\n■ 資料來源 (References)：\n1. Mok TSK, Cappuzzo F, Cascone T, Dingemans AC, Faivre-Finn C, Felip E, et al. Consensus Recommendations from the First Bridging the Gaps in Global Lung Cancer: Recent Evidence and Expert Perspectives on the Management of Lung Cancer. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.1016/j.jtho.2026.106327\n2. WCLC (世界肺癌大會 / IASLC) / JTO. Consensus Recommendations from the First Bridging the Gaps in Global Lung Cancer: Recent Evidence and Expert Perspectives on the Management of Lung Cancer.. https://doi.org/10.1016/j.jtho.2026.106327\n\n#WCLC #IASLC #JTO #非小細胞肺癌 #小細胞肺癌 #精準醫療 #專家共識",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "WCLC 全球肺癌共識",
+          "headline": "彌合肺癌前瞻臨床試驗缺口\n國際跨領域專家委員會確立\n24 項真實世界處置共識",
+          "subheadline": "BTG GLCCC 針對早期免疫、罕見驅動突變與 AI 輔助管理之權威指引",
+          "meta_badge": "研究方法：改良式德爾菲法跨國多專科共識",
+          "footer": "資料來源：Mok et al. WCLC / Journal of thoracic oncology : official"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "核心範疇",
+          "headline": "當標準臨床指引缺乏高階實證\n專家共識聚焦哪些關鍵臨床難題？",
+          "points": [
+            "早期與小細胞癌：釐清小細胞肺癌一線治療後之追蹤處置策略，以及早期可切除非小細胞肺癌免疫藥物之應用邊界",
+            "多元驅動基因群：涵蓋 EGFR、ALK、RET 重組，以及 KRAS、BRAF、MET、NRG1 融合與 ERBB2 插入突變管理",
+            "晚期免疫與科技：針對轉移性非小細胞肺癌免疫抗藥後策略，以及人工智慧（AI）引導肺癌診療決策建立評估框架"
+          ],
+          "footer": "資料來源：Mok et al. WCLC / Journal of thoracic oncology : official"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "方法與產出",
+          "headline": "歷時半年議題凝聚與德爾菲法表決\n建構真實世界肺癌精準決策藍圖",
+          "points": [
+            "證據缺口盤點：由大會主席團於實體會議前六個月透過多場線上會議，系統性篩選缺乏一至二級實證之臨床灰色地帶",
+            "跨專科專家審議：集結全球胸腔腫瘤內科、外科與放射腫瘤學權威專家，針對真實世界複雜情境展開多維度實證思辨",
+            "二十四項共識：透過嚴謹的改良式德爾菲法投票程序，最終產出 24 項高一致性共識聲明以輔助全球臨床實務決策"
+          ],
+          "footer": "資料來源：Mok et al. WCLC / Journal of thoracic oncology : official"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "銜接前瞻試驗與真實世界落差\n引領全球肺癌多基因與數位化管理",
+          "summary": "隨著肺癌分子分型高度細分化及圍手術期免疫療法快速演進，許多臨床邊界情境難以單靠現有隨機試驗解答。IASLC 期刊發表之 24 項全球專家共識，為罕見標靶突變、小細胞肺癌監測與 AI 臨床導入提供了及時且嚴謹的決策基準。",
+          "cta": "後續觀察：罕見驅動突變（如 NRG1 融合與 ERBB2 外顯子 20）新藥三期實證更新與 AI 決策工具臨床驗證",
+          "footer": "資料來源：Mok et al. WCLC / Journal of thoracic oncology : official"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
