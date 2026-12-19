@@ -959,6 +959,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-19",
+      "post_id": "post-3",
+      "picked_at": "2026-12-19T12:45:13.013Z",
+      "issue": null,
+      "post": {
+        "id": "post-3",
+        "category": "單細胞免疫譜",
+        "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+        "source_url": "https://doi.org/10.1158/2159-8290.CD-26-0918",
+        "original_title": "Phenotype not abundance of intratumoral HPV16-reactive CD8+ T cells associates with response to induction immune checkpoint blockade.",
+        "theme_color": "#6D28D9",
+        "accent_color": "#8B5CF6",
+        "caption": "【AACR 癌症免疫新發現：腫瘤內 HPV16 特異性 CD8+ T 細胞之功能表型而非數量決定前導性免疫治療反應】\n\n發表於美國癌症研究協會（AACR）旗艦期刊《Cancer Discovery》的最新轉譯研究，結合體外抗原反應性驗證與單細胞腫瘤圖譜定序技術，深入剖析 HPV16 陽性口咽癌患者接受前導性免疫檢查點阻斷（iICB）治療後，達成主要組織病理學反應（MHR）與未達成反應（nMHR）兩組間之腫瘤內 HPV16 反應性 CD8+ T 細胞受體（TCR）圖譜差異。研究證實，決定免疫治療成敗的關鍵並非腫瘤特異性 T 細胞的豐度，而是其分化功能表型。\n\n■ 核心作用機制：\n1. 特異性毒殺驗證：多數經特異性與人類白血球抗原（HLA）限制性驗證之腫瘤內 HPV16 特異性 TCR 皆具備體外細胞毒殺活性，且反應組與無反應組間的 TCR 豐度並無顯著差異。\n2. 耗竭狀態逆轉：達成主要病理反應（MHR）患者之 HPV16 反應性 CD8+ T 細胞耗竭程度較低，並在免疫阻斷誘導下轉化為記憶型與效應型表型；反之無反應組則維持終末耗竭狀態。\n3. 微環境訊號重塑：反應組之淋巴、基質與惡性細胞富集干擾素（IFN）訊號路徑且癌細胞高表達 HLA-A；無反應組則顯著富集上皮間質轉化（EMT）抗性訊號。\n\n■ 臨床轉譯與研究展望：\n此研究翻轉單純以腫瘤浸潤 T 細胞數量預測療效的傳統觀點，揭示逆轉終末耗竭與阻斷 EMT 微環境訊號才是提升病毒相關頭頸癌前導免疫療效的核心靶點。\n\n■ 資料來源 (References)：\n1. Jiang X, Sanber K, Jiang B, Rudqvist NP, Zhang L, Nie H, et al. Phenotype not abundance of intratumoral HPV16-reactive CD8+ T cells associates with response to induction immune checkpoint blockade. Cancer discovery (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2159-8290.CD-26-0918\n2. AACR (美國癌症研究協會) / Cancer Discovery. Phenotype not abundance of intratumoral HPV16-reactive CD8+ T cells associates with response to induction immune checkpoint blockade.. https://doi.org/10.1158/2159-8290.CD-26-0918\n\n#AACR #CancerDiscovery #口咽癌 #HPV16 #單細胞定序 #T細胞耗竭 #免疫檢查點抑制劑",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "AACR 免疫轉譯突破",
+            "headline": "決定前導免疫療效關鍵\n在於病毒特異 T 細胞表型\n而非腫瘤內浸潤總數量",
+            "footer": "資料來源：Jiang et al. AACR / Cancer discovery (2026)",
+            "subheadline": "單細胞圖譜解析 HPV16 陽性口咽癌達成主要病理反應之免疫微環境機制",
+            "meta_badge": "研究焦點：HPV16 陽性口咽癌單細胞 TCR 圖譜"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "同樣具備病毒特異性 TCR\n為何前導免疫治療反應卻截然不同？",
+            "footer": "資料來源：Jiang et al. AACR / Cancer discovery (2026)",
+            "points": [
+              "豐度並非關鍵：經體外驗證具 HLA 限制性與毒殺活性之 HPV16 特異性 TCR，在病理反應組與無反應組間豐度無差異",
+              "表型動態轉換：主要病理反應組之 CD8+ T 細胞耗竭程度輕，於免疫治療後順利轉向記憶型與效應型功能表型",
+              "終末耗竭受阻：未達成主要病理反應之患者，其腫瘤內病毒特異性 CD8+ T 細胞於治療期間仍持續處於終末耗竭狀態"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "微環境圖譜",
+            "headline": "從抗原呈現到基質訊號網路\n單細胞解析反應組與抗性組核心差異",
+            "footer": "資料來源：Jiang et al. AACR / Cancer discovery (2026)",
+            "points": [
+              "干擾素路徑富集：反應組腫瘤內的淋巴細胞、基質細胞與惡性腫瘤細胞皆顯著活化經典干擾素（IFN）免疫訊號通路",
+              "抗原呈現增強：達成主要病理反應之惡性細胞展現更高的 HLA-A 分子表現量，並伴隨更緊密的腫瘤內 CD8+ T 細胞接合",
+              "間質轉化抗性：無反應組之腫瘤微環境則高度富集上皮間質轉化（EMT）訊號路徑，構成阻礙效應 T 細胞作用之屏障"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "學術意義與展望",
+            "headline": "超越免疫細胞浸潤數量迷思\n精準鎖定 T 細胞表型與耗竭逆轉",
+            "footer": "資料來源：Jiang et al. AACR / Cancer discovery (2026)",
+            "summary": "本研究整合單細胞定序與體外抗原功能驗證，證明 HPV16 陽性口咽癌對前導性免疫檢查點抑制劑之病理緩解，取決於病毒特異性 CD8+ T 細胞能否擺脫終末耗竭並協同 HLA-A 高表達與干擾素微環境，為新世代生物標記開發指明方向。",
+            "cta": "後續觀察：結合抗終末耗竭細胞激素或抑制 EMT 路徑藥物之前導免疫聯合療法臨床驗證"
+          }
+        ]
+      }
     }
   ]
 }
