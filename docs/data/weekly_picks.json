@@ -784,7 +784,7 @@
       "date": "2026-12-15",
       "post_id": "post-2",
       "picked_at": "2026-12-15T06:08:25.954Z",
-      "issue": null,
+      "issue": "2026-12-20",
       "post": {
         "id": "post-2",
         "category": "轉錄體分子分型",
@@ -844,7 +844,7 @@
       "date": "2026-12-16",
       "post_id": "post-5",
       "picked_at": "2026-12-16T07:59:09.191Z",
-      "issue": null,
+      "issue": "2026-12-20",
       "post": {
         "id": "post-5",
         "category": "內分泌標靶治療",
@@ -904,7 +904,7 @@
       "date": "2026-12-18",
       "post_id": "post-4",
       "picked_at": "2026-12-18T08:38:35.612Z",
-      "issue": null,
+      "issue": "2026-12-20",
       "post": {
         "id": "post-4",
         "category": "液態切片檢測",
@@ -964,7 +964,7 @@
       "date": "2026-12-19",
       "post_id": "post-3",
       "picked_at": "2026-12-19T12:45:13.013Z",
-      "issue": null,
+      "issue": "2026-12-20",
       "post": {
         "id": "post-3",
         "category": "單細胞免疫譜",
