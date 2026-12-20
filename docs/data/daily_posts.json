@@ -1,268 +1,213 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T03:49:27.718859+08:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T04:02:54.821378+08:00",
   "posts": [
     {
       "id": "post-1",
       "selected": true,
-      "category": "抗體藥物複合體",
-      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
-      "source_url": "https://doi.org/10.1016/j.annonc.2026.12.005",
-      "original_title": "Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02).",
+      "category": "乳癌系統治療",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1002/cai2.70092",
+      "original_title": "Comparative Efficacy of Systemic Therapies for Metastatic Triple-Negative Breast Cancer Across Treatment Lines: A Bayesian Network Meta-Analysis.",
       "theme_color": "#0F766E",
       "accent_color": "#14B8A6",
-      "caption": "【ESMO 臨床三期突破：HER3-DXd 於 EGFR 突變肺癌標靶抗藥後顯著延長無惡化存活期】\n\n發表於歐洲腫瘤內科學會（ESMO）官方旗艦期刊《Annals of Oncology》之全球隨機對照第三期臨床試驗 HERTHENA-Lung02，評估了靶向人類表皮生長因子受體 3（HER3）之抗體藥物複合體 Patritumab deruxtecan（HER3-DXd），應用於先前接受過一至二線表皮生長因子受體酪胺酸激酶抑制劑（EGFR-TKI，包含第三代抑制劑）治療後惡化之晚期非鱗狀非小細胞肺癌（NSCLC）患者。研究共隨機分配 586 名帶有 EGFR Ex19del 或 L858R 突變之患者，比較每三週靜脈注射 HER3-DXd（5.6 mg/kg）與含鉑雙藥化學治療（PBC）之療效，結果證實 HER3-DXd 顯著改善盲法獨立中央審查評估之無惡化存活期（PFS）。\n\n■ 核心作用機制與臨床發現：\n1. 精準靶向遞送：HER3-DXd 由全人源抗 HER3 單株抗體透過穩定的四肽可裂解連接子，攜帶第一型拓樸異構酶抑制劑（Topoisomerase I inhibitor）有效載荷，精準殺傷表現 HER3 之抗藥腫瘤細胞。\n2. 克服標靶抗藥：針對第三代 EGFR-TKI 治療失敗後異質性極高的抗藥機制，不依賴特定次發性基因突變即可發揮廣譜抗腫瘤活性。\n3. 臨床療效優勢：於 570 名接受治療患者中，HER3-DXd 相較含鉑化療顯著降低疾病惡化或死亡風險達 23%（HR 0.77，95% CI 0.63-0.94，P = 0.011），期中分析中位整體存活期（OS）達 16.0 個月。\n\n■ 臨床轉譯與研究展望：\nHERTHENA-Lung02 確立了 HER3 作為 EGFR 突變非小細胞肺癌標靶治療惡化後之關鍵治療靶點，為後奧希替尼（Osimertinib）時代提供超越傳統含鉑化療的新型精準武器。\n\n■ 資料來源 (References)：\n1. Passaro A, Yu HA, Lim SM, Tanaka K, Pérol M, Novello S, et al. Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02). Annals of oncology : official journal of the European Society for Medical Oncology (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.annonc.2026.12.005\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02).. https://doi.org/10.1016/j.annonc.2026.12.005\n\n#ESMO #非小細胞肺癌 #EGFR突變 #抗體藥物複合體 #HER3DXd #精準腫瘤學",
+      "caption": "【橫跨 ASCO、ESMO 與 SABCS 數據：轉移性三陰性乳癌各線系統性治療與 PD-L1 分層之貝氏統合分析】\n\n發表於《Cancer Innovation》並整合美國臨床腫瘤學會（ASCO）、歐洲腫瘤內科學會（ESMO）與聖安東尼奧乳癌研討會（SABCS）會議摘要之最新研究，針對轉移性三陰性乳癌（mTNBC）缺乏直接頭對頭比較實證的臨床困境，系統性納入 21 項隨機對照臨床試驗（RCTs）共 6,782 名患者數據，透過貝氏網絡統合分析（Bayesian Network Meta-Analysis）全面評估各治療線別與不同細胞程式死亡配體 1（PD-L1）表現族群之療效差異。\n\n■ 研究核心發現：\n1. 證據網絡建構：系統性檢索 2000 年至 2025 年間之二期與三期隨機對照試驗，並納入三大國際腫瘤醫學會發表之關鍵臨床數據。\n2. 雙重分層架構：依據治療線別與各試驗定義之 PD-L1 狀態進行嚴格分層，以無惡化存活期（PFS）為主要評估終點，整體存活期（OS）與客觀緩解率（ORR）為次要終點。\n3. 敏感度驗證：針對化療骨幹限制、高偏差風險試驗排除及不同 PD-L1 檢測定義進行多維度敏感度分析，確保跨試驗比較結果之統計穩健性。\n\n■ 臨床轉譯與研究展望：\n隨著免疫檢查點抑制劑與新型系統性療法在轉移性三陰性乳癌領域快速擴張，本研究建立之跨線別與生物標記分層實證架構，為缺乏直接對照試驗的治療排序提供了嚴謹的量化參考依據。\n\n■ 資料來源 (References)：\n1. Wang X, Kuerbanjiang W, Zhou H, Hua X, Yi Z. Comparative Efficacy of Systemic Therapies for Metastatic Triple-Negative Breast Cancer Across Treatment Lines: A Bayesian Network Meta-Analysis. Cancer innovation (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1002/cai2.70092\n2. ASCO (美國臨床腫瘤學會) / JCO. Comparative Efficacy of Systemic Therapies for Metastatic Triple-Negative Breast Cancer Across Treatment Lines: A Bayesian Network Meta-Analysis.. https://doi.org/10.1002/cai2.70092\n\n#三陰性乳癌 #mTNBC #PDL1 #貝氏網絡統合分析 #ASCO #SABCS #精準腫瘤學",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "ESMO 三期臨床更新",
-          "headline": "HER3 抗體藥物複合體\n顯著降低 EGFR 突變肺癌\n標靶抗藥後惡化風險 23%",
-          "subheadline": "HERTHENA-Lung02：Patritumab deruxtecan 對決含鉑化療之三期試驗解析",
-          "meta_badge": "研究設計：全球多中心隨機對照第三期臨床試驗",
-          "footer": "資料來源：Passaro et al. ESMO / Annals of oncology : official journ"
+          "tag": "ASCO與SABCS實證統合",
+          "headline": "轉移性三陰性乳癌\n跨線系統性治療比較\n納入6782例患者分析",
+          "subheadline": "整合21項二至三期隨機對照試驗與PD-L1分層之貝氏網絡統合研究",
+          "meta_badge": "研究設計：21項RCT貝氏網絡統合分析",
+          "footer": "資料來源：Wang et al. ASCO / Cancer innovation (2026)"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "分子機制",
-          "headline": "HER3-DXd 如何突破\n第三代 EGFR 標靶抗藥瓶頸？",
+          "tag": "研究架構",
+          "headline": "缺乏頭對頭臨床試驗下\n如何精準比較各線療法優劣？",
           "points": [
-            "抗體結構設計：採用全人源抗 HER3 單株抗體，專一性識別廣泛表現於 EGFR 突變肺癌表面之 HER3 受體",
-            "四肽連接技術：透過穩定四肽可裂解連接子接合第一型拓樸異構酶抑制劑，於腫瘤細胞內精準釋放載荷",
-            "跨越異質抗藥：不依賴特定次發性抗藥基因突變路徑，針對第三代 EGFR-TKI 惡化後病灶發揮細胞毒殺作用"
+            "多源文獻檢索：涵蓋國際四大資料庫並整合ASCO、ESMO與SABCS三大會議發表之關鍵摘要",
+            "生物標記分層：依據治療線別以及各臨床試驗定義之PD-L1表現狀態建立間接比較網絡模型",
+            "核心療效終點：以無惡化存活期為主要指標，並同步評估整體存活期與客觀緩解率之綜合效益"
           ],
-          "footer": "資料來源：Passaro et al. ESMO / Annals of oncology : official journ"
+          "footer": "資料來源：Wang et al. ASCO / Cancer innovation (2026)"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "臨床數據",
-          "headline": "HERTHENA-Lung02 試驗\n核心療效與存活終點解析",
+          "tag": "研究數據",
+          "headline": "橫跨二十五年臨床證據\n多維度敏感度分析驗證穩健性",
           "points": [
-            "受試族群規模：納入 586 名具 EGFR Ex19del 或 L858R 突變且於第三代 TKI 治療後惡化之非鱗狀肺癌患者",
-            "無惡化存活期：相較每三週一次含鉑化療，HER3-DXd 顯著改善主要終點 PFS（HR 0.77，P = 0.011）",
-            "整體存活期中值：共 570 名患者接受給藥（5.6 mg/kg），期中分析顯示 HER3-DXd 組中位 OS 達 16.0 個月"
+            "龐大樣本規模：最終納入21項二期與三期隨機對照臨床試驗，總計涵蓋6782名晚期患者數據",
+            "化療骨幹校正：針對合併治療中之化學治療骨幹限制進行敏感度測試，排除基礎處方干擾效應",
+            "檢測定義控制：校正不同試驗間PD-L1檢測判讀標準差異與歷史試驗偏差，強化推論可靠度"
           ],
-          "footer": "資料來源：Passaro et al. ESMO / Annals of oncology : official journ"
+          "footer": "資料來源：Wang et al. ASCO / Cancer innovation (2026)"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "臨床轉譯意義",
-          "headline": "重塑第三代標靶抗藥後\n晚期肺癌二線治療新典範",
-          "summary": "第三代 EGFR-TKI 失敗後的抗藥機制高度複雜，傳統含鉑化學治療療效受限。HERTHENA-Lung02 三期研究證實靶向 HER3 之抗體藥物複合體無須受限於次發突變分型即可顯著改善無惡化存活期，奠定其在標靶抗藥後之臨床價值。",
-          "cta": "後續觀察：最終整體存活期（OS）成熟數據、中樞神經系統轉移控制率及 HER3 表現量生物標記分析",
-          "footer": "資料來源：Passaro et al. ESMO / Annals of oncology : official journ"
+          "headline": "突破單一試驗比較限制\n建構晚期乳癌分層實證版圖",
+          "summary": "轉移性三陰性乳癌治療選擇日益多元，本研究透過貝氏網絡統合分析克服頭對頭試驗不足之限制，釐清不同治療線別與PD-L1分層下的相對療效優勢，為複雜的晚期治療序列提供高證據等級之學術參考架構。",
+          "cta": "後續觀察：新型抗體藥物複合體與免疫療法跨線序貫治療之前瞻性頭對頭驗證數據",
+          "footer": "資料來源：Wang et al. ASCO / Cancer innovation (2026)"
         }
       ]
     },
     {
       "id": "post-2",
       "selected": true,
-      "category": "臨床基因體學",
-      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
-      "source_url": "https://doi.org/10.1158/2767-9764.CRC-26-0190",
-      "original_title": "Clinicogenomic Analysis and Genomic Actionability in Pancreatic Cancer: Insights from the GENIE BPC Multi-Institutional Cohort.",
+      "category": "癌症神經科學",
+      "source_name": "ScienceDaily Cancer News",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+      "original_title": "Scientists discover the brain’s secret weapon against cancer",
       "theme_color": "#1D4ED8",
       "accent_color": "#3B82F6",
-      "caption": "【AACR 多中心基因體圖譜：揭示 1,040 例胰臟癌驅動突變共現模式與 HRD 存活優勢】\n\n由美國癌症研究協會（AACR）主導之 Project GENIE 生物製藥聯盟（BPC）發表於《Cancer Research Communications》的大型多機構研究，整合了 1,040 名胰臟癌（Pancreatic Cancer, PC）患者的臨床與基因體數據（Clinicogenomic landscape）。研究團隊運用風險集校正（Risk set adjustment）進行存活分析，系統性描繪 KRAS、TP53、CDKN2A/B、SMAD4 與同源重組修復缺失（Homologous Recombination Deficiency, HRD）基因變異對臨床預後的獨立影響。\n\n■ 研究核心發現：\n1. 核心驅動突變譜：全世代中以 KRAS 突變比例最高達 86%（898 例），其次依序為 TP53 佔 70%（726 例）、CDKN2A/B 佔 34%（339 例）、SMAD4 佔 22%（234 例）及 MTAP 缺失佔 9.8%（26 例）。\n2. 惡性共現與預後：KRAS 突變常與 TP53（76.3%）共現，但極少與 HRD 共存；KRAS 突變型中位整體存活期（OS）顯著短於野生型（14 vs. 20 個月，p=0.002），TP53 與 CDKN2A/B 突變亦顯著惡化存活。\n3. HRD 存活獲益：帶有 HRD 突變之患者中位 OS 顯著優於 HRD 野生型（24 vs. 14 個月，p=0.048），其中疑似致病性生殖細胞系（Germline）HRD 變異中位 OS 更達 26 個月（體細胞突變為 19 個月）。\n\n■ 臨床轉譯與研究展望：\n此項超過千例的真實世界臨床基因體學證據凸顯了在胰臟癌常規進行生殖細胞系與體細胞次世代定序的重要性，特別是針對 KRAS 野生型與 HRD 亞群制定精準標靶策略。\n\n■ 資料來源 (References)：\n1. Jolissaint JS, Brown S, Lavery JA, Deng Y, Schultz N, Walch H, et al. Clinicogenomic Analysis and Genomic Actionability in Pancreatic Cancer: Insights from the GENIE BPC Multi-Institutional Cohort. Cancer research communications (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2767-9764.CRC-26-0190\n2. AACR (美國癌症研究協會) / Cancer Discovery. Clinicogenomic Analysis and Genomic Actionability in Pancreatic Cancer: Insights from the GENIE BPC Multi-Institutional Cohort.. https://doi.org/10.1158/2767-9764.CRC-26-0190\n\n#AACR #胰臟癌 #臨床基因體學 #KRAS突變 #同源重組修復缺失 #精準醫療",
+      "caption": "【癌症神經科學突破：大腦抑制性神經迴路可阻斷鈣離子致癌訊號以抑制成人膠質瘤惡化】\n\n發表於神經科學頂尖期刊《Neuron》、由日本名古屋市立大學（Nagoya City University）主導之跨機構研究團隊，揭開了中樞神經系統對抗侵襲性腦瘤的內源性防禦機制。過往研究多聚焦於興奮性神經訊號對腫瘤生長的促進作用，本研究首次證實大腦中的 γ-胺基丁酸（GABA）能抑制性神經元（GABAergic inhibitory neurons），能夠顯著壓制成人膠質瘤（Adult Glioma）細胞內的鈣離子訊號傳遞，進而減緩腫瘤進展。\n\n■ 核心作用機制：\n1. 神經腫瘤交互：膠質瘤與周圍神經元維持緊密的突觸與電化學連結，微環境中興奮性與抑制性神經活動的平衡直接決定腫瘤生長動態。\n2. 抑制迴路調控：GABAergic 抑制性神經迴路透過神經傳導訊號作用於膠質瘤細胞，拮抗由興奮性神經輸入所誘發的促增殖電生理反應。\n3. 鈣訊號阻斷：抑制性神經輸入能有效壓制膠質瘤細胞內部的鈣離子（Calcium signaling）波動，關閉下游依賴鈣離子驅動的致癌轉錄與增殖分子程序。\n\n■ 臨床轉譯與研究展望：\n此項發現顛覆了神經活動單向促進腦瘤惡化的傳統認知，揭示強化內源性抑制性神經迴路或標靶腫瘤鈣離子訊號軸，有望成為抑制膠質瘤侵襲與復發的全新治療策略。\n\n■ 資料來源 (References)：\n1. Uesaka N, Kumegawa K, Watanabe T, Yamasaki M, Xiao Z, Zheng S, et al. Inhibitory circuits restrain adult glioma progression by suppressing calcium-driven oncogenic programs. Neuron. 2026. https://doi.org/10.1016/j.neuron.2026.08.008\n2. ScienceDaily Cancer News. Scientists discover the brain’s secret weapon against cancer. https://www.sciencedaily.com/releases/2026/12/261211205622.htm\n\n#癌症神經科學 #膠質瘤 #Glioma #GABA抑制性神經元 #鈣離子訊號 #腫瘤微環境 #Neuron",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "AACR 基因體學研究",
-          "headline": "千例胰臟癌基因體圖譜\n揭示 HRD 修復缺失亞群\n中位存活期延長達 24 個月",
-          "subheadline": "AACR Project GENIE BPC 多中心世代：驅動基因共現與預後關聯解析",
-          "meta_badge": "研究規模：1,040 例胰臟癌臨床基因體世代",
-          "footer": "資料來源：Jolissaint et al. AACR / Cancer research communications ("
+          "tag": "基礎腫瘤學重大發現",
+          "headline": "大腦抑制性神經迴路\n阻斷膠質瘤鈣離子訊號\n揭示內源性抑癌新機制",
+          "subheadline": "GABA能抑制性神經元調控神經腫瘤微環境與壓制致癌分子程序解析",
+          "meta_badge": "研究焦點：成人膠質瘤神經微環境調控",
+          "footer": "資料來源：Uesaka et al. Neuron (2026)"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "基因圖譜",
-          "headline": "胰臟癌關鍵驅動基因突變\n如何呈現共現與互斥特徵？",
+          "tag": "分子機制",
+          "headline": "大腦抑制性神經元迴路\n如何精準煞住膠質瘤惡化進程？",
           "points": [
-            "高頻驅動變異：世代中 KRAS 變異高達 86%，其次為 TP53（70%）、CDKN2A/B（34%）、SMAD4（22%）及 MTAP（9.8%）",
-            "突變共現規律：KRAS 最常與 TP53（76.3%）、CDKN2A（20.6%）及 SMAD4（19.6%）共同突變，驅動腫瘤惡性演進",
-            "互斥修復缺失：KRAS 突變極少與同源重組修復缺失（HRD）基因變異共存，界定出獨特的分子生物學亞群"
+            "神經微環境平衡：突破過往僅關注興奮性促癌訊號之侷限，證實周圍神經活性平衡左右腦瘤進展",
+            "GABA迴路介入：GABA能抑制性神經元與膠質瘤交互作用，發揮天然內源性的腫瘤生長煞車功能",
+            "抑制鈣離子流：直接壓制癌細胞內部的鈣離子訊號傳遞，阻斷下游驅動腫瘤分裂的致癌基因程序"
           ],
-          "footer": "資料來源：Jolissaint et al. AACR / Cancer research communications ("
+          "footer": "資料來源：Uesaka et al. Neuron (2026)"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "臨床數據",
-          "headline": "不同分子亞型與突變狀態\n對整體存活期有何量化影響？",
+          "tag": "實驗驗證",
+          "headline": "對比興奮性與抑制性迴路\n重塑癌症神經科學核心典範",
           "points": [
-            "KRAS 野生型優勢：KRAS 突變型中位 OS 顯著短於野生型（14 vs. 20 個月，p=0.002），不同 KRAS 亞型間則無差異",
-            "抑癌基因劣勢：帶有 TP53（13 vs. 19 個月）或 CDKN2A/B（11 vs. 17 個月）突變者整體存活期均顯著惡化（p<0.001）",
-            "HRD 顯著獲益：HRD 突變患者中位 OS 達 24 個月（野生型 14 個月，p=0.048），生殖細胞系變異更達 26 個月"
+            "雙向電生理調控：揭示興奮性神經訊號刺激腫瘤增殖，而抑制性神經迴路則展現反向抑癌效應",
+            "致癌程序去活化：實驗證實鈣離子訊號受抑後，膠質瘤細胞內驅動惡性進展之分子機器顯著降載",
+            "迴路特異性保護：確立成人膠質瘤微環境中GABA能神經迴路在限制腫瘤擴張上的關鍵生理角色"
           ],
-          "footer": "資料來源：Jolissaint et al. AACR / Cancer research communications ("
+          "footer": "資料來源：Uesaka et al. Neuron (2026)"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "學術意義與展望",
-          "headline": "以大規模臨床基因體數據\n指引胰臟癌分子分層標靶策略",
-          "summary": "AACR GENIE BPC 世代清楚量化了各大驅動基因對胰臟癌預後的衝擊。不僅證實 HRD（尤其是生殖細胞系突變）與 KRAS 野生型具備顯著較佳的存活預後，更揭示近一成患者帶有 MTAP 缺失等潛在可成藥靶點。",
-          "cta": "後續觀察：泛 KRAS 抑制劑、PRMT5/MAT2A 抑制劑（針對 MTAP 缺失）與 PARP 抑制劑之精準配對療效",
-          "footer": "資料來源：Jolissaint et al. AACR / Cancer research communications ("
+          "headline": "從阻斷興奮性促癌訊號\n邁向激活內源性抑癌神經迴路",
+          "summary": "本研究於癌症神經科學領域建立全新里程碑，證明大腦並非僅被動受腦瘤劫持以促進生長，其自身的GABA能抑制性迴路具備透過阻斷鈣離子訊號來壓制膠質瘤之能力，為難治型腦瘤開啟神經調控標靶新方向。",
+          "cta": "後續觀察：標靶GABA受體通路或鈣離子致癌訊號軸於膠質瘤動物模型與早期臨床轉譯表現",
+          "footer": "資料來源：Uesaka et al. Neuron (2026)"
         }
       ]
     },
     {
       "id": "post-3",
       "selected": true,
-      "category": "細胞免疫治療",
-      "source_name": "SITC (癌症免疫治療學會) / JITC",
-      "source_url": "https://doi.org/10.1136/jitc-2026-015747",
-      "original_title": "Reduced IL-2 intensity is associated with improved outcomes in tumor-infiltrating lymphocyte therapy: a meta-analysis.",
+      "category": "腫瘤微生物組",
+      "source_name": "ScienceDaily Cancer News",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235649.htm",
+      "original_title": "A vitamin B2 compound could unlock a hidden immune defense against cancer",
       "theme_color": "#6D28D9",
       "accent_color": "#8B5CF6",
-      "caption": "【SITC 免疫治療統合分析：降低腫瘤浸潤淋巴細胞（TIL）療法後 IL-2 給藥強度反助提升完全緩解與存活】\n\n發表於癌症免疫治療學會（SITC）官方期刊《Journal for ImmunoTherapy of Cancer》（JITC）之系統性回顧與統合分析，深入探討晚期黑色素瘤接受腫瘤浸潤淋巴細胞（Tumor-Infiltrating Lymphocyte, TIL）過繼性細胞治療後，輔助使用介白素-2（Interleukin-2, IL-2）之給藥強度與臨床療效關聯。研究團隊採用隨機效應模型與多變量統合迴歸，彙整 11 項臨床研究、共計 676 名受試者數據，依中位 IL-2 給藥劑數（≤4 劑對比 ≥6 劑）進行分層比較。\n\n■ 研究核心發現：\n1. 客觀緩解率相當：在 676 名患者中，低劑數組（≤4 劑，ORR 48%，95% CI 40%-56%）與高劑數組（≥6 劑，ORR 42%，95% CI 33%-51%）之整體客觀緩解率無顯著差異（p=0.35）。\n2. 劑量迴歸獨立性：在控制輸注之 TIL 細胞總量後，多變量統合迴歸顯示累積 IL-2 劑量與整體緩解率並無正向線性關聯（OR 0.99，95% CI 0.79-1.24，p=0.96）。\n3. 深度緩解與存活優勢：相較於高強度給藥（≥6 劑），降低 IL-2 給藥強度（≤4 劑）反而與顯著較高的完全緩解率（Complete Response Rate, CRR）及一年整體存活率（1-year OS）相關。\n\n■ 臨床轉譯與研究展望：\n傳統 TIL 療程常伴隨高劑量 IL-2 引發之嚴重血管滲漏與全身性毒性，本研究提供關鍵實證，支持適度調降 IL-2 給藥次數可在不犧牲腫瘤反應的前提下優化長期存活並提升治療耐受性。\n\n■ 資料來源 (References)：\n1. Ma B, Loo K, Easton N, Martin Lluesma S, Hackett CS, Andreoli M, et al. Reduced IL-2 intensity is associated with improved outcomes in tumor-infiltrating lymphocyte therapy: a meta-analysis. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-015747\n2. SITC (癌症免疫治療學會) / JITC. Reduced IL-2 intensity is associated with improved outcomes in tumor-infiltrating lymphocyte therapy: a meta-analysis.. https://doi.org/10.1136/jitc-2026-015747\n\n#SITC #TIL細胞治療 #腫瘤浸潤淋巴細胞 #介白素2 #黑色素瘤 #癌症免疫治療",
+      "caption": "【腫瘤內生菌協同維生素 B2 代謝物：活化 MR1 與 MAIT 先天性免疫軸對抗肺癌】\n\n由約翰霍普金斯金梅爾癌症中心（Johns Hopkins Kimmel Cancer Center）主導並發表於《美國國家科學院院刊》（PNAS）的前臨床研究，揭示了肺部腫瘤內部微生物組與免疫系統協同抗癌的嶄新機制。研究團隊發現，存在於肺癌組織內部的特定核黃素營養缺陷型腸球菌（Riboflavin-auxotrophic Enterococcus species），在結合維生素 B2（核黃素）衍生代謝物後，能顯著提升抗原呈現細胞表面蛋白表現，喚醒強大的先天性類 T 細胞免疫防禦。\n\n■ 核心作用機制：\n1. 菌群代謝協同：肺癌腫瘤內特定腸球菌株與外源性維生素 B2 代謝化合物產生協同作用，重塑局部腫瘤免疫微環境。\n2. MR1 表現上調：該菌群與代謝物組合能高度誘導抗原呈現免疫細胞表面的第一型主要組織相容性複合體相關蛋白（MR1）表現量增加。\n3. MAIT 細胞活化：細胞表面高表現之 MR1 進而專一性接合並激活黏膜相關恆定 T 細胞（Mucosal-associated invariant T-cells, MAIT），啟動指向腫瘤組織的先天性免疫攻擊。\n\n■ 臨床轉譯與研究展望：\n相較於高度依賴個體化突變新抗原的傳統免疫療法，MR1 在不同個體間具備高度保守性；利用腫瘤微生物組結合小分子代謝物激活 MAIT 細胞，有望發展出跨越人類白血球抗原（HLA）限制的廣譜型癌症免疫治療策略。\n\n■ 資料來源 (References)：\n1. Birla P, Yang L, Shan W, Minamisawa S, Dhaygude O, Manoj H, et al. Select intratumoral riboflavin-auxotrophic Enterococcus species enhance cell surface MR1 expression and MAIT TCR activation in lung cancer. Proceedings of the National Academy of Sciences. 2026. https://doi.org/10.1073/pnas.2617943123\n2. ScienceDaily Cancer News. A vitamin B2 compound could unlock a hidden immune defense against cancer. https://www.sciencedaily.com/releases/2026/12/261209235649.htm\n\n#腫瘤微生物組 #肺癌免疫治療 #MAIT細胞 #MR1蛋白 #維生素B2代謝物 #先天性免疫 #PNAS",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "SITC 細胞免疫研究",
-          "headline": "調降 TIL 細胞療法後\n輔助 IL-2 給藥強度\n顯著提升完全緩解與存活率",
-          "subheadline": "676 例晚期黑色素瘤統合分析：重新定義過繼性 T 細胞輸注後細胞激素策略",
-          "meta_badge": "研究設計：11 項臨床試驗系統性回顧與統合分析",
-          "footer": "資料來源：Ma et al. SITC / Journal for immunotherapy of cancer (202"
+          "tag": "前臨床免疫機制突破",
+          "headline": "維生素B2衍生代謝物\n協同肺癌腫瘤內生腸球菌\n喚醒MAIT細胞抗癌免疫",
+          "subheadline": "透過上調抗原呈現細胞MR1蛋白啟動非個人化限制之先天性T細胞防禦",
+          "meta_badge": "研究機構：約翰霍普金斯金梅爾癌症中心",
+          "footer": "資料來源：Birla et al. Proceedings of the National Academy of Sciences (2026)"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "治療機制",
-          "headline": "TIL 細胞輸注後輔助 IL-2\n面臨何種療效與毒性權衡？",
+          "tag": "分子機制",
+          "headline": "腫瘤內細菌與維生素代謝物\n如何聯手解鎖隱藏版免疫防線？",
           "points": [
-            "T 細胞增殖維持：傳統 TIL 輸注後常規給予高劑量 IL-2，旨在促進回輸之自體腫瘤特異性 T 細胞體內擴增與存續",
-            "劑量毒性瓶頸：反覆高頻率給予 IL-2 易誘發嚴重全身性發炎毒性與治療相關不良事件，限制患者耐受度與臨床普及",
-            "免疫耗竭風險：過度細胞激素刺激亦可能影響效應 T 細胞功能狀態或誘導調節性 T 細胞，未必能轉化為長期存活獲益"
+            "菌株特異協同：篩選出肺癌腫瘤內特定核黃素營養缺陷型腸球菌，與維生素B2代謝物形成協同效應",
+            "MR1分子上調：顯著提升抗原呈現細胞表面之MR1蛋白表現量，建立高效率的代謝抗原呈現平台",
+            "MAIT細胞激活：透過MR1受體專一性觸發黏膜相關恆定T細胞活化，誘導針對肺腫瘤之免疫反應"
           ],
-          "footer": "資料來源：Ma et al. SITC / Journal for immunotherapy of cancer (202"
+          "footer": "資料來源：Birla et al. Proceedings of the National Academy of Sciences (2026)"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "研究數據",
-          "headline": "低劑數與高劑數 IL-2 方案\n臨床反應與存活數據對比",
+          "tag": "轉譯優勢",
+          "headline": "突破個人化新抗原限制\n開創廣譜型代謝免疫治療新局",
           "points": [
-            "客觀緩解一致：跨 11 項研究共 676 人，≤4 劑組 ORR 為 48%，與 ≥6 劑組之 42% 無統計顯著差異（p=0.35）",
-            "多變量迴歸驗證：納入 TIL 輸注細胞數校正後，IL-2 累積劑量與 ORR 無關聯（OR 0.99，p=0.96）",
-            "深度獲益反轉：降低 IL-2 強度（≤4 劑）之患者展現顯著更高的完全緩解率（CRR）以及一年整體存活率（1-year OS）"
+            "跨個體保守性：MR1分子不似傳統MHC受高度基因多型性限制，具備跨患者族群通用之免疫潛力",
+            "微環境原位喚醒：直接利用腫瘤內部既有共生菌群搭配小分子代謝物，精準於病灶局部放大免疫訊號",
+            "非典型T細胞動員：證實長期被忽視的MAIT先天性類T細胞分支，可成為抗擊實體腫瘤之關鍵戰力"
           ],
-          "footer": "資料來源：Ma et al. SITC / Journal for immunotherapy of cancer (202"
+          "footer": "資料來源：Birla et al. Proceedings of the National Academy of Sciences (2026)"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
-          "tag": "臨床轉譯意義",
-          "headline": "打破高劑量細胞激素迷思\n邁向低毒性高持久性 TIL 療程",
-          "summary": "此項統合分析顛覆了 TIL 治療後必須依賴密集高劑數 IL-2 的傳統假設。實證顯示將 IL-2 控制於 4 劑以內不僅維持近五成的客觀緩解率，更與較佳的完全緩解率及一年存活率相關，為臨床減毒增效方案奠定基礎。",
-          "cta": "後續觀察：前瞻性隨機對照試驗驗證低強度 IL-2 或次世代工程化 IL-2 變體於實體癌 TIL 療法之表現",
-          "footer": "資料來源：Ma et al. SITC / Journal for immunotherapy of cancer (202"
+          "tag": "學術意義與展望",
+          "headline": "連結微生物代謝與先天免疫\n邁向非個體化限制之廣譜療法",
+          "summary": "本研究開創了結合腫瘤內生微生物與維生素B2代謝物之新型免疫學領域，透過上調MR1並激活MAIT細胞，克服了傳統個人化免疫療法製備繁複與受限於個體基因型之瓶頸，展現高度臨床轉譯潛力。",
+          "cta": "後續觀察：MR1配體代謝物與腫瘤內生菌群特徵於肺癌患者檢體之相關性及早期臨床安全性評估",
+          "footer": "資料來源：Birla et al. Proceedings of the National Academy of Sciences (2026)"
         }
       ]
     },
     {
       "id": "post-4",
       "selected": true,
-      "category": "細胞製造法規",
-      "source_name": "SITC (癌症免疫治療學會) / JITC",
-      "source_url": "https://doi.org/10.1136/jitc-2026-017184",
-      "original_title": "In-house manufacture of cellular therapeutics: opportunities and barriers.",
+      "category": "液態切片檢測",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkdYV3NoM1ZPQUhZUDA3bzdLZ2hZYlVOVkloa2ZER3ZpdFZoYXRSdXNXNHJHMUNYX29zOWlCRE9jbHRxSl9yLUVmaHlaWXRWc0FobGF4WXJidFNBcWxKckpfenNRS3YtSDlNQkdYSFpOX3ZyR0RzeG9SYlVKVno1S2ZGSGhPTmpSVUlNUDZIaHVXcUVMcHRVRWhNRHlNV1VLeEE?oc=5",
+      "original_title": "Breaking News: Cancer Blood Test Galleri Is Approved by the FDA | Blog - American Association for Cancer Research (AACR)",
       "theme_color": "#B45309",
       "accent_color": "#F59E0B",
-      "caption": "【SITC 細胞治療政策解析：院內自製細胞藥物之法規壁壘與條件性使用授權（CUA）新架構】\n\n發表於癌症免疫治療學會（SITC）官方期刊《Journal for ImmunoTherapy of Cancer》（JITC）之專文，深入剖析學術醫療機構進行院內細胞治療產品製造（In-house manufacture of cellular therapeutics）的法規挑戰與轉譯契機。文章指出，美國食品藥物管理局（FDA）依據聯邦法規 21 CFR Part 1271 與《公共衛生服務法》（PHS Act）將人體細胞與組織產品劃分為兩大監管類別，直接決定了嵌合抗原受體 T 細胞（CAR-T）等過繼性免疫細胞療法的臨床可近性與給付機制。\n\n■ 核心法規機制與改革倡議：\n1. 361 與 351 產品分流：僅經最小程度操作（Minimally manipulated）之產品（如周邊血造血幹細胞）屬 PHS 法案第 361 條規範，可由聯邦醫療保險（CMS）與私人保險作為幹細胞移植附帶醫療予以給付。\n2. 院內製造法規限制：超過最小程度操作之基因改造療法（如 CAR-T 與過繼性免疫細胞）屬第 351 條生物製劑；學術機構僅能在試驗中新藥（IND）框架下製造供院內實驗使用，獲批給付則須取得商業化生物製劑許可。\n3. 條件性使用授權（CUA）：研究團隊倡議建立「條件性使用授權（Conditional Use Authorization, CUA）」框架，在確保製造品質與安全監管的前提下，允許學術與非營利醫學中心自製細胞療法獲得保險給付。\n\n■ 臨床轉譯與研究展望：\n建立分散式院內 GMP 細胞製造與 CUA 監管路徑，有望大幅縮短重症癌症患者等待細胞製備之靜脈至靜脈時間（Vein-to-vein time），並降低罕見適應症細胞療法的開發門檻。\n\n■ 資料來源 (References)：\n1. Donnenberg AD, Donnenberg VS, Lister J, Fink D. In-house manufacture of cellular therapeutics: opportunities and barriers. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-017184\n2. SITC (癌症免疫治療學會) / JITC. In-house manufacture of cellular therapeutics: opportunities and barriers.. https://doi.org/10.1136/jitc-2026-017184\n\n#SITC #細胞治療 #CART療法 #院內細胞製造 #轉譯醫學 #法規科學",
+      "caption": "【AACR 焦點快訊：多癌種早期檢測血液測試 Galleri 獲美國 FDA 核准】\n\n根據美國癌症研究協會（AACR）發布之最新法規與臨床轉譯快訊，多癌種血液檢測技術 Galleri 已正式獲得美國食品藥物管理局（FDA）核准。此項進展標誌著液態切片（Liquid Biopsy）與多癌種早期檢測（Multi-Cancer Early Detection, MCED）技術從大規模臨床驗證正式邁入常規監管核准之重要里程碑。\n\n■ 研究核心發現：\n1. 監管重大突破：美國 FDA 正式核准 Galleri 癌症血液檢測，為液態切片技術於多癌種篩檢領域建立關鍵的法規審查標竿。\n2. 血液分子診斷：透過單次周邊血液採檢分析腫瘤相關游離核酸訊號，突破傳統單一器官影像或侵入性內視鏡篩檢之涵蓋限制。\n3. 學會重點關注：AACR 針對此項核准發布專文解析，凸顯分子診斷生物標記於早期癌症偵測與轉譯腫瘤學領域的核心地位。\n\n■ 臨床轉譯與研究展望：\n隨著多癌種血液檢測正式取得法規核准，未來真實世界中的陽性預測值表現、偽陽性後續診斷路徑標準化，以及對群體癌症死亡率之長期影響，將成為腫瘤學界持續追蹤的核心議題。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). Breaking News: Cancer Blood Test Galleri Is Approved by the FDA | Blog - American Association for Cancer Research (AACR). https://news.google.com/rss/articles/CBMiogFBVV95cUxObkdYV3NoM1ZPQUhZUDA3bzdLZ2hZYlVOVkloa2ZER3ZpdFZoYXRSdXNXNHJHMUNYX29zOWlCRE9jbHRxSl9yLUVmaHlaWXRWc0FobGF4WXJidFNBcWxKckpfenNRS3YtSDlNQkdYSFpOX3ZyR0RzeG9SYlVKVno1S2ZGSGhPTmpSVUlNUDZIaHVXcUVMcHRVRWhNRHlNV1VLeEE?oc=5\n\n#AACR #液態切片 #LiquidBiopsy #Galleri #多癌種早期檢測 #FDA核准 #分子診斷",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "SITC 細胞製造政策",
-          "headline": "突破院內自製細胞療法\n商業化法規與給付壁壘\n倡議條件性使用授權新架構",
-          "subheadline": "解析 FDA 351 生物製劑監管限制與學術醫學中心分散式製造契機",
-          "meta_badge": "研究焦點：CAR-T 與過繼性免疫細胞院內製造監管",
-          "footer": "資料來源：Donnenberg et al. SITC / Journal for immunotherapy of can"
-        },
-        {
-          "slide_num": 2,
-          "type": "points",
-          "tag": "法規分流",
-          "headline": "現行法規如何界定幹細胞移植\n與基因工程細胞免疫療法？",
-          "points": [
-            "361 最小操作產品：周邊血造血幹細胞等僅經最小程度操作產品受 21 CFR 1271 規範，可獲公私醫保常規給付",
-            "351 生物製劑規範：CAR-T 等經體外擴增或基因改造之過繼性免疫療法，被歸類為 PHS 法案第 351 條嚴格監管之生物製劑",
-            "IND 實驗性限制：現行制度下學術醫學中心僅能以試驗中新藥（IND）名義院內自製 351 細胞產品，無法直接取得常規醫療給付"
-          ],
-          "footer": "資料來源：Donnenberg et al. SITC / Journal for immunotherapy of can"
-        },
-        {
-          "slide_num": 3,
-          "type": "points",
-          "tag": "制度革新",
-          "headline": "條件性使用授權（CUA）架構\n如何打通學術轉譯最後一哩路？",
-          "points": [
-            "商化許可高門檻：現行核准療法欲獲得醫療保險給付，必須取得完整商業化產品許可證，使非營利學術中心難以負荷",
-            "CUA 授權新機制：研究提出條件性使用授權（CUA）框架，賦予符合品質標準之學術與非營利機構合法臨床供應地位",
-            "啟動非營利給付：透過 CUA 銜接醫療保險給付機制，讓院內製造之高品質細胞免疫製劑能永續服務罕見或急重症癌症病患"
-          ],
-          "footer": "資料來源：Donnenberg et al. SITC / Journal for immunotherapy of can"
-        },
-        {
-          "slide_num": 4,
-          "type": "takeaway",
-          "tag": "學術意義與展望",
-          "headline": "從集中式商業藥廠邁向\n學術醫學中心分散式細胞製造",
-          "summary": "高昂成本與漫長冷鏈物流是限制 CAR-T 等細胞免疫療法普及的核心瓶頸。透過條件性使用授權（CUA）鬆綁 PHS 第 351 條對學術非營利院內製造的給付限制，將有助於建立安全且具經濟效益的在地化細胞治療網絡。",
-          "cta": "後續觀察：FDA 對分散式定點照護（Point-of-care）細胞製造品質一致性標準與 CUA 倡議之法規回應",
-          "footer": "資料來源：Donnenberg et al. SITC / Journal for immunotherapy of can"
-        }
-      ]
-    },
-    {
-      "id": "post-5",
-      "selected": true,
-      "category": "膀胱癌免疫",
-      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZEtLN3JrT1dFN25PQTBqSmwwYnpwZWlCZm12cHZhTTJzbEVFaXZ1WTlZVUtTdEt2Nll4aERlTTRCTEJYRkNyUGpBS0Rpand2dXVaTDM4Z2VLVUZvN3lXbWVKRndBZVdTMU5LcnFORDlERGNPN2xTNUZNcjh5NkpfRUhtQXBXaVBFSE1SVUlIb0tBVThhS2pDZ0IxOWNJazRpazQ4MUdOSUhqWC1FQVhxc1lB?oc=5",
-      "original_title": "Study Identifies a Second BCG Strain Effective in Bladder Cancer - The ASCO Post",
-      "theme_color": "#BE123C",
-      "accent_color": "#F43F5E",
-      "caption": "【ASCO 泌尿腫瘤聚焦：鑑定出第二種對膀胱癌具臨床有效性之卡介苗（BCG）菌株】\n\n根據美國臨床腫瘤學會《The ASCO Post》報導之最新泌尿腫瘤學研究成果，研究團隊針對膀胱癌（Bladder Cancer）膀胱內灌注免疫治療，成功確認了第二種具備明確抗腫瘤有效性之卡介苗（Bacillus Calmette-Guérin, BCG）菌株。多年來，膀胱內灌注 BCG 一直是高風險非肌肉侵犯型膀胱癌（NMIBC）預防復發與惡化的標準局部免疫療法，然而全球單一主流菌株產能受限所引發的藥物短缺，長期對臨床腫瘤照護構成嚴峻挑戰。\n\n■ 研究核心發現：\n1. 局部免疫激活機制：膀胱內灌注活性減毒 BCG 菌株可附著於泌尿上皮與腫瘤細胞，誘發先天與適應性局部黏膜免疫反應，清除殘存惡性細胞。\n2. 第二有效菌株驗證：研究針對不同演化亞系之 BCG 菌株進行臨床療效評估，確認第二種特定 BCG 菌株同樣能在膀胱癌患者中發揮穩健的抗腫瘤保護效果。\n3. 緩解全球供應短缺：不同 BCG 衍生菌株因歷代培養基因體微演化而可能存在免疫原性差異，實證確認第二菌株的有效性為多元化臨床供應鏈提供關鍵科學依據。\n\n■ 臨床轉譯與研究展望：\n此項發現不僅有助於解決全球膀胱癌標準免疫灌注藥物短缺危機，亦為後續比較不同 BCG 亞株誘導腫瘤微環境免疫記憶之分子差異開啟新方向。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). Study Identifies a Second BCG Strain Effective in Bladder Cancer - The ASCO Post. https://news.google.com/rss/articles/CBMisgFBVV95cUxOZEtLN3JrT1dFN25PQTBqSmwwYnpwZWlCZm12cHZhTTJzbEVFaXZ1WTlZVUtTdEt2Nll4aERlTTRCTEJYRkNyUGpBS0Rpand2dXVaTDM4Z2VLVUZvN3lXbWVKRndBZVdTMU5LcnFORDlERGNPN2xTNUZNcjh5NkpfRUhtQXBXaVBFSE1SVUlIb0tBVThhS2pDZ0IxOWNJazRpazQ4MUdOSUhqWC1FQVhxc1lB?oc=5\n\n#ASCO #膀胱癌 #卡介苗灌注 #BCG菌株 #泌尿腫瘤學 #局部免疫治療",
-      "slides": [
-        {
-          "slide_num": 1,
-          "type": "cover",
-          "tag": "ASCO 泌尿腫瘤更新",
-          "headline": "膀胱癌局部免疫治療突破\n研究確認第二種卡介苗菌株\n具備顯著抗腫瘤臨床有效性",
-          "subheadline": "比較不同亞系 BCG 菌株免疫活性，有望緩解全球標準灌注藥物短缺瓶頸",
-          "meta_badge": "研究焦點：膀胱癌膀胱內卡介苗（BCG）免疫灌注療法",
+          "tag": "AACR法規轉譯快訊",
+          "headline": "多癌種早期血液檢測\nGalleri獲美國FDA核准\n開啟液態切片臨床新紀元",
+          "subheadline": "美國癌症研究協會重點解析血液分子檢測技術獲准之臨床轉譯里程碑",
+          "meta_badge": "資訊來源：AACR美國癌症研究協會快訊",
           "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "免疫機制",
-          "headline": "卡介苗（BCG）不同衍生菌株\n為何在膀胱癌需要獨立臨床驗證？",
+          "tag": "技術定位",
+          "headline": "從單一器官傳統篩檢模式\n邁向血液游離分子多癌種偵測",
           "points": [
-            "局部黏膜免疫：活性減毒分枝桿菌經膀胱內灌注後，可募集巨噬細胞、自然殺手細胞與 T 細胞，建立局部抗腫瘤微環境",
-            "菌株演化差異：全球不同實驗室繼代培養之 BCG 亞株累積了特定基因缺失與抗原差異，可能影響其誘導免疫反應之強度",
-            "單一供應脆弱性：臨床長期依賴單一主流獲批菌株，一旦生產線受阻即導致全球高風險膀胱癌患者面臨標準療程中斷危機"
+            "液態切片平台：藉由周邊血液檢體捕捉腫瘤釋放之分子生物標記，實現非侵入性的癌症訊號偵測",
+            "跨癌種覆蓋力：旨在彌補現有標準篩檢僅涵蓋少數特定癌別之缺口，擴展早期分子異常識別範圍",
+            "法規審查達標：通過美國FDA嚴格的安全性與臨床有效性審查程序，確立商業化檢測之監管標準"
           ],
           "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "核心發現",
-          "headline": "第二種有效 BCG 菌株獲確認\n對臨床腫瘤學具有何種實質價值？",
+          "tag": "轉譯焦點",
+          "headline": "獲准上市後的真實世界挑戰\n診斷路徑與長期效益評估重點",
           "points": [
-            "跨菌株療效實證：研究明確鑑定出第二種 BCG 菌株在膀胱癌治療中具備臨床有效性，打破單一菌株獨佔標準的局面",
-            "韌性藥物供應鏈：為引進替代菌株進入常規臨床實務提供實證基礎，確保患者能完整接受誘導期與維持期灌注療程",
-            "免疫原性對照基準：建立雙菌株臨床有效標竿，有助於深入解析分枝桿菌特定抗原成分與膀胱腫瘤清除率之對應關係"
+            "確診流程銜接：血液檢測呈陽性訊號後，需仰賴精準的組織起源定位與標準影像病理檢查完成確診",
+            "群體篩檢效度：持續評估在真實世界不同風險族群中之特異度與陽性預測值，避免過度診斷負擔",
+            "長期存活終點：觀察早期分子層級檢出是否能實質轉化為晚期癌症發生率下降與整體存活期改善"
           ],
           "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
         },
@@ -270,9 +215,64 @@
           "slide_num": 4,
           "type": "takeaway",
           "tag": "臨床轉譯意義",
-          "headline": "擴展膀胱癌局部免疫武器庫\n強化全球抗癌關鍵藥物供應韌性",
-          "summary": "卡介苗膀胱灌注是早期高風險膀胱癌最成功的基石免疫療法之一。確認第二種 BCG 菌株之臨床有效性，不僅在科學上釐清了跨亞株的抗癌活性，更在公共衛生層面為解決全球 BCG 短缺提供具體解方。",
-          "cta": "後續觀察：不同 BCG 菌株之長期無復發存活期直接對照數據，以及合併免疫檢查點抑制劑之協同效應",
+          "headline": "液態切片跨越監管門檻\n重塑精準腫瘤早期偵測版圖",
+          "summary": "AACR重點報導Galleri血液檢測獲美國FDA核准，象徵多癌種早期檢測歷經多年世代研究與臨床試驗後正式進入法規認可階段，為非侵入性分子診斷與癌症早篩體系帶來結構性的典範轉移。",
+          "cta": "後續觀察：真實世界大規模應用後之階段移轉效應與癌症特異性死亡率長期追蹤數據",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "乳癌精準醫療",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRNXcxUzBDRWhFV2FHOXhMV3pvOHpERDVBdW1RZDZXX3ptVDlXQVZOdDNiNkYtckl2TVpZNDJwNlpPQWJlb3VtVG5pbEN0QXM3VW9Nbm5MWmJISnEtYkJ2VW9YSDYyWWpva3RyTFlDTzBLRlhndXc?oc=5",
+      "original_title": "Important Breast Cancer Research Updates From ESMO 2026 - Breast Cancer Research Foundation | BCRF",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【ESMO 2026 乳癌研究核心更新：重塑早期至晚期乳癌精準照護版圖】\n\n歐洲腫瘤內科學會年會（ESMO 2026）公布多項影響深遠的乳癌臨床與轉譯研究成果，並由乳癌研究基金會（Breast Cancer Research Foundation, BCRF）與內布拉斯加大學醫學中心等學術機構進行重點彙整。本屆大會聚焦於次世代標靶藥物、抗體藥物複合體（ADC）及生物標記導引治療策略的最新進展，勾勒出未來乳癌精準醫療的演進方向。\n\n■ 研究核心發現：\n1. 會議實證聚焦：ESMO 2026 發表之多項關鍵乳癌研究，針對不同分子亞型之系統性治療策略提供最新的臨床療效與安全性更新。\n2. 生物標記導引：強化以分子分型與動態生物標記為核心的治療決策，推進乳癌由傳統病理分期邁向更精細的個體化分層管理。\n3. 跨期別新方向：研究版圖涵蓋早期乳癌復發風險控制至晚期抗藥性後線治療開發，展現新型藥物平台改變臨床實務的潛力。\n\n■ 臨床轉譯與研究展望：\nESMO 2026 所揭示的乳癌研究新方向，不僅驗證了創新藥物組合在不同亞型中的臨床價值，更為優化治療序列與降低全身性毒性奠定了下一階段的臨床試驗基礎。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). Important Breast Cancer Research Updates From ESMO 2026 - Breast Cancer Research Foundation | BCRF. https://news.google.com/rss/articles/CBMidkFVX3lxTFBRNXcxUzBDRWhFV2FHOXhMV3pvOHpERDVBdW1RZDZXX3ptVDlXQVZOdDNiNkYtckl2TVpZNDJwNlpPQWJlb3VtVG5pbEN0QXM3VW9Nbm5MWmJISnEtYkJ2VW9YSDYyWWpva3RyTFlDTzBLRlhndXc?oc=5\n\n#ESMO2026 #乳癌研究 #精準腫瘤學 #生物標記 #分子分型 #轉譯醫學 #BCRF",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO 2026會議焦點",
+          "headline": "ESMO 2026乳癌研究更新\n深化分子亞型精準分層\n勾勒未來腫瘤照護新方向",
+          "subheadline": "乳癌研究基金會彙整歐洲腫瘤內科學會年度關鍵臨床與轉譯醫學進展",
+          "meta_badge": "會議焦點：ESMO 2026乳癌研究更新",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "研究趨勢",
+          "headline": "本屆歐洲腫瘤內科學會\n揭示哪些乳癌治療演進核心？",
+          "points": [
+            "精準亞型分層：針對不同受體表現與基因變異特徵，持續細化各分子亞型之專屬系統性治療策略",
+            "新型藥物推進：聚焦創新標靶機制與複合藥物平台於不同治療線別中之臨床效益與耐受性表現",
+            "抗藥機制突破：探索前線標準治療失敗後的分子演化路徑，開發具交叉抗藥克服潛力之接續療法"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床影響",
+          "headline": "從國際大型會議數據更新\n推進未來癌症臨床照護標準",
+          "points": [
+            "跨期別實證整合：串聯早期輔助治療至晚期轉移性階段之最新臨床觀察，完善全病程管理架構",
+            "風險適應性調整：藉由更精確的療效預測指標，平衡治療強度與患者長期生活品質之臨床效益",
+            "全球學術共識：透過ESMO年度關鍵數據發表，加速突破性療法納入國際臨床實務指引之評估進程"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "整合分子診斷與創新療法\n持續改寫乳癌精準醫療標準",
+          "summary": "ESMO 2026公布的乳癌重要研究更新，展現了基礎生物標記探索與大型臨床試驗緊密結合的成果，透過更精準的分子分層與治療排序優化，持續推動未來乳癌臨床照護模式的革新。",
+          "cta": "後續觀察：ESMO 2026關鍵試驗之完整期刊發表數據與長期整體存活期追蹤結果",
           "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
         }
       ]
