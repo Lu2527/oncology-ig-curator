@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T07:00:24.007515+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "免疫化學治療",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1200/JCO-26-01366",
+      "original_title": "First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【JUPITER-02 六年追蹤揭曉：Toripalimab 合併化療使復發轉移性鼻咽癌中位存活期突破 64 個月】\n\n發表於美國臨床腫瘤學會（ASCO）官方旗艦期刊《Journal of Clinical Oncology》（JCO）的最新研究，公布了第三期臨床試驗 JUPITER-02 之六年長期存活追蹤與生活品質（Quality of Life, QoL）分析。該試驗共納入 289 名復發或轉移性鼻咽癌（RM-NPC）患者，隨機分派接受第一線抗 PD-1 單株抗體 Toripalimab 合併 Gemcitabine-Cisplatin 化學治療（146 人）或安慰劑合併化學治療（143 人）。截至 2025 年 6 月 24 日（最後一位受試者入組後 68 個月），Toripalimab 組的中位整體存活期（OS）達 64.8 個月，顯著優於對照組的 33.7 個月，死亡風險降低 38%（HR 0.62）。\n\n■ 研究核心發現：\n1. 雙重免疫協同：Gemcitabine 與 Cisplatin 可誘導腫瘤細胞免疫原性死亡並釋放抗原，結合 Toripalimab 阻斷 PD-1 抑制訊號，重塑抗腫瘤 T 細胞長效記憶。\n2. 病毒動態預測：血漿人類疱疹病毒第四型（EBV）DNA 負荷量成為關鍵生物標記，於第三療程前達成早期 EBV DNA 清除之患者，在兩組皆展現更長期的存活優勢。\n3. 生活品質維持：長期接受 Toripalimab 治療並未減損整體生活品質，且在 QLQ-H&N35 頭頸癌量表的吞嚥功能、社交飲食與社交接觸面向呈現具臨床意義的改善。\n\n■ 臨床轉譯與研究展望：\n此項六年追蹤數據確立了免疫檢查點抑制劑合併含鉑雙藥化療在復發或轉移性鼻咽癌第一線治療的長期存活效益，並證實動態監測早期血漿 EBV DNA 清除率有助於精準預後風險分層。\n\n■ 資料來源 (References)：\n1. Chen QY, Chen D, Hu C, Yang K, Wen J, Li J, et al. First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study. Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-01366\n2. ASCO (美國臨床腫瘤學會) / JCO. First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study.. https://doi.org/10.1200/JCO-26-01366\n\n#ASCO #鼻咽癌 #免疫治療 #Toripalimab #EBVDNA #腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO 臨床三期更新",
+          "headline": "第一線免疫合併化療\n延長復發轉移鼻咽癌\n中位存活期達 64.8 月",
+          "subheadline": "JUPITER-02 試驗六年長期追蹤與血漿 EBV DNA 動態解析",
+          "meta_badge": "研究設計：289 人多中心隨機雙盲三期試驗",
+          "footer": "資料來源：Chen et al. ASCO / Journal of clinical oncology : officia"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "免疫檢查點阻斷與血漿病毒指標\n如何協同引導鼻咽癌精準治療？",
+          "points": [
+            "免疫原性協同：含鉑雙藥化療破壞腫瘤並促進抗原釋放，配合 PD-1 阻斷劑解除免疫微環境抑制",
+            "長效免疫記憶：Toripalimab 持續活化腫瘤浸潤淋巴細胞，將短期腫瘤縮小轉化為超過五年的存活獲益",
+            "病毒負荷監測：血漿 EBV DNA 反映全身腫瘤負荷動態，第三療程前早期清除與長期存活顯著相關"
+          ],
+          "footer": "資料來源：Chen et al. ASCO / Journal of clinical oncology : officia"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "JUPITER-02 長達六年追蹤\n展現哪些關鍵存活與生活品質數據？",
+          "points": [
+            "整體存活倍增：治療組中位 OS 達 64.8 個月，對照組為 33.7 個月，死亡風險顯著下降 38%",
+            "統計顯著獲益：整體存活風險比（HR）為 0.62（95% CI 0.45-0.85，P = 0.0027），療效持久穩定",
+            "功能面向改善：在 QLQ-H&N35 評估中維持整體生活品質，並於吞嚥與社交飲食面向達臨床意義改善"
+          ],
+          "footer": "資料來源：Chen et al. ASCO / Journal of clinical oncology : officia"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "確立晚期鼻咽癌一線免疫標準\n並以早期病毒清除實現預後分層",
+          "summary": "JUPITER-02 六年追蹤不僅證實 Toripalimab 合併化療能將晚期鼻咽癌中位整體存活期推進至五年以上，更結合血漿 EBV DNA 早期清除動力學與頭頸部功能量表，驗證了長期療效與生活品質的雙重價值。",
+          "cta": "後續觀察：依據第三療程 EBV DNA 清除狀態調整維持治療強度之適應性臨床試驗數據",
+          "footer": "資料來源：Chen et al. ASCO / Journal of clinical oncology : officia"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "標靶跨線治療",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1200/JCO-26-02795",
+      "original_title": "Continuation of osimertinib with platinum-pemetrexed after extracranial progression in",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【ASCO 肺癌研究突破：顱外惡化後持續使用 Osimertinib 合併化療可大幅降低腦轉移惡化風險達 75%】\n\n發表於美國臨床腫瘤學會（ASCO）旗艦期刊《Journal of Clinical Oncology》（JCO）的隨機對照試驗，探討表皮生長因子受體（EGFR）突變之非鱗狀非小細胞肺癌（NSCLC）患者，在接受 Osimertinib 控制中樞神經系統（CNS）轉移達 32 週以上但發生顱外惡化（Extracranial Progression）後的最佳跨線治療策略。研究於 2020 至 2025 年間納入 90 名患者，按 1:1 隨機分派接受含鉑 Pemetrexed 化學治療合併持續 Osimertinib（45 人）或單獨使用化學治療（45 人）。結果顯示持續 Osimertinib 組顯著延長無惡化存活期（PFS）並有效防護中樞神經系統。\n\n■ 研究核心發現：\n1. 血腦障壁防護：第三代 EGFR-TKI Osimertinib 具備優異的血腦障壁穿透率，停藥改用單純化療易導致原本受控的顱內微轉移病灶失去抑制而快速反彈。\n2. 無惡化期延長：合併持續 Osimertinib 組的中位 PFS 達 6.2 個月，顯著優於單獨化療組的 3.8 個月（校正後 HR 0.49，單尾 P = 0.0007）。\n3. 顱內惡化銳減：未伴隨顱外惡化的單獨 CNS 惡化事件在合併組僅發生 6 例（單獨化療組為 19 例），12 個月累積發生率由 40.0% 大幅降至 11.1%（Fine-Gray HR 0.25）。\n\n■ 臨床轉譯與研究展望：\n期中整體存活期（OS）分析（61 例死亡事件）在兩組分別為 17.6 與 17.4 個月（HR 0.83）。此研究證實針對腦轉移穩定但顱外出現抗藥性的 EGFR 突變肺癌，跨線保留 Osimertinib 結合化療可有效維持顱內疾病控制。\n\n■ 資料來源 (References)：\n1. Okuma Y, Nomura S, Murakami S, Watanabe H, Takemoto S, Takeyasu Y, et al. Continuation of osimertinib with platinum-pemetrexed after extracranial progression in Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-02795\n2. ASCO (美國臨床腫瘤學會) / JCO. Continuation of osimertinib with platinum-pemetrexed after extracranial progression in. https://doi.org/10.1200/JCO-26-02795\n\n#ASCO #非小細胞肺癌 #EGFR突變 #Osimertinib #腦轉移 #標靶治療",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO 隨機試驗解析",
+          "headline": "顱外惡化後跨線保留標靶\n合併化療降低肺癌腦轉移\n惡化累積風險達 75%",
+          "subheadline": "Osimertinib 合併含鉑化療對抗 EGFR 突變肺癌異質性抗藥研究",
+          "meta_badge": "研究焦點：非小細胞肺癌 (NSCLC) 腦轉移控制",
+          "footer": "資料來源：Okuma et al. ASCO / Journal of clinical oncology : offici"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "為何顱外病灶產生抗藥惡化時\n仍需跨線維持第三代 EGFR 標靶？",
+          "points": [
+            "空間異質演化：顱外抗藥克隆增生時，中樞神經系統內的轉移病灶往往仍對 Osimertinib 保持敏感",
+            "血腦障壁穿透：傳統含鉑與 Pemetrexed 化療入腦濃度受限，單獨化療難以壓制顱內潛伏癌細胞",
+            "雙線互補壓制：以全身性化療清除顱外抗藥株，同時藉 Osimertinib 持續封鎖顱內 EGFR 訊號"
+          ],
+          "footer": "資料來源：Okuma et al. ASCO / Journal of clinical oncology : offici"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "90 人隨機對照臨床試驗\n揭示哪些無惡化存活與顱內控制差異？",
+          "points": [
+            "無惡化期提升：持續標靶合併化療組中位 PFS 為 6.2 個月，優於單獨化療組的 3.8 個月（HR 0.49）",
+            "腦部復發大減：12 個月單獨 CNS 惡化累積發生率僅 11.1%，遠低於停用標靶組的 40.0%",
+            "競爭風險分析：Fine-Gray 風險比達 0.25，期中分析中位 OS 分別為 17.6 與 17.4 個月"
+          ],
+          "footer": "資料來源：Okuma et al. ASCO / Journal of clinical oncology : offici"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "破解腫瘤空間異質性抗藥困境\n建立腦轉移穩定患者跨線保留原則",
+          "summary": "面對 EGFR 突變肺癌顱內與顱外病灶對標靶藥物的反應差異，本研究以嚴謹的隨機對照數據證明，在顱外惡化轉換化療時持續保留 Osimertinib，能大幅避免停藥引發的中樞神經系統反彈性惡化。",
+          "cta": "後續觀察：最終成熟整體存活期（OS）數據及顱外抗藥分子圖譜之次族群效益分析",
+          "footer": "資料來源：Okuma et al. ASCO / Journal of clinical oncology : offici"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "RNA 癌症疫苗",
+      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+      "source_url": "https://doi.org/10.1002/cam4.72591",
+      "original_title": "Advances in Tumor RNA Vaccines: mRNA, Self-Amplifying RNA, Circular RNA, and Emerging Delivery Systems.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【腫瘤 RNA 疫苗技術演進綜述：從傳統 mRNA、自我複製型到環狀 RNA 之遞送系統與五年臨床證據】\n\n由歐洲腫瘤內科學會（ESMO）相關學術文獻追蹤收錄、發表於《Cancer Medicine》的最新綜述研究，系統性比對了傳統信使核糖核酸（mRNA）、自我複製型 RNA（Self-Amplifying mRNA, SAM）以及環狀 RNA（circRNA）三大模組化癌症免疫疫苗平台。研究團隊檢索截至 2026 年 10 月底之臨床試驗與轉譯數據，深入剖析新抗原篩選演算法、奈米遞送載體、佐劑設計及隨機對照臨床試驗之長期實證。\n\n■ 核心作用機制：\n1. 核酸架構革新：傳統 mRNA 透過無細胞轉錄快速編碼多重抗原表位；SAM 疫苗可在低劑量下於細胞內自我擴增抗原表現；circRNA 則憑藉封閉環狀結構抵抗外切酶降解，延長抗原轉譯半衰期。\n2. 協同免疫解鎖：個人化新抗原疫苗誘導高專一性 T 細胞反應後，結合抗 PD-1 單株抗體（如 Pembrolizumab）可防止新活化之效應 T 細胞在腫瘤微環境中耗竭。\n3. 五年臨床實證：在規模最大的切除後高風險黑色素瘤 KEYNOTE-942 隨機試驗（157 人）中，mRNA-4157 合併 Pembrolizumab 主要分析之無復發存活期（RFS）HR 為 0.561（p = 0.053），五年描述性追蹤顯示 RFS HR 達 0.510，無遠端轉移存活期（DMFS）HR 更達 0.411。\n\n■ 臨床轉譯與研究展望：\n隨著次世代環狀與自我複製 RNA 架構克服穩定性與劑量限制，結合更精準的淋巴結靶向遞送系統，個人化 RNA 疫苗正從術後輔助治療拓展至多種實體腫瘤的臨床驗證。\n\n■ 資料來源 (References)：\n1. Huang Y, Wang X, Hong Z, Huang S, Fang Z. Advances in Tumor RNA Vaccines: mRNA, Self-Amplifying RNA, Circular RNA, and Emerging Delivery Systems. Cancer medicine (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1002/cam4.72591\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Advances in Tumor RNA Vaccines: mRNA, Self-Amplifying RNA, Circular RNA, and Emerging Delivery Systems.. https://doi.org/10.1002/cam4.72591\n\n#ESMO #mRNA癌症疫苗 #環狀RNA #新抗原 #黑色素瘤 #腫瘤免疫",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO 疫苗技術綜述",
+          "headline": "次世代腫瘤 RNA 疫苗\n結合 PD-1 抑制劑降低\n遠端轉移風險達 58.9%",
+          "subheadline": "傳統 mRNA、自我複製 SAM 與環狀 circRNA 平台架構與臨床實證",
+          "meta_badge": "研究焦點：KEYNOTE-942 五年數據與次世代平台",
+          "footer": "資料來源：Huang et al. ESMO / Cancer medicine (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "三代腫瘤 RNA 疫苗平台\n在分子穩定性與免疫激活上有何突破？",
+          "points": [
+            "模組化新抗原：利用無細胞轉錄技術快速編碼全全長抗原或多重突變表位，精準啟動專一性免疫",
+            "自我擴增技術：自我複製型 RNA（SAM）攜帶複製酶序列，能以極低核酸劑量放大胞內抗原表現量",
+            "環狀結構優勢：環狀 RNA（circRNA）無游離末端可抵抗核酸外切酶降解，大幅延長抗原呈現時間"
+          ],
+          "footer": "資料來源：Huang et al. ESMO / Cancer medicine (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "個人化新抗原疫苗臨床試驗\n目前累積了哪些關鍵長期存活證據？",
+          "points": [
+            "主要終點分析：KEYNOTE-942 納入 157 名切除後黑色素瘤患者，主要 RFS 風險比為 0.561",
+            "五年復發控制：五年描述性更新數據顯示，合併組無復發存活期（RFS）風險比進一步達 0.510",
+            "遠端轉移防護：合併組五年無遠端轉移存活期（DMFS）風險比達 0.411，展現持久全身性免疫監控"
+          ],
+          "footer": "資料來源：Huang et al. ESMO / Cancer medicine (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從線性信使核酸邁向環狀高穩定架構\n重塑實體腫瘤個人化免疫工程",
+          "summary": "此項全面性綜述釐清了腫瘤 RNA 疫苗從個人化新抗原臨床驗證邁向次世代核酸工程的關鍵路徑。透過優化 RNA 拓撲結構與遞送佐劑設計，有望解決傳統線性 mRNA 半衰期短與冷鏈遞送的臨床瓶頸。",
+          "cta": "後續觀察：環狀 RNA 與自我複製 RNA 癌症疫苗於早期人體臨床試驗之免疫原性與安全性",
+          "footer": "資料來源：Huang et al. ESMO / Cancer medicine (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "臨床基因體學",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1007/s11596-026-00274-w",
+      "original_title": "Racial Disparities in Endometrial Carcinoma Pathology and Genomics: A Clinicogenomic Analysis of the AACR GENIE Cohort.",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【AACR Project GENIE 大規模臨床基因體剖析：揭示子宮內膜癌罕見病理亞型與體細胞突變之族裔差異】\n\n奠基於美國癌症研究協會（AACR）發起之多中心真實世界臨床基因體資料庫 Project GENIE v16.0（透過 cBioPortal 平台分析）並發表於《Current Medical Science》的最新研究，針對子宮內膜癌（Endometrial Carcinoma, EC）在不同族裔（亞裔、非裔與白人）間顯著的發生率與預後落差展開深度解析。過去研究多集中於常見組織學型態，本研究則系統性比對三大族裔在常見與罕見病理亞型分佈、體細胞突變圖譜（Somatic Mutation Profiles）以及具臨床可成藥標靶變異（Clinically Actionable Alterations）之分子特徵。\n\n■ 研究核心發現：\n1. 跨院基因校正：研究彙整多機構次世代定序（主要為靶向 NGS 套組）數據，並將突變頻率分析嚴格限定於各中心共同檢測的核心癌症相關基因集，消除跨平台檢測偏差。\n2. 病理亞型分佈：在真實世界大樣本中釐清亞裔、非裔與白人子宮內膜癌患者於高惡性度罕見組織學亞型的比例差異，揭示單純組織病理分類無法涵蓋的預後差距來源。\n3. 可成藥變異圖譜：結合組織學分類與族裔標註，描繪各族群在體細胞驅動突變與臨床精準標靶用藥機會上的分子異質性。\n\n■ 臨床轉譯與研究展望：\n透過 AACR GENIE 跨機構標準化臨床基因體大數據，本研究凸顯了在婦科腫瘤精準醫療試驗中納入多元族裔與罕見病理亞型分子分層的重要性，有助於消弭標靶藥物開發的代表性落差。\n\n■ 資料來源 (References)：\n1. Wu ZM, Qi MZ, Li QL, Jiang JR, Liu GY, Wang BB, et al. Racial Disparities in Endometrial Carcinoma Pathology and Genomics: A Clinicogenomic Analysis of the AACR GENIE Cohort. Current medical science (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1007/s11596-026-00274-w\n2. AACR (美國癌症研究協會) / Cancer Discovery. Racial Disparities in Endometrial Carcinoma Pathology and Genomics: A Clinicogenomic Analysis of the AACR GENIE Cohort.. https://doi.org/10.1007/s11596-026-00274-w\n\n#AACR #子宮內膜癌 #臨床基因體學 #次世代定序 #精準醫療 #ProjectGENIE",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 基因體學分析",
+          "headline": "多中心臨床基因體大數據\n揭開子宮內膜癌罕見亞型\n與可成藥突變族裔圖譜",
+          "subheadline": "基於 AACR Project GENIE v16.0 之跨機構真實世界分子分型研究",
+          "meta_badge": "研究設計：AACR GENIE 多中心靶向 NGS 佇列",
+          "footer": "資料來源：Wu et al. AACR / Current medical science (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分析架構",
+          "headline": "如何透過跨機構真實世界資料庫\n精準解析子宮內膜癌分子異質性？",
+          "points": [
+            "面板偏差校正：鎖定多機構靶向 NGS 套組共同涵蓋之癌症核心基因集，確保突變頻率跨院可比性",
+            "罕見亞型聚焦：突破傳統僅聚焦常見內膜樣癌的限制，深入剖析高侵襲性罕見組織學亞型之基因特徵",
+            "臨床成藥對接：交叉比對組織病理分型與族裔背景，系統性盤點具臨床標靶介入價值之體細胞變異"
+          ],
+          "footer": "資料來源：Wu et al. AACR / Current medical science (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究發現",
+          "headline": "AACR Project GENIE v16.0\n揭示了婦科腫瘤精準醫療哪些關鍵維度？",
+          "points": [
+            "真實世界規模：整合多中心臨床定序標註資料，全面涵蓋亞裔、非裔與白人三大子宮內膜癌患者群體",
+            "雙重分層差異：證實不同族裔不僅在病理組織亞型分佈有別，即使同亞型內亦存在體細胞突變譜差異",
+            "精準治療落差：揭示臨床可成藥基因變異在不同族群間的分佈特徵，為個人化標靶試驗提供分子依據"
+          ],
+          "footer": "資料來源：Wu et al. AACR / Current medical science (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "以真實世界臨床基因體學為基石\n推動涵蓋多元族裔的婦科精準腫瘤學",
+          "summary": "傳統單一機構研究難以累積足夠的罕見子宮內膜癌亞型與多元族裔樣本。本研究運用 AACR GENIE v16.0 標準化跨院定序佇列，為理解子宮內膜癌預後差異的生物學根源及精準標靶配置建立了關鍵參考基準。",
+          "cta": "後續觀察：結合分子分型與族裔特異性生物標記之子宮內膜癌前瞻性標靶與免疫臨床試驗",
+          "footer": "資料來源：Wu et al. AACR / Current medical science (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "免疫抗藥策略",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1097/CMR.0000000000001164",
+      "original_title": "Perspective on the practical management of melanoma after anti-programmed cell death protein 1 therapy failure.",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【BRAF 野生型轉移性黑色素瘤於抗 PD-1 免疫治療失敗後之三軸向臨床決策架構】\n\n整合美國臨床腫瘤學會（ASCO）、歐洲腫瘤內科學會（ESMO）及癌症免疫治療學會（SITC）三大國際會議實證與監管核准數據、發表於《Melanoma Research》的最新臨床觀點研究，針對缺乏 BRAF/MEK 標靶藥物退路的 BRAF 野生型（Wild-type）轉移性黑色素瘤患者，在抗 PD-1 免疫檢查點抑制劑治療惡化後的處置困境，建立了系統化的臨床決策框架。\n\n■ 研究核心發現：\n1. 三維惡化評估：研究提出在疾病惡化時間點必須精準界定三大臨床軸向，包含抗藥性類別（原發性 vs 後天獲得性）、惡化時機（早期 vs 晚期）以及解剖學侵犯範圍（寡惡化 Oligoprogressive vs 瀰漫性惡化）。\n2. 寡惡化局部控制：針對僅少數病灶出現抗藥克隆增生的寡惡化疾病，優先採取立體定位放射治療或手術等局部治療即可有效控制，無須立即全面更換全身性免疫療法。\n3. 免疫再挑戰條件：針對停藥後才發生的晚期獲得性抗藥（Late-acquired Resistance），再次使用抗 PD-1 療法（Rechallenge）具有最強的臨床獲益實證；反之原發性瀰漫抗藥則需轉換其他作用機轉之組合療法。\n\n■ 臨床轉譯與研究展望：\n由於現行臨床指引對 BRAF 野生型黑色素瘤在抗 PD-1 失敗後的二線選擇缺乏細緻分層，此三軸向框架有助於避免過早放棄有效全身治療或無效的免疫重複投藥，優化次世代細胞療法與雙重免疫阻斷的介入時機。\n\n■ 資料來源 (References)：\n1. Urbonas V, Garnyte G. Perspective on the practical management of melanoma after anti-programmed cell death protein 1 therapy failure. Melanoma research (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1097/CMR.0000000000001164\n2. SITC (癌症免疫治療學會) / JITC. Perspective on the practical management of melanoma after anti-programmed cell death protein 1 therapy failure.. https://doi.org/10.1097/CMR.0000000000001164\n\n#SITC #黑色素瘤 #免疫抗藥性 #PD1抑制劑 #BRAF野生型 #腫瘤免疫學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SITC 免疫抗藥策略",
+          "headline": "破解黑色素瘤免疫抗藥\n建立抗 PD-1 失敗後\n三軸向精準決策框架",
+          "subheadline": "整合 ASCO、ESMO 與 SITC 實證之 BRAF 野生型轉移性黑色素瘤處置解析",
+          "meta_badge": "研究焦點：原發與獲得性免疫抗藥臨床分層",
+          "footer": "資料來源：Urbonas et al. SITC / Melanoma research (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "決策架構",
+          "headline": "缺乏 BRAF 標靶退路的黑色素瘤\n免疫治療惡化時應如何精準分類？",
+          "points": [
+            "抗藥表型區分：辨別腫瘤從未反應的「原發性抗藥」，抑或曾達客觀緩解後才演化的「獲得性抗藥」",
+            "時間動態評估：依據惡化發生於治療期間或停藥追蹤期，區分早期抗藥與晚期復發之殘存免疫記憶",
+            "解剖範圍界定：區分少數病灶逃逸之「寡惡化」與全身多處失控之「瀰漫性惡化」，決定局部介入價值"
+          ],
+          "footer": "資料來源：Urbonas et al. SITC / Melanoma research (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實證策略",
+          "headline": "依據三大臨床惡化軸向分層後\n對應之最佳治療證據為何？",
+          "points": [
+            "寡惡化局部處置：少數克隆逃逸之寡惡化病灶可透過局部放射或手術清除，免除過早更換全身性藥物",
+            "免疫再挑戰實證：晚期獲得性抗藥患者保留抗腫瘤 T 細胞記憶庫，抗 PD-1 再挑戰具最強療效證據",
+            "跨會議證據整合：彙整二至三期臨床試驗、FDA 核准摘要與大型登錄佇列，填補現行指引分層空白"
+          ],
+          "footer": "資料來源：Urbonas et al. SITC / Melanoma research (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "告別一體適用的二線轉換模式\n依抗藥演化動力學精準配置後線免疫",
+          "summary": "BRAF 野生型黑色素瘤在第一線 PD-1 阻斷劑失敗後缺乏口服標靶藥物支援。本研究將複雜的免疫逃逸表型轉化為抗藥類別、時機與解剖範圍三大可操作指標，為局部治療保留與免疫再挑戰確立清晰的實證邊界。",
+          "cta": "後續觀察：腫瘤浸潤淋巴細胞（TIL）細胞療法與新型雙重檢查點阻斷於原發抗藥族群之隨機數據",
+          "footer": "資料來源：Urbonas et al. SITC / Melanoma research (2026)"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
