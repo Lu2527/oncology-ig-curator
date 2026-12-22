@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:27:25.028459+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "雙特異性標靶",
+      "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+      "source_url": "https://doi.org/10.1016/j.jtho.2026.106332",
+      "original_title": "Brief Report: Overall Survival of First-Line Amivantamab Plus Lazertinib in Atypical EGFR-Mutated Advanced NSCLC-Updated Results From the Phase I/Ib CHRYSALIS-2 Trial.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【WCLC / JTO 研究更新：Amivantamab 合併 Lazertinib 一線治療非典型 EGFR 突變晚期非小細胞肺癌，中位整體存活期達 41.0 個月】\n\n根據世界肺癌大會（WCLC / IASLC）官方旗艦期刊《Journal of Thoracic Oncology》（JTO）發表之第 I/Ib 期 CHRYSALIS-2 試驗（Cohort C，NCT04077463）最新長期追蹤結果，針對帶有非典型表皮生長因子受體（EGFR）突變之晚期非小細胞肺癌（NSCLC）患者，第一線採用 EGFR-MET 雙特異性抗體 Amivantamab 合併第三代酪胺酸激酶抑制劑（TKI）Lazertinib，展現出深具臨床突破性的長期存活效益。相較於常見的 Exon 19 缺失或 L858R 突變，非典型 EGFR 突變過往對傳統標靶治療反應較差；此項更新在長達 31.3 個月的中位追蹤期下，證實中位整體存活期（OS）突破 41.0 個月，且三年存活率高達 55%。\n\n■ 研究核心發現：\n1. 受試族群精準界定：全球共納入 49 位未接受過全身性治療之非典型 EGFR 突變晚期 NSCLC 患者（涵蓋 G719X、S768I、L861Q、E709X、L833V 及 R776X 等罕見位點，並排除 Exon 20 插入突變與常見共同突變）。\n2. 雙重阻斷協同機制：Amivantamab 自細胞外雙重標靶 EGFR 與 MET 受體並誘導免疫效應細胞毒殺，結合具高腦部穿透力之第三代 TKI Lazertinib 抑制胞內激酶活性，克服罕見構型突變之抗性。\n3. 長期存活數據驗證：繼先前中位追蹤 17.3 個月展現 57% 客觀緩解率（ORR）與 19.5 個月中位無惡化存活期（PFS）後，本次更新證實中位 OS 達 41.0 個月（95% CI, 27.7–NE），且截至數據截止日仍有 20% 患者持續接受治療。\n\n■ 臨床轉譯與研究展望：\n此項長期追蹤結果確立了胞外雙特異性抗體聯合胞內三代 TKI 在罕見 EGFR 突變亞群中的持久疾病控制力，為過往缺乏高反應率一線標準療法的非典型突變患者提供關鍵實證基礎。\n\n■ 資料來源 (References)：\n1. Cho BC, Tomasini P, Wang Y, Spira AI, Cui J, Felip E, et al. Brief Report: Overall Survival of First-Line Amivantamab Plus Lazertinib in Atypical EGFR-Mutated Advanced NSCLC-Updated Results From the Phase I/Ib CHRYSALIS-2 Trial. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.1016/j.jtho.2026.106332\n2. WCLC (世界肺癌大會 / IASLC) / JTO. Brief Report: Overall Survival of First-Line Amivantamab Plus Lazertinib in Atypical EGFR-Mutated Advanced NSCLC-Updated Results From the Phase I/Ib CHRYSALIS-2 Trial.. https://doi.org/10.1016/j.jtho.2026.106332\n\n#WCLC #非小細胞肺癌 #NSCLC #非典型EGFR突變 #Amivantamab #Lazertinib #雙特異性抗體 #精準腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "WCLC 肺癌臨床更新",
+          "headline": "雙特異性抗體聯合標靶\n一線治療非典型 EGFR 肺癌\n中位整體存活達 41 個月",
+          "subheadline": "CHRYSALIS-2 試驗 Cohort C 長期追蹤整體存活期數據解析",
+          "meta_badge": "研究設計：第 I/Ib 期全球多中心臨床試驗",
+          "footer": "資料來源：Cho et al. WCLC / Journal of thoracic oncology : official"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "罕見構型突變為何難治？\n胞內外雙重阻斷如何突破瓶頸？",
+          "points": [
+            "構型異質挑戰：G719X、S768I 與 L861Q 等非典型突變改變激酶口袋結構，降低傳統標靶親和力",
+            "胞外抗體標靶：Amivantamab 同時結合胞外 EGFR 與 MET 結構域，阻斷配體結合並促進受體降解",
+            "胞內激酶抑制：合併第三代 TKI Lazertinib 雙向封鎖下游訊號傳遞，有效延緩旁路抗藥性產生"
+          ],
+          "footer": "資料來源：Cho et al. WCLC / Journal of thoracic oncology : official"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "中位追蹤逾三十一個月\n長期存活與反應持久度表現如何？",
+          "points": [
+            "前期緩解基礎：於初期 17.3 個月中位追蹤時，客觀緩解率達 57%，中位無惡化存活期為 19.5 個月",
+            "整體存活突破：中位追蹤延長至 31.3 個月時，49 名患者之中位整體存活期達 41.0 個月",
+            "三年存活表現：高達 55% 受試者於三年時仍存活，且有 20% 患者在數據截止時仍持續接受治療"
+          ],
+          "footer": "資料來源：Cho et al. WCLC / Journal of thoracic oncology : official"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "改寫罕見 EGFR 突變版圖\n確立胞內外協同阻斷新標竿",
+          "summary": "過去非典型 EGFR 突變晚期非小細胞肺癌的治療成效顯著落後於常見突變。CHRYSALIS-2 Cohort C 長期數據證實，一線 Amivantamab 合併 Lazertinib 不僅能帶來近二十個月的無惡化存活，更能轉化為超過四十個月的中位整體存活期。",
+          "cta": "後續觀察：各別罕見突變亞型（如 G719X 與 L861Q）之次族群反應差異與抗藥性基因圖譜",
+          "footer": "資料來源：Cho et al. WCLC / Journal of thoracic oncology : official"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "分子影像診斷",
+      "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+      "source_url": "https://doi.org/10.1016/j.jtho.2026.106331",
+      "original_title": "DLL3-targeted PET refines staging and patient selection in small cell lung cancer: an exploratory paired imaging study.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【WCLC / JTO 前瞻影像研究：新型奈米抗體正子造影劑 [68Ga]Ga-PFD3 實現小細胞肺癌當日精準分期與 DLL3 表現評估】\n\n發表於世界肺癌大會（WCLC / IASLC）官方期刊《Journal of Thoracic Oncology》（JTO）的一項探索性配對影像臨床試驗（NCT07508852），評估了新型靶向 DLL3 之奈米抗體正子斷層掃描（PET）追蹤劑 [68Ga]Ga-PFD3 於小細胞肺癌（SCLC）患者中的安全性與診斷效能。隨著靶向 Delta 樣配體 3（DLL3）之雙特異性 T 細胞銜接抗體等精準療法迅速發展，臨床亟需非侵入性的全身生物標記評估工具；本研究證實 [68Ga]Ga-PFD3 可克服傳統鋯-89（89Zr）標記全長抗體需延遲數日造影的限制，實現當日快速造影並高度反映腫瘤組織 DLL3 表現量。\n\n■ 研究核心發現：\n1. 配對影像試驗設計：研究納入 25 位經組織切片確診之 SCLC 患者，同步接受 [68Ga]Ga-PFD3 與傳統氟-18 去氧葡萄糖（[18F]FDG）PET/CT 配對掃描，全程未觀察到任何與追蹤劑相關之不良事件。\n2. 病理染色高度相關：在 17 位具備免疫組織化學染色（IHC）檢體的患者中，[68Ga]Ga-PFD3 攝取值與 DLL3 染色強度（ρ = 0.92, P < 0.001）及 DLL3 陽性腫瘤細胞比例（ρ = 0.89, P = 0.001）皆呈現極強正相關。\n3. 病灶判讀特異性提升：針對總計 312 處評估病灶（含 38 處肺部病灶、133 處淋巴結與 141 處其他轉移病灶），[68Ga]Ga-PFD3 相較傳統造影展現出更高的判讀特異性，有助於精確修正疾病分期。\n\n■ 臨床轉譯與研究展望：\n奈米抗體具備分子量小、血液清除快與腫瘤穿透力強的藥代動力學優勢，[68Ga]Ga-PFD3 當日造影模式有望解決 SCLC 穿刺檢體不足與腫瘤內異質性難題，成為篩選 DLL3 標靶治療受惠族群的關鍵伴隨式影像生物標記。\n\n■ 資料來源 (References)：\n1. Yuan T, Song L, Lei Y, Cheng Y, Zhang M, Wang T, et al. DLL3-targeted PET refines staging and patient selection in small cell lung cancer: an exploratory paired imaging study. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.1016/j.jtho.2026.106331\n2. WCLC (世界肺癌大會 / IASLC) / JTO. DLL3-targeted PET refines staging and patient selection in small cell lung cancer: an exploratory paired imaging study.. https://doi.org/10.1016/j.jtho.2026.106331\n\n#WCLC #小細胞肺癌 #SCLC #DLL3 #分子影像 #奈米抗體 #ImmunoPET #生物標記",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "WCLC 分子影像突破",
+          "headline": "新型 DLL3 奈米抗體正子造影\n實現小細胞肺癌當日成像\n病理表現相關係數達 0.92",
+          "subheadline": "[68Ga]Ga-PFD3 對比傳統 FDG PET/CT 之探索性配對影像研究",
+          "meta_badge": "研究焦點：小細胞肺癌 (SCLC) 非侵入性生物標記",
+          "footer": "資料來源：Yuan et al. WCLC / Journal of thoracic oncology : officia"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "傳統抗體造影需耗時數日\n奈米抗體追蹤劑如何突破限制？",
+          "points": [
+            "標靶篩選需求：DLL3 於小細胞肺癌表面高度表現，但單一部位切片難以完整反映全身轉移病灶異質性",
+            "傳統造影瓶頸：既有 89Zr 標記全長抗體分子量龐大且血液清除緩慢，患者須等待數日方能進行延遲造影",
+            "奈米抗體優勢：[68Ga]Ga-PFD3 採用小分子量奈米抗體結合短半衰期鎵-68，達成快速腫瘤穿透與當日清晰成像"
+          ],
+          "footer": "資料來源：Yuan et al. WCLC / Journal of thoracic oncology : officia"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "二十五例配對影像全面評估\n病理吻合度與分期效能表現如何？",
+          "points": [
+            "絕佳安全耐受：25 名確診小細胞肺癌患者完成雙重正子掃描配對評估，未出現任何追蹤劑相關不良反應",
+            "高度病理吻合：追蹤劑攝取值與 IHC 染色強度（ρ = 0.92）及陽性細胞比例（ρ = 0.89）具高度統計相關",
+            "精準病灶判讀：橫跨肺部、淋巴結與遠端轉移共 312 處病灶分析顯示，較傳統 FDG 具備更高判讀特異性"
+          ],
+          "footer": "資料來源：Yuan et al. WCLC / Journal of thoracic oncology : officia"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從侵入性局部組織切片\n邁向全身動態伴隨式分子影像",
+          "summary": "小細胞肺癌惡性度高且易早期廣泛轉移，組織檢體取得不易常限制生物標記分析。[68Ga]Ga-PFD3 透過當日非侵入性全身掃描精準量化各病灶 DLL3 表現，不僅優化臨床分期，更為 DLL3 導向免疫與標靶療法建立即時篩選平台。",
+          "cta": "後續觀察：大型多中心隊列中 [68Ga]Ga-PFD3 攝取閾值對 DLL3 標靶藥物療效之預測力",
+          "footer": "資料來源：Yuan et al. WCLC / Journal of thoracic oncology : officia"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "缺氧路徑標靶",
+      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+      "source_url": "https://doi.org/10.1016/j.annonc.2026.12.008",
+      "original_title": "Final analysis of belzutifan versus everolimus in advanced renal cell carcinoma from the randomized phase 3 LITESPARK-005 study.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【ESMO / Annals of Oncology 第三期臨床更新：LITESPARK-005 最終分析確立 HIF-2α 抑制劑 Belzutifan 於晚期腎細胞癌之臨床地位】\n\n歐洲腫瘤內科學會（ESMO）官方旗艦期刊《Annals of Oncology》正式發表隨機對照第三期 LITESPARK-005 臨床試驗（NCT04195750）最終分析結果。該研究針對曾接受過 PD-1/PD-L1 免疫檢查點抑制劑與血管內皮生長因子受體酪胺酸激酶抑制劑（VEGFR-TKI）治療失敗後的晚期亮細胞腎細胞癌（clear cell RCC）患者，直接比較口服缺氧誘導因子-2α（HIF-2α）抑制劑 Belzutifan 與傳統 mTOR 抑制劑 Everolimus 之長期療效與安全性。在長達近三年的中位追蹤期下，完整評估了雙重主要終點無惡化存活期（PFS）與整體存活期（OS）以及客觀緩解率（ORR）表現。\n\n■ 研究核心發現：\n1. 嚴謹後線試驗設計：全球共納入 746 位曾接受 1 至 3 線全身性療法（皆包含抗 PD-(L)1 與 VEGFR-TKI）之晚期亮細胞 RCC 成人患者，以 1:1 比例隨機分派至口服 Belzutifan（每日 120 mg，374 人）或 Everolimus（每日 10 mg，372 人）。\n2. 靶向核心致癌軸線：亮細胞腎癌常因 VHL 抑癌基因失活導致 HIF-2α 異常累積並驅動血管新生與腫瘤增殖；Belzutifan 專一性阻斷 HIF-2α 與 ARNT 形成異源二聚體，從上游抑制致癌轉錄計畫。\n3. 三年長期追蹤驗證：截至最終分析數據截止日，自隨機分派起算之中位追蹤時間達 35.8 個月（範圍 26.9–49.2 個月），延續期中分析經盲性獨立中央審查（BICR）證實達成主要終點 PFS 與關鍵次要終點 ORR 之優勢，提供後線標準治療堅實依據。\n\n■ 臨床轉譯與研究展望：\nLITESPARK-005 最終分析確認了全新作用機轉之 HIF-2α 轉錄因子抑制劑在免疫合併抗血管新生標靶治療進展後的持久臨床效益，開啟晚期腎細胞癌跨越傳統 VEGFR 與 mTOR 路徑的精準標靶新紀元。\n\n■ 資料來源 (References)：\n1. Albiges L, Choueiri TK, de Velasco G, Suarez C, Jalkanen K, Burotto M, et al. Final analysis of belzutifan versus everolimus in advanced renal cell carcinoma from the randomized phase 3 LITESPARK-005 study. Annals of oncology : official journal of the European Society for Medical Oncology (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.annonc.2026.12.008\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Final analysis of belzutifan versus everolimus in advanced renal cell carcinoma from the randomized phase 3 LITESPARK-005 study.. https://doi.org/10.1016/j.annonc.2026.12.008\n\n#ESMO #腎細胞癌 #RCC #Belzutifan #HIF2a #LITESPARK005 #標靶治療 #腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO 臨床三期最終分析",
+          "headline": "口服 HIF-2α 抑制劑治療\n後線晚期亮細胞腎細胞癌\n近三年追蹤確立疾病控制優勢",
+          "subheadline": "LITESPARK-005 試驗 Belzutifan 對比 Everolimus 最終結果解析",
+          "meta_badge": "研究設計：全球開放標籤隨機對照第三期試驗",
+          "footer": "資料來源：Albiges et al. ESMO / Annals of oncology : official journ"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "免疫與抗血管標靶耐藥後\nHIF-2α 抑制劑如何從源頭阻斷腫瘤？",
+          "points": [
+            "VHL 基因缺失：絕大多數亮細胞腎癌帶有 VHL 功能喪失，致使胞內 HIF-2α 無法被泛素化降解而持續堆積",
+            "二聚體化阻斷：Belzutifan 選擇性結合 HIF-2α 結構口袋，阻止其與 ARNT 結合形成具轉錄活性之複合體",
+            "上游轉錄抑制：直接關閉 VEGF、Cyclin D1 等下游促血管新生與細胞週期基因表現，克服多重後線抗性"
+          ],
+          "footer": "資料來源：Albiges et al. ESMO / Annals of oncology : official journ"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "納入逾七百名重度經治患者\nLITESPARK-005 最終追蹤設計為何？",
+          "points": [
+            "重度經治族群：隨機分派 374 人接受 Belzutifan 與 372 人接受 Everolimus，全數曾歷經免疫與 TKI 治療",
+            "雙重主要終點：以盲性獨立中央審查依據 RECIST 1.1 評估之無惡化存活期（PFS）及整體存活期（OS）為核心指標",
+            "長期追蹤驗證：中位追蹤時間長達 35.8 個月，確認期中分析所達成之無惡化存活期與客觀緩解率顯著獲益"
+          ],
+          "footer": "資料來源：Albiges et al. ESMO / Annals of oncology : official journ"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "突破轉錄因子不可成藥瓶頸\n奠定晚期腎癌後線治療新標準",
+          "summary": "過去轉錄因子長期被視為難以開發小分子藥物的標的。LITESPARK-005 第三期試驗透過長達近三年的追蹤，證實靶向 HIF-2α 的 Belzutifan 能在免疫與 VEGFR-TKI 雙重失敗的亮細胞腎癌患者中發揮穩定療效，成功拓展臨床治療武器庫。",
+          "cta": "後續觀察：Belzutifan 前移至一線或術後輔助治療聯合免疫檢查點抑制劑之第三期試驗數據",
+          "footer": "資料來源：Albiges et al. ESMO / Annals of oncology : official journ"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "細胞工程免疫",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1186/s40164-026-00874-1",
+      "original_title": "Novel tumor-infiltrating lymphocyte therapy in solid tumors: clinical advances and latest updates from the 2026 ASCO annual meeting.",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【2026 ASCO 年會專題解析：新一代腫瘤浸潤淋巴球（TIL）療法突破高劑量 IL-2 毒性限制並拓展實體瘤應用版圖】\n\n根據發表於《Experimental Hematology & Oncology》針對 2026 年美國臨床腫瘤學會（ASCO）年會之最新臨床進展綜述，新一代經基因工程改造與製程優化的腫瘤浸潤淋巴球（Tumor-Infiltrating Lymphocyte, TIL）細胞療法，在晚期黑色素瘤及頭頸癌等實體腫瘤中展現出關鍵臨床突破。傳統 TIL 療法雖已獲准用於經治晚期黑色素瘤，但常受限於回輸後需搭配高劑量介白素-2（IL-2）所引發的嚴重全身性毒性；2026 ASCO 公布的多項早期與隨機二期臨床試驗，展示了免除高劑量 IL-2 方案及聯合抗 PD-1 抗體在抗藥性族群中的顯著潛力。\n\n■ 研究核心發現：\n1. 免高劑量 IL-2 工程改造：在 2026 ASCO 年會報告中，新型工程化 TIL 產品 OBX-115 在無須施打高劑量 IL-2 的條件下即成功誘導臨床腫瘤緩解，大幅改善細胞治療之耐受性與適用門檻。\n2. 隨機試驗無惡化存活優勢：在針對抗 PD-1 免疫治療抗藥性黑色素瘤的隨機對照第二期 MIZAR-003 試驗探索性期中分析中，新型 TIL 療法 GC101 合併抗 PD-1 抗體 Sintilimab 之無惡化存活期（PFS）表現優於傳統化學治療。\n3. 跨癌種拓展與體內追蹤：GT101、LM103 與 GK01 等多項研究成功於周邊血液中追蹤回輸 T 細胞之動態擴增；此外，6 名頭頸癌患者接受了 GT201 治療（其中 5 名後續銜接 Toripalimab），同時亦有兩大醫學中心發表常規臨床實務中使用 Lifileucel 之真實世界成效。\n\n■ 臨床轉譯與研究展望：\n新一代 TIL 療法正從單一癌種、仰賴高強度輔助細胞激素的傳統模式，演進為自帶膜結合細胞激素訊號、可與免疫檢查點抑制劑協同作戰的精準細胞工程平台，惟目前多數隊列樣本數較小，仍待更長期追蹤確認緩解持久度。\n\n■ 資料來源 (References)：\n1. Wang W, Bao Y, Shen H, Wang X, Miao J, Zhang D, et al. Novel tumor-infiltrating lymphocyte therapy in solid tumors: clinical advances and latest updates from the 2026 ASCO annual meeting. Experimental hematology & oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1186/s40164-026-00874-1\n2. ASCO (美國臨床腫瘤學會) / JCO. Novel tumor-infiltrating lymphocyte therapy in solid tumors: clinical advances and latest updates from the 2026 ASCO annual meeting.. https://doi.org/10.1186/s40164-026-00874-1\n\n#ASCO #細胞治療 #腫瘤浸潤淋巴球 #TIL #實體瘤 #黑色素瘤 #頭頸癌 #免疫腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO 2026 細胞免疫進展",
+          "headline": "新一代工程化 TIL 細胞療法\n免除高劑量 IL-2 毒性限制\n突破抗 PD-1 耐藥實體腫瘤",
+          "subheadline": "2026 ASCO 年會實體瘤腫瘤浸潤淋巴球療法臨床進展深度解析",
+          "meta_badge": "研究焦點：黑色素瘤與頭頸癌新型過繼性細胞免疫",
+          "footer": "資料來源：Wang et al. ASCO / Experimental hematology & oncology (20"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "傳統 TIL 療法受限嚴重毒性\n新一代細胞工程如何優化抗癌效能？",
+          "points": [
+            "多株新抗原辨識：自患者腫瘤組織分離之浸潤淋巴球具備天然多株 T 細胞受體，能克服實體瘤抗原異質性",
+            "免除高劑量激素：新型產品如 OBX-115 透過工程化設計維持 T 細胞存活，免除傳統高劑量 IL-2 伴隨之全身毒性",
+            "解除微環境抑制：回輸後合併 Sintilimab 或 Toripalimab 等抗 PD-1 抗體，防止擴增之效應 T 細胞再次耗竭"
+          ],
+          "footer": "資料來源：Wang et al. ASCO / Experimental hematology & oncology (20"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "橫跨多項早期與隨機二期試驗\n2026 ASCO 公布了哪些關鍵結果？",
+          "points": [
+            "隨機二期勝過化療：MIZAR-003 期中分析顯示，GC101 合併 Sintilimab 於 PD-1 耐藥黑色素瘤之 PFS 優於化療",
+            "跨癌種與血中追蹤：GT101、LM103 與 GK01 成功追蹤血中回輸細胞動態，GT201 亦於 6 例頭頸癌展開臨床探索",
+            "真實世界實務驗證：除免高劑量 IL-2 之 OBX-115 展現臨床緩解外，兩家中心亦確認 Lifileucel 常規臨床療效"
+          ],
+          "footer": "資料來源：Wang et al. ASCO / Experimental hematology & oncology (20"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "擺脫高強度細胞激素依賴\n推動過繼性 T 細胞邁向廣譜實體瘤",
+          "summary": "過繼性細胞免疫在實體瘤長期面臨微環境抑制與伴隨用藥毒性的雙重挑戰。2026 ASCO 公布的系列進展顯示，透過工程化改良與聯合 PD-1 阻斷，新型 TIL 療法不僅提升安全性並在隨機試驗擊敗化療，更成功跨足頭頸癌等非黑色素瘤適應症。",
+          "cta": "後續觀察：MIZAR-003 試驗最終存活數據與各新型工程化 TIL 隊列之長期緩解持續時間",
+          "footer": "資料來源：Wang et al. ASCO / Experimental hematology & oncology (20"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "臨床價值評估",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1177/10781552261517224",
+      "original_title": "Evaluating the clinical benefit of anti-CD38 therapy in multiple myeloma using ESMO-MCBS:H and ASCO-VF.",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【ASCO 與 ESMO 價值評估框架對比研究：全面解析抗 CD38 單株抗體於多發性骨髓瘤樞紐試驗之臨床獲益落差】\n\n發表於《Journal of Oncology Pharmacy Practice》的一項系統性方法學研究，首次針對歐洲腫瘤內科學會血液惡性腫瘤臨床獲益量表（ESMO-MCBS:H v1.1）與美國臨床腫瘤學會價值框架（ASCO-VF v2.0）兩大國際權威評估工具，在多發性骨髓瘤（Multiple Myeloma, MM）抗 CD38 單株抗體療法中的評分表現與一致性進行深度剖析。隨著 Daratumumab 與 Isatuximab 廣泛應用於一線及復發難治型多發性骨髓瘤，醫療體系亟需客觀量化其臨床淨獲益；本研究揭示兩大框架因權重設計差異，對長期存活與短期疾病控制試驗會產生截然不同的價值評級。\n\n■ 研究核心發現：\n1. 涵蓋十二項樞紐試驗：研究團隊納入支持美國食品藥物管理局（FDA）核准 Daratumumab 與 Isatuximab 之 12 項關鍵隨機對照臨床試驗（RCT），共計完成 13 項獨立治療方案評估，完整萃取療效、毒性與生活品質（QoL）數據。\n2. 長期存活捕捉差異：在 MAIA 與 IKEMA 等重要試驗中，ESMO-MCBS:H 呈現出較為嚴格保守的評級標準，而 ASCO-VF v2.0 則因納入存活曲線尾端與長期追蹤加分機制，更能有效反映抗 CD38 療法帶來的長期存活優勢。\n3. 框架相關性與評分分歧：透過斯皮爾曼等級相關係數（Spearman's rho）分析發現，相較於部分試驗受限於嚴格門檻，POLLUX 與 CASTOR 等試驗則在 ESMO-MCBS:H 量表中獲得較高評分，突顯不同評估指標對相對與絕對風險降低之敏感度差異。\n\n■ 臨床轉譯與研究展望：\n此項比較研究指出單一臨床價值框架在評估慢性化血液腫瘤聯合療法時可能存在盲點，未來修訂血液腫瘤價值評估工具時，應更精細整合微量殘存疾病（MRD）陰性率、長期存活尾端效應與累積治療毒性。\n\n■ 資料來源 (References)：\n1. Mohamed A, Salman B, Al-Abri M, Al-Khabori M. Evaluating the clinical benefit of anti-CD38 therapy in multiple myeloma using ESMO-MCBS:H and ASCO-VF. Journal of oncology pharmacy practice : official publication of the International Society of Oncology Pharmacy Practitioners (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1177/10781552261517224\n2. ASCO (美國臨床腫瘤學會) / JCO. Evaluating the clinical benefit of anti-CD38 therapy in multiple myeloma using ESMO-MCBS:H and ASCO-VF.. https://doi.org/10.1177/10781552261517224\n\n#ASCO #ESMO #多發性骨髓瘤 #抗CD38抗體 #Daratumumab #Isatuximab #臨床價值框架 #血液腫瘤",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO / ESMO 價值評估",
+          "headline": "兩大國際腫瘤學會價值框架\n評估多發性骨髓瘤抗 CD38 療法\n揭示長期存活獲益評分落差",
+          "subheadline": "ESMO-MCBS:H 與 ASCO-VF 於十二項樞紐隨機對照試驗之比較解析",
+          "meta_badge": "研究焦點：Daratumumab 與 Isatuximab 臨床淨獲益量化",
+          "footer": "資料來源：Mohamed et al. ASCO / Journal of oncology pharmacy practi"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "評估機制",
+          "headline": "同為國際權威臨床價值工具\nESMO 與 ASCO 評分邏輯有何差異？",
+          "points": [
+            "血液專屬量表：ESMO-MCBS:H v1.1 專為血液惡性腫瘤設計，依據風險比門檻與絕對存活增益給予分級評等",
+            "淨健康獲益計分：ASCO-VF v2.0 整合療效指標、高發生率持續性毒性扣分與生活品質改善，計算連續性淨獲益分數",
+            "統計一致性檢驗：研究萃取 12 項 FDA 核准樞紐試驗共 13 組評估數據，以 Spearman 等級相關係數剖析兩者一致性"
+          ],
+          "footer": "資料來源：Mohamed et al. ASCO / Journal of oncology pharmacy practi"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "橫跨一線與復發難治樞紐試驗\n兩大框架在哪些關鍵研究出現分歧？",
+          "points": [
+            "長期優勢捕捉：於 MAIA 與 IKEMA 等試驗中，ESMO-MCBS:H 評級較為嚴格，ASCO-VF 則更能捕捉長期存活優勢",
+            "高分試驗特徵：相對地，POLLUX 與 CASTOR 等經典聯合治療試驗在 ESMO-MCBS:H 框架下獲得較高之臨床獲益等級",
+            "多維度指標權衡：兩框架對相對風險降低幅度、毒性權重及生活品質資料缺失的處理方式，為造成評級不一致之主因"
+          ],
+          "footer": "資料來源：Mohamed et al. ASCO / Journal of oncology pharmacy practi"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "補足單一量表評估盲點\n建構更契合血液腫瘤之價值體系",
+          "summary": "多發性骨髓瘤已邁入多藥聯合與長期維持治療時代，患者存活期大幅延長使傳統短期終點難以完整呈現藥物價值。本研究透過比對 ESMO-MCBS:H 與 ASCO-VF，揭示兩者在長期存活與風險比權重上的結構性差異，為衛生技術評估提供重要方法學參考。",
+          "cta": "後續觀察：新一代血液腫瘤價值框架納入微量殘存疾病（MRD）動態指標之修訂方向",
+          "footer": "資料來源：Mohamed et al. ASCO / Journal of oncology pharmacy practi"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
