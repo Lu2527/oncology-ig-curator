@@ -1199,6 +1199,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-23",
+      "post_id": "post-1",
+      "picked_at": "2026-12-23T11:26:31.186Z",
+      "issue": null,
+      "post": {
+        "id": "post-1",
+        "category": "雙特異性標靶",
+        "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+        "source_url": "https://doi.org/10.1016/j.jtho.2026.106332",
+        "original_title": "Brief Report: Overall Survival of First-Line Amivantamab Plus Lazertinib in Atypical EGFR-Mutated Advanced NSCLC-Updated Results From the Phase I/Ib CHRYSALIS-2 Trial.",
+        "theme_color": "#0F766E",
+        "accent_color": "#14B8A6",
+        "caption": "【WCLC / JTO 研究更新：Amivantamab 合併 Lazertinib 一線治療非典型 EGFR 突變晚期非小細胞肺癌，中位整體存活期達 41.0 個月】\n\n根據世界肺癌大會（WCLC / IASLC）官方旗艦期刊《Journal of Thoracic Oncology》（JTO）發表之第 I/Ib 期 CHRYSALIS-2 試驗（Cohort C，NCT04077463）最新長期追蹤結果，針對帶有非典型表皮生長因子受體（EGFR）突變之晚期非小細胞肺癌（NSCLC）患者，第一線採用 EGFR-MET 雙特異性抗體 Amivantamab 合併第三代酪胺酸激酶抑制劑（TKI）Lazertinib，展現出深具臨床突破性的長期存活效益。相較於常見的 Exon 19 缺失或 L858R 突變，非典型 EGFR 突變過往對傳統標靶治療反應較差；此項更新在長達 31.3 個月的中位追蹤期下，證實中位整體存活期（OS）突破 41.0 個月，且三年存活率高達 55%。\n\n■ 研究核心發現：\n1. 受試族群精準界定：全球共納入 49 位未接受過全身性治療之非典型 EGFR 突變晚期 NSCLC 患者（涵蓋 G719X、S768I、L861Q、E709X、L833V 及 R776X 等罕見位點，並排除 Exon 20 插入突變與常見共同突變）。\n2. 雙重阻斷協同機制：Amivantamab 自細胞外雙重標靶 EGFR 與 MET 受體並誘導免疫效應細胞毒殺，結合具高腦部穿透力之第三代 TKI Lazertinib 抑制胞內激酶活性，克服罕見構型突變之抗性。\n3. 長期存活數據驗證：繼先前中位追蹤 17.3 個月展現 57% 客觀緩解率（ORR）與 19.5 個月中位無惡化存活期（PFS）後，本次更新證實中位 OS 達 41.0 個月（95% CI, 27.7–NE），且截至數據截止日仍有 20% 患者持續接受治療。\n\n■ 臨床轉譯與研究展望：\n此項長期追蹤結果確立了胞外雙特異性抗體聯合胞內三代 TKI 在罕見 EGFR 突變亞群中的持久疾病控制力，為過往缺乏高反應率一線標準療法的非典型突變患者提供關鍵實證基礎。\n\n■ 資料來源 (References)：\n1. Cho BC, Tomasini P, Wang Y, Spira AI, Cui J, Felip E, et al. Brief Report: Overall Survival of First-Line Amivantamab Plus Lazertinib in Atypical EGFR-Mutated Advanced NSCLC-Updated Results From the Phase I/Ib CHRYSALIS-2 Trial. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.1016/j.jtho.2026.106332\n2. WCLC (世界肺癌大會 / IASLC) / JTO. Brief Report: Overall Survival of First-Line Amivantamab Plus Lazertinib in Atypical EGFR-Mutated Advanced NSCLC-Updated Results From the Phase I/Ib CHRYSALIS-2 Trial.. https://doi.org/10.1016/j.jtho.2026.106332\n\n#WCLC #非小細胞肺癌 #NSCLC #非典型EGFR突變 #Amivantamab #Lazertinib #雙特異性抗體 #精準腫瘤學",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "WCLC 肺癌臨床更新",
+            "headline": "雙特異性抗體聯合標靶\n一線治療非典型 EGFR 肺癌\n中位整體存活達 41 個月",
+            "footer": "資料來源：Cho et al. WCLC / Journal of thoracic oncology : official",
+            "subheadline": "CHRYSALIS-2 試驗 Cohort C 長期追蹤整體存活期數據解析",
+            "meta_badge": "研究設計：第 I/Ib 期全球多中心臨床試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "罕見構型突變為何難治？\n胞內外雙重阻斷如何突破瓶頸？",
+            "footer": "資料來源：Cho et al. WCLC / Journal of thoracic oncology : official",
+            "points": [
+              "構型異質挑戰：G719X、S768I 與 L861Q 等非典型突變改變激酶口袋結構，降低傳統標靶親和力",
+              "胞外抗體標靶：Amivantamab 同時結合胞外 EGFR 與 MET 結構域，阻斷配體結合並促進受體降解",
+              "胞內激酶抑制：合併第三代 TKI Lazertinib 雙向封鎖下游訊號傳遞，有效延緩旁路抗藥性產生"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "中位追蹤逾三十一個月\n長期存活與反應持久度表現如何？",
+            "footer": "資料來源：Cho et al. WCLC / Journal of thoracic oncology : official",
+            "points": [
+              "前期緩解基礎：於初期 17.3 個月中位追蹤時，客觀緩解率達 57%，中位無惡化存活期為 19.5 個月",
+              "整體存活突破：中位追蹤延長至 31.3 個月時，49 名患者之中位整體存活期達 41.0 個月",
+              "三年存活表現：高達 55% 受試者於三年時仍存活，且有 20% 患者在數據截止時仍持續接受治療"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "改寫罕見 EGFR 突變版圖\n確立胞內外協同阻斷新標竿",
+            "footer": "資料來源：Cho et al. WCLC / Journal of thoracic oncology : official",
+            "summary": "過去非典型 EGFR 突變晚期非小細胞肺癌的治療成效顯著落後於常見突變。CHRYSALIS-2 Cohort C 長期數據證實，一線 Amivantamab 合併 Lazertinib 不僅能帶來近二十個月的無惡化存活，更能轉化為超過四十個月的中位整體存活期。",
+            "cta": "後續觀察：各別罕見突變亞型（如 G719X 與 L861Q）之次族群反應差異與抗藥性基因圖譜"
+          }
+        ]
+      }
     }
   ]
 }
