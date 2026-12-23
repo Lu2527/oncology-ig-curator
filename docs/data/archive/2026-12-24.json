@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T05:19:20.801891+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "乳癌標靶治療",
+      "source_name": "SABCS (聖安東尼奧乳癌研討會)",
+      "source_url": "https://doi.org/10.1016/j.annonc.2026.12.010",
+      "original_title": "Gedatolisib in Hormone Receptor-Positive, HER2-Negative, PIK3CA-Mutant Advanced Breast Cancer.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【SABCS 臨床突破：Gedatolisib 三合一療法顯著延長 PIK3CA 突變晚期乳癌無惡化存活期】\n\n於聖安東尼奧乳癌研討會（SABCS）及《Annals of Oncology》發表的三期隨機開放標籤臨床試驗 VIKTORIA-1（Study 2），針對曾接受細胞週期蛋白依賴性激酶 4/6（CDK4/6）抑制劑與非類固醇芳香環酶抑制劑（NSAI）治療後惡化的荷爾蒙受體陽性（HR+）、第二型人類表皮生長因子受體陰性（HER2-）且具 PIK3CA 基因突變之晚期乳癌（ABC）患者，評估泛 PI3K/AKT/mTOR 路徑抑制劑 Gedatolisib 為骨幹之聯合療法效益。研究共納入 362 名患者並以 3:3:1 隨機分配，結果顯示 Gedatolisib 合併 Palbociclib 與 Fulvestrant 三合一療法達到主要終點，經盲性獨立中央審查（BICR）評估之中位無惡化存活期（mPFS）達 11.1 個月，顯著優於標準對照組 Alpelisib 合併 Fulvestrant 的 5.6 個月（風險比 HR 為 0.50）。\n\n■ 核心作用機制：\n1. 多節點路徑阻斷：Gedatolisib 可同時強效抑制 PI3K 催化亞基與下游 mTOR 複合體，阻斷單點抑制常見的負回饋代償活化。\n2. 協同細胞週期抑制：合併 CDK4/6 抑制劑 Palbociclib 與雌激素受體降解劑 Fulvestrant，同步封鎖荷爾蒙訊號與細胞週期進程。\n3. 克服續發性抗藥：針對前期 CDK4/6 抑制劑治療失敗後依賴 PI3K/AKT/mTOR 訊號存活的突變癌細胞株，達成深度生長抑制。\n\n■ 臨床轉譯與研究展望：\n繼 VIKTORIA-1 一號研究於 PIK3CA 野生型族群展現療效後，二號研究進一步證實多靶點 PI3K/mTOR 雙重阻斷搭配持續 CDK4/6 抑制策略，在 PIK3CA 突變晚期乳癌二線以上治療具備超越單一 α 亞型 PI3K 抑制劑的臨床潛力。\n\n■ 資料來源 (References)：\n1. Pistilli B, Curigliano G, Layman RM, André F, Wesolowski R, Cristofanilli M, et al. Gedatolisib in Hormone Receptor-Positive, HER2-Negative, PIK3CA-Mutant Advanced Breast Cancer. Annals of oncology : official journal of the European Society for Medical Oncology (SABCS (聖安東尼奧乳癌研討會)). 2026. https://doi.org/10.1016/j.annonc.2026.12.010\n2. SABCS (聖安東尼奧乳癌研討會). Gedatolisib in Hormone Receptor-Positive, HER2-Negative, PIK3CA-Mutant Advanced Breast Cancer.. https://doi.org/10.1016/j.annonc.2026.12.010\n\n#SABCS #乳癌研究 #PIK3CA #Gedatolisib #標靶治療 #精準醫療 #腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SABCS 三期臨床",
+          "headline": "雙重路徑阻斷三合一療法\n延長 PIK3CA 突變乳癌\n無惡化存活期達 11.1 月",
+          "subheadline": "VIKTORIA-1 二號研究解析 Gedatolisib 合併療法臨床效益",
+          "meta_badge": "研究設計：三期隨機開放標籤臨床試驗",
+          "footer": "資料來源：Pistilli et al. SABCS / Annals of oncology : official jou"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "泛 PI3K/mTOR 雙重抑制\n如何突破晚期乳癌抗藥瓶頸？",
+          "points": [
+            "多節點阻斷：Gedatolisib 同步抑制 PI3K 與下游 mTOR 訊號，防止單一標靶阻斷引發的代償性活化",
+            "三路徑協同：結合 Palbociclib 與 Fulvestrant，同時阻斷細胞週期、雌激素受體與生長代謝路徑",
+            "克服後天抗藥：針對前期 CDK4/6 抑制劑與芳香環酶抑制劑治療惡化之突變細胞株重建生長控制"
+          ],
+          "footer": "資料來源：Pistilli et al. SABCS / Annals of oncology : official jou"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "VIKTORIA-1 二號研究\n三期隨機對照試驗關鍵數據",
+          "points": [
+            "受試者規模：納入 362 例 CDK4/6 抑制劑治療後惡化之 HR+/HER2-/PIK3CA 突變晚期乳癌患者",
+            "無惡化存活：三合一療法組中位無惡化存活期達 11.1 個月，對照組 Alpelisib 雙藥組為 5.6 個月",
+            "風險降低幅度：經盲性獨立中央審查評估，三合一標靶策略使疾病惡化或死亡風險顯著降低達 50%"
+          ],
+          "footer": "資料來源：Pistilli et al. SABCS / Annals of oncology : official jou"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從單一亞型抑制邁向\n全路徑封鎖與跨機制協同",
+          "summary": "VIKTORIA-1 二號研究證實，在 CDK4/6 抑制劑惡化後的 PIK3CA 突變晚期乳癌中，以 Gedatolisib 為核心的三合一療法較現行 Alpelisib 合併方案展現近雙倍的無惡化存活期優勢，重塑後線標靶治療架構。",
+          "cta": "後續觀察：雙藥組與三合一組之整體存活期（OS）成熟數據及高血糖等代謝毒性發生率",
+          "footer": "資料來源：Pistilli et al. SABCS / Annals of oncology : official jou"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "液態切片檢測",
+      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+      "source_url": "https://doi.org/10.1016/j.esmoop.2026.108599",
+      "original_title": "Liquid biopsy-guided molecular hyperselection for anti-EGFR rechallenge therapy in refractory metastatic colorectal cancer: a pooled analysis of four trials.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【ESMO 分子診斷研究：液態切片多基因超精準篩選優化轉移性大腸直腸癌抗 EGFR 再挑戰策略】\n\n發表於歐洲腫瘤內科學會（ESMO）旗下期刊《ESMO Open》的一項個別病患數據（IPD）統合分析，整合了 CHRONOS、VELO、CAVE-2 GOIM 及 NCT03087071 等四項前瞻性二期臨床試驗，探討液態切片（Liquid Biopsy）多基因分子超精準篩選（Molecular Hyperselection）於難治型轉移性大腸直腸癌（mCRC）接受抗表皮生長因子受體（anti-EGFR）再挑戰治療的預測價值。研究納入 246 名具備血漿檢體的患者，透過循環腫瘤 DNA（ctDNA）全面檢測九種抗藥相關基因變異；整體世代之疾病控制率（DCR）達 65.4%，客觀緩解率（ORR）為 11.8%。\n\n■ 研究核心發現：\n1. 擴展基因篩選譜系：除傳統 KRAS、NRAS 與 BRAF 外，同步涵蓋 EGFR 胞外域（EGFR-ECD）、PIK3CA 第 20 號外顯子、MAP2K1、PTEN、MET 與 ERBB2 變異。\n2. 陰性超選精準分層：將血漿中未檢出上述任何抗藥基因變異者定義為「陰性超選（Negative Hyperselected）」，藉此識別抗藥亞株已隨時間衰減的潛在獲益族群。\n3. 跨試驗世代驗證：透過四項前瞻性試驗共 246 例患者之個別數據整合，建立比單一 RAS 突變檢測更嚴謹的再挑戰治療分子門檻。\n\n■ 臨床轉譯與研究展望：\n此項統合分析突顯抗 EGFR 抗藥性具備多基因異質性特徵，透過血漿多基因面板執行分子超精準篩選，能有效排除帶有旁路擴增或受體突變的無效亞群，提升後線大腸直腸癌精準再挑戰治療的臨床效益。\n\n■ 資料來源 (References)：\n1. Ciardiello D, Boscolo-Bielo L, Parseghian CM, Sartore-Bianchi A, Pietrantonio F, Martini G, et al. Liquid biopsy-guided molecular hyperselection for anti-EGFR rechallenge therapy in refractory metastatic colorectal cancer: a pooled analysis of four trials. ESMO open (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.esmoop.2026.108599\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Liquid biopsy-guided molecular hyperselection for anti-EGFR rechallenge therapy in refractory metastatic colorectal cancer: a pooled analysis of four trials.. https://doi.org/10.1016/j.esmoop.2026.108599\n\n#ESMO #大腸直腸癌 #液態切片 #ctDNA #EGFR #分子診斷 #精準腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO 液態切片",
+          "headline": "液態切片多基因超精準篩選\n指引轉移性大腸直腸癌\n抗 EGFR 再挑戰治療",
+          "subheadline": "四項二期臨床試驗個別病患數據統合分析與九基因抗藥譜系評估",
+          "meta_badge": "研究焦點：難治型轉移性大腸直腸癌",
+          "footer": "資料來源：Ciardiello et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "篩選機制",
+          "headline": "多基因液態切片超選\n如何識別再挑戰獲益族群？",
+          "points": [
+            "抗藥譜系擴展：同步檢測血漿 KRAS、NRAS、BRAF、EGFR-ECD 及 ERBB2、MET 等九項抗藥變異",
+            "動態亞株監測：利用循環腫瘤 DNA 追蹤前期抗 EGFR 停藥後，外周血中抗藥突變細胞株的消退狀態",
+            "陰性超選定義：將完全未帶有九種抗藥基因變異之患者歸類為陰性超選群，排除旁路活化導致之原發無效"
+          ],
+          "footer": "資料來源：Ciardiello et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "統合數據",
+          "headline": "四項前瞻性二期臨床試驗\n個別病患數據整合分析結果",
+          "points": [
+            "跨試驗整合：彙整 CHRONOS、VELO 與 CAVE-2 GOIM 等四項前瞻試驗共 246 例具血漿檢體患者",
+            "疾病控制表現：於接受抗 EGFR 再挑戰治療之整體評估世代中，疾病控制率達 65.4%（95% CI 59.1-71.3）",
+            "客觀緩解評估：整體研究世代客觀緩解率為 11.8%，並據多基因超選狀態進一步量化存活與反應差異"
+          ],
+          "footer": "資料來源：Ciardiello et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從單一 RAS 突變排除邁向\n多基因負向超選精準醫療",
+          "summary": "本項統合分析證實難治型轉移性大腸直腸癌的抗 EGFR 續發抗藥涉及多元受體與下游路徑變異，運用液態切片進行九基因分子超精準篩選，可為後線再挑戰策略提供高解析度的生物標記依據。",
+          "cta": "後續觀察：陰性超選面板於三期隨機對照試驗中之整體存活期獲益與臨床檢測標準化",
+          "footer": "資料來源：Ciardiello et al. ESMO / ESMO open (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "抗藥性演化",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-016240",
+      "original_title": "Tumor regression depth may not predict durability of tumor control with antibody-drug conjugates plus PD-1 blockade across solid tumors.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【SITC 免疫抗藥研究：ADC 合併 PD-1 阻斷治療之腫瘤退縮深度無法預測長期控制持久性】\n\n發表於癌症免疫治療學會（SITC）官方旗艦期刊《Journal for ImmunoTherapy of Cancer》（JITC）的跨癌種統合研究，深入剖析抗體藥物複合體（ADC）合併 PD-1 免疫檢查點抑制劑（IO）治療實體腫瘤時的後天抗藥性（Acquired Resistance, AR）發生率與預測因子。研究團隊自 14 項臨床試驗之存活曲線重建 1,017 名患者（涵蓋 5 種實體腫瘤與 HER2、NECTIN4、TROP2、Mesothelin、Tissue Factor 等 5 種標靶）的擬個別病患數據。結果顯示，在獲得至少 3 個月臨床獲益的患者中，18 個月後天抗藥發生率介於 38.6% 至 62.9%，且腫瘤影像學退縮深度與後天抗藥風險並無顯著關聯。\n\n■ 研究核心發現：\n1. 打破傳統免疫預後規律：單純免疫治療中，完全緩解（CR）或深度腫瘤退縮通常預示極低的後續惡化風險，但加入 ADC 後此預後關聯不再成立。\n2. 雙重作用機制解離：初期影像學腫瘤縮小可能主要由 ADC 的細胞毒性載荷（Payload）驅動，未必代表宿主已建立持久的抗腫瘤 T 細胞免疫記憶。\n3. 跨標靶普遍性現象：經 6 個月地標敏感度分析與僅限緩解者分析驗證，後天抗藥率與 ADC 所針對的特定表面抗原標靶無顯著相關。\n\n■ 臨床轉譯與研究展望：\n本研究揭示 ADC 合併免疫治療雖能提升初期腫瘤退縮率，卻面臨顯著的後天抗藥瓶頸，提示未來臨床試驗需開發能區分「細胞毒殺效應」與「持久免疫記憶」的生物標記。\n\n■ 資料來源 (References)：\n1. Garitaonaindía Y, Weiss A, Dionisio E, Amaral T, Garralda E, Donia M. Tumor regression depth may not predict durability of tumor control with antibody-drug conjugates plus PD-1 blockade across solid tumors. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-016240\n2. SITC (癌症免疫治療學會) / JITC. Tumor regression depth may not predict durability of tumor control with antibody-drug conjugates plus PD-1 blockade across solid tumors.. https://doi.org/10.1136/jitc-2026-016240\n\n#SITC #JITC #抗體藥物複合體 #ADC #免疫治療 #抗藥性演化 #實體腫瘤",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SITC 抗藥性研究",
+          "headline": "ADC 合併 PD-1 免疫治療\n腫瘤退縮深度無法預測\n長期疾病控制持久性",
+          "subheadline": "跨五種實體腫瘤與十四項臨床試驗之後天抗藥性統合數據解析",
+          "meta_badge": "研究規模：1017 例跨癌種病患數據",
+          "footer": "資料來源：Garitaonaindía et al. SITC / Journal for immunotherapy of"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分析架構",
+          "headline": "為何初期深度腫瘤退縮\n不等於持久的抗腫瘤免疫？",
+          "points": [
+            "載荷毒殺效應：初期顯著的腫瘤體積縮小可能源於 ADC 細胞毒性藥物載荷，而非免疫記憶完全建立",
+            "擬個別數據重建：自 14 項 ADC 合併免疫試驗之存活曲線重建數據，涵蓋 HER2 與 TROP2 等五大標靶",
+            "雙重地標驗證：設定 3 個月臨床獲益門檻與 6 個月地標敏感度分析，嚴謹量化 18 個月後天抗藥率"
+          ],
+          "footer": "資料來源：Garitaonaindía et al. SITC / Journal for immunotherapy of"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "跨五種實體腫瘤世代\n後天抗藥性發生率與關聯",
+          "points": [
+            "高後天抗藥率：於獲得初期臨床獲益超過 3 個月之患者中，18 個月後天抗藥比例達 38.6% 至 62.9%",
+            "退縮深度脫鉤：與傳統單純免疫檢查點阻斷不同，影像學緩解深度無法預測後續抗藥與疾病惡化風險",
+            "跨標靶一致性：後天抗藥發生率於五種不同腫瘤表面抗原標靶間無顯著關聯，顯示為聯合療法共通瓶頸"
+          ],
+          "footer": "資料來源：Garitaonaindía et al. SITC / Journal for immunotherapy of"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "重新審視影像學緩解指標\n於 ADC 免疫聯合時代之價值",
+          "summary": "此項逾千例患者數據分析顛覆了「緩解越深、控制越久」的傳統免疫治療認知，指出 ADC 合併 PD-1 阻斷下的腫瘤退縮深度無法保證長期不復發，反映出細胞毒殺與長效免疫重塑間的機制落差。",
+          "cta": "後續觀察：結合循環腫瘤 DNA 清除率與 T 細胞受體譜系追蹤聯合療法真實免疫持久性",
+          "footer": "資料來源：Garitaonaindía et al. SITC / Journal for immunotherapy of"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "腫瘤微環境",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1158/1078-0432.CCR-26-2645",
+      "original_title": "Clinical and Immunologic Effects of Combined IL-6 and PD-1 Blockade in Patients with Metastatic Pancreatic Ductal Adenocarcinoma.",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【AACR 臨床免疫研究：雙重阻斷 IL-6 與 PD-1 於轉移性胰管腺癌之微環境重塑與臨床評估】\n\n發表於美國癌症研究協會（AACR）旗下期刊《Clinical Cancer Research》的一項單中心、開放標籤 Ib/II 期臨床試驗，評估抗介白素-6（IL-6）單株抗體 Siltuximab 合併抗 PD-1 抗體 Spartalizumab 用於轉移性胰管腺癌（PDAC）的安全性、療效與免疫微環境效應。鑑於癌症相關纖維母細胞（CAFs）分泌之 IL-6 為胰臟癌免疫抗藥關鍵因子，研究共納入 35 名重度經治患者（Ib 期劑量遞增 10 例、II 期擴展世代 25 例），並採集治療前後周邊血與肝轉移切片進行轉譯分析。結果顯示聯合療法耐受性良好且無劑量限制性毒性（DLT），惟臨床客觀緩解率為 0%，擴展世代疾病穩定率（SD）為 9.7%。\n\n■ 研究核心發現：\n1. 靶向基質發炎訊號：臨床前研究顯示阻斷 CAF 衍生之 IL-6 可透過 T 細胞依賴性機制增強免疫檢查點抑制效果，本研究首次於人體進行系統性驗證。\n2. 安全性與耐受性確立：Ib 期劑量遞增順利確立二期建議劑量（RP2D），全程未觀察到劑量限制性毒性，證實雙重細胞激素與檢查點阻斷具臨床可行性。\n3. 晚期微環境抗藥瓶頸：劑量遞增組與擴展組之中位無惡化存活期（mPFS）分別為 2.0 與 1.9 個月，中位整體存活期（mOS）為 6.2 與 2.8 個月，顯示單靠雙重阻斷仍難逆轉重度經治胰臟癌之免疫抑制。\n\n■ 臨床轉譯與研究展望：\n本研究透過配對組織切片與血液檢體提供寶貴的人體免疫動態數據，揭示轉移性胰管腺癌除 IL-6 路徑外仍存在多重骨髓源性抑制與基質屏障，指引未來需結合化學治療或多重微環境標靶協同介入。\n\n■ 資料來源 (References)：\n1. Greene E, Alese OB, Phillips MJ, Doxie DB, Coleman K, Parihar VC, et al. Clinical and Immunologic Effects of Combined IL-6 and PD-1 Blockade in Patients with Metastatic Pancreatic Ductal Adenocarcinoma. Clinical cancer research : an official journal of the American Association for Cancer Research (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/1078-0432.CCR-26-2645\n2. AACR (美國癌症研究協會) / Cancer Discovery. Clinical and Immunologic Effects of Combined IL-6 and PD-1 Blockade in Patients with Metastatic Pancreatic Ductal Adenocarcinoma.. https://doi.org/10.1158/1078-0432.CCR-26-2645\n\n#AACR #胰臟癌 #PDAC #腫瘤微環境 #IL6 #免疫治療 #臨床試驗",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 免疫試驗",
+          "headline": "雙重阻斷 IL-6 與 PD-1\n探索轉移性胰管腺癌\n微環境重塑與抗藥瓶頸",
+          "subheadline": "Siltuximab 合併 Spartalizumab 一至二期臨床與免疫相關分析",
+          "meta_badge": "研究設計：Ib/II 期開放標籤試驗",
+          "footer": "資料來源：Greene et al. AACR / Clinical cancer research : an offici"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "微環境機制",
+          "headline": "靶向纖維母細胞 IL-6 訊號\n能否逆轉胰臟癌冷腫瘤特性？",
+          "points": [
+            "基質免疫抑制：胰管腺癌相關纖維母細胞大量分泌 IL-6，削弱效應 T 細胞浸潤並驅動免疫檢查點抗藥",
+            "雙重路徑阻斷：結合抗 IL-6 抗體 Siltuximab 與抗 PD-1 抗體 Spartalizumab，企圖解除微環境抑制",
+            "配對檢體追蹤：透過交叉設計採集基線與治療中周邊血及肝臟轉移灶切片，直接評估人體免疫微環境變化"
+          ],
+          "footer": "資料來源：Greene et al. AACR / Clinical cancer research : an offici"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "35 例重度經治轉移性胰臟癌\n安全性與存活終點數據解析",
+          "points": [
+            "耐受性表現：於 Ib 期 10 例劑量遞增與 II 期 25 例擴展世代中，均未出現劑量限制性毒性反應",
+            "疾病控制評估：在重度經治患者群中未觀察到客觀腫瘤緩解，約 9.7% 患者達成疾病穩定狀態",
+            "存活數據表現：劑量遞增組中位無惡化與整體存活期為 2.0 與 6.2 個月，擴展組則為 1.9 與 2.8 個月"
+          ],
+          "footer": "資料來源：Greene et al. AACR / Clinical cancer research : an offici"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "跨越臨床前模型落差\n剖析胰臟癌多重免疫屏障",
+          "summary": "儘管雙重阻斷 IL-6 與 PD-1 於轉移性胰管腺癌展現良好安全性，但在後線患者中單靠去抑制策略仍不足以誘發客觀腫瘤退縮，凸顯冷腫瘤微環境需整合抗原釋放與多維度基質調控策略。",
+          "cta": "後續觀察：配對肝轉移切片之免疫細胞浸潤譜系分析及併用化學治療之前線探索試驗",
+          "footer": "資料來源：Greene et al. AACR / Clinical cancer research : an offici"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "局部免疫治療",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-017040",
+      "original_title": "Phase-I trial of neoadjuvant DURValumab ImmunoTherapy (DURVIT) delivered peritumorally in early-stage cervical cancer: safety and immune efficacy data.",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【SITC 前導免疫試驗：DURVIT 一期研究證實早期子宮頸癌術前腫瘤周圍注射 Durvalumab 之安全性與局部免疫活化】\n\n發表於癌症免疫治療學會（SITC）官方期刊《Journal for ImmunoTherapy of Cancer》（JITC）的 DURVIT 一期臨床試驗，針對預定接受根治性子宮切除術與骨盆腔淋巴結廓清術的早期子宮頸癌患者（FIGO 2009 分期 IB-IIA 期），評估術前單次「腫瘤周圍局部注射（Peritumoral Injection）」抗 PD-L1 單株抗體 Durvalumab 之安全性與免疫學效應。鑑於腫瘤引流淋巴結（TDLNs）為早期轉移與預後不良關鍵，研究採用 3+3 劑量遞增設計納入 12 名患者，於術前兩週局部注射 5、10 或 20 毫克低劑量藥物，並透過流式細胞儀與免疫組織化學染色（IHC）全面監測局部免疫微環境變化。\n\n■ 核心作用機制：\n1. 靶向腫瘤引流淋巴結：透過腫瘤周圍局部給藥，使高濃度抗 PD-L1 抗體順沿淋巴回流直接抵達腫瘤引流淋巴結，強化前哨免疫防線。\n2. 極低劑量降低全身毒性：最高測試劑量僅 20 毫克（遠低於傳統靜脈輸注全身劑量），在維持局部高藥物暴露量的同時大幅減少全身性免疫相關不良反應。\n3. 術前窗口期免疫重塑：於根治性手術前兩週進行單次前導性給藥，提供手術檢體直接量化原發腫瘤與骨盆淋巴結內免疫細胞活化狀態的契機。\n\n■ 臨床轉譯與研究展望：\nDURVIT 試驗驗證了早期實體腫瘤採取局部微劑量免疫檢查點阻斷的可行性，為預防早期子宮頸癌淋巴微轉移及開發低毒性前導免疫策略奠定臨床轉譯基礎。\n\n■ 資料來源 (References)：\n1. Strikwerda MA, Rotman J, Jordanova ES, Bakker J, Kandiah V, Heeren AM, et al. Phase-I trial of neoadjuvant DURValumab ImmunoTherapy (DURVIT) delivered peritumorally in early-stage cervical cancer: safety and immune efficacy data. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-017040\n2. SITC (癌症免疫治療學會) / JITC. Phase-I trial of neoadjuvant DURValumab ImmunoTherapy (DURVIT) delivered peritumorally in early-stage cervical cancer: safety and immune efficacy data.. https://doi.org/10.1136/jitc-2026-017040\n\n#SITC #JITC #子宮頸癌 #前導免疫治療 #Durvalumab #腫瘤引流淋巴結 #局部免疫",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SITC 一期臨床",
+          "headline": "術前腫瘤周圍局部注射\n抗 PD-L1 單株抗體強化\n早期子宮頸癌淋巴免疫",
+          "subheadline": "DURVIT 一期臨床試驗評估低劑量 Durvalumab 安全性與免疫反應",
+          "meta_badge": "研究對象：FIGO IB-IIA 期子宮頸癌",
+          "footer": "資料來源：Strikwerda et al. SITC / Journal for immunotherapy of can"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "局部免疫",
+          "headline": "腫瘤周圍局部給藥策略\n如何精準活化引流淋巴結？",
+          "points": [
+            "淋巴回流富集：局部注射使抗 PD-L1 抗體經由淋巴管高濃度匯入腫瘤引流淋巴結，阻斷早期免疫逃脫",
+            "微劑量低毒性：採用 5 至 20 毫克超低單次劑量，大幅降低全身血液暴露量與系統性免疫相關毒性風險",
+            "手術檢體解析：於根治性子宮切除術前兩週給藥，結合流式細胞儀與免疫組化精準定位局部免疫變化"
+          ],
+          "footer": "資料來源：Strikwerda et al. SITC / Journal for immunotherapy of can"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "試驗設計",
+          "headline": "DURVIT 一期臨床試驗\n世代架構與免疫評估指標",
+          "points": [
+            "受試患者組成：納入 12 例預定接受根治性手術之 FIGO IB-IIA 期早期子宮頸癌患者（含鱗狀上皮癌等）",
+            "劑量遞增架構：採取 3+3 世代設計測試 5、10 與 20 毫克三種劑量，並於最高劑量組擴展至 6 例患者",
+            "雙重終點驗證：以安全性與耐受性為主要終點，並系統性量化原發病灶與骨盆淋巴結之次要免疫學效應"
+          ],
+          "footer": "資料來源：Strikwerda et al. SITC / Journal for immunotherapy of can"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從全身高劑量輸注轉向\n引流淋巴結精準局部免疫",
+          "summary": "DURVIT 一期研究展現了早期子宮頸癌術前局部注射低劑量 Durvalumab 的安全性與免疫調控潛力，透過強化腫瘤引流淋巴結的抗腫瘤防禦，開創低毒性前導性免疫治療新路徑。",
+          "cta": "後續觀察：局部給藥誘導之淋巴結記憶 T 細胞擴增幅度與遠期無復發存活率關聯",
+          "footer": "資料來源：Strikwerda et al. SITC / Journal for immunotherapy of can"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
