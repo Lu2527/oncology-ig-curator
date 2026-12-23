@@ -1019,6 +1019,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-20",
+      "post_id": "post-1",
+      "picked_at": "2026-12-23T11:07:17.798Z",
+      "issue": null,
+      "post": {
+        "id": "post-1",
+        "category": "抗體藥物複合體",
+        "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+        "source_url": "https://doi.org/10.1016/j.annonc.2026.12.005",
+        "original_title": "Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02).",
+        "theme_color": "#0F766E",
+        "accent_color": "#14B8A6",
+        "caption": "【ESMO 臨床三期突破：HER3-DXd 於 EGFR 突變肺癌標靶抗藥後顯著延長無惡化存活期】\n\n發表於歐洲腫瘤內科學會（ESMO）官方旗艦期刊《Annals of Oncology》之全球隨機對照第三期臨床試驗 HERTHENA-Lung02，評估了靶向人類表皮生長因子受體 3（HER3）之抗體藥物複合體 Patritumab deruxtecan（HER3-DXd），應用於先前接受過一至二線表皮生長因子受體酪胺酸激酶抑制劑（EGFR-TKI，包含第三代抑制劑）治療後惡化之晚期非鱗狀非小細胞肺癌（NSCLC）患者。研究共隨機分配 586 名帶有 EGFR Ex19del 或 L858R 突變之患者，比較每三週靜脈注射 HER3-DXd（5.6 mg/kg）與含鉑雙藥化學治療（PBC）之療效，結果證實 HER3-DXd 顯著改善盲法獨立中央審查評估之無惡化存活期（PFS）。\n\n■ 核心作用機制與臨床發現：\n1. 精準靶向遞送：HER3-DXd 由全人源抗 HER3 單株抗體透過穩定的四肽可裂解連接子，攜帶第一型拓樸異構酶抑制劑（Topoisomerase I inhibitor）有效載荷，精準殺傷表現 HER3 之抗藥腫瘤細胞。\n2. 克服標靶抗藥：針對第三代 EGFR-TKI 治療失敗後異質性極高的抗藥機制，不依賴特定次發性基因突變即可發揮廣譜抗腫瘤活性。\n3. 臨床療效優勢：於 570 名接受治療患者中，HER3-DXd 相較含鉑化療顯著降低疾病惡化或死亡風險達 23%（HR 0.77，95% CI 0.63-0.94，P = 0.011），期中分析中位整體存活期（OS）達 16.0 個月。\n\n■ 臨床轉譯與研究展望：\nHERTHENA-Lung02 確立了 HER3 作為 EGFR 突變非小細胞肺癌標靶治療惡化後之關鍵治療靶點，為後奧希替尼（Osimertinib）時代提供超越傳統含鉑化療的新型精準武器。\n\n■ 資料來源 (References)：\n1. Passaro A, Yu HA, Lim SM, Tanaka K, Pérol M, Novello S, et al. Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02). Annals of oncology : official journal of the European Society for Medical Oncology (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.annonc.2026.12.005\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02).. https://doi.org/10.1016/j.annonc.2026.12.005\n\n#ESMO #非小細胞肺癌 #EGFR突變 #抗體藥物複合體 #HER3DXd #精準腫瘤學",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "ESMO 三期臨床更新",
+            "headline": "HER3 抗體藥物複合體\n顯著降低 EGFR 突變肺癌\n標靶抗藥後惡化風險 23%",
+            "footer": "資料來源：Passaro et al. ESMO / Annals of oncology : official journ",
+            "subheadline": "HERTHENA-Lung02：Patritumab deruxtecan 對決含鉑化療之三期試驗解析",
+            "meta_badge": "研究設計：全球多中心隨機對照第三期臨床試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "HER3-DXd 如何突破\n第三代 EGFR 標靶抗藥瓶頸？",
+            "footer": "資料來源：Passaro et al. ESMO / Annals of oncology : official journ",
+            "points": [
+              "抗體結構設計：採用全人源抗 HER3 單株抗體，專一性識別廣泛表現於 EGFR 突變肺癌表面之 HER3 受體",
+              "四肽連接技術：透過穩定四肽可裂解連接子接合第一型拓樸異構酶抑制劑，於腫瘤細胞內精準釋放載荷",
+              "跨越異質抗藥：不依賴特定次發性抗藥基因突變路徑，針對第三代 EGFR-TKI 惡化後病灶發揮細胞毒殺作用"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "HERTHENA-Lung02 試驗\n核心療效與存活終點解析",
+            "footer": "資料來源：Passaro et al. ESMO / Annals of oncology : official journ",
+            "points": [
+              "受試族群規模：納入 586 名具 EGFR Ex19del 或 L858R 突變且於第三代 TKI 治療後惡化之非鱗狀肺癌患者",
+              "無惡化存活期：相較每三週一次含鉑化療，HER3-DXd 顯著改善主要終點 PFS（HR 0.77，P = 0.011）",
+              "整體存活期中值：共 570 名患者接受給藥（5.6 mg/kg），期中分析顯示 HER3-DXd 組中位 OS 達 16.0 個月"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "重塑第三代標靶抗藥後\n晚期肺癌二線治療新典範",
+            "footer": "資料來源：Passaro et al. ESMO / Annals of oncology : official journ",
+            "summary": "第三代 EGFR-TKI 失敗後的抗藥機制高度複雜，傳統含鉑化學治療療效受限。HERTHENA-Lung02 三期研究證實靶向 HER3 之抗體藥物複合體無須受限於次發突變分型即可顯著改善無惡化存活期，奠定其在標靶抗藥後之臨床價值。",
+            "cta": "後續觀察：最終整體存活期（OS）成熟數據、中樞神經系統轉移控制率及 HER3 表現量生物標記分析"
+          }
+        ]
+      }
     }
   ]
 }
