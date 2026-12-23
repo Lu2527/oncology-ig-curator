@@ -1079,6 +1079,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-22",
+      "post_id": "post-1",
+      "picked_at": "2026-12-23T11:21:02.312Z",
+      "issue": null,
+      "post": {
+        "id": "post-1",
+        "category": "免疫化學治療",
+        "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+        "source_url": "https://doi.org/10.1200/JCO-26-01366",
+        "original_title": "First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study.",
+        "theme_color": "#0F766E",
+        "accent_color": "#14B8A6",
+        "caption": "【JUPITER-02 六年追蹤揭曉：Toripalimab 合併化療使復發轉移性鼻咽癌中位存活期突破 64 個月】\n\n發表於美國臨床腫瘤學會（ASCO）官方旗艦期刊《Journal of Clinical Oncology》（JCO）的最新研究，公布了第三期臨床試驗 JUPITER-02 之六年長期存活追蹤與生活品質（Quality of Life, QoL）分析。該試驗共納入 289 名復發或轉移性鼻咽癌（RM-NPC）患者，隨機分派接受第一線抗 PD-1 單株抗體 Toripalimab 合併 Gemcitabine-Cisplatin 化學治療（146 人）或安慰劑合併化學治療（143 人）。截至 2025 年 6 月 24 日（最後一位受試者入組後 68 個月），Toripalimab 組的中位整體存活期（OS）達 64.8 個月，顯著優於對照組的 33.7 個月，死亡風險降低 38%（HR 0.62）。\n\n■ 研究核心發現：\n1. 雙重免疫協同：Gemcitabine 與 Cisplatin 可誘導腫瘤細胞免疫原性死亡並釋放抗原，結合 Toripalimab 阻斷 PD-1 抑制訊號，重塑抗腫瘤 T 細胞長效記憶。\n2. 病毒動態預測：血漿人類疱疹病毒第四型（EBV）DNA 負荷量成為關鍵生物標記，於第三療程前達成早期 EBV DNA 清除之患者，在兩組皆展現更長期的存活優勢。\n3. 生活品質維持：長期接受 Toripalimab 治療並未減損整體生活品質，且在 QLQ-H&N35 頭頸癌量表的吞嚥功能、社交飲食與社交接觸面向呈現具臨床意義的改善。\n\n■ 臨床轉譯與研究展望：\n此項六年追蹤數據確立了免疫檢查點抑制劑合併含鉑雙藥化療在復發或轉移性鼻咽癌第一線治療的長期存活效益，並證實動態監測早期血漿 EBV DNA 清除率有助於精準預後風險分層。\n\n■ 資料來源 (References)：\n1. Chen QY, Chen D, Hu C, Yang K, Wen J, Li J, et al. First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study. Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-01366\n2. ASCO (美國臨床腫瘤學會) / JCO. First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study.. https://doi.org/10.1200/JCO-26-01366\n\n#ASCO #鼻咽癌 #免疫治療 #Toripalimab #EBVDNA #腫瘤學",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "ASCO 臨床三期更新",
+            "headline": "第一線免疫合併化療\n延長復發轉移鼻咽癌\n中位存活期達 64.8 月",
+            "footer": "資料來源：Chen et al. ASCO / Journal of clinical oncology : officia",
+            "subheadline": "JUPITER-02 試驗六年長期追蹤與血漿 EBV DNA 動態解析",
+            "meta_badge": "研究設計：289 人多中心隨機雙盲三期試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "免疫檢查點阻斷與血漿病毒指標\n如何協同引導鼻咽癌精準治療？",
+            "footer": "資料來源：Chen et al. ASCO / Journal of clinical oncology : officia",
+            "points": [
+              "免疫原性協同：含鉑雙藥化療破壞腫瘤並促進抗原釋放，配合 PD-1 阻斷劑解除免疫微環境抑制",
+              "長效免疫記憶：Toripalimab 持續活化腫瘤浸潤淋巴細胞，將短期腫瘤縮小轉化為超過五年的存活獲益",
+              "病毒負荷監測：血漿 EBV DNA 反映全身腫瘤負荷動態，第三療程前早期清除與長期存活顯著相關"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "JUPITER-02 長達六年追蹤\n展現哪些關鍵存活與生活品質數據？",
+            "footer": "資料來源：Chen et al. ASCO / Journal of clinical oncology : officia",
+            "points": [
+              "整體存活倍增：治療組中位 OS 達 64.8 個月，對照組為 33.7 個月，死亡風險顯著下降 38%",
+              "統計顯著獲益：整體存活風險比（HR）為 0.62（95% CI 0.45-0.85，P = 0.0027），療效持久穩定",
+              "功能面向改善：在 QLQ-H&N35 評估中維持整體生活品質，並於吞嚥與社交飲食面向達臨床意義改善"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "確立晚期鼻咽癌一線免疫標準\n並以早期病毒清除實現預後分層",
+            "footer": "資料來源：Chen et al. ASCO / Journal of clinical oncology : officia",
+            "summary": "JUPITER-02 六年追蹤不僅證實 Toripalimab 合併化療能將晚期鼻咽癌中位整體存活期推進至五年以上，更結合血漿 EBV DNA 早期清除動力學與頭頸部功能量表，驗證了長期療效與生活品質的雙重價值。",
+            "cta": "後續觀察：依據第三療程 EBV DNA 清除狀態調整維持治療強度之適應性臨床試驗數據"
+          }
+        ]
+      }
     }
   ]
 }
