@@ -1139,6 +1139,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-22",
+      "post_id": "post-2",
+      "picked_at": "2026-12-23T11:22:43.486Z",
+      "issue": null,
+      "post": {
+        "id": "post-2",
+        "category": "標靶跨線治療",
+        "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+        "source_url": "https://doi.org/10.1200/JCO-26-02795",
+        "original_title": "Continuation of osimertinib with platinum-pemetrexed after extracranial progression in",
+        "theme_color": "#1D4ED8",
+        "accent_color": "#3B82F6",
+        "caption": "【ASCO 肺癌研究突破：顱外惡化後持續使用 Osimertinib 合併化療可大幅降低腦轉移惡化風險達 75%】\n\n發表於美國臨床腫瘤學會（ASCO）旗艦期刊《Journal of Clinical Oncology》（JCO）的隨機對照試驗，探討表皮生長因子受體（EGFR）突變之非鱗狀非小細胞肺癌（NSCLC）患者，在接受 Osimertinib 控制中樞神經系統（CNS）轉移達 32 週以上但發生顱外惡化（Extracranial Progression）後的最佳跨線治療策略。研究於 2020 至 2025 年間納入 90 名患者，按 1:1 隨機分派接受含鉑 Pemetrexed 化學治療合併持續 Osimertinib（45 人）或單獨使用化學治療（45 人）。結果顯示持續 Osimertinib 組顯著延長無惡化存活期（PFS）並有效防護中樞神經系統。\n\n■ 研究核心發現：\n1. 血腦障壁防護：第三代 EGFR-TKI Osimertinib 具備優異的血腦障壁穿透率，停藥改用單純化療易導致原本受控的顱內微轉移病灶失去抑制而快速反彈。\n2. 無惡化期延長：合併持續 Osimertinib 組的中位 PFS 達 6.2 個月，顯著優於單獨化療組的 3.8 個月（校正後 HR 0.49，單尾 P = 0.0007）。\n3. 顱內惡化銳減：未伴隨顱外惡化的單獨 CNS 惡化事件在合併組僅發生 6 例（單獨化療組為 19 例），12 個月累積發生率由 40.0% 大幅降至 11.1%（Fine-Gray HR 0.25）。\n\n■ 臨床轉譯與研究展望：\n期中整體存活期（OS）分析（61 例死亡事件）在兩組分別為 17.6 與 17.4 個月（HR 0.83）。此研究證實針對腦轉移穩定但顱外出現抗藥性的 EGFR 突變肺癌，跨線保留 Osimertinib 結合化療可有效維持顱內疾病控制。\n\n■ 資料來源 (References)：\n1. Okuma Y, Nomura S, Murakami S, Watanabe H, Takemoto S, Takeyasu Y, et al. Continuation of osimertinib with platinum-pemetrexed after extracranial progression in Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-02795\n2. ASCO (美國臨床腫瘤學會) / JCO. Continuation of osimertinib with platinum-pemetrexed after extracranial progression in. https://doi.org/10.1200/JCO-26-02795\n\n#ASCO #非小細胞肺癌 #EGFR突變 #Osimertinib #腦轉移 #標靶治療",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "ASCO 隨機試驗解析",
+            "headline": "顱外惡化後跨線保留標靶\n合併化療降低肺癌腦轉移\n惡化累積風險達 75%",
+            "footer": "資料來源：Okuma et al. ASCO / Journal of clinical oncology : offici",
+            "subheadline": "Osimertinib 合併含鉑化療對抗 EGFR 突變肺癌異質性抗藥研究",
+            "meta_badge": "研究焦點：非小細胞肺癌 (NSCLC) 腦轉移控制"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "為何顱外病灶產生抗藥惡化時\n仍需跨線維持第三代 EGFR 標靶？",
+            "footer": "資料來源：Okuma et al. ASCO / Journal of clinical oncology : offici",
+            "points": [
+              "空間異質演化：顱外抗藥克隆增生時，中樞神經系統內的轉移病灶往往仍對 Osimertinib 保持敏感",
+              "血腦障壁穿透：傳統含鉑與 Pemetrexed 化療入腦濃度受限，單獨化療難以壓制顱內潛伏癌細胞",
+              "雙線互補壓制：以全身性化療清除顱外抗藥株，同時藉 Osimertinib 持續封鎖顱內 EGFR 訊號"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "90 人隨機對照臨床試驗\n揭示哪些無惡化存活與顱內控制差異？",
+            "footer": "資料來源：Okuma et al. ASCO / Journal of clinical oncology : offici",
+            "points": [
+              "無惡化期提升：持續標靶合併化療組中位 PFS 為 6.2 個月，優於單獨化療組的 3.8 個月（HR 0.49）",
+              "腦部復發大減：12 個月單獨 CNS 惡化累積發生率僅 11.1%，遠低於停用標靶組的 40.0%",
+              "競爭風險分析：Fine-Gray 風險比達 0.25，期中分析中位 OS 分別為 17.6 與 17.4 個月"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "破解腫瘤空間異質性抗藥困境\n建立腦轉移穩定患者跨線保留原則",
+            "footer": "資料來源：Okuma et al. ASCO / Journal of clinical oncology : offici",
+            "summary": "面對 EGFR 突變肺癌顱內與顱外病灶對標靶藥物的反應差異，本研究以嚴謹的隨機對照數據證明，在顱外惡化轉換化療時持續保留 Osimertinib，能大幅避免停藥引發的中樞神經系統反彈性惡化。",
+            "cta": "後續觀察：最終成熟整體存活期（OS）數據及顱外抗藥分子圖譜之次族群效益分析"
+          }
+        ]
+      }
     }
   ]
 }
