@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T05:17:51.544838+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "乳癌基因檢測",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1158/1078-0432.CCR-26-1615",
+      "original_title": "Prognostic Impact of 21-Gene Assay and Intrinsic Subtypes on Early and Late Recurrence in HER2-Positive Breast Cancer: N9831 Trial.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【AACR 臨床研究：整合 21 基因檢測與 PAM50 內在亞型解析 HER2 陽性乳癌早晚期復發風險】\n\n發表於美國癌症研究協會（AACR）官方期刊《Clinical Cancer Research》之 NCCTG N9831 臨床試驗分析，針對 783 名人類表皮生長因子受體 2（HER2）陽性早期乳癌患者，整合 21 基因復發評分（Oncotype DX）單一基因與功能軸數據，以及基於 NanoString 平台之 PAM50 內在分子亞型（Intrinsic Subtypes），系統性評估單用化學治療（Arm A，409 人）與化療合併 Trastuzumab 標靶治療（Arm C，374 人）在早期（5 年內）與晚期（超過 5 年）之復發預後價值。\n\n■ 研究核心發現：\n1. 侵襲基因軸驅動早期復發：在單用化療組中，基質金屬蛋白酶 MMP11（HR 1.23）與組織蛋白酶 CTSL2（HR 1.36）等侵襲相關基因及整體侵襲軸（HR 1.64）顯著預測較高的 5 年內早期復發風險；巨噬細胞標記 CD68 表現則與較佳預後相關（HR 0.56）。\n2. 標靶治療下之風險分層：在化療合併 Trastuzumab 組中，雌激素受體/黃體素受體（ER/PR）表現與雌激素功能軸（HR 0.70）預測較佳的早期無復發預後，顯示荷爾蒙訊號軸在抗 HER2 標靶治療背景下具保護效應。\n3. 高風險亞型抗藥警訊：即便接受 Trastuzumab 輔助標靶治療，侵襲軸高表現（HR 1.61）、Oncotype DX 高風險分群（HR 8.89）以及 PAM50 基底樣亞型（Basal Subtype，HR 2.77）仍顯著伴隨較差之早期臨床預後。\n\n■ 臨床轉譯與研究展望：\n本研究證實原本廣泛應用於荷爾蒙受體陽性、HER2 陰性乳癌的 21 基因功能軸拆解後，結合 PAM50 內在亞型可精準識別對 Trastuzumab 輔助治療反應不佳的高侵襲性與基底樣 HER2 陽性亞群，為術後強化標靶策略提供分子分層依據。\n\n■ 資料來源 (References)：\n1. Eiamprapaporn P, Susiriwatananont T, Li Z, Liu Y, Norton N, Moreno-Aspitia A, et al. Prognostic Impact of 21-Gene Assay and Intrinsic Subtypes on Early and Late Recurrence in HER2-Positive Breast Cancer: N9831 Trial. Clinical cancer research : an official journal of the American Association for Cancer Research (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/1078-0432.CCR-26-1615\n2. AACR (美國癌症研究協會) / Cancer Discovery. Prognostic Impact of 21-Gene Assay and Intrinsic Subtypes on Early and Late Recurrence in HER2-Positive Breast Cancer: N9831 Trial.. https://doi.org/10.1158/1078-0432.CCR-26-1615\n\n#AACR #HER2陽性乳癌 #OncotypeDX #PAM50 #Trastuzumab #精準腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR預後研究",
+          "headline": "整合二十一基因與內在亞型\n精準預測HER2陽性乳癌\n早期與晚期復發風險梯度",
+          "subheadline": "NCCTG N9831 試驗 783 例患者之基因功能軸與標靶預後解析",
+          "meta_badge": "研究設計：AACR 隨機臨床試驗基因體回溯分析",
+          "footer": "資料來源：Eiamprapaporn et al. AACR / Clinical cancer research : an"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子分型機制",
+          "headline": "多基因功能軸與PAM50亞型\n如何拆解HER2乳癌異質性？",
+          "points": [
+            "功能軸拆解：將 Oncotype DX 二十一基因拆解為侵襲軸與雌激素軸等獨立生物學訊號模組進行量化評估",
+            "內在亞型整合：結合 NanoString 平台測定之 PAM50 內在分子亞型，區分管腔型與基底樣等跨亞型特徵",
+            "雙時間窗評估：分別針對五年內早期復發與超過五年晚期復發建立風險模型，釐清標靶治療下之動態預後"
+          ],
+          "footer": "資料來源：Eiamprapaporn et al. AACR / Clinical cancer research : an"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床試驗數據",
+          "headline": "N9831試驗雙治療組對照\n揭示哪些關鍵復發預測因子？",
+          "points": [
+            "單用化療組別：侵襲基因 MMP11 與 CTSL2 及侵襲軸顯著提高早期復發風險（HR 1.64），CD68 則具保護性",
+            "合併標靶保護：在化療合併 Trastuzumab 組中，ER/PR 表現與雌激素軸活化顯著降低早期復發（HR 0.70）",
+            "高危復發警訊：標靶組中 Oncotype 高風險群（HR 8.89）、基底樣亞型（HR 2.77）與侵襲軸仍預示不良預後"
+          ],
+          "footer": "資料來源：Eiamprapaporn et al. AACR / Clinical cancer research : an"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "超越單一HER2受體狀態\n邁向多維度轉錄體風險分層",
+          "summary": "N9831 試驗基因體分析揭示 HER2 陽性乳癌內部存在顯著的侵襲軸與基底樣亞型異質性。單純依賴免疫組織化學染色不足以捕捉原發性 Trastuzumab 抗性，結合基因功能軸與內在亞型有助於識別高復發風險亞群。",
+          "cta": "後續觀察：整合侵襲基因軸與雙標靶或抗體藥物複合體（ADC）輔助治療之晚期復發驗證數據",
+          "footer": "資料來源：Eiamprapaporn et al. AACR / Clinical cancer research : an"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "年輕乳癌預後",
+      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+      "source_url": "https://doi.org/10.1016/j.esmoop.2026.108688",
+      "original_title": "Long-term outcome and prognostic factors in young, systemically untreated patients with node-negative, HER2-positive breast cancer.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【ESMO 世代研究：荷蘭 PARADIGM 世代揭示未接受全身性治療之年輕淋巴結陰性 HER2 陽性乳癌長期自然病程】\n\n發表於歐洲腫瘤內科學會（ESMO）旗下期刊《ESMO Open》之荷蘭全國性世代研究（PARADIGM），針對 1989 年至 1999 年間確診、年齡小於 40 歲且腋下淋巴結陰性（N0）之停經前年輕乳癌女性進行長期追蹤。由於當時臨床準則尚未將術前或術後全身性輔助治療列為 N0 患者之標準處置，該世代得以在無全身性藥物干擾下，真實呈現年輕早期 HER2 陽性乳癌的自然病程與遠端無復發存活期（Distant Recurrence-Free Survival, DRFS）。\n\n■ 研究核心發現：\n1. 大規模病理回溯鑑定：研究團隊對 PARADIGM 世代共 1,950 例封存腫瘤組織檢體進行集中病理複閱，確認其中 319 例屬於人類表皮生長因子受體 2（HER2）陽性之年輕淋巴結陰性乳癌。\n2. 荷爾蒙受體狀態決定復發時序：在未接受任何全身性化療、抗 HER2 標靶或內分泌治療的自然病程中，荷爾蒙受體（HR）陰性且 HER2 陽性亞群（佔 319 例中之 98 例）之遠端復發事件主要集中發生於確診後前 5 年內。\n3. 雙陽性亞群之長期風險特徵：相較於 HR 陰性亞群集中在早期復發的動力學特徵，HR 陽性且 HER2 陽性之年輕患者呈現截然不同的時間分布模式，凸顯受體共表現對腫瘤休眠與長期復發軌跡的調控作用。\n\n■ 臨床轉譯與研究展望：\n在當代全面普及抗 HER2 輔助標靶治療的時代，此類未曾接受全身性治療的純粹自然病程世代極為罕見，為評估年輕 N0 HER2 陽性乳癌患者的基線絕對風險、以及未來探討輔助治療降階或延長策略提供了不可替代的基準對照。\n\n■ 資料來源 (References)：\n1. Hilbers FS, Chan TWS, Opdam M, Rediti M, Dackus GMHE, Ter Hoeve ND, et al. Long-term outcome and prognostic factors in young, systemically untreated patients with node-negative, HER2-positive breast cancer. ESMO open (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.esmoop.2026.108688\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Long-term outcome and prognostic factors in young, systemically untreated patients with node-negative, HER2-positive breast cancer.. https://doi.org/10.1016/j.esmoop.2026.108688\n\n#ESMO #年輕乳癌 #HER2陽性 #PARADIGM世代 #遠端無復發存活期 #預後因子",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO世代研究",
+          "headline": "未受全身治療年輕乳癌世代\n解析淋巴結陰性HER2陽性\n長期遠端復發自然病程軌跡",
+          "subheadline": "荷蘭 PARADIGM 全國世代 1,950 例年輕患者病理複閱與預後分析",
+          "meta_badge": "研究設計：ESMO 停經前淋巴結陰性乳癌長期世代",
+          "footer": "資料來源：Hilbers et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "世代研究設計",
+          "headline": "為何無全身性治療歷史世代\n對當代治療優化具關鍵價值？",
+          "points": [
+            "純粹自然病程：納入 1989 至 1999 年間未接受術前後全身治療之小於四十歲 N0 患者，排除藥物干擾效應",
+            "集中病理複閱：針對封存腫瘤組織執行標準化病理重新判讀，精確界定 HER2 與荷爾蒙受體生物標記狀態",
+            "遠端復發終點：以遠端無復發存活期（DRFS）作為主要評估指標，結合 Cox 比例風險模型量化長期預後"
+          ],
+          "footer": "資料來源：Hilbers et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "長期追蹤結果",
+          "headline": "三百餘例年輕HER2陽性乳癌\n呈現何種復發時間動力學？",
+          "points": [
+            "亞群比例分布：於 1,950 例年輕淋巴結陰性乳癌檢體中，共鑑定出 319 例為 HER2 陽性早期腫瘤個案",
+            "早期復發高峰：HR 陰性且 HER2 陽性亞群（共 98 例）在無全身治療下，復發事件高度集中於確診後前五年",
+            "受體分流軌跡：荷爾蒙受體陰性與陽性亞群展現相異的復發時序特徵，證實雙受體交互作用影響疾病進程"
+          ],
+          "footer": "資料來源：Hilbers et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "建立年輕早期HER2陽性乳癌\n全身性輔助治療優化之基準線",
+          "summary": "年輕女性乳癌常具獨特生物學侵襲性，但過往缺乏無全身治療背景下的長期基線預後數據。PARADIGM 世代釐清了淋巴結陰性 HER2 陽性各荷爾蒙受體亞群的真實復發時序，為精準調整輔助治療強度奠定實證基礎。",
+          "cta": "後續觀察：結合組織病理特徵與分子標記篩選可安全執行輔助治療降階之低風險年輕亞群",
+          "footer": "資料來源：Hilbers et al. ESMO / ESMO open (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "乳癌標靶新藥",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQnNZWnJRZlpacERzWHdQM3pzcUk0LUlDaUNza2ZEV1BLWS1RWmJvU0Vyc2pTSG44TGRDWEdCOFU4cUlBUHV4YjlLRVZMcXVGeDY5VWVwb1puX0RfRGRNcXlVWUFYd0s3bFRZRTlzeW5QdUsyNkhPaUU5eEJLUnp5aGdSbW9xeHM?oc=5",
+      "original_title": "SABCS 2026: SERD, CDK4/6, and HER2 ADC Data From General Session 3 - Targeted Onc",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【SABCS 2026 重點聚焦：口服 SERD、CDK4/6 抑制劑與 HER2 抗體藥物複合體之跨亞型治療新局】\n\n聖安東尼奧乳癌研討會（SABCS 2026）於大會第三場全體會議（General Session 3）集中公布三大核心標靶藥物類別之最新臨床研究進展，涵蓋選擇性雌激素受體降解劑（Selective Estrogen Receptor Degraders, SERD）、細胞週期蛋白依賴性激酶 4/6（CDK4/6）抑制劑，以及靶向人類表皮生長因子受體 2 之抗體藥物複合體（HER2 Antibody-Drug Conjugates, HER2 ADC），展現乳癌精準醫療從內分泌抗藥克服至精準細胞毒殺載體的全面推進。\n\n■ 核心作用機制：\n1. 口服 SERD 克服內分泌抗藥：新一代選擇性雌激素受體降解劑透過誘導雌激素受體（ER）構型改變並促進蛋白酶體降解，針對傳統芳香環酶抑制劑治療後產生之獲得性受體突變與訊號重啟提供直接受體清除機制。\n2. CDK4/6 抑制劑阻斷細胞週期：藉由專一性抑制 CDK4 與 CDK6 激酶活性，維持視網膜母細胞瘤蛋白（Rb）去磷酸化狀態，將荷爾蒙受體陽性乳癌細胞阻滯於 G1 期至 S 期轉換關卡，並與新型內分泌藥物產生協同抑癌效應。\n3. HER2 ADC 精準傳遞細胞毒素：透過高親和力抗 HER2 單株抗體結合可裂解連接子與高活性細胞毒殺小分子載荷（Payload），在腫瘤細胞內化後釋放藥物並誘發旁觀者效應（Bystander Effect），突破異質性腫瘤微環境限制。\n\n■ 臨床轉譯與研究展望：\nSABCS 2026 全體會議整合內分泌降解策略、細胞週期檢查點阻斷與抗體藥物複合體數據，標誌著乳癌治療正加速由傳統化學治療轉向依賴生物標記驅動之組合標靶與精準載體序列治療。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). SABCS 2026: SERD, CDK4/6, and HER2 ADC Data From General Session 3 - Targeted Onc. https://news.google.com/rss/articles/CBMihwFBVV95cUxPQnNZWnJRZlpacERzWHdQM3pzcUk0LUlDaUNza2ZEV1BLWS1RWmJvU0Vyc2pTSG44TGRDWEdCOFU4cUlBUHV4YjlLRVZMcXVGeDY5VWVwb1puX0RfRGRNcXlVWUFYd0s3bFRZRTlzeW5QdUsyNkhPaUU5eEJLUnp5aGdSbW9xeHM?oc=5\n\n#SABCS2026 #乳癌標靶治療 #SERD #CDK46抑制劑 #HER2ADC #抗體藥物複合體",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SABCS標靶進展",
+          "headline": "SABCS全體會議三大核心突破\n聚焦SERD與CDK4/6抑制劑\n及HER2抗體藥物複合體進展",
+          "subheadline": "SABCS 2026 General Session 3 跨亞型內分泌與標靶載體臨床聚焦",
+          "meta_badge": "會議焦點：SABCS 2026 全體會議第三場重磅報告",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "標靶作用機制",
+          "headline": "三大類乳癌核心標靶藥物\n如何精準阻斷腫瘤存活路徑？",
+          "points": [
+            "受體蛋白降解：SERD 直接結合雌激素受體並誘導泛素蛋白酶體路徑降解，阻斷配體依賴與非依賴性轉錄",
+            "週期關卡阻滯：CDK4/6 抑制劑阻斷 Rb 蛋白磷酸化級聯反應，抑制腫瘤細胞由 G1 生長期進入 DNA 合成期",
+            "靶向載荷釋放：HER2 ADC 藉由抗體導航將高活性細胞毒素精準送入癌細胞內，兼顧標靶專一性與旁觀者毒殺"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床研究焦點",
+          "headline": "SABCS全體會議臨床更新\n解決哪些關鍵抗藥與序列難題？",
+          "points": [
+            "內分泌後線突圍：評估新型 SERD 單用或聯合標靶方案於既往內分泌及細胞週期抑制劑治療後之臨床效益",
+            "細胞週期雙重阻斷：探討 CDK4/6 抑制劑跨線別應用與優化聯合配伍，延緩荷爾蒙受體陽性乳癌獲得性抗藥",
+            "抗體複合體拓展：檢視 HER2 ADC 在不同受體表現譜與治療線別中之疾病控制潛力，重塑標靶用藥序列"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從受體降解到精準抗體載體\n重塑乳癌跨線別標靶治療版圖",
+          "summary": "SABCS 2026 General Session 3 凸顯當代乳癌研發已聚焦於克服抗藥演化與提升治療指數。整合 SERD、CDK4/6 抑制劑與 HER2 ADC 的最新實證，將進一步細化各分子亞型的最佳化接續治療路徑。",
+          "cta": "後續觀察：各標靶組合方案之長期整體存活期（OS）獲益與生物標記抗藥圖譜分析",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "淋巴瘤雙標靶",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5XaVJ0bVhLWTQyWVRjWTYxQTlZRFlTRW9wLThEcVhvSnFseUdTVlFBdFZBSHlfaWpIX2lHVEJNV1BrTW51VXl6MnBDV0ZEZ0N1c1hyWVdycEMtb0d4NDB6YWszV3E3NEowcWlZSTdXZzdKbFdiUGx1UFpWVV9kMDRmLXc3dmNoVkVya0p4LUU4aW56M1pYeHFBMU5VdGVpT0YtZ2FiTFYyM21MS2Q0ZFgybFhpTFpLSFRMYW5scDNwMmgzLWN0X0pOZw?oc=5",
+      "original_title": "Acalabrutinib and Rituximab in Older Patients With Mantle Cell Lymphoma - The ASCO Post",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【ASCO 血液腫瘤聚焦：Acalabrutinib 合併 Rituximab 無化療雙標靶應用於高齡被套細胞淋巴瘤患者】\n\n根據《The ASCO Post》報導之美國臨床腫瘤學會（ASCO）相關血液腫瘤臨床研究進展，針對不適合承受高強度免疫化學治療之高齡被套細胞淋巴瘤（Mantle Cell Lymphoma, MCL）患者，評估第二代高選擇性布魯頓氏酪胺酸激酶（Bruton Tyrosine Kinase, BTK）抑制劑 Acalabrutinib 合併抗 CD20 單株抗體 Rituximab 之無化療（Chemotherapy-Free）雙標靶治療策略，為脆弱高齡族群探索兼顧疾病控制與耐受性的精準療法。\n\n■ 核心作用機制：\n1. B 細胞受體訊號阻斷：被套細胞淋巴瘤高度依賴 B 細胞受體（BCR）下游訊號維持惡性增殖；Acalabrutinib 透過共價結合 BTK 活性位點，專一性阻斷 NF-κB 等促存活轉錄路徑，並抑制腫瘤細胞對淋巴微環境之趨化黏附。\n2. 高選擇性降低脫靶毒性：相較於第一代 BTK 抑制劑，Acalabrutinib 對 EGFR、ITK 與 TEC 等非目標激酶之交叉抑制極低，在保留抗 CD20 抗體免疫效應的同時，有助於減輕高齡患者常見的心血管與出血等脫靶不良反應。\n3. 抗 CD20 免疫協同清除：當 Acalabrutinib 驅使淋巴結與骨髓微環境中的惡性 B 細胞動員至周邊血液循環時，合併使用之 Rituximab 可透過抗體依賴性細胞毒殺作用（ADCC）與補體依賴性細胞毒殺作用（CDC）加速清除循環腫瘤細胞。\n\n■ 臨床轉譯與研究展望：\n由於被套細胞淋巴瘤好發於高齡族群且常伴隨多重共病症，以高選擇性 BTK 抑制劑聯合抗 CD20 單株抗體取代傳統細胞毒性化療，展現了老年血液腫瘤學邁向無化療精準免疫標靶的演進趨勢。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). Acalabrutinib and Rituximab in Older Patients With Mantle Cell Lymphoma - The ASCO Post. https://news.google.com/rss/articles/CBMiywFBVV95cUxPbk5XaVJ0bVhLWTQyWVRjWTYxQTlZRFlTRW9wLThEcVhvSnFseUdTVlFBdFZBSHlfaWpIX2lHVEJNV1BrTW51VXl6MnBDV0ZEZ0N1c1hyWVdycEMtb0d4NDB6YWszV3E3NEowcWlZSTdXZzdKbFdiUGx1UFpWVV9kMDRmLXc3dmNoVkVya0p4LUU4aW56M1pYeHFBMU5VdGVpT0YtZ2FiTFYyM21MS2Q0ZFgybFhpTFpLSFRMYW5scDNwMmgzLWN0X0pOZw?oc=5\n\n#ASCO #被套細胞淋巴瘤 #Acalabrutinib #Rituximab #BTK抑制劑 #無化療標靶",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO淋巴瘤研究",
+          "headline": "二代BTK抑制劑合併單株抗體\n探索高齡被套細胞淋巴瘤患者\n無化療雙標靶協同治療策略",
+          "subheadline": "Acalabrutinib 聯合 Rituximab 於老年被套細胞淋巴瘤之臨床聚焦",
+          "meta_badge": "研究焦點：ASCO 高齡被套細胞淋巴瘤無化療方案",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "雙標靶協同",
+          "headline": "Acalabrutinib與Rituximab\n如何發揮無化療協同抗癌效應？",
+          "points": [
+            "共價阻斷激酶：Acalabrutinib 專一性不可逆結合 BTK，切斷惡性 B 細胞受體下游增殖與存活訊號傳導",
+            "保留免疫毒殺：因其極少抑制 ITK 激酶，不會削弱自然殺手細胞介導之 Rituximab 抗體依賴性細胞毒殺作用",
+            "微環境動員清除：BTK 抑制迫使淋巴組織內腫瘤細胞釋出至周邊血液，使抗 CD20 抗體得以高效標靶清除"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "老年治療評估",
+          "headline": "針對高齡被套細胞淋巴瘤族群\n無化療方案解決哪些臨床瓶頸？",
+          "points": [
+            "免除化療骨髓抑制：避開傳統細胞毒性免疫化療引發之重度血球低下與感染風險，提升高齡患者治療耐受度",
+            "優化心血管安全性：二代 BTK 抑制劑憑藉更高激酶選擇性，減少傳統標靶藥物在高齡共病族群之脫靶負擔",
+            "門診長期疾病控制：結合口服標靶與單株抗體輸注之無化療模式，契合老年淋巴瘤長期穩定控制之治療目標"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "高齡被套細胞淋巴瘤治療轉型\n從傳統細胞毒殺邁向精準雙標靶",
+          "summary": "高齡被套細胞淋巴瘤患者長期面臨傳統強化化療耐受性不佳的臨床困境。Acalabrutinib 與 Rituximab 的雙標靶組合利用激酶選擇性與免疫協同優勢，為脆弱高齡患者建立去化療化的現代治療典範。",
+          "cta": "後續觀察：高齡患者長期維持治療之無惡化存活期（PFS）、微小殘留病灶（MRD）陰轉率與心血管耐受性",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "原發不明腫瘤",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XQm1na1R1SmtkVk1tQ2lUeWNDMzRvYURCWGNUb0tGTUFCRC0wYjRNSUxRdGF3WUxhQmVoNWVuX2NidThOZ09mVzNHN1lTam9uMlA1SmF1TFd6OUZPSm9GTFVJYzRuLU5wTnFvU1VBRjJ2UHJ1VUtUWldaSQ?oc=5",
+      "original_title": "ESMO Updates Guidance for Unfavourable Cancer of Unknown Primary - Oncodaily",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【ESMO 臨床指引更新：針對預後不良型原發不明癌（Unfavourable CUP）強化分子診斷與精準治療架構】\n\n歐洲腫瘤內科學會（ESMO）發布最新臨床實踐指引更新，專門聚焦於預後不良型原發不明癌（Unfavourable Cancer of Unknown Primary, Unfavourable CUP）之診斷與全身性治療決策。原發不明癌係指經標準臨床、影像與病理評估後仍無法確認原發解剖部位之轉移性惡性腫瘤，其中約佔多數的「預後不良型」亞群過往高度依賴經驗性廣譜含鉑雙藥化學治療，整體預後極具挑戰性。\n\n■ 指引更新核心重點：\n1. 嚴謹區分預後亞群：ESMO 指引強調須透過完整免疫組織化學染色（IHC）標記組合、高解析影像學與臨床表現，優先排除可比照特定已知原發癌治療之「預後良好型（Favourable CUP）」亞群，精確界定真正屬於預後不良型之患者。\n2. 全面導入次世代基因體剖析：針對預後不良型原發不明癌，現代精準腫瘤學架構重視整合次世代定序（Next-Generation Sequencing, NGS）或液態切片分子檢測，鑑定跨癌種可成藥基因體變異（Actionable Genomic Alterations）與免疫生物標記。\n3. 由經驗性化療轉向分子導向治療：指引更新反映近年以分子特徵為導向（Molecularly Guided Therapy）之臨床實證進展，針對具備特定驅動突變、基因融合或免疫檢查點反應標記之患者，提供超越傳統經驗性細胞毒殺化療的個體化精準治療路徑。\n\n■ 臨床轉譯與研究展望：\nESMO 針對預後不良型原發不明癌之指引更新，象徵該領域正逐步擺脫單純尋找解剖原發灶的傳統框架，轉向以腫瘤基因體與分子生物學特徵為核心的現代跨癌種精準醫療模式。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). ESMO Updates Guidance for Unfavourable Cancer of Unknown Primary - Oncodaily. https://news.google.com/rss/articles/CBMie0FVX3lxTE9XQm1na1R1SmtkVk1tQ2lUeWNDMzRvYURCWGNUb0tGTUFCRC0wYjRNSUxRdGF3WUxhQmVoNWVuX2NidThOZ09mVzNHN1lTam9uMlA1SmF1TFd6OUZPSm9GTFVJYzRuLU5wTnFvU1VBRjJ2UHJ1VUtUWldaSQ?oc=5\n\n#ESMO #原發不明癌 #CUP #臨床實踐指引 #次世代定序 #分子導向治療",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO指引更新",
+          "headline": "ESMO更新原發不明癌臨床指引\n聚焦預後不良型亞群分子剖析\n推進個體化精準標靶治療決策",
+          "subheadline": "Unfavourable CUP 現代分子診斷分層與全身性治療策略更新",
+          "meta_badge": "指引焦點：ESMO 預後不良型原發不明癌實踐更新",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子診斷架構",
+          "headline": "面對找不到原發灶的轉移腫瘤\n現代分子病理如何突破診斷僵局？",
+          "points": [
+            "免疫組化精準篩除：運用結構化免疫組織化學染色譜系，系統性區別特定組織起源特徵並排除預後良好亞群",
+            "跨癌種基因體定序：導入廣泛基因體剖析技術檢測驅動突變、基因重排與腫瘤突變負荷等可成藥分子標記",
+            "生物學導向分層：不再僅侷限於推測解剖學原發器官，而是依據腫瘤內在致癌訊號依賴性建立治療分類"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "指引更新重點",
+          "headline": "ESMO針對預後不良型原發不明癌\n確立哪些關鍵臨床處置原則？",
+          "points": [
+            "精確界定高危族群：嚴格標準化預後不良型 CUP 診斷流程，避免將具器官特異性標準療法之患者誤納入內",
+            "整合分子靶點配對：強化分子腫瘤委員會與基因檢測角色，識別可匹配標靶藥物或免疫檢查點抑制劑之亞群",
+            "優化全身治療策略：在傳統經驗性含鉑化療基礎之上，納入最新分子導向臨床研究實證以改善晚期疾病控制"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "告別純經驗性廣譜化療時代\n原發不明癌邁入基因體導向診療",
+          "summary": "預後不良型原發不明癌長期因缺乏解剖原發部位而受限於經驗性化療。ESMO 最新指引更新將分子分層與基因體檢測深度融入標準診療路徑，為這群高未滿足醫療需求患者開啟跨癌種精準治療契機。",
+          "cta": "後續觀察：前瞻性分子導向臨床試驗於預後不良型原發不明癌之整體存活期與反應率表現",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
