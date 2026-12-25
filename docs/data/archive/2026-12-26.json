@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T05:18:58.557489+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "雙重路徑標靶",
+      "source_name": "SABCS (聖安東尼奧乳癌研討會)",
+      "source_url": "https://doi.org/10.1016/j.annonc.2026.12.010",
+      "original_title": "Gedatolisib in Hormone Receptor-Positive, HER2-Negative, PIK3CA-Mutant Advanced Breast Cancer.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【SABCS 晚期乳癌三期突破：Gedatolisib 三合一療法使 PIK3CA 突變患者無惡化存活期倍增至 11.1 個月】\n\n於聖安東尼奧乳癌研討會（SABCS）及《Annals of Oncology》發表的第三期隨機對照臨床試驗 VIKTORIA-1 Study 2，針對曾接受 CDK4/6 抑制劑與非類固醇芳香環酶抑制劑（NSAI）治療後惡化之荷爾蒙受體陽性（HR+）、第二型人類表皮生長因子受體陰性（HER2-）且具 PIK3CA 突變的晚期乳癌（ABC）患者，評估泛 PI3K/AKT/mTOR 路徑抑制劑 Gedatolisib 為骨幹之聯合治療效益。研究共納入 362 名患者，結果證實 Gedatolisib 合併 Palbociclib 與 Fulvestrant 之三合一療法，相較於現行標準 Alpelisib 合併 Fulvestrant，顯著降低疾病惡化或死亡風險達 50%。\n\n■ 核心作用機制與臨床設計：\n1. 全路徑雙重阻斷：Gedatolisib 可同時強效抑制 PI3K 與 mTOR 複合體活性，克服單一 PI3Kα 抑制常見之代償性訊息回饋與抗藥性。\n2. 跨週期協同抑制：結合 CDK4/6 抑制劑 Palbociclib 與選擇性雌激素受體降解劑 Fulvestrant，同步封鎖細胞週期推進與荷爾蒙驅動訊號。\n3. 嚴謹隨機分組驗證：試驗採 3:3:1 比例隨機分配至 Gedatolisib 三合一組、Alpelisib 雙藥對照組及 Gedatolisib 雙藥組，由盲性獨立中央審查（BICR）評估主要終點。\n\n■ 臨床轉譯與研究展望：\n繼 VIKTORIA-1 Study 1 證實 Gedatolisib 於 PIK3CA 野生型晚期乳癌顯著延長無惡化存活期（PFS）後，Study 2 進一步確立其在 PIK3CA 突變族群的優越療效（中位 PFS 達 11.1 個月對比 5.6 個月，風險比 HR 為 0.50），展現跨 PIK3CA 基因狀態重塑 CDK4/6 抑制劑治療後二線標準的臨床潛力。\n\n■ 資料來源 (References)：\n1. Pistilli B, Curigliano G, Layman RM, André F, Wesolowski R, Cristofanilli M, et al. Gedatolisib in Hormone Receptor-Positive, HER2-Negative, PIK3CA-Mutant Advanced Breast Cancer. Annals of oncology : official journal of the European Society for Medical Oncology (SABCS (聖安東尼奧乳癌研討會)). 2026. https://doi.org/10.1016/j.annonc.2026.12.010\n2. SABCS (聖安東尼奧乳癌研討會). Gedatolisib in Hormone Receptor-Positive, HER2-Negative, PIK3CA-Mutant Advanced Breast Cancer.. https://doi.org/10.1016/j.annonc.2026.12.010\n\n#SABCS #晚期乳癌 #PIK3CA突變 #Gedatolisib #標靶治療 #精準腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SABCS 臨床三期突破",
+          "headline": "泛 PI3K/mTOR 標靶三合一\n延長 PIK3CA 突變乳癌\n無惡化存活期達 11.1 個月",
+          "subheadline": "VIKTORIA-1 Study 2 隨機對照試驗確立 CDK4/6 抑制劑抗藥後新策略",
+          "meta_badge": "研究設計：362 人第三期開放標籤隨機臨床試驗",
+          "footer": "資料來源：Pistilli et al. SABCS / Annals of oncology : official jou"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "多重訊號路徑協同阻斷\n如何克服 CDK4/6 抑制劑抗藥性？",
+          "points": [
+            "全路徑封鎖：Gedatolisib 強效抑制 PI3K/AKT/mTOR 軸線，阻絕下游代償性回饋活化",
+            "三軸協同作用：結合 Palbociclib 與 Fulvestrant，同步阻斷細胞週期與雌激素受體訊號",
+            "跨基因型潛力：繼 PIK3CA 野生型獲益後，進一步針對 PIK3CA 突變腫瘤驗證雙重阻斷優勢"
+          ],
+          "footer": "資料來源：Pistilli et al. SABCS / Annals of oncology : official jou"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "對比現行 Alpelisib 標準療法\n三合一方案展現顯著存活優勢",
+          "points": [
+            "受試者規模：納入 362 名曾於 CDK4/6 抑制劑與芳香環酶抑制劑治療惡化之晚期患者",
+            "主要終點達標：三合一組中位無惡化存活期達 11.1 個月，顯著優於對照組之 5.6 個月",
+            "風險大幅下降：經盲性獨立中央審查評估，疾病惡化或死亡風險顯著降低達 50%（HR 0.50）"
+          ],
+          "footer": "資料來源：Pistilli et al. SABCS / Annals of oncology : official jou"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從單點基因突變抑制\n邁向全路徑多軸協同封鎖",
+          "summary": "VIKTORIA-1 Study 2 證實以 Gedatolisib 為核心的三合一療法，在 CDK4/6 抑制劑治療失敗後的 HR+/HER2-/PIK3CA 突變晚期乳癌中，無惡化存活期較 Alpelisib 方案翻倍，為克服內分泌與細胞週期抗藥性提供關鍵實證。",
+          "cta": "後續觀察：Gedatolisib 雙藥組對比數據、整體存活期（OS）成熟結果與代謝毒性耐受度分析",
+          "footer": "資料來源：Pistilli et al. SABCS / Annals of oncology : official jou"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "細胞工程免疫",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-016254",
+      "original_title": "Allogeneic chimeric antigen receptor (CAR) T cell therapy targeting B7-H3 or IL-13Rα2 in recurrent high-grade glioma: a preclinical and phase I clinical study.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【SITC 腦瘤免疫治療突破：靶向 B7-H3 或 IL-13Rα2 之通用型異體 CAR-T 於復發性高惡性度膠質瘤展現精準歸巢與抗腫瘤活性】\n\n發表於癌症免疫治療學會（SITC）官方期刊《Journal for Immunotherapy of Cancer》（JITC）的前臨床與第一期臨床研究，針對極具侵襲性且預後極差的復發性高惡性度膠質瘤（rHGG），開發並評估靶向 B7-H3（MT027）或介白素-13 受體 α2（IL-13Rα2，MT026）之通用型異體嵌合抗原受體 T 細胞（UCAR-T）療法。研究團隊透過基因工程改造健康捐贈者 T 細胞，成功於動物模型與抗原陽性患者中驗證其顱內腫瘤趨化能力與初步臨床效益。\n\n■ 核心作用機制與研究設計：\n1. 雙重基因剔除工程：利用基因編輯技術剔除健康捐贈者 T 細胞之內源性 T 細胞受體（TCR）與第一型人類白血球抗原（HLA-I），有效避免移植物抗宿主疾病（GvHD）與宿主免疫排斥。\n2. 顱內精準歸巢驗證：於原位膠質瘤小鼠模型中，經由小腦延髓池（Cisterna Magna）注射螢光標定之 MT027 細胞，證實 UCAR-T 可高效遷移並富集於腦部腫瘤區域。\n3. 臨床動態給藥策略：針對腫瘤抗原陽性之復發性高惡性度膠質瘤患者進行 UCAR-T 輸注，並於觀察到明確臨床獲益時給予額外劑量強化療效。\n\n■ 臨床轉譯與研究展望：\n自體 CAR-T 於中樞神經系統惡性腫瘤常受限於製備週期過長與患者 T 細胞耗竭。本研究證實現成即用型（Off-the-shelf）異體 UCAR-T 不僅具備體內外特異性殺傷高表現 B7-H3 膠質瘤細胞之能力，更突破顱內遞送與歸巢瓶頸，為復發性腦瘤開啟全新細胞免疫治療途徑。\n\n■ 資料來源 (References)：\n1. Chen Y, Zhang H, Shang X, Liang C, Zhu Q, Chen A, et al. Allogeneic chimeric antigen receptor (CAR) T cell therapy targeting B7-H3 or IL-13Rα2 in recurrent high-grade glioma: a preclinical and phase I clinical study. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-016254\n2. SITC (癌症免疫治療學會) / JITC. Allogeneic chimeric antigen receptor (CAR) T cell therapy targeting B7-H3 or IL-13Rα2 in recurrent high-grade glioma: a preclinical and phase I clinical study.. https://doi.org/10.1136/jitc-2026-016254\n\n#SITC #JITC #膠質瘤 #異體CART #B7H3 #細胞免疫治療",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SITC 細胞免疫工程",
+          "headline": "通用型異體 CAR-T 細胞\n精準靶向 B7-H3 與 IL-13Rα2\n突破復發性膠質瘤治療瓶頸",
+          "subheadline": "MT027 與 MT026 基因編輯異體細胞之前臨床與第一期臨床研究解析",
+          "meta_badge": "研究焦點：復發性高惡性度膠質瘤 (rHGG) 一期試驗",
+          "footer": "資料來源：Chen et al. SITC / Journal for immunotherapy of cancer (2"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "基因編輯通用型 UCAR-T\n如何跨越異體排斥與顱內障壁？",
+          "points": [
+            "雙重免疫隱形：基因工程同步剔除內源性 TCR 與 HLA-I，降低異體排斥與移植物抗宿主風險",
+            "雙靶點特異識別：分別建構靶向 B7-H3 之 MT027 與靶向 IL-13Rα2 之 MT026 嵌合受體",
+            "腦脊髓液遞送：經小腦延髓池路徑給藥，引導效應細胞跨越腦部屏障定向遷移至病灶"
+          ],
+          "footer": "資料來源：Chen et al. SITC / Journal for immunotherapy of cancer (2"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "從原位小鼠模型至一期臨床\n驗證腫瘤歸巢與殺傷效能",
+          "points": [
+            "高效腫瘤富集：螢光追蹤顯示 MT027 能於原位膠質瘤小鼠腦內精準歸巢並持續累積於腫瘤區",
+            "體內外抗瘤活性：與高表現 B7-H3 膠質瘤細胞共培養及動物實驗均展現強效特異性殺傷",
+            "臨床重複給藥：抗原陽性 rHGG 受試者接受輸注後，依臨床獲益反應成功執行追加劑量治療"
+          ],
+          "footer": "資料來源：Chen et al. SITC / Journal for immunotherapy of cancer (2"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從自體客製化製備\n邁向現成通用型顱內細胞免疫",
+          "summary": "本研究結合 TCR/HLA-I 雙剔除基因工程與中樞神經局部遞送策略，證實通用型異體 UCAR-T 於復發性高惡性度膠質瘤具備優異腫瘤歸巢能力與抗腫瘤活性，克服晚期腦瘤患者難以等待自體細胞製備之臨床困境。",
+          "cta": "後續觀察：更大規模受試者之細胞激素釋放症候群（CRS）安全性、體內存續時間與反應率",
+          "footer": "資料來源：Chen et al. SITC / Journal for immunotherapy of cancer (2"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "新抗原預測模型",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-016308",
+      "original_title": "Integrating experimental feedback into deep learning for fusion-derived neoantigen prioritization.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【SITC 腫瘤免疫運算創新：整合實驗回饋與深度學習之 FusNeoPred 框架精準篩選基因融合衍生新抗原】\n\n發表於癌症免疫治療學會（SITC）官方期刊《Journal for Immunotherapy of Cancer》（JITC）的最新研究，針對具高度免疫原性與株系穩定性（Clonality）的基因融合衍生新抗原（Fusion-derived neoantigens），開發出結合生物學實驗校正的深度學習預測框架 FusNeoPred。該系統彌補了傳統電腦模擬（In silico）預測與真實生理免疫反應之間的落差，並於大腸直腸癌檢體中成功完成高通量新抗原鑑定。\n\n■ 核心作用機制與演算法架構：\n1. 長讀長定序與多模組評分：整合 Nanopore 長讀長定序技術解析複雜融合轉錄本，並針對主要組織相容性複合體（MHC）結合親和力設計客製化 Sigmoid 轉換函數，真實反映生理免疫原性。\n2. 專家規則預訓練機制：先利用專家規則衍生之偽標籤（Pseudo-labels）對多層感知器（MLP）神經網路進行預訓練，克服新抗原領域標記訓練資料稀缺之限制。\n3. 閉環生物實驗迭代校正：結合胜肽合成與人源化 HLA-A2.1 轉殖基因小鼠之干擾素-γ（IFN-γ）ELISpot 免疫分析數據，建立閉環回饋（Closed-loop calibration）微調模型權重。\n\n■ 臨床轉譯與研究展望：\n於大腸直腸癌樣本分析中，FusNeoPred 從 32 組高信賴度基因融合事件中初步識別出 19,656 個候選新抗原並進行精準排序。此「乾濕實驗閉環整合」策略大幅提升新抗原疫苗與 TCR-T 療法靶點篩選的準確率。\n\n■ 資料來源 (References)：\n1. Zhang L, Li C, Wang K, Sun G, Cui J, Shi J, et al. Integrating experimental feedback into deep learning for fusion-derived neoantigen prioritization. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-016308\n2. SITC (癌症免疫治療學會) / JITC. Integrating experimental feedback into deep learning for fusion-derived neoantigen prioritization.. https://doi.org/10.1136/jitc-2026-016308\n\n#SITC #JITC #新抗原預測 #基因融合 #深度學習 #癌症疫苗",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SITC 免疫運算突破",
+          "headline": "深度學習結合生物實驗回饋\n精準排序基因融合新抗原\n彌合演算法與生理免疫落差",
+          "subheadline": "FusNeoPred 閉環校正框架結合長讀長定序於大腸直腸癌之驗證解析",
+          "meta_badge": "研究焦點：融合衍生新抗原優先排序與小鼠免疫驗證",
+          "footer": "資料來源：Zhang et al. SITC / Journal for immunotherapy of cancer ("
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "演算法機制",
+          "headline": "閉環式深度學習框架\n如何解決新抗原預測失準難題？",
+          "points": [
+            "長讀長序列解析：整合 Nanopore 長讀長定序與客製化 MHC 親和力轉換函數量化免疫原性",
+            "偽標籤預訓練：運用專家規則生成偽標籤預訓練多層感知器，突破已標記免疫數據稀缺瓶頸",
+            "濕實驗閉環微調：導入胜肽合成與 HLA-A2.1 轉殖小鼠 IFN-γ ELISpot 實驗回饋迭代校正"
+          ],
+          "footer": "資料來源：Zhang et al. SITC / Journal for immunotherapy of cancer ("
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "大腸直腸癌高通量實測\n高效鎖定高免疫原性融合靶點",
+          "points": [
+            "融合事件鑑定：針對大腸直腸癌臨床檢體進行深度剖析，鎖定 32 組高信賴度基因融合來源",
+            "候選庫大規模篩選：系統初步識別多達 19,656 個融合衍生候選新抗原並執行多模組優先排序",
+            "生理免疫驗證：透過人源化轉殖基因小鼠 T 細胞反應實測，實證閉環微調顯著提升預測精準度"
+          ],
+          "footer": "資料來源：Zhang et al. SITC / Journal for immunotherapy of cancer ("
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從純電腦模擬預測\n邁向生物實驗閉環校準新世代",
+          "summary": "基因融合新抗原具備高特異性與腫瘤株系一致性，是精準免疫治療的理想標靶。FusNeoPred 首創將轉殖小鼠 ELISpot 免疫回饋融入深度學習迭代，為個人化癌症疫苗與過繼性 T 細胞療法提供高可靠度靶點篩選引擎。",
+          "cta": "後續觀察：跨癌種融合新抗原圖譜擴充及衍生個人化新抗原疫苗之早期臨床免疫原性驗證",
+          "footer": "資料來源：Zhang et al. SITC / Journal for immunotherapy of cancer ("
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "放射免疫整合",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1016/j.bpg.2026.102172",
+      "original_title": "Current treatment and future perspectives in anal squamous cell carcinoma: a state of the art summary.",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【ASCO 臨床治療全景解析：肛門鱗狀細胞癌從放射劑量降階、HPV ctDNA 導引至晚期免疫聯合新標準】\n\n綜合美國臨床腫瘤學會（ASCO）、歐洲腫瘤內科學會（ESMO）、NCCN 與法國跨群組指引及最新隨機臨床試驗實證，發表於《Best Practice & Research Clinical Gastroenterology》的權威綜述全面剖析肛門管鱗狀細胞癌（SCCA）之最新診療進展。SCCA 為人類乳突病毒（HPV）驅動之惡性腫瘤，2022 年全球新增約 54,306 例；儘管根治性同步化學放射治療（CRT）於局部病灶可達 90% 完全緩解率，仍有 20% 至 44% 患者面臨復發及急慢性毒性挑戰。\n\n■ 研究核心發現與臨床策略演進：\n1. 依期別精準調控放療劑量：5-FU 或 Capecitabine 合併 Mitomycin C 搭配 50.4 Gy 放療仍為局部治療基石；早期腫瘤降階至 41.4 Gy 可維持同等腫瘤控制成效，而局部晚期提高劑量則未見額外獲益。\n2. 免疫檢查點與液態切片整合：多項臨床試驗正評估將免疫檢查點抑制劑（ICIs）納入 CRT 骨幹，並結合循環腫瘤 HPV DNA（HPV ctDNA）動態監測以導引個人化輔助治療。\n3. 晚期轉移性疾病新標準：針對晚期或轉移性 SCCA，第三期 POD1UM-303/InterAACT-2 試驗確立以鉑類化療為基礎結合免疫治療之重要臨床地位。\n\n■ 臨床轉譯與研究展望：\n肛門鱗狀細胞癌的治療模式正從單一標準劑量化放療，轉型為依腫瘤負荷與 HPV ctDNA 生物標記風險分層的精準升降階模式，兼顧器官功能保留、毒性降低與遠端復發控制。\n\n■ 資料來源 (References)：\n1. Toullec C, Palmieri LJ, Fonck M, Boillet G, Milhade N, Pouvreau P, et al. Current treatment and future perspectives in anal squamous cell carcinoma: a state of the art summary. Best practice & research. Clinical gastroenterology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1016/j.bpg.2026.102172\n2. ASCO (美國臨床腫瘤學會) / JCO. Current treatment and future perspectives in anal squamous cell carcinoma: a state of the art summary.. https://doi.org/10.1016/j.bpg.2026.102172\n\n#ASCO #肛門鱗狀細胞癌 #HPVctDNA #同步化放療 #免疫檢查點抑制劑 #放射腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO 臨床治療綜述",
+          "headline": "肛門鱗狀細胞癌精準診療\n早期放療降階維持療效\n結合 HPV 液態切片與免疫策略",
+          "subheadline": "綜合 ASCO、ESMO 與 NCCN 指引及第三期隨機臨床試驗之跨期別實證",
+          "meta_badge": "研究焦點：HPV 驅動肛門癌跨期別臨床實證整合",
+          "footer": "資料來源：Toullec et al. ASCO / Best practice & research. Clinical "
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "治療策略",
+          "headline": "面對高復發風險與放療毒性\n如何優化跨期別精準治療配置？",
+          "points": [
+            "早期劑量降階：標準 50.4 Gy 化放療於早期腫瘤降階至 41.4 Gy，維持療效並減輕急慢性毒性",
+            "無效增劑反思：實證顯示局部晚期病灶單純拉高放射劑量並無助益，需仰賴系統性免疫協同",
+            "液態切片導引：導入 HPV ctDNA 生物標記追蹤微量殘存病灶，結合免疫檢查點抑制劑強化控制"
+          ],
+          "footer": "資料來源：Toullec et al. ASCO / Best practice & research. Clinical "
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "全球流行病學與隨機試驗\n勾勒局部與晚期療效關鍵指標",
+          "points": [
+            "疾病負擔現況：2022 年全球新增約 54,306 例確診，屬持續上升之 HPV 驅動型惡性腫瘤",
+            "局部控制瓶頸：標準 Mitomycin C 同步化放療雖具 90% 完全緩解率，仍有 20-44% 發生復發",
+            "晚期三期突破：POD1UM-303/InterAACT-2 第三期試驗確立晚期轉移患者之系統性治療新基準"
+          ],
+          "footer": "資料來源：Toullec et al. ASCO / Best practice & research. Clinical "
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從齊頭式高劑量化放療\n邁向生物標記導引精準分層",
+          "summary": "透過整合國際四大權威指引與三期臨床數據，本研究確立早期肛門鱗狀細胞癌放療降階的安全性，並揭示局部晚期結合免疫檢查點抑制劑及 HPV ctDNA 動態監測的轉譯方向，同時為轉移性疾病建立三期實證標準。",
+          "cta": "後續觀察：CRT 合併免疫檢查點抑制劑之長期無病存活期與 HPV ctDNA 清零率預測價值",
+          "footer": "資料來源：Toullec et al. ASCO / Best practice & research. Clinical "
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "乳癌精準標靶",
+      "source_name": "Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQnNZWnJRZlpacERzWHdQM3pzcUk0LUlDaUNza2ZEV1BLWS1RWmJvU0Vyc2pTSG44TGRDWEdCOFU4cUlBUHV4YjlLRVZMcXVGeDY5VWVwb1puX0RfRGRNcXlVWUFYd0s3bFRZRTlzeW5QdUsyNkhPaUU5eEJLUnp5aGdSbW9xeHM?oc=5",
+      "original_title": "SABCS 2026: SERD, CDK4/6, and HER2 ADC Data From General Session 3 - Targeted Oncology",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【SABCS 2026 核心專題解析：口服 SERD、CDK4/6 抑制劑與 HER2 抗體藥物複合體三大治療軸線之臨床演進】\n\n於 2026 年聖安東尼奧乳癌研討會（SABCS 2026）General Session 3 公布之核心臨床數據，聚焦於重塑現代乳癌治療版圖的三大關鍵藥物類別：選擇性雌激素受體降解劑（SERD）、細胞週期蛋白依賴性激酶 4/6（CDK4/6）抑制劑，以及靶向 HER2 之抗體藥物複合體（HER2 ADC）。此三大標靶機制分別針對內分泌抗藥演化、細胞週期檢查點失控與跨受體表現量之精準毒殺提供創新臨床實證。\n\n■ 核心作用機制與臨床焦點：\n1. 新世代雌激素受體降解（SERD）：針對內分泌治療後常見之雌激素受體（ER）配體結合區突變或持續活化，透過誘導受體構型改變與蛋白酶體降解，強化荷爾蒙陽性乳癌之控制深度。\n2. 細胞週期協同阻斷（CDK4/6 抑制劑）：持續探索 CDK4/6 抑制劑於不同治療線別及聯合新型內分泌骨幹之最佳化排序，延緩細胞週期逃逸路徑產生。\n3. 靶向遞送細胞毒殺（HER2 ADC）：結合高專一性單株抗體、可裂解連接子與高活性載荷藥物，針對 HER2 表現腫瘤發揮精準投遞與腫瘤微環境旁觀者效應（Bystander effect）。\n\n■ 臨床轉譯與研究展望：\nSABCS 2026 General Session 3 所揭示的跨機制數據，凸顯乳癌治療已由傳統單一受體二分法，推進至依據抗藥基因演化與靶點動態表現量來精準銜接 SERD、CDK4/6 抑制劑與 ADC 的整合序列時代。\n\n■ 資料來源 (References)：\n1. Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS). SABCS 2026: SERD, CDK4/6, and HER2 ADC Data From General Session 3 - Targeted Oncology. https://news.google.com/rss/articles/CBMihwFBVV95cUxPQnNZWnJRZlpacERzWHdQM3pzcUk0LUlDaUNza2ZEV1BLWS1RWmJvU0Vyc2pTSG44TGRDWEdCOFU4cUlBUHV4YjlLRVZMcXVGeDY5VWVwb1puX0RfRGRNcXlVWUFYd0s3bFRZRTlzeW5QdUsyNkhPaUU5eEJLUnp5aGdSbW9xeHM?oc=5\n\n#SABCS2026 #乳癌 #SERD #CDK46抑制劑 #HER2ADC #抗體藥物複合體",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SABCS 核心專題解析",
+          "headline": "鎖定內分泌抗藥與精準遞送\nSERD、CDK4/6 與 HER2 ADC\n三大標靶軸線重塑乳癌版圖",
+          "subheadline": "SABCS 2026 General Session 3 關鍵藥物機制與臨床策略焦點",
+          "meta_badge": "研究焦點：SABCS 2026 大會第三全體會議臨床更新",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "三大核心標靶藥物類別\n如何突破乳癌抗藥與異質性屏障？",
+          "points": [
+            "受體蛋白降解：SERD 直接促進雌激素受體降解，克服傳統芳香環酶抑制劑誘發之配體無關活化",
+            "週期檢查點封鎖：CDK4/6 抑制劑阻斷視網膜母細胞瘤蛋白磷酸化，使癌細胞停滯於 G1 期",
+            "精準載荷毒殺：HER2 ADC 藉由抗體介導內吞釋放強效毒素，並透過旁觀者效應清除鄰近異質癌細胞"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床焦點",
+          "headline": "SABCS 2026 全體會議聚焦\n最佳化標靶聯合與跨線別排序",
+          "points": [
+            "內分泌骨幹升級：評估新型 SERD 單藥或聯合標靶方案於荷爾蒙受體陽性乳癌之臨床效益",
+            "跨線別序列銜接：探討 CDK4/6 抑制劑治療進展後之生物標記分層與最佳接續治療組合",
+            "ADC 治療前移：驗證 HER2 靶向抗體藥物複合體在不同疾病階段之腫瘤緩解深度與安全性"
+          ],
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從單一受體分型治療\n邁向動態序列精準接力策略",
+          "summary": "SABCS 2026 General Session 3 匯集 SERD、CDK4/6 抑制劑與 HER2 ADC 的最新臨床實證，展現內分泌降解、細胞週期阻斷與精準抗體藥物遞送三大技術平台的互補潛力，為各亞型乳癌建立更嚴密的抗藥防線。",
+          "cta": "後續觀察：三大藥物類別跨線別序貫使用之抗藥生物標記演化與長期整體存活期獲益",
+          "footer": "資料來源：Oncology Congress News (ASCO / ESMO / AACR / WCLC / SITC / SABCS)"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
