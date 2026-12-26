@@ -1259,6 +1259,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-24",
+      "post_id": "post-3",
+      "picked_at": "2026-12-26T01:46:26.148Z",
+      "issue": null,
+      "post": {
+        "id": "post-3",
+        "category": "抗藥性演化",
+        "source_name": "SITC (癌症免疫治療學會) / JITC",
+        "source_url": "https://doi.org/10.1136/jitc-2026-016240",
+        "original_title": "Tumor regression depth may not predict durability of tumor control with antibody-drug conjugates plus PD-1 blockade across solid tumors.",
+        "theme_color": "#6D28D9",
+        "accent_color": "#8B5CF6",
+        "caption": "【SITC 免疫抗藥研究：ADC 合併 PD-1 阻斷治療之腫瘤退縮深度無法預測長期控制持久性】\n\n發表於癌症免疫治療學會（SITC）官方旗艦期刊《Journal for ImmunoTherapy of Cancer》（JITC）的跨癌種統合研究，深入剖析抗體藥物複合體（ADC）合併 PD-1 免疫檢查點抑制劑（IO）治療實體腫瘤時的後天抗藥性（Acquired Resistance, AR）發生率與預測因子。研究團隊自 14 項臨床試驗之存活曲線重建 1,017 名患者（涵蓋 5 種實體腫瘤與 HER2、NECTIN4、TROP2、Mesothelin、Tissue Factor 等 5 種標靶）的擬個別病患數據。結果顯示，在獲得至少 3 個月臨床獲益的患者中，18 個月後天抗藥發生率介於 38.6% 至 62.9%，且腫瘤影像學退縮深度與後天抗藥風險並無顯著關聯。\n\n■ 研究核心發現：\n1. 打破傳統免疫預後規律：單純免疫治療中，完全緩解（CR）或深度腫瘤退縮通常預示極低的後續惡化風險，但加入 ADC 後此預後關聯不再成立。\n2. 雙重作用機制解離：初期影像學腫瘤縮小可能主要由 ADC 的細胞毒性載荷（Payload）驅動，未必代表宿主已建立持久的抗腫瘤 T 細胞免疫記憶。\n3. 跨標靶普遍性現象：經 6 個月地標敏感度分析與僅限緩解者分析驗證，後天抗藥率與 ADC 所針對的特定表面抗原標靶無顯著相關。\n\n■ 臨床轉譯與研究展望：\n本研究揭示 ADC 合併免疫治療雖能提升初期腫瘤退縮率，卻面臨顯著的後天抗藥瓶頸，提示未來臨床試驗需開發能區分「細胞毒殺效應」與「持久免疫記憶」的生物標記。\n\n■ 資料來源 (References)：\n1. Garitaonaindía Y, Weiss A, Dionisio E, Amaral T, Garralda E, Donia M. Tumor regression depth may not predict durability of tumor control with antibody-drug conjugates plus PD-1 blockade across solid tumors. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-016240\n2. SITC (癌症免疫治療學會) / JITC. Tumor regression depth may not predict durability of tumor control with antibody-drug conjugates plus PD-1 blockade across solid tumors.. https://doi.org/10.1136/jitc-2026-016240\n\n#SITC #JITC #抗體藥物複合體 #ADC #免疫治療 #抗藥性演化 #實體腫瘤",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "SITC 抗藥性研究",
+            "headline": "ADC 合併 PD-1 免疫治療\n腫瘤退縮深度無法預測\n長期疾病控制持久性",
+            "footer": "資料來源：Garitaonaindía et al. SITC / Journal for immunotherapy of",
+            "subheadline": "跨五種實體腫瘤與十四項臨床試驗之後天抗藥性統合數據解析",
+            "meta_badge": "研究規模：1017 例跨癌種病患數據"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分析架構",
+            "headline": "為何初期深度腫瘤退縮\n不等於持久的抗腫瘤免疫？",
+            "footer": "資料來源：Garitaonaindía et al. SITC / Journal for immunotherapy of",
+            "points": [
+              "載荷毒殺效應：初期顯著的腫瘤體積縮小可能源於 ADC 細胞毒性藥物載荷，而非免疫記憶完全建立",
+              "擬個別數據重建：自 14 項 ADC 合併免疫試驗之存活曲線重建數據，涵蓋 HER2 與 TROP2 等五大標靶",
+              "雙重地標驗證：設定 3 個月臨床獲益門檻與 6 個月地標敏感度分析，嚴謹量化 18 個月後天抗藥率"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "研究數據",
+            "headline": "跨五種實體腫瘤世代\n後天抗藥性發生率與關聯",
+            "footer": "資料來源：Garitaonaindía et al. SITC / Journal for immunotherapy of",
+            "points": [
+              "高後天抗藥率：於獲得初期臨床獲益超過 3 個月之患者中，18 個月後天抗藥比例達 38.6% 至 62.9%",
+              "退縮深度脫鉤：與傳統單純免疫檢查點阻斷不同，影像學緩解深度無法預測後續抗藥與疾病惡化風險",
+              "跨標靶一致性：後天抗藥發生率於五種不同腫瘤表面抗原標靶間無顯著關聯，顯示為聯合療法共通瓶頸"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "學術意義與展望",
+            "headline": "重新審視影像學緩解指標\n於 ADC 免疫聯合時代之價值",
+            "footer": "資料來源：Garitaonaindía et al. SITC / Journal for immunotherapy of",
+            "summary": "此項逾千例患者數據分析顛覆了「緩解越深、控制越久」的傳統免疫治療認知，指出 ADC 合併 PD-1 阻斷下的腫瘤退縮深度無法保證長期不復發，反映出細胞毒殺與長效免疫重塑間的機制落差。",
+            "cta": "後續觀察：結合循環腫瘤 DNA 清除率與 T 細胞受體譜系追蹤聯合療法真實免疫持久性"
+          }
+        ]
+      }
     }
   ]
 }
