@@ -39,6 +39,8 @@ RSS_SOURCES = [
 ]
 
 # 2. 六大國際腫瘤醫學會（ASCO, ESMO, AACR, WCLC, SITC, SABCS）與官方旗艦期刊 PubMed 檢索設定
+LUNG_TITLE_QUERY = '(lung cancer[Title] OR NSCLC[Title] OR SCLC[Title] OR "non-small cell lung"[Title] OR "small cell lung"[Title])'
+
 CONGRESS_PUBMED_SOURCES = [
     {
         "congress": "ASCO (美國臨床腫瘤學會) / JCO",
@@ -62,7 +64,18 @@ CONGRESS_PUBMED_SOURCES = [
     },
     {
         "congress": "SABCS (聖安東尼奧乳癌研討會)",
-        "query": '("SABCS"[Title/Abstract] OR "San Antonio Breast Cancer"[Title/Abstract] OR ("breast cancer"[Title] AND ("Clin Cancer Res"[Journal] OR "J Clin Oncol"[Journal] OR "Ann Oncol"[Journal])))'
+        "query": '"SABCS"[Title/Abstract] OR "San Antonio Breast Cancer"[Title/Abstract]'
+    },
+    # 肺癌專屬檢索（以肺癌為主）：retmax 為該組每日最多抓取篇數
+    {
+        "congress": "肺癌重點期刊",
+        "query": LUNG_TITLE_QUERY + ' AND ("N Engl J Med"[Journal] OR "Lancet"[Journal] OR "Lancet Oncol"[Journal] OR "Lancet Respir Med"[Journal] OR "JAMA Oncol"[Journal] OR "Nat Med"[Journal] OR "J Clin Oncol"[Journal] OR "Ann Oncol"[Journal] OR "Cancer Discov"[Journal] OR "Clin Cancer Res"[Journal] OR "J Thorac Oncol"[Journal]) NOT (Review[Publication Type] OR Editorial[Publication Type] OR Comment[Publication Type])',
+        "retmax": 15
+    },
+    {
+        "congress": "肺癌臨床試驗",
+        "query": LUNG_TITLE_QUERY + ' AND (Clinical Trial[Publication Type] OR randomized[Title/Abstract] OR "phase 3"[Title/Abstract] OR "phase III"[Title/Abstract] OR "phase 2"[Title/Abstract] OR "phase II"[Title/Abstract]) NOT (Review[Publication Type] OR Meta-Analysis[Publication Type] OR Editorial[Publication Type] OR Comment[Publication Type])',
+        "retmax": 15
     }
 ]
 
@@ -109,7 +122,7 @@ def fetch_congress_pubmed_articles(max_per_congress: int = 2) -> List[Dict[str, 
                     "db": "pubmed",
                     "term": query,
                     "sort": "date",
-                    "retmax": max_per_congress,
+                    "retmax": item.get("retmax", max_per_congress),
                     "retmode": "json"
                 })
             )
@@ -181,11 +194,15 @@ def fetch_congress_pubmed_articles(max_per_congress: int = 2) -> List[Dict[str, 
                     continue
 
                 source_url = f"https://doi.org/{doi}" if doi else f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/"
+                # 肺癌檢索組不是學會，參考文獻與頁尾只寫期刊名
+                is_topic = congress_label.startswith("肺癌")
+                ref_label = "" if is_topic else f" ({congress_label})"
+                footer_label = "" if is_topic else f"{congress_label.split(' ')[0]} / "
                 verified_ref = (
-                    f"{author_str}. {title} {journal} ({congress_label}). {year}. {source_url}"
+                    f"{author_str}. {title} {journal}{ref_label}. {year}. {source_url}"
                 ).replace("..", ".")
                 short_author = f"{first_author} et al. " if first_author else ""
-                footer_citation = f"資料來源：{short_author}{congress_label.split(' ')[0]} / {journal} ({year})"
+                footer_citation = f"資料來源：{short_author}{footer_label}{journal} ({year})"
 
                 results.append({
                     "source_name": f"{congress_label}",

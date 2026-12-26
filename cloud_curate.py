@@ -59,7 +59,9 @@ PALETTES = [
 
 SYSTEM_PROMPT = """你是一位頂尖的腫瘤學（Oncology）學術編譯專家，專門為專業醫療知識社群撰寫「Today Oncology IG Posts」等級的高深度繁體中文（台灣醫學慣用語）研究解析與 1080x1350 輪播圖卡。
 
-請從候選清單中，挑選 5 則最具臨床突破性或基礎腫瘤學價值的癌症研究：
+請從候選清單中，挑選最具臨床突破性或基礎腫瘤學價值的癌症研究，**以肺癌為主**：
+- **癌別比例**：候選清單的 `is_lung` 標示是否為肺癌。請選 4 則 `is_lung` 為 true 的研究，並排在最前面；其餘 2 則選自其他癌別，且兩則癌別不可相同。肺癌候選不足時才以其他癌別補足。
+- **優先順序**：第三期或會改變臨床實務的試驗 ＞ 第二期試驗 ＞ 生物標記、抗藥性或新機制研究 ＞ 其他。綜述與新聞稿僅在沒有合適的原始研究時選用。
 - **優先納入近期六大國際腫瘤醫學會議公布之重要研究**：**ASCO**（美國臨床腫瘤學會）、**ESMO**（歐洲腫瘤內科學會）、**AACR**（美國癌症研究協會）、**WCLC**（世界肺癌大會 / IASLC）、**SITC**（癌症免疫治療學會）、**SABCS**（聖安東尼奧乳癌研討會）及其官方旗艦期刊（*JCO*、*Annals of Oncology*、*Cancer Discovery*、*JTO*、*JITC*、*Clinical Cancer Research*）。
 - 同時搭配 NCI、ScienceDaily、Medscape 等權威醫藥網站中具 verified_reference 的重大臨床試驗、免疫/標靶新機制、液態切片/生物標記或抗藥性演化研究。
 - 若該研究源自上述醫學會議（如 ASCO、ESMO、AACR、WCLC、SITC、SABCS），請於第 1 張圖卡的 `tag` 或 `meta_badge` 以及貼文首段明確標示會議名稱（例如：`ASCO 臨床研究更新`、`WCLC 晚期肺癌數據`、`SABCS 乳癌標靶突破`）。
@@ -484,9 +486,28 @@ def sync_existing(base_dir: str):
         fo.write(fi.read())
 
 
-def load_seen_titles(base_dir: str) -> set:
-    seen = set()
-    for rel in ["data/daily_posts.json", "docs/data/daily_posts.json", "data/seen_history.json"]:
+LUNG_RE = re.compile(r"\blung\b|\bNSCLC\b|\bSCLC\b|肺癌", re.I)
+LUNG_TARGET = 3       # 每日 5 則中的肺癌篇數
+LUNG_CANDIDATES = 7   # 送入 AI 的 10 則候選中，肺癌最多幾則
+
+
+def is_lung(article: dict) -> bool:
+    """以標題判斷是否為肺癌研究（摘要常順帶提到肺癌，不列入判斷）"""
+    return bool(LUNG_RE.search(article.get("title", "")))
+
+
+def mix_by_cancer(items: list, total: int, lung_quota: int, get_article=lambda x: x) -> list:
+    """依原順序取 lung_quota 則肺癌＋其餘癌別；任一方不足時由另一方補足，肺癌排在前面"""
+    lung = [x for x in items if is_lung(get_article(x))]
+    other = [x for x in items if not is_lung(get_article(x))]
+    n_lung = min(len(lung), max(lung_quota, total - len(other)))
+    return lung[:n_lung] + other[:total - n_lung]
+
+
+def load_seen_titles(base_dir: str) -> dict:
+    # 用 dict 保留先後順序（set 無順序，截取「最近 N 篇」時會隨機丟失紀錄）
+    seen = {}
+    for rel in ["data/seen_history.json", "data/daily_posts.json", "docs/data/daily_posts.json"]:
         p = os.path.join(base_dir, rel)
         if os.path.exists(p):
             try:
@@ -495,22 +516,24 @@ def load_seen_titles(base_dir: str) -> set:
                 if isinstance(d, dict):
                     for post in d.get("posts", []):
                         if post.get("original_title"):
-                            seen.add(post["original_title"].strip().lower())
+                            seen[post["original_title"].strip().lower()] = True
                     for t in d.get("titles", []):
-                        seen.add(str(t).strip().lower())
+                        seen[str(t).strip().lower()] = True
             except Exception:
                 pass
     return seen
 
 
-def save_seen_titles(base_dir: str, seen: set, new_posts: list):
+def save_seen_titles(base_dir: str, seen: dict, new_posts: list):
     for p in new_posts:
         if p.get("original_title"):
-            seen.add(p["original_title"].strip().lower())
+            key = p["original_title"].strip().lower()
+            seen.pop(key, None)
+            seen[key] = True
     hist_path = os.path.join(base_dir, "data", "seen_history.json")
     os.makedirs(os.path.dirname(hist_path), exist_ok=True)
-    # 保留最近 60 篇紀錄，避免重複挑選；若超過 60 篇則自動循環滾動
-    recent_list = list(seen)[-60:]
+    # 保留最近 300 篇（約 60 天）紀錄，避免重複挑選
+    recent_list = list(seen)[-300:]
     with open(hist_path, "w", encoding="utf-8") as f:
         json.dump({"titles": recent_list}, f, ensure_ascii=False, indent=2)
 
@@ -539,13 +562,20 @@ if __name__ == "__main__":
     # 優先排序：具備 ASCO/ESMO 等醫學會議標記或已驗證期刊出處者排在最前面，精選前 10 則送入 Gemini，大幅降低 Payload 體積與避免超時
     def _rank_article(a):
         name = a.get("source_name", "")
-        is_congress = any(c in name for c in ["ASCO", "ESMO", "AACR", "WCLC", "SITC", "SABCS"])
+        # Google News 的來源名稱也含學會縮寫，但內容是新聞，不視為學會研究
+        is_congress = "News" not in name and any(
+            c in name for c in ["ASCO", "ESMO", "AACR", "WCLC", "SITC", "SABCS", "肺癌"])
         has_ref = bool(a.get("verified_reference"))
-        return (is_congress, has_ref)
+        return (is_congress, has_ref, -a["_nth"])
 
     articles = [enrich_article_reference(a) for a in articles]
+    # 各來源輪流入選（先取每個來源的第 1 則，再取第 2 則…），避免單一來源占滿名額
+    per_source = {}
+    for a in articles:
+        a["_nth"] = per_source[a["source_name"]] = per_source.get(a["source_name"], 0) + 1
     articles.sort(key=_rank_article, reverse=True)
-    articles = articles[:10]
+    articles = mix_by_cancer(articles, 10, LUNG_CANDIDATES)
+    print(f"候選中肺癌 {sum(is_lung(a) for a in articles)} 則")
     verified = sum(1 for a in articles if a.get("verified_reference"))
     print(f"已精選 {len(articles)} 則高品質候選研究（其中 {verified} 則取得經驗證的期刊出處），準備進行 Gemini 智慧編譯…")
 
@@ -554,6 +584,7 @@ if __name__ == "__main__":
             "index": i,
             "source_name": a["source_name"],
             "title": a["title"],
+            "is_lung": is_lung(a),
             "summary": a.get("summary", ""),
             "page_excerpt": a.get("page_excerpt", "")[:1200],
             "verified_reference": a.get("verified_reference", ""),
@@ -582,7 +613,7 @@ if __name__ == "__main__":
             result = call_gemini(candidates, today_str)
         else:
             raise RuntimeError("未提供任何有效的 API Key (ANTHROPIC_API_KEY 或 GEMINI_API_KEY)")
-        posts, used = [], set()
+        picked, used = [], set()
         for raw in result.get("posts", []):
             idx = raw.get("source_index")
             if not isinstance(idx, int):
@@ -593,12 +624,13 @@ if __name__ == "__main__":
             if idx in used or idx not in range(len(articles)):
                 continue
             try:
-                posts.append(assemble_post(raw, articles[idx], len(posts) + 1))
+                assemble_post(raw, articles[idx], 1)  # 先確認格式完整
+                picked.append((raw, articles[idx]))
                 used.add(idx)
             except Exception as exc:
                 print(f"[WARN] 略過一則格式不符的貼文：{exc}")
-            if len(posts) == 5:
-                break
+        picked = mix_by_cancer(picked, 5, LUNG_TARGET, get_article=lambda x: x[1])
+        posts = [assemble_post(raw, art, n) for n, (raw, art) in enumerate(picked, 1)]
 
         if 0 < len(posts) < 5:
             print(f"ℹ️ 本次成功編譯 {len(posts)} 則新研究，自動由現有庫存補足至 5 則")
