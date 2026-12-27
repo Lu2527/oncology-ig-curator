@@ -1,0 +1,673 @@
+{
+  "number": 6,
+  "date": "2026-12-27",
+  "editorial": {
+    "issue_title": "EGFR肺癌抗藥與少見突變突破，審視免疫及ADC長期控制",
+    "editor_note": "本期聚焦EGFR突變肺癌的治療推進，以及免疫與抗體藥物複合體（ADC）的長期控制實證。在肺癌領域，針對三代TKI抗藥困境，HER3-DXd雖改善無惡化存活期，惟期中整體存活未見優勢且須留意間質性肺病風險；顱外惡化後跨線保留Osimertinib併化療則能鞏固腦轉移控制，惟須權衡血液毒性；而Amivantamab併Lazertinib於非典型突變一線治療展現長存活潛力。在長期效益檢視上，JUPITER-02六年追蹤確立晚期鼻咽癌一線免疫併化療逾五年的存活標竿；相對地，跨癌種分析揭示ADC合併PD-1抑制劑的初期退縮深度無法預測持久控制，凸顯後天抗藥演化的臨床挑戰。",
+    "themes": [
+      "非小細胞肺癌",
+      "抗體藥物複合體",
+      "免疫長期存活",
+      "後天抗藥演化"
+    ]
+  },
+  "articles": [
+    {
+      "date": "2026-12-20",
+      "post_id": "post-1",
+      "doi": "10.1016/j.annonc.2026.12.005",
+      "pubmed": {
+        "pmid": "43211985",
+        "title": "Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02).",
+        "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+        "publication_types": [
+          "Journal Article"
+        ]
+      },
+      "post": {
+        "id": "post-1",
+        "category": "抗體藥物複合體",
+        "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+        "source_url": "https://doi.org/10.1016/j.annonc.2026.12.005",
+        "original_title": "Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02).",
+        "theme_color": "#0F766E",
+        "accent_color": "#14B8A6",
+        "caption": "【ESMO 臨床三期突破：HER3-DXd 於 EGFR 突變肺癌標靶抗藥後顯著延長無惡化存活期】\n\n發表於歐洲腫瘤內科學會（ESMO）官方旗艦期刊《Annals of Oncology》之全球隨機對照第三期臨床試驗 HERTHENA-Lung02，評估了靶向人類表皮生長因子受體 3（HER3）之抗體藥物複合體 Patritumab deruxtecan（HER3-DXd），應用於先前接受過一至二線表皮生長因子受體酪胺酸激酶抑制劑（EGFR-TKI，包含第三代抑制劑）治療後惡化之晚期非鱗狀非小細胞肺癌（NSCLC）患者。研究共隨機分配 586 名帶有 EGFR Ex19del 或 L858R 突變之患者，比較每三週靜脈注射 HER3-DXd（5.6 mg/kg）與含鉑雙藥化學治療（PBC）之療效，結果證實 HER3-DXd 顯著改善盲法獨立中央審查評估之無惡化存活期（PFS）。\n\n■ 核心作用機制與臨床發現：\n1. 精準靶向遞送：HER3-DXd 由全人源抗 HER3 單株抗體透過穩定的四肽可裂解連接子，攜帶第一型拓樸異構酶抑制劑（Topoisomerase I inhibitor）有效載荷，精準殺傷表現 HER3 之抗藥腫瘤細胞。\n2. 克服標靶抗藥：針對第三代 EGFR-TKI 治療失敗後異質性極高的抗藥機制，不依賴特定次發性基因突變即可發揮廣譜抗腫瘤活性。\n3. 臨床療效優勢：於 570 名接受治療患者中，HER3-DXd 相較含鉑化療顯著降低疾病惡化或死亡風險達 23%（HR 0.77，95% CI 0.63-0.94，P = 0.011），期中分析中位整體存活期（OS）達 16.0 個月。\n\n■ 臨床轉譯與研究展望：\nHERTHENA-Lung02 確立了 HER3 作為 EGFR 突變非小細胞肺癌標靶治療惡化後之關鍵治療靶點，為後奧希替尼（Osimertinib）時代提供超越傳統含鉑化療的新型精準武器。\n\n■ 資料來源 (References)：\n1. Passaro A, Yu HA, Lim SM, Tanaka K, Pérol M, Novello S, et al. Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02). Annals of oncology : official journal of the European Society for Medical Oncology (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.annonc.2026.12.005\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02).. https://doi.org/10.1016/j.annonc.2026.12.005\n\n#ESMO #非小細胞肺癌 #EGFR突變 #抗體藥物複合體 #HER3DXd #精準腫瘤學",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "ESMO 三期臨床更新",
+            "headline": "HER3 抗體藥物複合體\n顯著降低 EGFR 突變肺癌\n標靶抗藥後惡化風險 23%",
+            "footer": "資料來源：Passaro et al. ESMO / Annals of oncology : official journ",
+            "subheadline": "HERTHENA-Lung02：Patritumab deruxtecan 對決含鉑化療之三期試驗解析",
+            "meta_badge": "研究設計：全球多中心隨機對照第三期臨床試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "HER3-DXd 如何突破\n第三代 EGFR 標靶抗藥瓶頸？",
+            "footer": "資料來源：Passaro et al. ESMO / Annals of oncology : official journ",
+            "points": [
+              "抗體結構設計：採用全人源抗 HER3 單株抗體，專一性識別廣泛表現於 EGFR 突變肺癌表面之 HER3 受體",
+              "四肽連接技術：透過穩定四肽可裂解連接子接合第一型拓樸異構酶抑制劑，於腫瘤細胞內精準釋放載荷",
+              "跨越異質抗藥：不依賴特定次發性抗藥基因突變路徑，針對第三代 EGFR-TKI 惡化後病灶發揮細胞毒殺作用"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "HERTHENA-Lung02 試驗\n核心療效與存活終點解析",
+            "footer": "資料來源：Passaro et al. ESMO / Annals of oncology : official journ",
+            "points": [
+              "受試族群規模：納入 586 名具 EGFR Ex19del 或 L858R 突變且於第三代 TKI 治療後惡化之非鱗狀肺癌患者",
+              "無惡化存活期：相較每三週一次含鉑化療，HER3-DXd 顯著改善主要終點 PFS（HR 0.77，P = 0.011）",
+              "整體存活期中值：共 570 名患者接受給藥（5.6 mg/kg），期中分析顯示 HER3-DXd 組中位 OS 達 16.0 個月"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "重塑第三代標靶抗藥後\n晚期肺癌二線治療新典範",
+            "footer": "資料來源：Passaro et al. ESMO / Annals of oncology : official journ",
+            "summary": "第三代 EGFR-TKI 失敗後的抗藥機制高度複雜，傳統含鉑化學治療療效受限。HERTHENA-Lung02 三期研究證實靶向 HER3 之抗體藥物複合體無須受限於次發突變分型即可顯著改善無惡化存活期，奠定其在標靶抗藥後之臨床價值。",
+            "cta": "後續觀察：最終整體存活期（OS）成熟數據、中樞神經系統轉移控制率及 HER3 表現量生物標記分析"
+          }
+        ]
+      },
+      "analysis": {
+        "title_zh": "HER3-DXd 對比含鉑化療於 EGFR-TKI 抗藥肺癌：PFS 顯著改善惟 OS 未達差異",
+        "study_type": "全球多中心、隨機對照第三期臨床試驗（HERTHENA-Lung02）",
+        "bottom_line": "針對第三代 EGFR-TKI 治療後惡化之 EGFR 常見突變晚期非鱗狀非小細胞肺癌（NSCLC），HER3 抗體藥物複合體 Patritumab deruxtecan（HER3-DXd）相較含鉑化療顯著降低 23% 惡化或死亡風險（PFS HR 0.77），但期中分析未見整體存活期（OS）獲益（HR 0.98），且須留意 5.5% 藥物相關間質性肺病風險。",
+        "trial_design": {
+          "phase_design": "全球隨機分配第三期臨床試驗（共隨機分配 586 人，實際接受治療 570 人）",
+          "population": "先前接受過 1 至 2 線 EGFR-TKI（含第三代 TKI）後惡化、具 EGFR Ex19del 或 L858R 之晚期非鱗狀 NSCLC 患者",
+          "intervention": "Patritumab deruxtecan（HER3-DXd）5.6 mg/kg 靜脈注射，每三週一次（Q3W）",
+          "comparator": "含鉑雙藥化學治療（Platinum-based chemotherapy, PBC），每三週一次（Q3W）",
+          "primary_endpoint": "盲法獨立中央審查（BICR）評估之無惡化存活期（PFS）；關鍵次要終點為整體存活期（OS）",
+          "key_criteria": [
+            "組織學確診為晚期非鱗狀非小細胞肺癌，且帶有 EGFR Ex19del 或 L858R 敏感性突變。",
+            "必須於核准之第三代 EGFR-TKI 治療期間或之後惡化，允許先前曾接受過 1 線第一或第二代 EGFR-TKI。",
+            "排除條件與腦轉移納入細節、體能狀態（ECOG PS）限制等於本次摘要未揭露。"
+          ]
+        },
+        "efficacy_safety": {
+          "key_results": [
+            {
+              "endpoint": "無惡化存活期風險比（PFS HR, BICR）",
+              "result": "HR 0.77（95% CI 0.63–0.94, P = 0.011）"
+            },
+            {
+              "endpoint": "中位無惡化存活期（mPFS）",
+              "result": "摘要未揭露"
+            },
+            {
+              "endpoint": "中位整體存活期（mOS，期中分析）",
+              "result": "HER3-DXd 組 16.0 個月（95% CI 13.7–18.7）vs 化療組 15.9 個月（95% CI 14.6–17.9）"
+            },
+            {
+              "endpoint": "整體存活期風險比（OS HR，期中分析）",
+              "result": "HR 0.98（95% CI 0.79–1.22），未達統計顯著差異"
+            },
+            {
+              "endpoint": "客觀緩解率（ORR）與緩解持續時間（DoR）",
+              "result": "摘要未揭露"
+            }
+          ],
+          "safety": [
+            "整體安全性與耐受性大致可控，不良反應譜與先前 HER3-DXd 早期試驗報告一致（≥3 級不良事件總比例於摘要未揭露）。",
+            "經獨立委員會判定之藥物相關間質性肺病（Adjudicated drug-related ILD）發生率為 5.5%，多數為第 1 或第 2 級（致死性比例摘要未揭露）。"
+          ],
+          "interpretation": [
+            "統計顯著性與臨床意義落差：雖達到主要終點 PFS 統計顯著改善（HR 0.77），但期中 OS 曲線幾乎重疊（16.0 vs 15.9 個月，HR 0.98），需待全文檢視中位 PFS 絕對差值與後續跨線治療影響。",
+            "生物標記非依賴性策略：第三代 EGFR-TKI 抗藥機制高度異質，HER3-DXd 不需依賴特定次發抗藥突變（如 MET 擴增或 C797S）即可展現抗腫瘤活性，惟最佳獲益亞群仍待生物標記分析釐清。",
+            "肺毒性監測需求：EGFR 突變族群曾暴露於 TKI，後續接續 DXd 平台藥物仍有 5.5% ILD 風險，臨床應用需嚴密監測呼吸道症狀與胸部影像。"
+          ]
+        },
+        "soc_comparison": [
+          "現行 NCCN 與 ESMO 指引針對 Osimertinib 等第三代 TKI 惡化後全身性進展者，標準治療包含含鉑雙藥化療，或 Amivantamab 併用 Carboplatin/Pemetrexed（依據 MARIPOSA-2 試驗，PFS HR 約 0.48）。",
+          "相較於 MARIPOSA-2 雙特異性抗體併用化療方案，HER3-DXd 採取「去傳統鉑類化療」之單藥 ADC 策略，但跨試驗觀察其 PFS HR 改善幅度較為溫和，且尚未證實 OS 優勢。",
+          "同屬 Topoisomerase I 載荷 ADC 之 Datopotamab deruxtecan（Dato-DXd，靶向 TROP2）亦於 EGFR 突變後線積極探索中，未來不同靶點 ADC 與雙抗聯合化療在二線的排序與取捨將成焦點。"
+        ],
+        "taiwan_implications": [
+          "台灣肺腺癌患者 EGFR 突變盛行率高達約 50%–55%，隨著第三代 EGFR-TKI 已獲健保擴增給付於一線常見突變族群，後奧希替尼（post-Osimertinib）抗藥患者基數龐大，臨床未滿足需求極高。",
+          "截至撰稿時，HER3-DXd 全球法規審查曾受 CMC 及缺乏 OS 顯著獲益等議題影響，台灣 TFDA 核准狀態與適應症資訊有限，需再確認最新查驗登記進度，目前尚未納入健保給付。",
+          "台灣臨床實務對東亞族群使用 DXd 系列 ADC 之藥物相關 ILD 特別謹慎（過往經驗顯示亞裔發生率可能略高），未來若引進臨床，需建立跨科別早期肺毒性偵測與類固醇介入流程。"
+        ],
+        "ongoing_trials": [
+          "HERTHENA-Lung02 後續最終 OS 分析與次族群探索（如腦轉移控制率、HER3 免疫組織化學表現量及 ctDNA 抗藥基因譜與療效關聯）將是決定其臨床定位的關鍵。",
+          "針對 EGFR-TKI 合併 HER3-DXd 之早期線別或克服抗藥聯合策略（例如 Osimertinib 併用 HER3-DXd 之第一期探索試驗 NCT04676477），正評估協同增效與安全性窗口。",
+          "其他針對後三代 TKI 時代之第三期試驗（如靶向 TROP2 ADC 之 TROPION-Lung15、或依 MET 擴增篩選之雙靶向試驗 SAFFRON）持續推進，後線治療將朝「生物標記導引」與「泛靶點 ADC」雙軌發展。"
+        ],
+        "limitations_note": "本深度分析之試驗數據僅依據 PubMed 公開摘要與隨附摘要資訊，中位 PFS 絕對月數、ORR、≥3 級不良事件發生率及次族群森林圖等細節均未揭露，臨床解讀應以《Annals of Oncology》完整全文為準。"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "post_id": "post-1",
+      "doi": "10.1200/JCO-26-01366",
+      "pubmed": {
+        "pmid": "43222650",
+        "title": "First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study.",
+        "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+        "publication_types": [
+          "Journal Article"
+        ]
+      },
+      "post": {
+        "id": "post-1",
+        "category": "免疫化學治療",
+        "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+        "source_url": "https://doi.org/10.1200/JCO-26-01366",
+        "original_title": "First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study.",
+        "theme_color": "#0F766E",
+        "accent_color": "#14B8A6",
+        "caption": "【JUPITER-02 六年追蹤揭曉：Toripalimab 合併化療使復發轉移性鼻咽癌中位存活期突破 64 個月】\n\n發表於美國臨床腫瘤學會（ASCO）官方旗艦期刊《Journal of Clinical Oncology》（JCO）的最新研究，公布了第三期臨床試驗 JUPITER-02 之六年長期存活追蹤與生活品質（Quality of Life, QoL）分析。該試驗共納入 289 名復發或轉移性鼻咽癌（RM-NPC）患者，隨機分派接受第一線抗 PD-1 單株抗體 Toripalimab 合併 Gemcitabine-Cisplatin 化學治療（146 人）或安慰劑合併化學治療（143 人）。截至 2025 年 6 月 24 日（最後一位受試者入組後 68 個月），Toripalimab 組的中位整體存活期（OS）達 64.8 個月，顯著優於對照組的 33.7 個月，死亡風險降低 38%（HR 0.62）。\n\n■ 研究核心發現：\n1. 雙重免疫協同：Gemcitabine 與 Cisplatin 可誘導腫瘤細胞免疫原性死亡並釋放抗原，結合 Toripalimab 阻斷 PD-1 抑制訊號，重塑抗腫瘤 T 細胞長效記憶。\n2. 病毒動態預測：血漿人類疱疹病毒第四型（EBV）DNA 負荷量成為關鍵生物標記，於第三療程前達成早期 EBV DNA 清除之患者，在兩組皆展現更長期的存活優勢。\n3. 生活品質維持：長期接受 Toripalimab 治療並未減損整體生活品質，且在 QLQ-H&N35 頭頸癌量表的吞嚥功能、社交飲食與社交接觸面向呈現具臨床意義的改善。\n\n■ 臨床轉譯與研究展望：\n此項六年追蹤數據確立了免疫檢查點抑制劑合併含鉑雙藥化療在復發或轉移性鼻咽癌第一線治療的長期存活效益，並證實動態監測早期血漿 EBV DNA 清除率有助於精準預後風險分層。\n\n■ 資料來源 (References)：\n1. Chen QY, Chen D, Hu C, Yang K, Wen J, Li J, et al. First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study. Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-01366\n2. ASCO (美國臨床腫瘤學會) / JCO. First-Line Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: Six-Year Survival Follow-Up and Quality of Life From JUPITER-02 Study.. https://doi.org/10.1200/JCO-26-01366\n\n#ASCO #鼻咽癌 #免疫治療 #Toripalimab #EBVDNA #腫瘤學",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "ASCO 臨床三期更新",
+            "headline": "第一線免疫合併化療\n延長復發轉移鼻咽癌\n中位存活期達 64.8 月",
+            "footer": "資料來源：Chen et al. ASCO / Journal of clinical oncology : officia",
+            "subheadline": "JUPITER-02 試驗六年長期追蹤與血漿 EBV DNA 動態解析",
+            "meta_badge": "研究設計：289 人多中心隨機雙盲三期試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "免疫檢查點阻斷與血漿病毒指標\n如何協同引導鼻咽癌精準治療？",
+            "footer": "資料來源：Chen et al. ASCO / Journal of clinical oncology : officia",
+            "points": [
+              "免疫原性協同：含鉑雙藥化療破壞腫瘤並促進抗原釋放，配合 PD-1 阻斷劑解除免疫微環境抑制",
+              "長效免疫記憶：Toripalimab 持續活化腫瘤浸潤淋巴細胞，將短期腫瘤縮小轉化為超過五年的存活獲益",
+              "病毒負荷監測：血漿 EBV DNA 反映全身腫瘤負荷動態，第三療程前早期清除與長期存活顯著相關"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "JUPITER-02 長達六年追蹤\n展現哪些關鍵存活與生活品質數據？",
+            "footer": "資料來源：Chen et al. ASCO / Journal of clinical oncology : officia",
+            "points": [
+              "整體存活倍增：治療組中位 OS 達 64.8 個月，對照組為 33.7 個月，死亡風險顯著下降 38%",
+              "統計顯著獲益：整體存活風險比（HR）為 0.62（95% CI 0.45-0.85，P = 0.0027），療效持久穩定",
+              "功能面向改善：在 QLQ-H&N35 評估中維持整體生活品質，並於吞嚥與社交飲食面向達臨床意義改善"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "確立晚期鼻咽癌一線免疫標準\n並以早期病毒清除實現預後分層",
+            "footer": "資料來源：Chen et al. ASCO / Journal of clinical oncology : officia",
+            "summary": "JUPITER-02 六年追蹤不僅證實 Toripalimab 合併化療能將晚期鼻咽癌中位整體存活期推進至五年以上，更結合血漿 EBV DNA 早期清除動力學與頭頸部功能量表，驗證了長期療效與生活品質的雙重價值。",
+            "cta": "後續觀察：依據第三療程 EBV DNA 清除狀態調整維持治療強度之適應性臨床試驗數據"
+          }
+        ]
+      },
+      "analysis": {
+        "title_zh": "JUPITER-02六年追蹤：Toripalimab併化療一線治療晚期鼻咽癌中位OS達64.8個月",
+        "study_type": "第三期隨機對照試驗（長期存活追蹤與生活品質分析）",
+        "bottom_line": "JUPITER-02六年追蹤證實，復發或轉移性鼻咽癌（RM-NPC）第一線使用Toripalimab合併Gemcitabine-Cisplatin，中位整體存活期（OS）達64.8個月，較安慰劑組33.7個月降低38%死亡風險（HR 0.62），同時維持生活品質並改善吞嚥與社交飲食功能，確立長期存活標竿。",
+        "trial_design": {
+          "phase_design": "第三期、隨機分派、安慰劑對照臨床試驗之六年長期追蹤（資料截止日2025年6月24日，最後一位入組後68個月）",
+          "population": "復發或轉移性鼻咽癌（RM-NPC）第一線治療患者，共隨機分派289人",
+          "intervention": "Toripalimab合併Gemcitabine-Cisplatin化學治療（n = 146）",
+          "comparator": "安慰劑合併Gemcitabine-Cisplatin化學治療（n = 143）",
+          "primary_endpoint": "本次報告重點為6年整體存活期（OS）追蹤、血漿EBV DNA動態與存活關聯及生活品質（QoL）；原始主要終點摘要未揭露",
+          "key_criteria": [
+            "納入第一線復發或轉移性鼻咽癌（RM-NPC）患者，詳細體能狀態、器官功能與PD-L1表現量等納排條件摘要未揭露",
+            "評估指標包含血漿EBV DNA動態（特別關注第3療程前之早期清除）及EORTC QLQ-H&N35頭頸癌生活品質量表"
+          ]
+        },
+        "efficacy_safety": {
+          "key_results": [
+            {
+              "endpoint": "中位整體存活期（Median OS）",
+              "result": "Toripalimab組 64.8個月（95% CI, 38.8至無法估計） vs 安慰劑組 33.7個月（95% CI, 26.7–44.2）"
+            },
+            {
+              "endpoint": "整體存活風險比（OS HR）",
+              "result": "HR 0.62（95% CI, 0.45–0.85；nominal P = .0027）"
+            },
+            {
+              "endpoint": "無惡化存活期（PFS）與客觀緩解率（ORR）",
+              "result": "摘要未揭露本次六年追蹤之具體數值（僅提及先前分析已顯著改善PFS）"
+            },
+            {
+              "endpoint": "血漿EBV DNA動態關聯",
+              "result": "第3療程前達成早期EBV DNA清除者，在兩組皆與較長存活期相關（具體數值摘要未揭露）"
+            },
+            {
+              "endpoint": "生活品質（QLQ-H&N35）",
+              "result": "整體QoL維持穩定，且在吞嚥、社交飲食與社交接觸面向呈現具臨床意義的改善（具體分數摘要未揭露）"
+            }
+          ],
+          "safety": [
+            "本次六年追蹤摘要未揭露長期不良事件（AE）、≥3級毒性發生率或免疫相關不良事件（irAE）之具體數據。",
+            "由QLQ-H&N35量表結果間接顯示，長期Toripalimab治療未減損整體生活品質，且頭頸部相關功能面向獲得改善。"
+          ],
+          "interpretation": [
+            "中位OS突破5年（64.8個月 vs 33.7個月），且信賴區間上限尚未達到，顯示PD-1抑制劑合併含鉑雙藥化療能誘導持久的抗腫瘤免疫記憶（長尾效應）。",
+            "統計檢定標示為名義P值（nominal P = .0027），符合先前主要OS分析已達統計顯著後之長期延伸追蹤方法學規範，臨床獲益幅度穩健。",
+            "第3療程前早期血漿EBV DNA清除與兩組長期存活正相關，驗證動態病毒負荷量可作為治療早期反應與預後風險分層的實用生物標記。"
+          ]
+        },
+        "soc_comparison": [
+          "現行NCCN與ESMO指引均已將抗PD-1單株抗體合併Gemcitabine-Cisplatin（GP方案）列為RM-NPC第一線標準治療（Category 1），JUPITER-02為其中最早獲美國FDA核准的關鍵試驗。",
+          "同領域第三期試驗包含CAPTAIN-1st（Camrelizumab）與RATIONALE-309（Tislelizumab），JUPITER-02率先提供長達6年的中位OS數據，為一線免疫合併化療建立最長期的存活基準。",
+          "過往單用GP化療（如張力教授2016年Lancet試驗）中位OS約29個月，本試驗對照組達33.7個月（可能受惠後線治療），而試驗組更倍增至64.8個月，確立一線及早介入免疫治療的必要性。"
+        ],
+        "taiwan_implications": [
+          "台灣為EBV相關非角質化鼻咽癌流行地區，臨床常規已廣泛應用定量血漿EBV DNA檢測；本研究支持於第3療程前監測EBV DNA清除狀態，協助臨床評估早期療效與預後溝通。",
+          "藥證與健保方面，台灣TFDA已核准部分PD-1抑制劑用於鼻咽癌適應症，惟Toripalimab與同類藥物在台取證品項及健保第一線給付規範（如PD-L1門檻、事前審查與給付療程上限）變動頻繁，臨床開立前應查證最新健保署給付規定。",
+          "頭頸部與鼻咽癌患者常因既往放射治療後遺症或局部復發面臨吞嚥困難，本試驗顯示免疫合併化療在控制腫瘤同時能改善吞嚥與社交飲食QoL，對台灣重視功能保留的照護模式具高度參考價值。"
+        ],
+        "ongoing_trials": [
+          "針對第3療程未達成血漿EBV DNA早期清除的高風險族群，未來研究方向聚焦於強化治療策略（如雙免疫檢查點阻斷CTLA-4/PD-1或LAG-3/PD-1，或轉換維持治療方案）。",
+          "抗體藥物複合體（ADC，如靶向EGFR/HER3或TROP2之藥物）正積極於晚期鼻咽癌展開臨床試驗，探索一線免疫化療失敗後或前推至一線合併治療的潛力。",
+          "免疫檢查點抑制劑前推至局部晚期鼻咽癌（LA-NPC）誘導/同步放化療後輔助治療的第三期試驗（如CONTINUUM、DIPPER等）亦持續累積長期存活實證，未來將影響一線復發族群的治療選擇。"
+        ],
+        "limitations_note": "本深度分析僅依據PubMed原始摘要與學會公布之重點資訊撰寫，未取得完整全文（如交叉治療比例、次族群森林圖、PD-L1分層數據及長期安全性明細），解讀時應留意資訊限制。"
+      }
+    },
+    {
+      "date": "2026-12-22",
+      "post_id": "post-2",
+      "doi": "10.1200/JCO-26-02795",
+      "pubmed": {
+        "pmid": "43222645",
+        "title": "Continuation of osimertinib with platinum-pemetrexed after extracranial progression in",
+        "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+        "publication_types": [
+          "Journal Article"
+        ]
+      },
+      "post": {
+        "id": "post-2",
+        "category": "標靶跨線治療",
+        "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+        "source_url": "https://doi.org/10.1200/JCO-26-02795",
+        "original_title": "Continuation of osimertinib with platinum-pemetrexed after extracranial progression in",
+        "theme_color": "#1D4ED8",
+        "accent_color": "#3B82F6",
+        "caption": "【ASCO 肺癌研究突破：顱外惡化後持續使用 Osimertinib 合併化療可大幅降低腦轉移惡化風險達 75%】\n\n發表於美國臨床腫瘤學會（ASCO）旗艦期刊《Journal of Clinical Oncology》（JCO）的隨機對照試驗，探討表皮生長因子受體（EGFR）突變之非鱗狀非小細胞肺癌（NSCLC）患者，在接受 Osimertinib 控制中樞神經系統（CNS）轉移達 32 週以上但發生顱外惡化（Extracranial Progression）後的最佳跨線治療策略。研究於 2020 至 2025 年間納入 90 名患者，按 1:1 隨機分派接受含鉑 Pemetrexed 化學治療合併持續 Osimertinib（45 人）或單獨使用化學治療（45 人）。結果顯示持續 Osimertinib 組顯著延長無惡化存活期（PFS）並有效防護中樞神經系統。\n\n■ 研究核心發現：\n1. 血腦障壁防護：第三代 EGFR-TKI Osimertinib 具備優異的血腦障壁穿透率，停藥改用單純化療易導致原本受控的顱內微轉移病灶失去抑制而快速反彈。\n2. 無惡化期延長：合併持續 Osimertinib 組的中位 PFS 達 6.2 個月，顯著優於單獨化療組的 3.8 個月（校正後 HR 0.49，單尾 P = 0.0007）。\n3. 顱內惡化銳減：未伴隨顱外惡化的單獨 CNS 惡化事件在合併組僅發生 6 例（單獨化療組為 19 例），12 個月累積發生率由 40.0% 大幅降至 11.1%（Fine-Gray HR 0.25）。\n\n■ 臨床轉譯與研究展望：\n期中整體存活期（OS）分析（61 例死亡事件）在兩組分別為 17.6 與 17.4 個月（HR 0.83）。此研究證實針對腦轉移穩定但顱外出現抗藥性的 EGFR 突變肺癌，跨線保留 Osimertinib 結合化療可有效維持顱內疾病控制。\n\n■ 資料來源 (References)：\n1. Okuma Y, Nomura S, Murakami S, Watanabe H, Takemoto S, Takeyasu Y, et al. Continuation of osimertinib with platinum-pemetrexed after extracranial progression in Journal of clinical oncology : official journal of the American Society of Clinical Oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1200/JCO-26-02795\n2. ASCO (美國臨床腫瘤學會) / JCO. Continuation of osimertinib with platinum-pemetrexed after extracranial progression in. https://doi.org/10.1200/JCO-26-02795\n\n#ASCO #非小細胞肺癌 #EGFR突變 #Osimertinib #腦轉移 #標靶治療",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "ASCO 隨機試驗解析",
+            "headline": "顱外惡化後跨線保留標靶\n合併化療降低肺癌腦轉移\n惡化累積風險達 75%",
+            "footer": "資料來源：Okuma et al. ASCO / Journal of clinical oncology : offici",
+            "subheadline": "Osimertinib 合併含鉑化療對抗 EGFR 突變肺癌異質性抗藥研究",
+            "meta_badge": "研究焦點：非小細胞肺癌 (NSCLC) 腦轉移控制"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "為何顱外病灶產生抗藥惡化時\n仍需跨線維持第三代 EGFR 標靶？",
+            "footer": "資料來源：Okuma et al. ASCO / Journal of clinical oncology : offici",
+            "points": [
+              "空間異質演化：顱外抗藥克隆增生時，中樞神經系統內的轉移病灶往往仍對 Osimertinib 保持敏感",
+              "血腦障壁穿透：傳統含鉑與 Pemetrexed 化療入腦濃度受限，單獨化療難以壓制顱內潛伏癌細胞",
+              "雙線互補壓制：以全身性化療清除顱外抗藥株，同時藉 Osimertinib 持續封鎖顱內 EGFR 訊號"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "90 人隨機對照臨床試驗\n揭示哪些無惡化存活與顱內控制差異？",
+            "footer": "資料來源：Okuma et al. ASCO / Journal of clinical oncology : offici",
+            "points": [
+              "無惡化期提升：持續標靶合併化療組中位 PFS 為 6.2 個月，優於單獨化療組的 3.8 個月（HR 0.49）",
+              "腦部復發大減：12 個月單獨 CNS 惡化累積發生率僅 11.1%，遠低於停用標靶組的 40.0%",
+              "競爭風險分析：Fine-Gray 風險比達 0.25，期中分析中位 OS 分別為 17.6 與 17.4 個月"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "破解腫瘤空間異質性抗藥困境\n建立腦轉移穩定患者跨線保留原則",
+            "footer": "資料來源：Okuma et al. ASCO / Journal of clinical oncology : offici",
+            "summary": "面對 EGFR 突變肺癌顱內與顱外病灶對標靶藥物的反應差異，本研究以嚴謹的隨機對照數據證明，在顱外惡化轉換化療時持續保留 Osimertinib，能大幅避免停藥引發的中樞神經系統反彈性惡化。",
+            "cta": "後續觀察：最終成熟整體存活期（OS）數據及顱外抗藥分子圖譜之次族群效益分析"
+          }
+        ]
+      },
+      "analysis": {
+        "title_zh": "顱外惡化後跨線保留 Osimertinib 合併化療顯著降低肺癌腦轉移惡化風險",
+        "study_type": "隨機對照試驗（期別摘要未揭露）",
+        "bottom_line": "針對 EGFR 突變非鱗狀非小細胞肺癌（NSCLC）且中樞神經系統（CNS）轉移受控但發生顱外惡化者，持續使用 Osimertinib 合併含鉑 Pemetrexed 化療較單用化療顯著延長無惡化存活期（PFS 6.2 vs 3.8 個月）並降低 75% 單獨 CNS 惡化風險，惟 ≥3 級血液毒性明顯增加。",
+        "trial_design": {
+          "phase_design": "1:1 隨機分派對照臨床試驗（2020–2025 年收案，共 90 人，每組 45 人；試驗期別與盲性設計摘要未揭露）",
+          "population": "帶有表皮生長因子受體（EGFR）突變之非鱗狀非小細胞肺癌（NSCLC），具受控 CNS 轉移且於 Osimertinib 治療下發生顱外惡化之患者（共 90 人）",
+          "intervention": "含鉑藥物加 Pemetrexed 化學治療，合併跨線持續使用 Osimertinib（n = 45；具體劑量與療程摘要未揭露）",
+          "comparator": "單獨使用含鉑藥物加 Pemetrexed 化學治療，停用 Osimertinib（n = 45）",
+          "primary_endpoint": "無惡化存活期（Progression-free survival, PFS）",
+          "key_criteria": [
+            "確診為 EGFR 突變之非鱗狀非小細胞肺癌（NSCLC），具體突變亞型與前線治療線別摘要未揭露。",
+            "合併中樞神經系統（CNS）轉移，且於 Osimertinib 治療期間維持顱內疾病控制達 32 週以上。",
+            "於 Osimertinib 治療中發生顱外疾病惡化（Extracranial progression），而顱內病灶仍處於受控狀態。"
+          ]
+        },
+        "efficacy_safety": {
+          "key_results": [
+            {
+              "endpoint": "中位無惡化存活期（Median PFS）",
+              "result": "持續 Osimertinib 合併組 6.2 個月 vs 單獨化療組 3.8 個月（校正後 HR 0.49；95% CI, 0.31–0.76；單尾 P = 0.0007）"
+            },
+            {
+              "endpoint": "12 個月單獨 CNS 惡化累積發生率（無先前顱外惡化）",
+              "result": "合併組 11.1%（6 例）vs 單獨化療組 40.0%（19 例）（Fine-Gray HR 0.25；95% CI, 0.10–0.59；P = 0.0006）"
+            },
+            {
+              "endpoint": "期中分析中位整體存活期（Median OS，61 例死亡事件）",
+              "result": "合併組 17.6 個月 vs 單獨化療組 17.4 個月（校正後 HR 0.83；95% CI, 0.50–1.39；p 值摘要未揭露）"
+            },
+            {
+              "endpoint": "客觀緩解率（ORR）",
+              "result": "摘要未揭露"
+            }
+          ],
+          "safety": [
+            "第 3 級以上（Grade ≥3）不良事件發生率於持續 Osimertinib 合併組高達 80.0%，明顯高於單獨化療組的 53.3%。",
+            "合併組與單獨化療組常見之 ≥3 級血液毒性包括嗜中性白血球減少（51.1% vs 33.3%）以及貧血（44.4% vs 15.6%）。",
+            "治療相關停藥率、劑量調降比例、發熱性嗜中性白血球低下（FN）與治療相關死亡事件等細節於摘要未揭露。"
+          ],
+          "interpretation": [
+            "證實腫瘤空間異質性之臨床意義：顱外產生抗藥克隆時，受限於血腦障壁，顱內微病灶多仍仰賴 Osimertinib 壓制，停藥易致顱內快速反彈（CNS flare）。",
+            "期中 OS 在兩組中位數相近（17.6 vs 17.4 個月，HR 0.83 未達顯著），可能受樣本數（n=90）及單獨化療組後續是否跨線重啟標靶或接受局部放療影響（摘要未揭露後續治療）。",
+            "合併策略使 ≥3 級貧血與嗜中性球低下大幅增加，臨床權衡顱內保護效益時，必須嚴密監測骨髓抑制風險並評估患者體能狀態。"
+          ]
+        },
+        "soc_comparison": [
+          "早年第一代標靶 IMPRESS 試驗顯示 Gefitinib 惡化後續用合併化療無 PFS 獲益；本試驗聚焦高入腦穿透力之 Osimertinib 且鎖定「腦轉移穩定但顱外惡化」族群，精準證實跨線續用價值。",
+          "現行 NCCN 與 ESMO 指引針對 Osimertinib 全身性惡化後標準建議轉為含鉑雙藥化療，或考慮 MARIPOSA-2 模式（Amivantamab 合併化療）；本試驗為腦轉移受控亞群提供保留 Osimertinib 之實證選項。",
+          "相較於 MARIPOSA-2 方案（Amivantamab 加 Carboplatin-Pemetrexed）亦具顱內控制潛力但伴隨輸注反應與皮膚毒性，續用 Osimertinib 合併化療口服便利性高，惟同樣需面對高比例血液毒性。"
+        ],
+        "taiwan_implications": [
+          "台灣肺腺癌患者 EGFR 突變盛行率逾 50%，且病程中併發腦轉移比例高，此類「顱內穩定、顱外惡化」的空間異質性抗藥情境為台灣胸腔腫瘤門診常見難題。",
+          "現行台灣健保署（NHI）給付 Osimertinib 於一線或 T790M 二線治療時，原則上以「疾病惡化」作為停藥與停止給付依據，疾病惡化後跨線合併化療通常不符健保續用規範，需再確認最新事前審查條文。",
+          "若臨床評估患者有高度顱內反彈風險而擬採行 Osimertinib 跨線合併含鉑 Pemetrexed 化療，實務上多須面臨標靶藥物自費議題，且應留意亞裔族群合併治療高達八成的 ≥3 級骨髓抑制毒性。"
+        ],
+        "ongoing_trials": [
+          "COMPEL 試驗（NCT04765059）為全球性第三期雙盲隨機對照試驗，同樣評估一線 Osimertinib 非 CNS 惡化後持續 Osimertinib 合併含鉑 Pemetrexed 之療效，有助於大型群體進一步驗證本研究結論。",
+          "針對 Osimertinib 抗藥後之精準再切片或液態切片（ctDNA）導引策略（如 SAVANNAH、ORCHARD 平台試驗），探討依 MET 擴增等抗藥機制合併雙標靶，與本研究之傳統化療合併策略形成互補。",
+          "抗體藥物複合體（ADC，如 TROP2 或 HER3 導向藥物）於 Osimertinib 失敗後的臨床試驗持續推進中，未來跨線保留 Osimertinib 與新型 ADC 或雙特異性抗體之顱內保護力比較值得關注。"
+        ],
+        "limitations_note": "本深度分析僅依據 PubMed 公開摘要與隨附研究重點資訊撰寫，未取得完整全文（如基線腦部放療史、抗藥基因圖譜、後續跨線治療比例及詳細不良事件表），臨床解讀仍待完整論文數據確認。"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "post_id": "post-1",
+      "doi": "10.1016/j.jtho.2026.106332",
+      "pubmed": {
+        "pmid": "43223349",
+        "title": "Brief Report: Overall Survival of First-Line Amivantamab Plus Lazertinib in Atypical EGFR-Mutated Advanced NSCLC-Updated Results From the Phase I/Ib CHRYSALIS-2 Trial.",
+        "journal": "Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer",
+        "publication_types": [
+          "Journal Article"
+        ]
+      },
+      "post": {
+        "id": "post-1",
+        "category": "雙特異性標靶",
+        "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+        "source_url": "https://doi.org/10.1016/j.jtho.2026.106332",
+        "original_title": "Brief Report: Overall Survival of First-Line Amivantamab Plus Lazertinib in Atypical EGFR-Mutated Advanced NSCLC-Updated Results From the Phase I/Ib CHRYSALIS-2 Trial.",
+        "theme_color": "#0F766E",
+        "accent_color": "#14B8A6",
+        "caption": "【WCLC / JTO 研究更新：Amivantamab 合併 Lazertinib 一線治療非典型 EGFR 突變晚期非小細胞肺癌，中位整體存活期達 41.0 個月】\n\n根據世界肺癌大會（WCLC / IASLC）官方旗艦期刊《Journal of Thoracic Oncology》（JTO）發表之第 I/Ib 期 CHRYSALIS-2 試驗（Cohort C，NCT04077463）最新長期追蹤結果，針對帶有非典型表皮生長因子受體（EGFR）突變之晚期非小細胞肺癌（NSCLC）患者，第一線採用 EGFR-MET 雙特異性抗體 Amivantamab 合併第三代酪胺酸激酶抑制劑（TKI）Lazertinib，展現出深具臨床突破性的長期存活效益。相較於常見的 Exon 19 缺失或 L858R 突變，非典型 EGFR 突變過往對傳統標靶治療反應較差；此項更新在長達 31.3 個月的中位追蹤期下，證實中位整體存活期（OS）突破 41.0 個月，且三年存活率高達 55%。\n\n■ 研究核心發現：\n1. 受試族群精準界定：全球共納入 49 位未接受過全身性治療之非典型 EGFR 突變晚期 NSCLC 患者（涵蓋 G719X、S768I、L861Q、E709X、L833V 及 R776X 等罕見位點，並排除 Exon 20 插入突變與常見共同突變）。\n2. 雙重阻斷協同機制：Amivantamab 自細胞外雙重標靶 EGFR 與 MET 受體並誘導免疫效應細胞毒殺，結合具高腦部穿透力之第三代 TKI Lazertinib 抑制胞內激酶活性，克服罕見構型突變之抗性。\n3. 長期存活數據驗證：繼先前中位追蹤 17.3 個月展現 57% 客觀緩解率（ORR）與 19.5 個月中位無惡化存活期（PFS）後，本次更新證實中位 OS 達 41.0 個月（95% CI, 27.7–NE），且截至數據截止日仍有 20% 患者持續接受治療。\n\n■ 臨床轉譯與研究展望：\n此項長期追蹤結果確立了胞外雙特異性抗體聯合胞內三代 TKI 在罕見 EGFR 突變亞群中的持久疾病控制力，為過往缺乏高反應率一線標準療法的非典型突變患者提供關鍵實證基礎。\n\n■ 資料來源 (References)：\n1. Cho BC, Tomasini P, Wang Y, Spira AI, Cui J, Felip E, et al. Brief Report: Overall Survival of First-Line Amivantamab Plus Lazertinib in Atypical EGFR-Mutated Advanced NSCLC-Updated Results From the Phase I/Ib CHRYSALIS-2 Trial. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.1016/j.jtho.2026.106332\n2. WCLC (世界肺癌大會 / IASLC) / JTO. Brief Report: Overall Survival of First-Line Amivantamab Plus Lazertinib in Atypical EGFR-Mutated Advanced NSCLC-Updated Results From the Phase I/Ib CHRYSALIS-2 Trial.. https://doi.org/10.1016/j.jtho.2026.106332\n\n#WCLC #非小細胞肺癌 #NSCLC #非典型EGFR突變 #Amivantamab #Lazertinib #雙特異性抗體 #精準腫瘤學",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "WCLC 肺癌臨床更新",
+            "headline": "雙特異性抗體聯合標靶\n一線治療非典型 EGFR 肺癌\n中位整體存活達 41 個月",
+            "footer": "資料來源：Cho et al. WCLC / Journal of thoracic oncology : official",
+            "subheadline": "CHRYSALIS-2 試驗 Cohort C 長期追蹤整體存活期數據解析",
+            "meta_badge": "研究設計：第 I/Ib 期全球多中心臨床試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "罕見構型突變為何難治？\n胞內外雙重阻斷如何突破瓶頸？",
+            "footer": "資料來源：Cho et al. WCLC / Journal of thoracic oncology : official",
+            "points": [
+              "構型異質挑戰：G719X、S768I 與 L861Q 等非典型突變改變激酶口袋結構，降低傳統標靶親和力",
+              "胞外抗體標靶：Amivantamab 同時結合胞外 EGFR 與 MET 結構域，阻斷配體結合並促進受體降解",
+              "胞內激酶抑制：合併第三代 TKI Lazertinib 雙向封鎖下游訊號傳遞，有效延緩旁路抗藥性產生"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "中位追蹤逾三十一個月\n長期存活與反應持久度表現如何？",
+            "footer": "資料來源：Cho et al. WCLC / Journal of thoracic oncology : official",
+            "points": [
+              "前期緩解基礎：於初期 17.3 個月中位追蹤時，客觀緩解率達 57%，中位無惡化存活期為 19.5 個月",
+              "整體存活突破：中位追蹤延長至 31.3 個月時，49 名患者之中位整體存活期達 41.0 個月",
+              "三年存活表現：高達 55% 受試者於三年時仍存活，且有 20% 患者在數據截止時仍持續接受治療"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "改寫罕見 EGFR 突變版圖\n確立胞內外協同阻斷新標竿",
+            "footer": "資料來源：Cho et al. WCLC / Journal of thoracic oncology : official",
+            "summary": "過去非典型 EGFR 突變晚期非小細胞肺癌的治療成效顯著落後於常見突變。CHRYSALIS-2 Cohort C 長期數據證實，一線 Amivantamab 合併 Lazertinib 不僅能帶來近二十個月的無惡化存活，更能轉化為超過四十個月的中位整體存活期。",
+            "cta": "後續觀察：各別罕見突變亞型（如 G719X 與 L861Q）之次族群反應差異與抗藥性基因圖譜"
+          }
+        ]
+      },
+      "analysis": {
+        "title_zh": "一線 Amivantamab 併 Lazertinib 治非典型 EGFR 肺癌：中位存活達 41 個月",
+        "study_type": "第一/Ib期多中心單臂臨床試驗世代分析（CHRYSALIS-2 Cohort C 長期追蹤）",
+        "bottom_line": "針對過往缺乏高療效一線標靶的非典型 EGFR 突變晚期非小細胞肺癌（NSCLC），CHRYSALIS-2 Cohort C（n=49）於中位追蹤 31.3 個月後，證實一線靜脈注射 Amivantamab 合併口服 Lazertinib 可達中位整體存活期（OS）41.0 個月、三年存活率 55%，為目前全球試驗中該族群最長的存活紀錄，但仍屬單臂早期試驗，需隨機對照研究進一步確證。",
+        "trial_design": {
+          "phase_design": "全球多中心第 I/Ib 期臨床試驗（NCT04077463）之 Cohort C 單臂世代更新分析，數據截止日為 2025 年 10 月 31 日，中位追蹤期 31.3 個月。",
+          "population": "共納入 49 位未接受過晚期全身性治療之非典型 EGFR 突變晚期 NSCLC 患者。",
+          "intervention": "第一線給予靜脈注射 EGFR-MET 雙特異性抗體 Amivantamab 合併第三代 EGFR 酪胺酸激酶抑制劑（TKI）Lazertinib（具體劑量排程摘要未揭露）。",
+          "comparator": "無對照組（單臂設計）。",
+          "primary_endpoint": "摘要未揭露主要終點定義（本次報告重點之整體存活期 OS 為次要終點；前期曾報告客觀緩解率 ORR 與無惡化存活期 PFS）。",
+          "key_criteria": [
+            "納入帶有非典型 EGFR 突變（如 G719X、S768I、L861Q、E709X、L833V、R776X 及複合非典型突變）之晚期 NSCLC 初治患者。",
+            "明確排除 EGFR Exon 20 插入突變（Exon 20ins）患者。",
+            "明確排除合併常見經典型 EGFR 突變（Exon 19 缺失或 L858R 共同突變）之患者。"
+          ]
+        },
+        "efficacy_safety": {
+          "key_results": [
+            {
+              "endpoint": "中位整體存活期（Median OS，中位追蹤 31.3 個月）",
+              "result": "41.0 個月（95% CI, 27.7–不可估計 [NE]）"
+            },
+            {
+              "endpoint": "3 年整體存活率（3-year OS rate）",
+              "result": "55%"
+            },
+            {
+              "endpoint": "持續接受治療比例（截至 2025/10/31）",
+              "result": "20%（49 人中仍有 20% 持續用藥）"
+            },
+            {
+              "endpoint": "客觀緩解率（ORR，前期中位追蹤 17.3 個月數據）",
+              "result": "57%（95% CI 摘要未揭露）"
+            },
+            {
+              "endpoint": "中位無惡化存活期（Median PFS，前期中位追蹤 17.3 個月數據）",
+              "result": "19.5 個月（95% CI 摘要未揭露）"
+            }
+          ],
+          "safety": [
+            "整體安全性與過往報告一致，長期追蹤未觀察到新的安全性警訊；惟第 3 級以上不良事件（≥Grade 3 AE）與停藥率具體數值摘要未揭露。",
+            "主要臨床相關不良事件涵蓋三大機轉類別：EGFR 抑制相關毒性（如皮疹、甲溝炎等）、MET 抑制相關毒性（如低白蛋白血症、周邊水腫）及輸注相關反應。",
+            "臨床實務應用此雙藥組合時，需留意靜脈血栓栓塞（VTE）預防性抗凝血策略與皮膚毒性支持性照護（註：本摘要未揭露 VTE 發生率，係依該組合既有藥理特性提醒）。"
+          ],
+          "interpretation": [
+            "胞外 EGFR/MET 雙重阻斷併受體降解（Amivantamab）聯合胞內激酶抑制（Lazertinib），能克服 G719X、S768I 等 P-loop 或 αC-helix 構型改變對傳統 TKI 親和力不足的限制。",
+            "各人口學特徵、疾病特徵與不同非典型/複合突變亞群均觀察到持久反應，且 19.5 個月的中位 PFS 成功轉化為 41.0 個月的中位 OS。",
+            "受限於單臂第 I/Ib 期設計且樣本數僅 49 人（信賴區間上限尚未達到），缺乏與現行標準單藥 TKI（如 Afatinib 或 Osimertinib）的直接頭對頭隨機比較。"
+          ]
+        },
+        "soc_comparison": [
+          "現行 NCCN 與 ESMO 指引針對主要非典型突變（G719X、S768I、L861Q），第一線優先建議二代 TKI Afatinib 或三代 TKI Osimertinib；過去大型世代與試驗顯示單藥 TKI 中位 PFS 約 8～13 個月、中位 OS 多落於 19～26 個月。",
+          "CHRYSALIS-2 Cohort C 展現的中位 PFS 19.5 個月與 OS 41.0 個月，在跨試驗間接比較下顯著優於歷史單藥 TKI 表現，但跨試驗比較受收案偏差（如腦轉移比例、體能狀態）影響，解讀仍須審慎。",
+          "此結果將 Amivantamab 併 Lazertinib 的實證版圖從常見突變（MARIPOSA 試驗）延伸至罕見非典型突變，惟雙藥伴隨較高毒性與醫療耗用，臨床定位需權衡療效增益與耐受性。"
+        ],
+        "taiwan_implications": [
+          "台灣肺腺癌患者 EGFR 突變盛行率高達約 50%～55%，其中非典型突變約佔所有 EGFR 突變的 10%，臨床個案數可觀；次世代定序（NGS）普及有助於檢出 E709X、L833V 等傳統 PCR 易漏檢之罕見或複合位點。",
+          "台灣現行針對 G719X、L861Q、S768I 等非典型突變，健保一線主要給付二代 TKI（如 Afatinib）等單藥標靶；實際給付條款細節（含限定突變位點與事前審查規範）仍應以健保署最新公告為準。",
+          "截至撰稿時，Amivantamab 併 Lazertinib 於「非典型 EGFR 突變一線治療」在台灣 TFDA 適應症核准與健保給付狀態資訊有限，需再確認；若屬適應症外使用或自費醫療，須充分告知實證等級與經濟負擔。"
+        ],
+        "ongoing_trials": [
+          "隨機對照驗證需求：目前單臂 Cohort C 數據雖亮眼，未來仍需觀察是否有針對罕見 EGFR 突變設計的前瞻性隨機試驗（比較 Amivantamab-Lazertinib 與 Afatinib 或 Osimertinib），以確立一線標準地位。",
+          "給藥途徑與支持照護優化：皮下注射劑型（Subcutaneous Amivantamab，如 PALOMA 系列試驗方向）與標準化預防性皮膚照護（如 COCOON 試驗策略）、預防性抗凝血治療，將是提升雙藥長期順從性的關鍵。",
+          "其他競爭性新藥發展：針對 PACC（P-loop and αC-helix compressing）等非典型 EGFR 突變，新型高選擇性口服 EGFR TKI（如 Firmonertinib 及其他專一性 PACC 抑制劑）亦有多項臨床試驗進行中，未來將與抗體聯合療法競爭一線定位。"
+        ],
+        "limitations_note": "本深度分析之試驗數據僅依據 PubMed 原始摘要與會議簡報摘要（Brief Report），各突變亞型個別存活數據、基線腦轉移比例、後續治療線別分布及詳細 ≥3 級不良事件發生率均未揭露，臨床判讀應待完整全文與補充附錄確認。"
+      }
+    },
+    {
+      "date": "2026-12-24",
+      "post_id": "post-3",
+      "doi": "10.1136/jitc-2026-016240",
+      "pubmed": {
+        "pmid": "43228453",
+        "title": "Tumor regression depth may not predict durability of tumor control with antibody-drug conjugates plus PD-1 blockade across solid tumors.",
+        "journal": "Journal for immunotherapy of cancer",
+        "publication_types": [
+          "Journal Article"
+        ]
+      },
+      "post": {
+        "id": "post-3",
+        "category": "抗藥性演化",
+        "source_name": "SITC (癌症免疫治療學會) / JITC",
+        "source_url": "https://doi.org/10.1136/jitc-2026-016240",
+        "original_title": "Tumor regression depth may not predict durability of tumor control with antibody-drug conjugates plus PD-1 blockade across solid tumors.",
+        "theme_color": "#6D28D9",
+        "accent_color": "#8B5CF6",
+        "caption": "【SITC 免疫抗藥研究：ADC 合併 PD-1 阻斷治療之腫瘤退縮深度無法預測長期控制持久性】\n\n發表於癌症免疫治療學會（SITC）官方旗艦期刊《Journal for ImmunoTherapy of Cancer》（JITC）的跨癌種統合研究，深入剖析抗體藥物複合體（ADC）合併 PD-1 免疫檢查點抑制劑（IO）治療實體腫瘤時的後天抗藥性（Acquired Resistance, AR）發生率與預測因子。研究團隊自 14 項臨床試驗之存活曲線重建 1,017 名患者（涵蓋 5 種實體腫瘤與 HER2、NECTIN4、TROP2、Mesothelin、Tissue Factor 等 5 種標靶）的擬個別病患數據。結果顯示，在獲得至少 3 個月臨床獲益的患者中，18 個月後天抗藥發生率介於 38.6% 至 62.9%，且腫瘤影像學退縮深度與後天抗藥風險並無顯著關聯。\n\n■ 研究核心發現：\n1. 打破傳統免疫預後規律：單純免疫治療中，完全緩解（CR）或深度腫瘤退縮通常預示極低的後續惡化風險，但加入 ADC 後此預後關聯不再成立。\n2. 雙重作用機制解離：初期影像學腫瘤縮小可能主要由 ADC 的細胞毒性載荷（Payload）驅動，未必代表宿主已建立持久的抗腫瘤 T 細胞免疫記憶。\n3. 跨標靶普遍性現象：經 6 個月地標敏感度分析與僅限緩解者分析驗證，後天抗藥率與 ADC 所針對的特定表面抗原標靶無顯著相關。\n\n■ 臨床轉譯與研究展望：\n本研究揭示 ADC 合併免疫治療雖能提升初期腫瘤退縮率，卻面臨顯著的後天抗藥瓶頸，提示未來臨床試驗需開發能區分「細胞毒殺效應」與「持久免疫記憶」的生物標記。\n\n■ 資料來源 (References)：\n1. Garitaonaindía Y, Weiss A, Dionisio E, Amaral T, Garralda E, Donia M. Tumor regression depth may not predict durability of tumor control with antibody-drug conjugates plus PD-1 blockade across solid tumors. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-016240\n2. SITC (癌症免疫治療學會) / JITC. Tumor regression depth may not predict durability of tumor control with antibody-drug conjugates plus PD-1 blockade across solid tumors.. https://doi.org/10.1136/jitc-2026-016240\n\n#SITC #JITC #抗體藥物複合體 #ADC #免疫治療 #抗藥性演化 #實體腫瘤",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "SITC 抗藥性研究",
+            "headline": "ADC 合併 PD-1 免疫治療\n腫瘤退縮深度無法預測\n長期疾病控制持久性",
+            "footer": "資料來源：Garitaonaindía et al. SITC / Journal for immunotherapy of",
+            "subheadline": "跨五種實體腫瘤與十四項臨床試驗之後天抗藥性統合數據解析",
+            "meta_badge": "研究規模：1017 例跨癌種病患數據"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分析架構",
+            "headline": "為何初期深度腫瘤退縮\n不等於持久的抗腫瘤免疫？",
+            "footer": "資料來源：Garitaonaindía et al. SITC / Journal for immunotherapy of",
+            "points": [
+              "載荷毒殺效應：初期顯著的腫瘤體積縮小可能源於 ADC 細胞毒性藥物載荷，而非免疫記憶完全建立",
+              "擬個別數據重建：自 14 項 ADC 合併免疫試驗之存活曲線重建數據，涵蓋 HER2 與 TROP2 等五大標靶",
+              "雙重地標驗證：設定 3 個月臨床獲益門檻與 6 個月地標敏感度分析，嚴謹量化 18 個月後天抗藥率"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "研究數據",
+            "headline": "跨五種實體腫瘤世代\n後天抗藥性發生率與關聯",
+            "footer": "資料來源：Garitaonaindía et al. SITC / Journal for immunotherapy of",
+            "points": [
+              "高後天抗藥率：於獲得初期臨床獲益超過 3 個月之患者中，18 個月後天抗藥比例達 38.6% 至 62.9%",
+              "退縮深度脫鉤：與傳統單純免疫檢查點阻斷不同，影像學緩解深度無法預測後續抗藥與疾病惡化風險",
+              "跨標靶一致性：後天抗藥發生率於五種不同腫瘤表面抗原標靶間無顯著關聯，顯示為聯合療法共通瓶頸"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "學術意義與展望",
+            "headline": "重新審視影像學緩解指標\n於 ADC 免疫聯合時代之價值",
+            "footer": "資料來源：Garitaonaindía et al. SITC / Journal for immunotherapy of",
+            "summary": "此項逾千例患者數據分析顛覆了「緩解越深、控制越久」的傳統免疫治療認知，指出 ADC 合併 PD-1 阻斷下的腫瘤退縮深度無法保證長期不復發，反映出細胞毒殺與長效免疫重塑間的機制落差。",
+            "cta": "後續觀察：結合循環腫瘤 DNA 清除率與 T 細胞受體譜系追蹤聯合療法真實免疫持久性"
+          }
+        ]
+      },
+      "analysis": {
+        "title_zh": "ADC合併PD-1治療跨癌種分析：腫瘤退縮深度無法預測長期控制",
+        "study_type": "跨臨床試驗擬個別病患數據（pseudo-IPD）重建統合分析",
+        "bottom_line": "本研究重建14項ADC合併PD-1抑制劑試驗共1,017名實體腫瘤患者數據，發現初期獲益者18個月後天抗藥率達38.6%至62.9%，且完全緩解等退縮深度無法預測持久控制，顛覆單用免疫治療的預後規律。",
+        "trial_design": {
+          "phase_design": "自已發表之14項抗體藥物複合體合併免疫治療（ADC-IO）臨床試驗的Kaplan-Meier存活曲線，進行擬個別病患數據（pseudo-IPD）重建與回溯分析。",
+          "population": "涵蓋5種實體腫瘤類型共1,017名接受ADC合併PD-1阻斷治療之患者（個別癌種明細與收案期別摘要未揭露）。",
+          "intervention": "針對5種表面抗原標靶（HER2、NECTIN4、TROP2、Mesothelin及Tissue Factor）之抗體藥物複合體（ADC）合併PD-1阻斷劑。",
+          "comparator": "無單一隨機對照組；於研究內部跨不同ADC標靶種類、腫瘤類型及影像學緩解深度類別（含完全緩解CR）進行關聯性比較。",
+          "primary_endpoint": "於獲得超過3個月臨床獲益之患者中，評估18個月時的後天抗藥性（Acquired Resistance, AR）發生率及其與標靶、緩解深度之關聯。",
+          "key_criteria": [
+            "納入發表Kaplan-Meier存活曲線之ADC合併IO臨床試驗，主要分析鎖定具至少3個月臨床獲益（Clinical Benefit）之患者群體。",
+            "預設兩項敏感度分析以驗證穩健性：改採6個月地標（6-month landmark）分析，以及僅限於影像學客觀緩解者（Responder-only）分析。"
+          ]
+        },
+        "efficacy_safety": {
+          "key_results": [
+            {
+              "endpoint": "18個月後天抗藥性（AR）發生率（≥3個月臨床獲益者）",
+              "result": "38.6% 至 62.9%（依臨床獲益定義而異；95% CI 與 p 值摘要未揭露）"
+            },
+            {
+              "endpoint": "影像學緩解深度（含CR率）與後天抗藥性之關聯",
+              "result": "無顯著關聯，較高的完全緩解（CR）率並未對應較低的後天抗藥率（具體相關係數與 p 值摘要未揭露）"
+            },
+            {
+              "endpoint": "ADC標靶種類與後天抗藥性之關聯",
+              "result": "跨5種標靶均無顯著關聯，且於6個月地標分析與僅限緩解者敏感度分析中結果維持一致"
+            },
+            {
+              "endpoint": "中位無惡化存活期（mPFS）與整體存活期（mOS）",
+              "result": "摘要未揭露"
+            }
+          ],
+          "safety": [
+            "本研究為基於已發表存活曲線重建之後天抗藥性方法學分析，摘要未揭露任何治療相關不良事件（TRAEs）或≥3級毒性發生率。",
+            "臨床實務上，ADC合併PD-1抑制劑仍需密切監測載荷細胞毒性（如周邊神經病變、骨髓抑制、間質性肺病）與免疫相關不良事件（irAEs）之疊加風險。"
+          ],
+          "interpretation": [
+            "單純IO治療達CR通常代表建立長效T細胞免疫記憶；但ADC-IO初期深度退縮可能主要由細胞毒性載荷（Payload）驅動，造成緩解深度與持久性脫鉤。",
+            "高達38.6%至62.9%的18個月後天抗藥率跨越5種不同標靶呈現一致性，顯示此為ADC聯合免疫治療的共通生物學瓶頸，與特定表面抗原標靶無關。",
+            "本研究屬假說生成（Hypothesis-generating）性質，受限於擬個別數據重建方法，無法直接量化直接細胞毒殺與免疫控制的各自貢獻比例。"
+          ]
+        },
+        "soc_comparison": [
+          "指引已將Enfortumab vedotin合併Pembrolizumab列為晚期泌尿上皮癌一線標準（EV-302），本研究提醒即使達高CR率仍須警覺中後期後天抗藥風險。",
+          "多款HER2與TROP2 ADC合併IO正挑戰肺癌與乳癌前線標準；本研究顯示在ADC-IO時代，以ORR或CR率作為早期替代終點可能高估長期無惡化存活獲益。",
+          "有別於單純免疫治療達CR後的長尾效應經驗，臨床評估ADC-IO療效時，不宜直接套用單純IO「達完全緩解即預期長期不復發或考慮停藥」的傳統預後推論。"
+        ],
+        "taiwan_implications": [
+          "台灣TFDA已核准多款HER2、TROP2、NECTIN4 ADC與PD-1抑制劑，惟合併療法健保給付涵蓋有限且規範變動快，臨床開立前須查證最新適應症與事前審查條件。",
+          "在自費使用高價ADC合併免疫治療時，臨床團隊與病患溝通預後應避免將初期影像學完全緩解（CR）過度解讀為長期治癒保證，以妥善規劃後續療程與財務配置。",
+          "台灣肺癌患者具高比例EGFR突變，此類免疫微環境較冷的族群若於後線接受TROP2等ADC合併IO治療，更需留意載荷毒殺效應消退後缺乏持久免疫控制的抗藥瓶頸。"
+        ],
+        "ongoing_trials": [
+          "肺癌TROPION-Lung08與三陰性乳癌ASCENT-04等第三期試驗正評估TROP2 ADC合併Pembrolizumab，其長期緩解持續時間（DOR）數據將驗證本研究結論。",
+          "在HER2陽性胃食道癌等領域，DESTINY-Gastric03等試驗正探索Trastuzumab deruxtecan合併免疫治療之持久性與最佳維持治療策略。",
+          "未來臨床試驗亟需導入循環腫瘤DNA（ctDNA）微量殘存疾病（MRD）監測與免疫微環境分析，於影像學CR患者中區分細胞毒殺效應與持久抗腫瘤免疫記憶。"
+        ],
+        "limitations_note": "本報告之研究數據僅依據PubMed原始摘要與官方社群摘要資訊，未取得全文收錄之14項個別試驗清單、各癌種人數分布及詳細統計檢定數值。"
+      }
+    }
+  ]
+}

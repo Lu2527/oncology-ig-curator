@@ -1024,7 +1024,7 @@
       "date": "2026-12-20",
       "post_id": "post-1",
       "picked_at": "2026-12-23T11:07:17.798Z",
-      "issue": null,
+      "issue": "2026-12-27",
       "post": {
         "id": "post-1",
         "category": "抗體藥物複合體",
@@ -1084,7 +1084,7 @@
       "date": "2026-12-22",
       "post_id": "post-1",
       "picked_at": "2026-12-23T11:21:02.312Z",
-      "issue": null,
+      "issue": "2026-12-27",
       "post": {
         "id": "post-1",
         "category": "免疫化學治療",
@@ -1144,7 +1144,7 @@
       "date": "2026-12-22",
       "post_id": "post-2",
       "picked_at": "2026-12-23T11:22:43.486Z",
-      "issue": null,
+      "issue": "2026-12-27",
       "post": {
         "id": "post-2",
         "category": "標靶跨線治療",
@@ -1204,7 +1204,7 @@
       "date": "2026-12-23",
       "post_id": "post-1",
       "picked_at": "2026-12-23T11:26:31.186Z",
-      "issue": null,
+      "issue": "2026-12-27",
       "post": {
         "id": "post-1",
         "category": "雙特異性標靶",
@@ -1264,7 +1264,7 @@
       "date": "2026-12-24",
       "post_id": "post-3",
       "picked_at": "2026-12-26T01:46:26.148Z",
-      "issue": null,
+      "issue": "2026-12-27",
       "post": {
         "id": "post-3",
         "category": "抗藥性演化",
