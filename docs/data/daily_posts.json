@@ -1,279 +1,279 @@
 {
-  "date": "2026-12-27",
-  "generated_at": "2026-12-27T14:29:24.042541+08:00",
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T04:39:21.099853+08:00",
   "posts": [
     {
       "id": "post-1",
       "selected": true,
-      "category": "免疫單藥治療",
-      "source_name": "肺癌臨床試驗",
-      "source_url": "https://doi.org/10.1016/j.lungcan.2026.109741",
-      "original_title": "Cemiplimab monotherapy for the first-line treatment of patients with advanced NSCLC with PD-L1 expression ≥ 50%: 6-year outcomes of EMPOWER-Lung 1.",
+      "category": "KRAS標靶治療",
+      "source_name": "肺癌重點期刊",
+      "source_url": "https://doi.org/10.1016/j.jtho.2026.106321",
+      "original_title": "Sosimerasib for Pretreated Non-small-cell Lung Cancer Harboring KRAS",
       "theme_color": "#0F766E",
       "accent_color": "#14B8A6",
-      "caption": "【EMPOWER-Lung 1 六年長期追蹤：Cemiplimab 單藥一線治療高 PD-L1 表現晚期非小細胞肺癌使整體存活期翻倍】\n\n發表於《Lung Cancer》期刊的第三期臨床試驗 EMPOWER-Lung 1 最新六年長期追蹤結果，評估了抗 PD-1 單株抗體 Cemiplimab 單藥對比傳統鉑類化學治療，作為細胞程式死亡配體-1（Programmed Cell Death-Ligand 1, PD-L1）表現量 ≥ 50% 之晚期非小細胞肺癌（Non-Small Cell Lung Cancer, NSCLC）第一線治療的長期效益。該研究共隨機分配 712 名患者（Cemiplimab 組 357 人，化療組 355 人），中位追蹤時間長達 74.6 個月，證實單藥免疫檢查點抑制劑能帶來顯著且持久的長期存活優勢。\n\n■ 研究核心發現：\n1. 整體存活翻倍：在經確認 PD-L1 ≥ 50% 的 565 名患者群體中，Cemiplimab 組的中位整體存活期（Overall Survival, OS）達 26.1 個月，顯著優於化療組的 13.3 個月，死亡風險降低達 40%（風險比 HR 為 0.60；95% CI: 0.49–0.74）。\n2. 疾病控制優勢：Cemiplimab 組的中位無惡化存活期（Progression-Free Survival, PFS）為 8.1 個月，優於化療組的 5.3 個月（HR 為 0.51；95% CI: 0.42–0.62）；客觀緩解率（Objective Response Rate, ORR）亦達 46.5%，為化療組 21.0% 的兩倍以上。\n3. 六年長存機率：每三週靜脈注射 Cemiplimab 350 mg（最長治療至 108 週）之患者，其六年整體存活率估算值達 23.8%，明顯高於傳統化學治療組的 13.5%，展現免疫記憶誘導之長尾效應。\n\n■ 臨床轉譯與研究展望：\n此項超過六年追蹤期的大型隨機對照試驗數據，進一步鞏固了 PD-1 抑制劑單藥在 PD-L1 高表現晚期非小細胞肺癌第一線去化療（Chemo-free）策略中的長期實證基礎，並為完成兩年固定療程患者的長期疾病緩解提供關鍵指標。\n\n■ 資料來源 (References)：\n1. Gogishvili M, Kilickap S, Baramidze A, Sezer A, Özgüroğlu M, Gumus M, et al. Cemiplimab monotherapy for the first-line treatment of patients with advanced NSCLC with PD-L1 expression ≥ 50%: 6-year outcomes of EMPOWER-Lung 1. Lung cancer (Amsterdam, Netherlands). 2026. https://doi.org/10.1016/j.lungcan.2026.109741\n2. 肺癌臨床試驗. Cemiplimab monotherapy for the first-line treatment of patients with advanced NSCLC with PD-L1 expression ≥ 50%: 6-year outcomes of EMPOWER-Lung 1.. https://doi.org/10.1016/j.lungcan.2026.109741\n\n#非小細胞肺癌 #Cemiplimab #免疫檢查點抑制劑 #PDL1 #臨床三期試驗 #腫瘤免疫學",
+      "caption": "【新一代不可逆 KRAS G12C 抑制劑 Sosimerasib 治療經治非小細胞肺癌展現 56.6% 客觀緩解率】\n\n發表於國際肺癌研究協會（IASLC / WCLC）官方旗艦期刊《Journal of Thoracic Oncology》的一項多中心第一／二期臨床試驗，針對帶有 KRAS G12C 突變之經治晚期非小細胞肺癌（NSCLC）患者，評估新型高選擇性、不可逆 KRAS G12C 抑制劑 Sosimerasib（JMKX001899）之療效與安全性。該研究於 57 家醫學中心納入 145 名受試者，每日口服一次 Sosimerasib 500 mg，獨立審查委員會（IRC）評估之客觀緩解率（ORR）達 56.6%，中位無惡化存活期（PFS）為 8.3 個月，中位整體存活期（OS）達 16.7 個月。\n\n■ 研究核心發現：\n1. 不可逆抑制機制：KRAS G12C 突變約占肺腺癌的 13%，會阻礙三磷酸鳥苷（GTP）水解使蛋白維持活化態，Sosimerasib 透過共價結合達成高選擇性不可逆抑制。\n2. 腫瘤緩解表現：於 145 名入組患者中，IRC 判定之客觀緩解率達 56.6%（95% CI, 48.1–64.8），中位緩解持續時間（DoR）達 9.8 個月。\n3. 存活與安全性：中位無惡化存活期為 8.3 個月、中位整體存活期為 16.7 個月；44.8% 患者出現第三級以上治療相關不良事件。\n\n■ 臨床轉譯與研究展望：\nSosimerasib 在經治 KRAS G12C 突變非小細胞肺癌群體中展現顯著的單藥抗腫瘤活性與持久反應，為後續隨機對照第三期試驗及聯合療法開發奠定關鍵臨床實證基礎。\n\n■ 資料來源 (References)：\n1. Zhong J, Zhou J, Wang H, Chu Q, Yu Y, Sun B, et al. Sosimerasib for Pretreated Non-small-cell Lung Cancer Harboring KRAS Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer. 2026. https://doi.org/10.1016/j.jtho.2026.106321\n2. 肺癌重點期刊. Sosimerasib for Pretreated Non-small-cell Lung Cancer Harboring KRAS. https://doi.org/10.1016/j.jtho.2026.106321\n\n#非小細胞肺癌 #NSCLC #KRASG12C #Sosimerasib #標靶治療 #精準腫瘤學 #JTO",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "臨床三期長期追蹤",
-          "headline": "一線 Cemiplimab 單藥\n治療高 PD-L1 晚期肺癌\n六年存活率達 23.8%",
-          "subheadline": "EMPOWER-Lung 1 隨機對照試驗長達 74.6 個月追蹤數據解析",
-          "meta_badge": "研究設計：多中心隨機對照第三期臨床試驗",
-          "footer": "資料來源：Gogishvili et al. Lung cancer (Amsterdam, Netherlands) (2"
+          "tag": "第一／二期臨床試驗",
+          "headline": "不可逆標靶新藥治療\nKRAS 突變肺癌\n客觀緩解率達 56.6%",
+          "subheadline": "高選擇性 KRAS G12C 抑制劑 Sosimerasib 多中心臨床試驗解析",
+          "meta_badge": "研究設計：57 中心單臂第一／二期臨床試驗",
+          "footer": "資料來源：Zhong et al. Journal of thoracic oncology : official publ"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "試驗設計",
-          "headline": "高表現 PD-L1 晚期肺癌\n如何透過單藥免疫建立長期控制？",
+          "tag": "分子機制",
+          "headline": "Sosimerasib 如何阻斷\nKRAS G12C 致癌訊號傳遞？",
           "points": [
-            "受試者篩選：納入晚期非小細胞肺癌且經驗證腫瘤 PD-L1 表現量達 50% 以上之初治患者群體",
-            "給藥方案設計：以一比一隨機分配接受每三週 Cemiplimab 350 mg 靜脈輸注至多 108 週或標準化療",
-            "雙重主要終點：透過長達 74.6 個月中位追蹤期同步評估整體存活期與無惡化存活期及兩年完治效益"
+            "突變致癌機轉：KRAS G12C 約占肺腺癌 13%，會抑制 GTP 水解並使致癌蛋白持續處於活化狀態",
+            "不可逆共價鍵：Sosimerasib 具備高選擇性，能不可逆地結合並鎖定突變之 KRAS G12C 鳥苷三磷酸酶",
+            "單藥給藥設計：受試者以三週為一療程每日口服 500 mg，由獨立審查委員會依 RECIST 1.1 評估療效"
           ],
-          "footer": "資料來源：Gogishvili et al. Lung cancer (Amsterdam, Netherlands) (2"
+          "footer": "資料來源：Zhong et al. Journal of thoracic oncology : official publ"
         },
         {
           "slide_num": 3,
           "type": "points",
           "tag": "臨床數據",
-          "headline": "對比傳統雙藥化學治療\n六年追蹤呈現哪些核心量化差異？",
+          "headline": "經治晚期肺癌患者之\n腫瘤緩解與長期存活表現",
           "points": [
-            "存活風險下降：中位整體存活期達 26.1 個月對比化療組 13.3 個月，死亡風險顯著降低達 40%",
-            "無惡化期延長：中位無惡化存活期提升至 8.1 個月對比化療 5.3 個月，疾病惡化風險下降 49%",
-            "緩解與長存率：客觀緩解率達 46.5% 優於化療 21.0%，六年整體存活機率達 23.8% 對比 13.5%"
+            "客觀緩解表現：145 名入組患者經獨立審查評估之客觀緩解率達 56.6%，中位緩解持續時間 9.8 個月",
+            "存活終點數據：中位無惡化存活期達 8.3 個月（95% CI, 6.0–11.1），中位整體存活期為 16.7 個月",
+            "安全性與耐受：共 65 名患者（44.8%）發生第三級以上治療相關不良事件，整體安全性特徵具可預測性"
           ],
-          "footer": "資料來源：Gogishvili et al. Lung cancer (Amsterdam, Netherlands) (2"
+          "footer": "資料來源：Zhong et al. Journal of thoracic oncology : official publ"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "臨床轉譯意義",
-          "headline": "驗證單藥免疫長尾效應\n奠定去化療一線治療長期基準",
-          "summary": "EMPOWER-Lung 1 六年數據證實，針對 PD-L1 ≥ 50% 之晚期非小細胞肺癌，Cemiplimab 單藥在免除傳統化療細胞毒性的前提下，能使中位整體存活期翻倍並維持近四分之一患者的六年長期存活。",
-          "cta": "後續觀察：完成兩年固定療程患者之停藥後持久緩解率與次發性抗藥生物標記分析",
-          "footer": "資料來源：Gogishvili et al. Lung cancer (Amsterdam, Netherlands) (2"
+          "headline": "深化 KRAS G12C 抑制策略\n拓展晚期肺腺癌後線標靶選擇",
+          "summary": "Sosimerasib（JMKX001899）於多中心第一／二期試驗中展現高達 56.6% 的客觀緩解率與 16.7 個月的中位整體存活期，證實高選擇性不可逆抑制 KRAS G12C 在經治非小細胞肺癌中的高活性，推動小分子精準標靶藥物迭代升級。",
+          "cta": "後續觀察：隨機對照三期臨床試驗之存活效益與抗藥性生物標記分析",
+          "footer": "資料來源：Zhong et al. Journal of thoracic oncology : official publ"
         }
       ]
     },
     {
       "id": "post-2",
       "selected": true,
-      "category": "抗體複合標靶",
+      "category": "液態切片檢測",
       "source_name": "肺癌重點期刊",
-      "source_url": "https://doi.org/10.1200/JCO-26-00019",
-      "original_title": "Telisotuzumab Adizutecan (Temab-A, ABBV-400), a Novel c-Met Protein-Targeting Antibody-Drug Conjugate, in Advanced Non-Small Cell Lung Cancer: Results From a Phase I Trial.",
+      "source_url": "https://doi.org/10.1001/jamaoncol.2026.5393",
+      "original_title": "Driver-Informed Circulating Tumor DNA and Molecular Residual Disease in Resectable Stage III NSCLC.",
       "theme_color": "#1D4ED8",
       "accent_color": "#3B82F6",
-      "caption": "【ASCO 旗艦期刊《JCO》發表新型 c-Met 抗體藥物複合體 Temab-A (ABBV-400) 於晚期非小細胞肺癌之第一期臨床結果】\n\n美國臨床腫瘤學會（ASCO）官方旗艦期刊《Journal of Clinical Oncology》（JCO）最新發表新型靶向 c-Met 蛋白之抗體藥物複合體（Antibody-Drug Conjugate, ADC）Telisotuzumab adizutecan（簡稱 Temab-A 或 ABBV-400）於晚期實體腫瘤第一期臨床試驗（NCT05029882）之非小細胞肺癌（NSCLC）劑量擴展世代數據。該研究涵蓋非鱗狀上皮生長因子受體（EGFR）野生型、非鱗狀 EGFR 突變型以及鱗狀細胞肺癌三大亞群共 114 名晚期患者，評估其安全性與藥物動力學表現。\n\n■ 核心作用機制：\n1. 雙重結構設計：Temab-A 由靶向細胞表面 c-Met 蛋白的單株抗體 Telisotuzumab，共價連結新型強效第一型拓樸異構酶抑制劑（Topoisomerase 1 Inhibitor）載荷所構成，兼具精準辨識與DNA損傷毒殺能力。\n2. 跨亞型廣譜收案：試驗納入 48 名非鱗狀 EGFR 野生型、41 名非鱗狀 EGFR 突變型與 25 名鱗狀 NSCLC 患者（中位年齡 65.5 歲），每三週靜脈輸注 2.4 或 3.0 mg/kg，且高達 74% 受試者未預先篩選 c-Met 蛋白表現量。\n3. 血液學毒性特徵：整體受試者中，任何等級與第 3 級以上治療相關不良事件（TRAEs）發生率分別為 98% 與 58%；最常見之全等級血液學不良反應依序為貧血（54%）、嗜中性白血球減少症（38%）及血小板減少。\n\n■ 臨床轉譯與研究展望：\n相較於第一代微管抑制劑載荷之 c-Met ADC，Temab-A 改採強效拓樸異構酶 I 抑制劑作為彈頭，在未經 c-Met 生物標記預篩選的廣泛晚期肺癌次族群中展現明確藥理活性，為後續生物標記分層與劑量最佳化試驗奠定關鍵依據。\n\n■ 資料來源 (References)：\n1. Camidge DR, Sommerhalder D, de Miguel M, Raimbourg J, Hollebecque A, Goldman J, et al. Telisotuzumab Adizutecan (Temab-A, ABBV-400), a Novel c-Met Protein-Targeting Antibody-Drug Conjugate, in Advanced Non-Small Cell Lung Cancer: Results From a Phase I Trial. Journal of clinical oncology : official journal of the American Society of Clinical Oncology. 2026. https://doi.org/10.1200/JCO-26-00019\n2. 肺癌重點期刊. Telisotuzumab Adizutecan (Temab-A, ABBV-400), a Novel c-Met Protein-Targeting Antibody-Drug Conjugate, in Advanced Non-Small Cell Lung Cancer: Results From a Phase I Trial.. https://doi.org/10.1200/JCO-26-00019\n\n#ASCO #JCO #非小細胞肺癌 #抗體藥物複合體 #cMet #標靶治療",
+      "caption": "【驅動基因導向之循環腫瘤 DNA 動態監測評估第三期可切除肺癌分子殘存疾病】\n\n發表於《JAMA Oncology》的一項前瞻性多中心觀察性世代研究，探討第三期具致癌驅動基因突變之非小細胞肺癌（NSCLC）患者在接受根治性 R0 手術切除後，利用驅動基因導向之循環腫瘤 DNA（ctDNA）追蹤分子殘存疾病（MRD）與術後復發風險之關聯。研究於 14 家三級醫學中心篩選 320 名臨床第三期患者，最終納入 199 名經腫瘤組織確認帶有可標靶驅動基因變異且達成 R0 切除之受試者，系統性比較術後縱向動態監測與單一時間點（Landmark）檢測之預後分層效能。\n\n■ 研究核心發現：\n1. 驅動基因追蹤：針對腫瘤組織已確認之可作用驅動基因變異（Actionable Driver Alteration），建立高專一性的術後血漿 ctDNA 分子殘存疾病追蹤策略。\n2. 縱向動態監測：比較術後固定基準點檢測與連續縱向（Longitudinal）ctDNA 監測模式，評估兩者在無病存活期（DFS）風險分層上的表現差異。\n3. 分子預警潛力：以無病存活期為主要評估終點，並量化分子領先時間（Molecular Lead Time），解析液態切片提早偵測微轉移復發之臨床價值。\n\n■ 臨床轉譯與研究展望：\n第三期驅動基因陽性非小細胞肺癌即使完成根治性切除仍面臨顯著復發風險，建立具擴展性的驅動基因導向 ctDNA MRD 監測架構，有助於未來精準界定術後輔助標靶治療之升階或降階介入時機。\n\n■ 資料來源 (References)：\n1. Li Z, Geng G, Teng X, Qi Y, Peng Z, Chen Q, et al. Driver-Informed Circulating Tumor DNA and Molecular Residual Disease in Resectable Stage III NSCLC. JAMA oncology. 2026. https://doi.org/10.1001/jamaoncol.2026.5393\n2. 肺癌重點期刊. Driver-Informed Circulating Tumor DNA and Molecular Residual Disease in Resectable Stage III NSCLC.. https://doi.org/10.1001/jamaoncol.2026.5393\n\n#非小細胞肺癌 #液態切片 #ctDNA #分子殘存疾病 #MRD #第三期肺癌 #JAMAOncology",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "ASCO期刊一期試驗",
-          "headline": "新型 c-Met 抗體複合藥\nTemab-A 跨亞型治療\n晚期非小細胞肺癌解析",
-          "subheadline": "結合強效拓樸異構酶抑制劑載荷於 114 例晚期肺癌劑量擴展研究",
-          "meta_badge": "研究焦點：ASCO 旗艦期刊 JCO 第一期擴展試驗",
-          "footer": "資料來源：Camidge et al. Journal of clinical oncology : official jo"
+          "tag": "前瞻性多中心世代",
+          "headline": "驅動基因導向液態切片\n動態追蹤第三期肺癌\n術後分子殘存疾病風險",
+          "subheadline": "R0 根治性切除後縱向 ctDNA MRD 監測與無病存活期分層評估",
+          "meta_badge": "研究焦點：第三期驅動突變 NSCLC 術後監測",
+          "footer": "資料來源：Li et al. JAMA oncology (2026)"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "分子機制",
-          "headline": "新型抗體藥物複合體\n如何結合靶向遞送與強效載荷？",
+          "tag": "檢測策略",
+          "headline": "驅動基因導向 ctDNA 如何\n提升術後微量殘存偵測效能？",
           "points": [
-            "專一抗體導航：利用單株抗體 Telisotuzumab 辨識腫瘤細胞表面 c-Met 受體並誘導內吞作用",
-            "拓樸酶抑制劑：攜帶新型強效第一型拓樸異構酶抑制劑彈頭，干擾癌細胞 DNA 複製並誘導細胞凋亡",
-            "無預篩廣譜設計：高達 74% 入組患者未預先篩選 c-Met 蛋白表現，測試跨組織學亞型之廣泛適用潛力"
+            "腫瘤變異錨定：鎖定原發腫瘤組織已確認之可作用驅動基因變異，作為血漿游離 DNA 專一追蹤標的",
+            "R0 切除世代：針對完成根治性 R0 手術切除之臨床第三期患者，解決高復發風險下缺乏可擴展檢測之瓶頸",
+            "縱向對比設計：系統性比較術後單一基準點評估與連續縱向追蹤，剖析動態變化對復發風險之預測能力"
           ],
-          "footer": "資料來源：Camidge et al. Journal of clinical oncology : official jo"
+          "footer": "資料來源：Li et al. JAMA oncology (2026)"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "安全性數據",
-          "headline": "三大晚期肺癌擴展世代\n呈現哪些臨床與安全性特徵？",
+          "tag": "研究架構",
+          "headline": "多中心前瞻性世代入組規模\n與核心臨床評估終點設定",
           "points": [
-            "跨亞型受試群：共納入 114 例患者，涵蓋 48 例 EGFR 野生型、41 例突變型與 25 例鱗狀肺癌",
-            "給藥劑量探索：採每三週一次靜脈單藥輸注 2.4 或 3.0 mg/kg，中位受試者年齡為 65.5 歲",
-            "不良反應譜系：第 3 級以上治療相關不良事件占 58%，主要血液毒性為貧血 54% 與嗜中性球低下 38%"
+            "多中心大樣本：自 14 家醫學中心篩選 320 名第三期患者，納入 199 名具可標靶驅動突變之 R0 切除個案",
+            "主要存活終點：以術後無病存活期（DFS）作為首要指標，驗證 ctDNA MRD 狀態與疾病復發之統計關聯",
+            "次要評估指標：涵蓋復發風險分層準確度與分子領先時間，量化液態切片相較影像學復發之早期預警優勢"
           ],
-          "footer": "資料來源：Camidge et al. Journal of clinical oncology : official jo"
+          "footer": "資料來源：Li et al. JAMA oncology (2026)"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "學術意義與展望",
-          "headline": "載荷升級拓展治療窗\n推進晚期肺癌後線精準靶向",
-          "summary": "Temab-A (ABBV-400) 將 c-Met 靶向抗體與新型拓樸異構酶 I 抑制劑結合，於涵蓋 EGFR 突變型、野生型及鱗癌的 114 名晚期肺癌患者中完成安全性描繪，確立可管理的血液學毒性特徵。",
-          "cta": "後續觀察：不同 c-Met 蛋白表現量亞群之客觀緩解率差異與後續隨機對照試驗劑量選擇",
-          "footer": "資料來源：Camidge et al. Journal of clinical oncology : official jo"
+          "headline": "從靜態病理分期邁向\n驅動基因導向動態分子分層",
+          "summary": "本研究針對第三期驅動突變非小細胞肺癌建立可擴展的驅動基因導向 ctDNA MRD 縱向監測框架，突破傳統單一術後時間點檢測的侷限，為可切除局部晚期肺癌的術後復發風險精準分層提供關鍵轉譯依據。",
+          "cta": "後續觀察：依縱向 ctDNA MRD 狀態導引術後輔助標靶治療決策之隨機試驗",
+          "footer": "資料來源：Li et al. JAMA oncology (2026)"
         }
       ]
     },
     {
       "id": "post-3",
       "selected": true,
-      "category": "化學免疫併用",
-      "source_name": "肺癌臨床試驗",
-      "source_url": "https://doi.org/10.1016/j.cllc.2026.11.020",
-      "original_title": "Phase II Study of Atezolizumab Plus Carboplatin and Nab-Paclitaxel in Patients With Advanced Non-Squamous Non-Small-Cell Lung Cancer and ECOG Performance Status 2.",
+      "category": "生殖系遺傳學",
+      "source_name": "肺癌重點期刊",
+      "source_url": "https://doi.org/10.1016/j.jtho.2026.106322",
+      "original_title": "Inherited genetic risk factors in young-onset lung cancer.",
       "theme_color": "#6D28D9",
       "accent_color": "#8B5CF6",
-      "caption": "【突破體能狀態限制：減量鉑類雙藥化療合併 Atezolizumab 於 ECOG PS 2 晚期非鱗狀非小細胞肺癌展現 36.8% 緩解率】\n\n發表於《Clinical Lung Cancer》的多中心單臂第二期臨床試驗，針對美國東岸癌症臨床研究合作組織體能狀態評分（ECOG Performance Status, ECOG PS）為 2 分之晚期非鱗狀非小細胞肺癌（NSCLC）脆弱患者群體，前瞻性評估抗 PD-L1 抗體 Atezolizumab 合併劑量調整之 Carboplatin 與白蛋白結合型紫杉醇（Nab-paclitaxel）的療效與耐受性。由於此類患者單用免疫治療早期惡化風險較高，本研究旨在驗證減量化學免疫併用策略的臨床可行性。\n\n■ 研究核心發現：\n1. 減量誘導方案：受試者每三週接受 Atezolizumab（1200 mg，第 1 天）、劑量調整之 Carboplatin（AUC 5，第 1 天）與減量 Nab-paclitaxel（75 mg/m²，第 1、8 天）共 4 個療程，隨後銜接 Atezolizumab 單藥維持治療。\n2. 主要終點達標：試驗共納入 20 名患者（19 名可評估療效），整體客觀緩解率（Overall Response Rate, ORR）達 36.8%（90% CI: 18.8–58.2），大幅超越研究預設的 10% 統計門檻。\n3. 存活效益評估：在體能狀態受限的高風險族群中，該減量三藥組合達成中位無惡化存活期（PFS）3.5 個月，以及中位整體存活期（OS）9.6 個月的臨床成果。\n\n■ 臨床轉譯與研究展望：\n過往大型第三期肺癌免疫試驗多將 ECOG PS 2 患者排除在外，導致臨床實務缺乏前瞻性實證。本研究證實透過精準調降紫杉醇與卡鉑劑量並結合 PD-L1 抑制劑，能在兼顧安全性的同時克服單藥免疫初期控制不足的瓶頸。\n\n■ 資料來源 (References)：\n1. Kodama H, Akamatsu H, Yamamoto K, Yokoo K, Shimizu T, Fujiwara T, et al. Phase II Study of Atezolizumab Plus Carboplatin and Nab-Paclitaxel in Patients With Advanced Non-Squamous Non-Small-Cell Lung Cancer and ECOG Performance Status 2. Clinical lung cancer. 2026. https://doi.org/10.1016/j.cllc.2026.11.020\n2. 肺癌臨床試驗. Phase II Study of Atezolizumab Plus Carboplatin and Nab-Paclitaxel in Patients With Advanced Non-Squamous Non-Small-Cell Lung Cancer and ECOG Performance Status 2.. https://doi.org/10.1016/j.cllc.2026.11.020\n\n#非小細胞肺癌 #Atezolizumab #化學免疫治療 #ECOGPS2 #臨床二期試驗 #白蛋白紫杉醇",
+      "caption": "【全基因體與外顯子整合分析揭示早發性肺癌之先天 DNA 損傷修復基因風險】\n\n發表於國際肺癌研究協會（IASLC / WCLC）官方期刊《Journal of Thoracic Oncology》的一項大規模基因體研究，針對 45 歲以下罕見早發性肺癌（Young-onset Lung Cancer）解析其先天生殖系遺傳易感基礎。研究團隊對 171 名以早發性為主的肺癌患者進行全基因體定序（WGS），並整合六大國際肺癌聯盟之全外顯子定序（WES）數據（總計 9,065 名患者，品管後鎖定 6,545 名歐洲遺傳血統個體），比較 186 名早發性患者與 6,359 名晚發性患者在罕見致病性／疑似致病性（P/LP）生殖系變異與多基因風險分數（PRS）之差異。\n\n■ 研究核心發現：\n1. 修復基因負荷：早發性肺癌患者帶有罕見生殖系致病性 DNA 損傷修復（DDR）基因變異之比例顯著高於晚發性患者（勝算比 OR = 1.66, p = 0.007）。\n2. 范可尼貧血路徑：遺傳風險訊號於范可尼貧血（Fanconi Anemia）修復路徑最為顯著（OR = 1.96, p = 0.02），且在女性早發群體中呈現高度富集（OR = 1.96, p = 0.01）。\n3. 關鍵易感基因：在單一 DDR 基因層級分析中，成功鑑定出 BRIP1、ERCC6 與 MSH5 為與早發性肺癌高度相關之生殖系變異位點。\n\n■ 臨床轉譯與研究展望：\n本研究透過跨聯盟萬人級外顯子與全基因體數據整合，證實先天 DNA 損傷修復缺陷在早發性肺癌致癌過程中的關鍵角色，為高風險年輕族群的分子遺傳機制研究提供重要圖譜。\n\n■ 資料來源 (References)：\n1. Selvan ME, Gould Rothberg BE, Patel AA, Sang J, Horowitz A, Christiani DC, et al. Inherited genetic risk factors in young-onset lung cancer. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer. 2026. https://doi.org/10.1016/j.jtho.2026.106322\n2. 肺癌重點期刊. Inherited genetic risk factors in young-onset lung cancer.. https://doi.org/10.1016/j.jtho.2026.106322\n\n#早發性肺癌 #生殖系突變 #DNA損傷修復 #全基因體定序 #范可尼貧血路徑 #JTO #腫瘤遺傳學",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "臨床二期前瞻研究",
-          "headline": "減量雙藥化療併免疫\n治療體能受限晚期肺癌\n客觀緩解率達 36.8%",
-          "subheadline": "Atezolizumab 合併劑量調整卡鉑與白蛋白紫杉醇於 PS 2 族群解析",
-          "meta_badge": "研究設計：多中心單臂第二期前瞻性臨床試驗",
-          "footer": "資料來源：Kodama et al. Clinical lung cancer (2026)"
+          "tag": "大規模基因體研究",
+          "headline": "早發性肺癌先天遺傳解密\nDNA 損傷修復突變\n致病風險顯著提升 1.66 倍",
+          "subheadline": "整合六大聯盟全基因體與外顯子定序剖析 45 歲以下肺癌易感機制",
+          "meta_badge": "研究規模：整合 6,545 例肺癌生殖系基因體數據",
+          "footer": "資料來源：Selvan et al. Journal of thoracic oncology : official pub"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "治療策略",
-          "headline": "體能狀態 PS 2 脆弱族群\n如何平衡腫瘤控制與治療毒性？",
+          "tag": "遺傳機制",
+          "headline": "哪些先天生殖系變異驅動\n45 歲以下早發性肺癌發生？",
           "points": [
-            "單藥免疫瓶頸：體能受限患者單用免疫檢查點抑制劑反應率偏低，且面臨治療初期疾病快速惡化風險",
-            "化療劑量調降：採用 AUC 5 卡鉑搭配第 1 與第 8 天 75 mg/m² 白蛋白紫杉醇以降低骨髓抑制負擔",
-            "免疫協同維持：合併 1200 mg Atezolizumab 誘導四個週期後轉為單藥維持，延續抗腫瘤免疫反應"
+            "跨聯盟大數據：結合 171 例全基因體定序與六大聯盟全外顯子數據，依組織型態、性別與吸菸史進行分層",
+            "損傷修復缺陷：聚焦 DNA 損傷修復（DDR）基因集，評估罕見致病性與疑似致病性生殖系變異之累積負荷",
+            "關鍵致病基因：基因層級分析鎖定范可尼貧血路徑及 BRIP1、ERCC6 與 MSH5 等核心修復基因變異"
           ],
-          "footer": "資料來源：Kodama et al. Clinical lung cancer (2026)"
+          "footer": "資料來源：Selvan et al. Journal of thoracic oncology : official pub"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "臨床數據",
-          "headline": "前瞻性多中心二期試驗\n驗證哪些核心療效與存活指標？",
+          "tag": "研究數據",
+          "headline": "早發與晚發性肺癌世代之\n生殖系致病變異統計比較",
           "points": [
-            "緩解率超預期：19 名可評估患者之整體客觀緩解率達 36.8%，顯著超越預設之 10% 療效門檻",
-            "無惡化存活期：於高疾病負荷之非鱗狀晚期肺癌脆弱族群中，達成中位無惡化存活期 3.5 個月",
-            "整體存活表現：中位整體存活期達 9.6 個月，為臨床試驗常排除之弱勢群體提供前瞻性量化依據"
+            "整體修復負荷：比較 186 名早發與 6,359 名晚發患者，早發組 DDR 罕見致病變異顯著較高（OR=1.66）",
+            "特定路徑富集：范可尼貧血路徑展現最強遺傳關聯訊號（OR=1.96, p=0.02），凸顯跨股交聯修復異常角色",
+            "性別風險差異：女性早發性肺癌患者帶有罕見致病性 DDR 生殖系變異之勝算比達 1.96（p=0.01）"
           ],
-          "footer": "資料來源：Kodama et al. Clinical lung cancer (2026)"
+          "footer": "資料來源：Selvan et al. Journal of thoracic oncology : official pub"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
-          "tag": "臨床轉譯意義",
-          "headline": "填補弱勢族群實證空白\n建立減量化學免疫協同模式",
-          "summary": "針對長期被標準大型試驗排除的 ECOG PS 2 晚期非鱗狀肺癌患者，此項二期研究證明劑量調整之鉑類雙藥合併 Atezolizumab 可成功達成主要緩解終點，在早期疾病控制與耐受性間取得平衡。",
-          "cta": "後續觀察：對比單藥免疫治療之隨機對照試驗驗證與治療相關嚴重不良事件細部發生率",
-          "footer": "資料來源：Kodama et al. Clinical lung cancer (2026)"
+          "tag": "學術意義與展望",
+          "headline": "釐清早發性肺癌遺傳圖譜\n連結先天修復缺陷與致癌機轉",
+          "summary": "45 歲前發病之肺癌極為罕見且過往遺傳基礎不明。本研究證實罕見生殖系 DDR 變異（特別是范可尼貧血路徑與 BRIP1、ERCC6、MSH5）顯著推升早發風險，深化對非傳統環境暴露驅動肺癌之分子理解。",
+          "cta": "後續觀察：跨族裔早發性肺癌世代之生殖系 DDR 變異驗證與多基因風險整合",
+          "footer": "資料來源：Selvan et al. Journal of thoracic oncology : official pub"
         }
       ]
     },
     {
       "id": "post-4",
       "selected": true,
-      "category": "乳癌手術減量",
-      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
-      "source_url": "https://doi.org/10.1002/jso.70478",
-      "original_title": "Axillary De-Escalation in Breast Cancer: Have We Reached the Limit of Surgical Minimalism?",
+      "category": "抗藥性演化",
+      "source_name": "肺癌重點期刊",
+      "source_url": "https://doi.org/10.1056/NEJMoa2612603",
+      "original_title": "Sevabertinib and Acquired Resistance in",
       "theme_color": "#B45309",
       "accent_color": "#F59E0B",
-      "caption": "【ASCO 指引演進與乳癌腋下手術極簡化：從免除腋下淋巴結廓清邁向低風險族群省略前哨淋巴結切片】\n\n發表於《Journal of Surgical Oncology》的最新臨床綜述系統性剖析了乳癌腋下淋巴管理三十年來的精準減量（De-escalation）演進歷程，並整合 2025 年美國臨床腫瘤學會（ASCO）最新臨床指引更新與多項里程碑隨機對照試驗數據。乳癌腋下分期已從傳統根治性區域廓清，逐步演進至以藍色染劑與放射性同位素定位之前哨淋巴結切片（Sentinel Lymph Node Biopsy, SLNB），並在特定低風險與前導性治療族群中進一步邁向無創化管理。\n\n■ 研究核心發現：\n1. 免除廓清實證：ACOSOG Z0011 試驗證明，接受乳房保留手術與全乳放療且具 1 至 2 顆陽性前哨淋巴結患者，免除腋下廓清之十年整體存活率完全相同（區域復發率僅 1.5% 對比 0.5%）；SENOMAC 試驗更將此減量實證擴展至全乳切除術患者。\n2. 放療替代手術：AMAROS 試驗證實腋下放射線治療可作為淋巴廓清的低併發症替代方案，兩組十年腋下復發率均極低（1.82% 對比 0.93%），但放療組五年淋巴水腫發生率顯著減半（11.9% 對比 24.5%）。\n3. 省略前哨切片：SOUND 與 INSEMA 隨機試驗確立了特定低風險早期乳癌患者可直接免除 SLNB，此項重大變革已獲 2025 年 ASCO 指引更新正式背書；此外，ICARO 與 microNAC 研究亦重新定義了前導性治療後微量殘存淋巴結病灶的降階處置。\n\n■ 臨床轉譯與研究展望：\n乳癌外科極簡主義的核心在於以全身性精準治療與放射控制取代高致病率的解剖學清除。隨著免除 SLNB 納入國際權威指引，未來臨床決策將更仰賴影像學與腫瘤生物學特徵來確保無創分期的安全性。\n\n■ 資料來源 (References)：\n1. Yi Z, Li F, Tang K. Axillary De-Escalation in Breast Cancer: Have We Reached the Limit of Surgical Minimalism? Journal of surgical oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1002/jso.70478\n2. ASCO (美國臨床腫瘤學會) / JCO. Axillary De-Escalation in Breast Cancer: Have We Reached the Limit of Surgical Minimalism?. https://doi.org/10.1002/jso.70478\n\n#ASCO #乳癌 #前哨淋巴結切片 #手術減量 #淋巴水腫 #精準外科",
+      "caption": "【口服可逆性 HER2 標靶新藥 Sevabertinib 一線治療 HER2 突變肺癌達 75% 緩解率】\n\n發表於頂級醫學期刊《The New England Journal of Medicine》（NEJM）的一項開放標籤、多世代第一／二期臨床試驗，針對帶有 HER2（ERBB2）致癌驅動突變之晚期或轉移性非小細胞肺癌（NSCLC），評估口服可逆性酪胺酸激酶抑制劑（TKI）Sevabertinib（每次 20 mg，每日兩次）之臨床療效與獲得性抗藥機制。研究於未曾接受全身性治療之初治世代（Cohort F，73 名患者，中位追蹤 17.4 個月）中，經盲性獨立中央審查（BICR）評估之客觀緩解率達 75%，中位緩解持續時間達 15.1 個月，並同步透過循環腫瘤 DNA（ctDNA）剖析抗藥演化。\n\n■ 研究核心發現：\n1. 一線高緩解率：於 Cohort F 的 73 名初治晚期 HER2 突變患者中，高達 75%（95% CI, 64–85）達成客觀腫瘤緩解，中位緩解持續時間（DoR）達 15.1 個月。\n2. 腦轉移世代布局：試驗同步設立 Cohort G 納入經治且具活動性腦轉移之患者，系統性評估小分子可逆性 TKI 穿透血腦障壁控制中樞神經病灶之潛力。\n3. 液態切片抗藥追蹤：研究於治療前及疾病惡化時採集血漿 ctDNA 進行基因體比對，即時鑑定 Sevabertinib 治療下浮現之獲得性抗藥突變機制。\n\n■ 臨床轉譯與研究展望：\nSevabertinib 在初治晚期 HER2 突變非小細胞肺癌中展現高達 75% 的客觀緩解率與超過 15 個月的持久反應，結合縱向 ctDNA 抗藥性圖譜解析，將大幅推進 HER2 突變腫瘤的一線小分子標靶治療發展。\n\n■ 資料來源 (References)：\n1. Le X, Wu L, Daniele G, Yang TY, Lu S, Loong H, et al. Sevabertinib and Acquired Resistance in The New England journal of medicine. 2026. https://doi.org/10.1056/NEJMoa2612603\n2. 肺癌重點期刊. Sevabertinib and Acquired Resistance in. https://doi.org/10.1056/NEJMoa2612603\n\n#HER2突變 #Sevabertinib #酪胺酸激酶抑制劑 #獲得性抗藥 #ctDNA #NEJM #精準醫療",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "ASCO乳癌手術演進",
-          "headline": "乳癌腋下處置精準減量\n放療替代廓清使五年\n淋巴水腫率減半至11.9%",
-          "subheadline": "整合 Z0011、AMAROS 至最新 ASCO 免除前哨切片指引之實證解析",
-          "meta_badge": "研究焦點：乳癌腋下分期隨機試驗與 ASCO 指引",
-          "footer": "資料來源：Yi et al. ASCO / Journal of surgical oncology (2026)"
+          "tag": "NEJM 臨床試驗突破",
+          "headline": "口服可逆 HER2 抑制劑\n一線治療突變晚期肺癌\n客觀緩解率高達 75%",
+          "subheadline": "Sevabertinib 第一／二期臨床療效與 ctDNA 獲得性抗藥機制解析",
+          "meta_badge": "研究設計：多世代開放標籤第一／二期試驗",
+          "footer": "資料來源：Le et al. The New England journal of medicine (2026)"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "減量演進",
-          "headline": "乳癌腋下淋巴結管理\n如何從根治廓清走向無創免切？",
+          "tag": "作用機制",
+          "headline": "Sevabertinib 如何精準鎖定\nHER2 突變並追蹤抗藥演化？",
           "points": [
-            "前哨定位奠基：經逾萬名患者隨機試驗驗證，以染劑與同位素淋巴定位取代傳統根治性腋下廓清",
-            "全乳切除適用：由 Z0011 乳房保留術延伸至 SENOMAC 試驗，證實一至二顆轉移免廓清具同等控制力",
-            "低風險免切片：SOUND 與 INSEMA 試驗確立特定早期低風險患者可直接省略前哨切片並獲 ASCO 背書"
+            "可逆激酶抑制：Sevabertinib 為口服可逆性酪胺酸激酶抑制劑，以每日兩次 20 mg 靶向抑制 HER2 致癌突變",
+            "多世代精準設計：Cohort F 納入初治晚期患者，Cohort G 則專注評估具活動性腦轉移之經治患者療效",
+            "動態抗藥解析：於治療基準點與疾病惡化時採集循環腫瘤 DNA（ctDNA），前瞻性鑑定獲得性抗藥分子途徑"
           ],
-          "footer": "資料來源：Yi et al. ASCO / Journal of surgical oncology (2026)"
+          "footer": "資料來源：Le et al. The New England journal of medicine (2026)"
         },
         {
           "slide_num": 3,
           "type": "points",
           "tag": "臨床數據",
-          "headline": "關鍵大型隨機對照試驗\n提供哪些長期控制與併發症數據？",
+          "headline": "初治世代 Cohort F 之腫瘤緩解\n與持久反應核心數據",
           "points": [
-            "十年存活一致：Z0011 試驗中免除廓清與完整廓清之十年整體存活率相同，區域復發僅 1.5% 對比 0.5%",
-            "水腫風險減半：AMAROS 試驗以腋下放療替代廓清，五年淋巴水腫率由 24.5% 大幅降至 11.9%",
-            "長期復發極低：放療組與廓清組之十年腋下復發率分別為 1.82% 與 0.93%，兼顧腫瘤控制與生活品質"
+            "卓越緩解比例：73 名初治患者經盲性獨立中央審查評估，客觀緩解率高達 75%（95% CI, 64–85）",
+            "持久反應時間：中位追蹤達 17.4 個月時，中位緩解持續時間（DoR）長達 15.1 個月（95% CI, 9.1–NE）",
+            "嚴謹終點評估：以獨立中央審查判定之客觀緩解為主終點，並同步追蹤無惡化存活期與分子抗藥演化圖譜"
           ],
-          "footer": "資料來源：Yi et al. ASCO / Journal of surgical oncology (2026)"
+          "footer": "資料來源：Le et al. The New England journal of medicine (2026)"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
           "tag": "臨床轉譯意義",
-          "headline": "突破外科極簡主義邊界\n以生物學風險取代解剖學清除",
-          "summary": "歷經三十年大型隨機試驗累積與 2025 年 ASCO 指引更新，乳癌腋下管理已從免除廓清正式邁入特定低風險患者免除前哨切片的時代，並結合 ICARO 與 microNAC 數據重塑前導性治療後微量殘存病灶策略。",
-          "cta": "後續觀察：免除前哨淋巴結切片後對術後輔助全身性標靶或放射治療決策之長期影響評估",
-          "footer": "資料來源：Yi et al. ASCO / Journal of surgical oncology (2026)"
+          "headline": "確立口服小分子 HER2 標靶\n一線治療高活性與抗藥監測範式",
+          "summary": "Sevabertinib 於《NEJM》公布的初治世代數據展現 75% 緩解率與 15.1 個月中位緩解持續時間，突破過往 HER2 突變缺乏高效一線口服 TKI 的瓶頸，並藉由配對 ctDNA 定序為克服標靶獲得性抗藥奠定分子基礎。",
+          "cta": "後續觀察：活動性腦轉移世代（Cohort G）顱內療效數據與具體 ctDNA 抗藥突變譜",
+          "footer": "資料來源：Le et al. The New England journal of medicine (2026)"
         }
       ]
     },
     {
       "id": "post-5",
       "selected": true,
-      "category": "免疫轉譯模型",
-      "source_name": "SITC (癌症免疫治療學會) / JITC",
-      "source_url": "https://doi.org/10.1136/jitc-2026-016533",
-      "original_title": "Harmonizing",
+      "category": "抗體藥物複合體",
+      "source_name": "SABCS (聖安東尼奧乳癌研討會)",
+      "source_url": "https://doi.org/10.1080/14712598.2026.2743869",
+      "original_title": "Redefining breast cancer treatment by precision oncology: the clinical impact of sacituzumab govitecan.",
       "theme_color": "#BE123C",
       "accent_color": "#F43F5E",
-      "caption": "【SITC 官方期刊《JITC》發布歐洲跨領域共識：標準化腫瘤免疫學體內動物模型以消弭前臨床與臨床轉譯落差】\n\n癌症免疫治療學會（SITC）官方旗艦期刊《Journal for ImmunoTherapy of Cancer》（JITC）最新發表由歐盟 IMMUNO-model EU COST Action 跨學科專家網絡（涵蓋學術界、臨床醫師與生技產業專家）共同制定的社群路徑圖與共識指南。儘管癌症免疫治療已改寫多種惡性腫瘤的治療版圖，但極具潛力的前臨床發現往往無法在人體臨床試驗中重現療效，研究指出「體內（in vivo）評估模型在選擇、執行與報告上的高度不一致」正是造成此轉譯鴻溝的核心關鍵。\n\n■ 研究核心發現：\n1. 模型適配評估：專家共識系統性比對了腫瘤免疫學中主要的體內動物模型，針對不同免疫治療模態（如檢查點抑制劑、細胞治療或雙特異性抗體）與特定生物學問題，確立各模型之適用邊界與限制。\n2. 實驗報告標準：針對模型選擇、實驗設計、標準化報告格式、數據共享及品質控制提出具體操作規範，並建立開放式社群資源與標準實驗流程儲存庫（Protocol Repositories）以強化跨實驗室一致性。\n3. 轉譯落差解析：深入剖析導致前臨床動物數據與人體臨床試驗結果不一致的生物學與方法學成因（如物種免疫微環境差異與腫瘤異質性），制定提升實驗可重複性（Reproducibility）的驗證策略。\n\n■ 臨床轉譯與研究展望：\n建立統一且嚴謹的前臨床免疫模型評估標準，能有效過濾假陽性候選療法，降低早期免疫新藥進入人體第一、二期臨床試驗的失敗率，加速真正具臨床價值的免疫組合策略轉譯落地。\n\n■ 資料來源 (References)：\n1. Lau D, Peixoto A, Douni E, Dietis N, Esendağli G, Stripecke R, et al. Harmonizing Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-016533\n2. SITC (癌症免疫治療學會) / JITC. Harmonizing. https://doi.org/10.1136/jitc-2026-016533\n\n#SITC #JITC #腫瘤免疫學 #轉譯醫學 #前臨床模型 #癌症免疫治療",
+      "caption": "【SABCS / ASCO / ESMO 實證整合：Trop-2 抗體藥物複合體重塑乳癌精準治療版圖】\n\n彙整聖安東尼奧乳癌研討會（SABCS）、美國臨床腫瘤學會（ASCO）與歐洲腫瘤內科學會（ESMO）截至 2026 年最新臨床研究進展之《Expert Opinion on Biological Therapy》深度解析，全面剖析首款靶向滋養層細胞表面抗原 2（Trop-2）之抗體藥物複合體（ADC）Sacituzumab govitecan（SG）於各亞型乳癌之藥理機制與第一至三期臨床實證。Trop-2 於約 90% 三陰性乳癌（TNBC）及超過半數荷爾蒙受體陽性／HER2 陰性（HR+/HER2-）乳癌中高度表現，而在正常組織表現極低，成為精準遞送拓撲異構酶 I 抑制劑 SN-38 之理想標的。\n\n■ 核心作用機制：\n1. 差異化靶點表現：Trop-2 在約 90% 三陰性乳癌與逾 50% HR+/HER2- 乳癌過度表現，賦予抗體高度腫瘤選擇性並降低正常組織脫靶毒性。\n2. 高藥物抗體比與旁觀者效應：Sacituzumab govitecan 具備高藥物抗體比（DAR），其攜帶之具細胞膜穿透性載荷 SN-38 可釋放至鄰近異質性癌細胞產生旁觀者效應（Bystander Effect）。\n3. 跨期別臨床試驗佈局：從轉移性乳癌關鍵試驗（ASCENT、TROPiCS-02）推進至前線與早期乳癌系列研究（ASCENT-03、ASCENT-04、ASCENT-07），全面改寫治療準則。\n\n■ 臨床轉譯與研究展望：\n透過高載荷遞送效率與旁觀者效應，Trop-2 導向之 ADC 成功跨越傳統化療瓶頸，並由晚期後線逐步向轉移性一線及早期乳癌輔助／前導治療領域推進。\n\n■ 資料來源 (References)：\n1. Di Lauro V, Sacco PC, Palma V, von Arx C, Buono G, Caputo R, et al. Redefining breast cancer treatment by precision oncology: the clinical impact of sacituzumab govitecan. Expert opinion on biological therapy (SABCS (聖安東尼奧乳癌研討會)). 2026. https://doi.org/10.1080/14712598.2026.2743869\n2. SABCS (聖安東尼奧乳癌研討會). Redefining breast cancer treatment by precision oncology: the clinical impact of sacituzumab govitecan.. https://doi.org/10.1080/14712598.2026.2743869\n\n#SABCS #乳癌 #三陰性乳癌 #TNBC #Trop2 #抗體藥物複合體 #SacituzumabGovitecan",
       "slides": [
         {
           "slide_num": 1,
           "type": "cover",
-          "tag": "SITC轉譯醫學共識",
-          "headline": "消弭免疫治療轉譯鴻溝\n跨國專家建立體內模型\n標準化評估共識指南",
-          "subheadline": "IMMUNO-model 跨領域網絡於 JITC 發表前臨床免疫研究路線圖",
-          "meta_badge": "研究焦點：SITC 旗艦期刊 JITC 歐洲專家共識",
-          "footer": "資料來源：Lau et al. SITC / Journal for immunotherapy of cancer (20"
+          "tag": "SABCS 乳癌標靶解析",
+          "headline": "首款 Trop-2 抗體複合體\n精準遞送抗癌載荷改寫\n雙亞型轉移性乳癌療效",
+          "subheadline": "整合 SABCS、ASCO 與 ESMO 臨床證據剖析 Sacituzumab govitecan",
+          "meta_badge": "研究焦點：TNBC 與 HR+/HER2- 乳癌 ADC 實證",
+          "footer": "資料來源：Di et al. SABCS / Expert opinion on biological therapy (2"
         },
         {
           "slide_num": 2,
           "type": "points",
-          "tag": "評估限制",
-          "headline": "前臨床免疫療法具突破性\n為何進入人體試驗常面臨失敗？",
+          "tag": "分子機制",
+          "headline": "Sacituzumab govitecan\n如何克服乳癌腫瘤異質性？",
           "points": [
-            "模型選擇分歧：不同實驗室對體內腫瘤免疫模型的選用缺乏統一基準，難以真實反映人體微環境",
-            "生物學差異性：物種間免疫系統演化差異與移植腫瘤異質性不足，導致前臨床與臨床療效嚴重脫鉤",
-            "報告格式不一：實驗設計參數與品質控制缺乏標準化揭露，降低跨機構免疫藥效驗證之可重複性"
+            "高表現腫瘤靶點：Trop-2 於約 90% 三陰性乳癌及逾半數 HR+/HER2- 乳癌高表現，正常組織表現受限",
+            "拓撲異構酶抑制：單株抗體精準攜帶活性代謝物 SN-38 直達癌細胞，阻斷拓撲異構酶 I 誘發 DNA 雙股斷裂",
+            "膜穿透旁觀效應：憑藉高藥物抗體比與具細胞膜通透性之載荷，毒殺鄰近低表現癌細胞以克服腫瘤異質性"
           ],
-          "footer": "資料來源：Lau et al. SITC / Journal for immunotherapy of cancer (20"
+          "footer": "資料來源：Di et al. SABCS / Expert opinion on biological therapy (2"
         },
         {
           "slide_num": 3,
           "type": "points",
-          "tag": "共識框架",
-          "headline": "跨學科專家聯盟路線圖\n提出哪些核心標準化改革方案？",
+          "tag": "臨床實證",
+          "headline": "橫跨三陰性與荷爾蒙陽性乳癌\n之多期臨床試驗版圖",
           "points": [
-            "療法精準配對：全面比較各類體內免疫腫瘤模型，依不同免疫治療模態與科學假說界定最佳適用模型",
-            "品質控制規範：制定涵蓋實驗設計、品質查核與標準化數據報告之實務準則，減少方法學偏差干擾",
-            "共享資源建置：整合學術、臨床與產業界力量建立標準化實驗流程儲存庫，促進開放數據跨界驗證"
+            "轉移性三陰乳癌：由 IMMU-132-01 至第三期 ASCENT、ASCENT-03 與 ASCENT-04 試驗確立跨線別療效",
+            "內分泌抗藥乳癌：透過 TROPiCS-02 與 ASCENT-07 等試驗，證實其在經治 HR+/HER2- 轉移性乳癌之臨床價值",
+            "早期疾病推進：整合截至 2026 年 SABCS、ASCO 與 ESMO 數據，治療戰線已由晚期延伸至早期乳癌階段"
           ],
-          "footer": "資料來源：Lau et al. SITC / Journal for immunotherapy of cancer (20"
+          "footer": "資料來源：Di et al. SABCS / Expert opinion on biological therapy (2"
         },
         {
           "slide_num": 4,
           "type": "takeaway",
-          "tag": "學術意義與展望",
-          "headline": "重塑前臨床免疫驗證標準\n提升新型免疫新藥臨床轉譯率",
-          "summary": "IMMUNO-model 聯盟於《JITC》發表的共識指南，直指前臨床體內模型不一致對免疫新藥開發的阻礙，透過建立模型適配基準、標準化報告與公開流程庫，為全球腫瘤免疫學界提供具高度操作性的轉譯醫學框架。",
-          "cta": "後續觀察：標準化體內模型評估準則導入後對新一代免疫療法早期臨床試驗成功率之改善效益",
-          "footer": "資料來源：Lau et al. SITC / Journal for immunotherapy of cancer (20"
+          "tag": "臨床轉譯意義",
+          "headline": "從傳統全身化學治療邁向\nTrop-2 導向精準載荷遞送",
+          "summary": "Sacituzumab govitecan 結合高藥物抗體比、膜穿透性 SN-38 載荷與旁觀者效應，成功在缺乏傳統標靶的三陰性乳癌及內分泌抗藥 HR+/HER2- 乳癌建立新標準，展現抗體藥物複合體重塑固態腫瘤治療線別之典範轉移。",
+          "cta": "後續觀察：早期乳癌與轉移性一線聯合免疫治療（如 ASCENT-04/07）之長期存活數據",
+          "footer": "資料來源：Di et al. SABCS / Expert opinion on biological therapy (2"
         }
       ]
     }
