@@ -1319,6 +1319,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-27",
+      "post_id": "post-1",
+      "picked_at": "2026-12-28T00:43:21.328Z",
+      "issue": null,
+      "post": {
+        "id": "post-1",
+        "category": "免疫單藥治療",
+        "source_name": "肺癌臨床試驗",
+        "source_url": "https://doi.org/10.1016/j.lungcan.2026.109741",
+        "original_title": "Cemiplimab monotherapy for the first-line treatment of patients with advanced NSCLC with PD-L1 expression ≥ 50%: 6-year outcomes of EMPOWER-Lung 1.",
+        "theme_color": "#0F766E",
+        "accent_color": "#14B8A6",
+        "caption": "【EMPOWER-Lung 1 六年長期追蹤：Cemiplimab 單藥一線治療高 PD-L1 表現晚期非小細胞肺癌使整體存活期翻倍】\n\n發表於《Lung Cancer》期刊的第三期臨床試驗 EMPOWER-Lung 1 最新六年長期追蹤結果，評估了抗 PD-1 單株抗體 Cemiplimab 單藥對比傳統鉑類化學治療，作為細胞程式死亡配體-1（Programmed Cell Death-Ligand 1, PD-L1）表現量 ≥ 50% 之晚期非小細胞肺癌（Non-Small Cell Lung Cancer, NSCLC）第一線治療的長期效益。該研究共隨機分配 712 名患者（Cemiplimab 組 357 人，化療組 355 人），中位追蹤時間長達 74.6 個月，證實單藥免疫檢查點抑制劑能帶來顯著且持久的長期存活優勢。\n\n■ 研究核心發現：\n1. 整體存活翻倍：在經確認 PD-L1 ≥ 50% 的 565 名患者群體中，Cemiplimab 組的中位整體存活期（Overall Survival, OS）達 26.1 個月，顯著優於化療組的 13.3 個月，死亡風險降低達 40%（風險比 HR 為 0.60；95% CI: 0.49–0.74）。\n2. 疾病控制優勢：Cemiplimab 組的中位無惡化存活期（Progression-Free Survival, PFS）為 8.1 個月，優於化療組的 5.3 個月（HR 為 0.51；95% CI: 0.42–0.62）；客觀緩解率（Objective Response Rate, ORR）亦達 46.5%，為化療組 21.0% 的兩倍以上。\n3. 六年長存機率：每三週靜脈注射 Cemiplimab 350 mg（最長治療至 108 週）之患者，其六年整體存活率估算值達 23.8%，明顯高於傳統化學治療組的 13.5%，展現免疫記憶誘導之長尾效應。\n\n■ 臨床轉譯與研究展望：\n此項超過六年追蹤期的大型隨機對照試驗數據，進一步鞏固了 PD-1 抑制劑單藥在 PD-L1 高表現晚期非小細胞肺癌第一線去化療（Chemo-free）策略中的長期實證基礎，並為完成兩年固定療程患者的長期疾病緩解提供關鍵指標。\n\n■ 資料來源 (References)：\n1. Gogishvili M, Kilickap S, Baramidze A, Sezer A, Özgüroğlu M, Gumus M, et al. Cemiplimab monotherapy for the first-line treatment of patients with advanced NSCLC with PD-L1 expression ≥ 50%: 6-year outcomes of EMPOWER-Lung 1. Lung cancer (Amsterdam, Netherlands). 2026. https://doi.org/10.1016/j.lungcan.2026.109741\n2. 肺癌臨床試驗. Cemiplimab monotherapy for the first-line treatment of patients with advanced NSCLC with PD-L1 expression ≥ 50%: 6-year outcomes of EMPOWER-Lung 1.. https://doi.org/10.1016/j.lungcan.2026.109741\n\n#非小細胞肺癌 #Cemiplimab #免疫檢查點抑制劑 #PDL1 #臨床三期試驗 #腫瘤免疫學",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "臨床三期長期追蹤",
+            "headline": "一線 Cemiplimab 單藥\n治療高 PD-L1 晚期肺癌\n六年存活率達 23.8%",
+            "footer": "資料來源：Gogishvili et al. Lung cancer (Amsterdam, Netherlands) (2",
+            "subheadline": "EMPOWER-Lung 1 隨機對照試驗長達 74.6 個月追蹤數據解析",
+            "meta_badge": "研究設計：多中心隨機對照第三期臨床試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "試驗設計",
+            "headline": "高表現 PD-L1 晚期肺癌\n如何透過單藥免疫建立長期控制？",
+            "footer": "資料來源：Gogishvili et al. Lung cancer (Amsterdam, Netherlands) (2",
+            "points": [
+              "受試者篩選：納入晚期非小細胞肺癌且經驗證腫瘤 PD-L1 表現量達 50% 以上之初治患者群體",
+              "給藥方案設計：以一比一隨機分配接受每三週 Cemiplimab 350 mg 靜脈輸注至多 108 週或標準化療",
+              "雙重主要終點：透過長達 74.6 個月中位追蹤期同步評估整體存活期與無惡化存活期及兩年完治效益"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "對比傳統雙藥化學治療\n六年追蹤呈現哪些核心量化差異？",
+            "footer": "資料來源：Gogishvili et al. Lung cancer (Amsterdam, Netherlands) (2",
+            "points": [
+              "存活風險下降：中位整體存活期達 26.1 個月對比化療組 13.3 個月，死亡風險顯著降低達 40%",
+              "無惡化期延長：中位無惡化存活期提升至 8.1 個月對比化療 5.3 個月，疾病惡化風險下降 49%",
+              "緩解與長存率：客觀緩解率達 46.5% 優於化療 21.0%，六年整體存活機率達 23.8% 對比 13.5%"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "驗證單藥免疫長尾效應\n奠定去化療一線治療長期基準",
+            "footer": "資料來源：Gogishvili et al. Lung cancer (Amsterdam, Netherlands) (2",
+            "summary": "EMPOWER-Lung 1 六年數據證實，針對 PD-L1 ≥ 50% 之晚期非小細胞肺癌，Cemiplimab 單藥在免除傳統化療細胞毒性的前提下，能使中位整體存活期翻倍並維持近四分之一患者的六年長期存活。",
+            "cta": "後續觀察：完成兩年固定療程患者之停藥後持久緩解率與次發性抗藥生物標記分析"
+          }
+        ]
+      }
     }
   ]
 }
