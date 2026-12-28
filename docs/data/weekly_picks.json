@@ -1379,6 +1379,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-28",
+      "post_id": "post-4",
+      "picked_at": "2026-12-28T10:52:22.592Z",
+      "issue": null,
+      "post": {
+        "id": "post-4",
+        "category": "抗藥性演化",
+        "source_name": "肺癌重點期刊",
+        "source_url": "https://doi.org/10.1056/NEJMoa2612603",
+        "original_title": "Sevabertinib and Acquired Resistance in",
+        "theme_color": "#B45309",
+        "accent_color": "#F59E0B",
+        "caption": "【口服可逆性 HER2 標靶新藥 Sevabertinib 一線治療 HER2 突變肺癌達 75% 緩解率】\n\n發表於頂級醫學期刊《The New England Journal of Medicine》（NEJM）的一項開放標籤、多世代第一／二期臨床試驗，針對帶有 HER2（ERBB2）致癌驅動突變之晚期或轉移性非小細胞肺癌（NSCLC），評估口服可逆性酪胺酸激酶抑制劑（TKI）Sevabertinib（每次 20 mg，每日兩次）之臨床療效與獲得性抗藥機制。研究於未曾接受全身性治療之初治世代（Cohort F，73 名患者，中位追蹤 17.4 個月）中，經盲性獨立中央審查（BICR）評估之客觀緩解率達 75%，中位緩解持續時間達 15.1 個月，並同步透過循環腫瘤 DNA（ctDNA）剖析抗藥演化。\n\n■ 研究核心發現：\n1. 一線高緩解率：於 Cohort F 的 73 名初治晚期 HER2 突變患者中，高達 75%（95% CI, 64–85）達成客觀腫瘤緩解，中位緩解持續時間（DoR）達 15.1 個月。\n2. 腦轉移世代布局：試驗同步設立 Cohort G 納入經治且具活動性腦轉移之患者，系統性評估小分子可逆性 TKI 穿透血腦障壁控制中樞神經病灶之潛力。\n3. 液態切片抗藥追蹤：研究於治療前及疾病惡化時採集血漿 ctDNA 進行基因體比對，即時鑑定 Sevabertinib 治療下浮現之獲得性抗藥突變機制。\n\n■ 臨床轉譯與研究展望：\nSevabertinib 在初治晚期 HER2 突變非小細胞肺癌中展現高達 75% 的客觀緩解率與超過 15 個月的持久反應，結合縱向 ctDNA 抗藥性圖譜解析，將大幅推進 HER2 突變腫瘤的一線小分子標靶治療發展。\n\n■ 資料來源 (References)：\n1. Le X, Wu L, Daniele G, Yang TY, Lu S, Loong H, et al. Sevabertinib and Acquired Resistance in The New England journal of medicine. 2026. https://doi.org/10.1056/NEJMoa2612603\n2. 肺癌重點期刊. Sevabertinib and Acquired Resistance in. https://doi.org/10.1056/NEJMoa2612603\n\n#HER2突變 #Sevabertinib #酪胺酸激酶抑制劑 #獲得性抗藥 #ctDNA #NEJM #精準醫療",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "NEJM 臨床試驗突破",
+            "headline": "口服可逆 HER2 抑制劑\n一線治療突變晚期肺癌\n客觀緩解率高達 75%",
+            "footer": "資料來源：Le et al. The New England journal of medicine (2026)",
+            "subheadline": "Sevabertinib 第一／二期臨床療效與 ctDNA 獲得性抗藥機制解析",
+            "meta_badge": "研究設計：多世代開放標籤第一／二期試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "作用機制",
+            "headline": "Sevabertinib 如何精準鎖定\nHER2 突變並追蹤抗藥演化？",
+            "footer": "資料來源：Le et al. The New England journal of medicine (2026)",
+            "points": [
+              "可逆激酶抑制：Sevabertinib 為口服可逆性酪胺酸激酶抑制劑，以每日兩次 20 mg 靶向抑制 HER2 致癌突變",
+              "多世代精準設計：Cohort F 納入初治晚期患者，Cohort G 則專注評估具活動性腦轉移之經治患者療效",
+              "動態抗藥解析：於治療基準點與疾病惡化時採集循環腫瘤 DNA（ctDNA），前瞻性鑑定獲得性抗藥分子途徑"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "初治世代 Cohort F 之腫瘤緩解\n與持久反應核心數據",
+            "footer": "資料來源：Le et al. The New England journal of medicine (2026)",
+            "points": [
+              "卓越緩解比例：73 名初治患者經盲性獨立中央審查評估，客觀緩解率高達 75%（95% CI, 64–85）",
+              "持久反應時間：中位追蹤達 17.4 個月時，中位緩解持續時間（DoR）長達 15.1 個月（95% CI, 9.1–NE）",
+              "嚴謹終點評估：以獨立中央審查判定之客觀緩解為主終點，並同步追蹤無惡化存活期與分子抗藥演化圖譜"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "確立口服小分子 HER2 標靶\n一線治療高活性與抗藥監測範式",
+            "footer": "資料來源：Le et al. The New England journal of medicine (2026)",
+            "summary": "Sevabertinib 於《NEJM》公布的初治世代數據展現 75% 緩解率與 15.1 個月中位緩解持續時間，突破過往 HER2 突變缺乏高效一線口服 TKI 的瓶頸，並藉由配對 ctDNA 定序為克服標靶獲得性抗藥奠定分子基礎。",
+            "cta": "後續觀察：活動性腦轉移世代（Cohort G）顱內療效數據與具體 ctDNA 抗藥突變譜"
+          }
+        ]
+      }
     }
   ]
 }
