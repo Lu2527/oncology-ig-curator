@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T08:37:28.316743+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "免疫長期存活",
+      "source_name": "肺癌重點期刊",
+      "source_url": "https://doi.org/10.1016/j.jtho.2026.106256",
+      "original_title": "First-Line Pembrolizumab Plus Chemotherapy in Metastatic Non‒Small-Cell Lung Cancer: 8-Year Survival Outcomes in the Phase 3 KEYNOTE-189 and KEYNOTE-407 Studies.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【KEYNOTE-189 與 KEYNOTE-407 八年追蹤：晚期非小細胞肺癌第一線免疫合併化療之長期存活解析】\n\n發表於國際肺癌研究協會（IASLC / WCLC）官方旗艦期刊《Journal of Thoracic Oncology》之最新第三期臨床試驗長期分析，公布了 KEYNOTE-189（轉移性非鱗狀非小細胞肺癌，共 616 例）與 KEYNOTE-407（轉移性鱗狀非小細胞肺癌，共 559 例）中位追蹤達 8 年以上之存活評估。研究比較第一線 Pembrolizumab（每三週 200 mg，最多 35 個療程）合併化學治療相較於安慰劑合併化療之長期效益，並針對轉入延伸試驗 KEYNOTE-587 之患者進行整體存活期（OS）、修正無惡化存活期（modified PFS）與肺癌特異性存活率（LCSS）追蹤。\n\n■ 研究核心發現：\n1. 雙組織型驗證：涵蓋 616 例非鱗狀與 559 例鱗狀轉移性非小細胞肺癌（NSCLC）患者，確立跨組織學亞型第一線免疫合併化療之長期觀察架構。\n2. 長期延伸追蹤：在完成原試驗後轉入 KEYNOTE-587 延伸研究的患者中，免疫合併化療組比例達 7.1% 與 6.1%，顯著高於單純化療組的 1.9% 與 2.7%。\n3. 再治療與終點：試驗設計允許符合條件之惡化患者接受第二療程 Pembrolizumab，並納入事後肺癌特異性存活率（LCSS）以精準區分腫瘤相關死亡風險。\n\n■ 臨床轉譯與研究展望：\n長達 8 年以上的追蹤數據證實，部分轉移性非小細胞肺癌患者在接受固定週期 PD-1 抑制劑合併化療後可獲得持久的長期存活高原期，為晚期肺癌邁向慢性病化管理與免疫再挑戰策略奠定高證據等級基礎。\n\n■ 資料來源 (References)：\n1. Garassino MC, Paz-Ares L, Novello S, Gadgeel SM, Hu J, Sugawara S, et al. First-Line Pembrolizumab Plus Chemotherapy in Metastatic Non‒Small-Cell Lung Cancer: 8-Year Survival Outcomes in the Phase 3 KEYNOTE-189 and KEYNOTE-407 Studies. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer. 2026. https://doi.org/10.1016/j.jtho.2026.106256\n2. 肺癌重點期刊. First-Line Pembrolizumab Plus Chemotherapy in Metastatic Non‒Small-Cell Lung Cancer: 8-Year Survival Outcomes in the Phase 3 KEYNOTE-189 and KEYNOTE-407 Studies.. https://doi.org/10.1016/j.jtho.2026.106256\n\n#非小細胞肺癌 #NSCLC #免疫治療 #Pembrolizumab #KEYNOTE189 #KEYNOTE407 #臨床三期試驗 #腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "IASLC 旗艦期刊三期更新",
+          "headline": "晚期非小細胞肺癌\n第一線免疫合併化療\n長達八年存活追蹤解析",
+          "subheadline": "KEYNOTE-189 與 KEYNOTE-407 第三期試驗長期延伸結果",
+          "meta_badge": "研究設計：兩項大型多中心隨機對照三期試驗",
+          "footer": "資料來源：Garassino et al. Journal of thoracic oncology : official "
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "試驗設計",
+          "headline": "固定療程與延伸追蹤架構\n如何評估晚期肺癌長期預後？",
+          "points": [
+            "雙向亞型涵蓋：分別納入轉移性非鱗狀與鱗狀非小細胞肺癌初治患者，隨機分派至免疫合併化療或單純化療",
+            "固定週期給藥：設定每三週一次最多三十五個療程之 PD-1 抑制劑治療，並允許特定患者進行第二療程再治療",
+            "特異存活評估：除主要終點整體存活期與修正無惡化存活期外，增設事後肺癌特異性存活率以排除非癌競爭死因"
+          ],
+          "footer": "資料來源：Garassino et al. Journal of thoracic oncology : official "
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "中位追蹤逾八年之隊列特徵\n與延伸試驗轉入比例為何？",
+          "points": [
+            "非鱗狀癌隊列：KEYNOTE-189 共納入 616 例患者，免疫合併組轉入延伸追蹤比例達 7.1%，高於對照組之 1.9%",
+            "鱗狀肺癌隊列：KEYNOTE-407 共納入 559 例患者，免疫合併組共有 34 例（6.1%）進入長期延伸試驗持續存活觀察",
+            "對照轉入差異：兩項三期試驗之單純化療組僅分別有 12 例（1.9%）與 15 例（2.7%）患者得以轉入長期延伸追蹤階段"
+          ],
+          "footer": "資料來源：Garassino et al. Journal of thoracic oncology : official "
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "確立晚期肺癌免疫化療\n跨越八年門檻之長期存活效益",
+          "summary": "KEYNOTE-189 與 KEYNOTE-407 的八年長期追蹤確立了第一線 PD-1 抑制劑合併化療在轉移性非小細胞肺癌的持久效益。顯著較高比例的免疫組患者得以進入長期延伸試驗，印證固定療程免疫治療誘導長效抗腫瘤免疫記憶之臨床潛力。",
+          "cta": "後續觀察：完成三十五個療程後長期存活者之分子特徵與第二療程免疫再挑戰反應率",
+          "footer": "資料來源：Garassino et al. Journal of thoracic oncology : official "
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "KRAS標靶治療",
+      "source_name": "肺癌重點期刊",
+      "source_url": "https://doi.org/10.1016/j.jtho.2026.106323",
+      "original_title": "Phase II ETOP ADEPPT trial: Adagrasib in patients with pretreated KRASG12C-mutant NSCLC who are elderly or have a poor performance status.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【ETOP ADEPPT 第二期臨床試驗：Adagrasib 用於高齡或體能狀態較差之 KRAS G12C 突變非小細胞肺癌】\n\n發表於 IASLC 官方期刊《Journal of Thoracic Oncology》的前瞻性第二期 ETOP 22-22 ADEPPT 試驗，探討選擇性 KRAS G12C 抑制劑 Adagrasib（600 mg 每日兩次）在既往接受過治療、且屬於高齡（≥70 歲，ECOG 體能狀態 0-1）或體能狀態較差（≥18 歲，ECOG 體能狀態 2）之 KRAS G12C 突變非小細胞肺癌（NSCLC）患者的療效與安全性。過往關鍵試驗多排除 ECOG-PS 2 或高齡脆弱族群，本研究填補了真實世界高比例特殊族群之實證缺口。\n\n■ 研究核心發現：\n1. 雙平行組設計：試驗設立平行單臂隊列 A（70 歲以上且 ECOG-PS 0-1，納入 32 例）與隊列 B（18 歲以上且 ECOG-PS 2，納入 34 例），主要終點為 12 週確認客觀緩解率（ORR）。\n2. 基線臨床特徵：兩隊列高達 97% 具吸菸史，肺腺癌佔比分別為 100% 與 91%，且基線合併腦部轉移病灶之比例分別達 16% 與 32%。\n3. 高齡隊列達標：在中位追蹤 16.8 與 18.5 個月後，高齡隊列 A 確認客觀緩解率達 31%（共 10 例確認緩解），成功達成預設主要統計終點。\n\n■ 臨床轉譯與研究展望：\nKRAS G12C 突變約佔肺腺癌的 10% 至 15%，ADEPPT 試驗證實高齡經治患者接受標準劑量 Adagrasib 仍具備穩定腫瘤緩解活性，後續針對 ECOG-PS 2 脆弱族群之耐受性與生活品質（QoL）分析將進一步優化臨床給藥策略。\n\n■ 資料來源 (References)：\n1. Naidoo J, Lindsay CR, Vervita K, Massuti B, Ribi K, Metro G, et al. Phase II ETOP ADEPPT trial: Adagrasib in patients with pretreated KRASG12C-mutant NSCLC who are elderly or have a poor performance status. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer. 2026. https://doi.org/10.1016/j.jtho.2026.106323\n2. 肺癌重點期刊. Phase II ETOP ADEPPT trial: Adagrasib in patients with pretreated KRASG12C-mutant NSCLC who are elderly or have a poor performance status.. https://doi.org/10.1016/j.jtho.2026.106323\n\n#KRASG12C #Adagrasib #非小細胞肺癌 #標靶治療 #高齡腫瘤學 #臨床二期試驗 #精準醫療",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "IASLC 期刊二期臨床研究",
+          "headline": "高齡與體能受限肺癌患者\n接受 KRAS G12C 標靶治療\n高齡組緩解率達 31%",
+          "subheadline": "ETOP 22-22 ADEPPT 試驗解析 Adagrasib 經治臨床效益",
+          "meta_badge": "研究焦點：高齡或 ECOG-PS 2 之 KRAS 突變肺癌",
+          "footer": "資料來源：Naidoo et al. Journal of thoracic oncology : official pub"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "研究設計",
+          "headline": "針對臨床試驗常排除之脆弱族群\n如何設計前瞻性療效評估？",
+          "points": [
+            "突變背景定位：針對佔肺腺癌約 10% 至 15% 之 KRAS G12C 突變經治患者，填補特殊族群標靶治療數據空白",
+            "雙隊列平行組：隊列 A 納入 70 歲以上體能良好者，隊列 B 則專門收錄 18 歲以上但 ECOG 體能狀態為 2 之患者",
+            "嚴格統計終點：給予每日兩次 600 mg Adagrasib，以第十二週經 RECIST v1.1 確認之客觀緩解率為主要終點"
+          ],
+          "footer": "資料來源：Naidoo et al. Journal of thoracic oncology : official pub"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "高吸菸史與腦轉移基線特徵下\n高齡隊列之腫瘤緩解表現如何？",
+          "points": [
+            "真實基線結構：隊列 A 與 B 分別收錄 32 與 34 例患者，高達 97% 具吸菸史，基線腦病灶比例為 16% 與 32%",
+            "追蹤時間充足：兩組中位追蹤時間分別達 16.8 個月與 18.5 個月，同步評估無惡化存活期、整體存活期與生活品質",
+            "高齡療效達標：高齡隊列 A 達成主要研究終點，確認客觀緩解率為 31%（10 例確認緩解），證實標靶抗腫瘤活性"
+          ],
+          "footer": "資料來源：Naidoo et al. Journal of thoracic oncology : official pub"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "拓展 KRAS G12C 抑制劑\n於高齡脆弱肺癌族群之實證基礎",
+          "summary": "ETOP ADEPPT 試驗突破傳統臨床試驗收案限制，前瞻性驗證 Adagrasib 在 70 歲以上經治 KRAS G12C 突變非小細胞肺癌患者具備 31% 確認客觀緩解率，為高齡與合併腦轉移等高風險族群提供可靠的精準標靶實證。",
+          "cta": "後續觀察：ECOG 體能狀態 2 隊列之完整存活數據、劑量調整比例與生活品質指標",
+          "footer": "資料來源：Naidoo et al. Journal of thoracic oncology : official pub"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "放療免疫協同",
+      "source_name": "肺癌臨床試驗",
+      "source_url": "https://doi.org/10.1016/j.lungcan.2026.109668",
+      "original_title": "Phase I and early phase II study of enhancing immune checkpoint inhibitor efficacy using a Mycobacterium tuberculosis extract combined with radiation therapy in non-small cell lung cancer patients: NEJ046A.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【NEJ046A 臨床試驗：結核分枝桿菌萃取物 Z-100 合併放射治療逆轉非小細胞肺癌免疫抗藥性之探索】\n\n發表於《Lung Cancer》的第一/早期二期前瞻性臨床試驗 NEJ046A，探討在免疫檢查點抑制劑（ICIs）治療惡化後之晚期非小細胞肺癌（NSCLC）患者中，持續原 ICI 治療並加入結核分枝桿菌青山株（Mycobacterium tuberculosis Aoyama strain）肽聚醣萃取物 Z-100 與姑息性放射治療（RT）之安全性與免疫調節效應。臨床前研究顯示，Z-100 可促進 CD8+ T 細胞浸潤至腫瘤微環境，有望與放療產生協同遠隔抗腫瘤反應。\n\n■ 核心作用機制：\n1. 先天免疫激活：Z-100 富含分枝桿菌肽聚醣成分，在動物模型中證實可重塑腫瘤微環境並誘導 CD8+ 毒殺型 T 細胞向腫瘤組織浸潤。\n2. 放療抗原釋放：針對入組前 3 個月內對 ICI 產生疾病惡化之患者，在維持原免疫藥物同時給予總劑量約 30 Gy（3 Gy × 10 次）之姑息性放療與每週兩次皮下注射 Z-100。\n3. 遠隔病灶評估：研究獨立評估照射野以外之可測量病灶腫瘤反應（遠隔效應），並以安全性、免疫相關不良事件（irAEs）及 9 個月無惡化存活率作為核心觀察指標。\n\n■ 臨床轉譯與研究展望：\n本研究共納入 24 例晚期非小細胞肺癌患者（其中 23 例 ECOG 0-1 接受治療），嘗試以病原體衍生免疫佐劑結合局部放療克服獲得性免疫抗藥性，為 ICI 失敗後的免疫微環境重編程提供創新聯合策略。\n\n■ 資料來源 (References)：\n1. Mouri A, Sugisaka J, Miura Y, Nakagawa T, Kisohara A, Wakui H, et al. Phase I and early phase II study of enhancing immune checkpoint inhibitor efficacy using a Mycobacterium tuberculosis extract combined with radiation therapy in non-small cell lung cancer patients: NEJ046A. Lung cancer (Amsterdam, Netherlands). 2026. https://doi.org/10.1016/j.lungcan.2026.109668\n2. 肺癌臨床試驗. Phase I and early phase II study of enhancing immune checkpoint inhibitor efficacy using a Mycobacterium tuberculosis extract combined with radiation therapy in non-small cell lung cancer patients: NEJ046A.. https://doi.org/10.1016/j.lungcan.2026.109668\n\n#非小細胞肺癌 #免疫抗藥性 #放射免疫治療 #腫瘤微環境 #遠隔效應 #臨床試驗 #Z100",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "第一至二期臨床試驗",
+          "headline": "結核菌萃取物合併放療\n重塑免疫微環境以逆轉\n晚期肺癌免疫治療抗藥性",
+          "subheadline": "NEJ046A 試驗探索 Z-100 聯合放療與持續免疫檢查點抑制劑策略",
+          "meta_badge": "研究對象：免疫治療三個月內惡化之晚期 NSCLC",
+          "footer": "資料來源：Mouri et al. Lung cancer (Amsterdam, Netherlands) (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "分枝桿菌肽聚醣結合局部放療\n如何啟動全身性抗腫瘤免疫？",
+          "points": [
+            "肽聚醣佐劑：Z-100 萃取自結核分枝桿菌青山株，含豐富肽聚醣結構，能喚醒先天免疫並連結適應性抗癌反應",
+            "T 細胞浸潤：體內實驗證實 Z-100 之抗腫瘤活性主要由促進 CD8+ 毒殺型 T 細胞浸潤至腫瘤實質所介導",
+            "遠隔協同設計：給予 30 Gy 分十次姑息性放療釋放腫瘤抗原，搭配每週兩次皮下注射 Z-100 並持續原免疫治療"
+          ],
+          "footer": "資料來源：Mouri et al. Lung cancer (Amsterdam, Netherlands) (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "試驗架構",
+          "headline": "針對近期免疫惡化之肺癌隊列\n如何嚴謹驗證遠隔反應與安全性？",
+          "points": [
+            "抗藥收案標準：精準鎖定既往接受免疫檢查點抑制劑且於入組前三個月內確認疾病惡化之晚期非小細胞肺癌患者",
+            "照射野外評估：全試驗共招募 24 例並由 23 例 ECOG 0-1 患者接受治療，獨立評估放射照射野以外之可測量病灶",
+            "雙重核心終點：以治療安全性、免疫相關不良事件（irAEs）發生特徵以及九個月無惡化存活率作為主要臨床終點"
+          ],
+          "footer": "資料來源：Mouri et al. Lung cancer (Amsterdam, Netherlands) (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "結合病原體免疫佐劑與放療\n開拓克服免疫抗藥性之新路徑",
+          "summary": "面對晚期非小細胞肺癌對免疫檢查點抑制劑產生獲得性抗藥性的臨床瓶頸，NEJ046A 試驗將感染病原體免疫調節概念轉譯至人體試驗，透過 Z-100 促進 CD8+ T 細胞浸潤並結合局部放療評估遠隔病灶控制，展現低侵入性免疫增敏潛力。",
+          "cta": "後續觀察：照射野外遠隔客觀緩解率數據、外周與腫瘤 CD8+ T 細胞動態變化指標",
+          "footer": "資料來源：Mouri et al. Lung cancer (Amsterdam, Netherlands) (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "腫瘤代謝抗壓",
+      "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+      "source_url": "https://doi.org/10.1158/2159-8290.CD-26-0326",
+      "original_title": "SIK suppression links PKA activation and STK11 loss in a shared stress-resilience program.",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【AACR 旗艦期刊突破：揭示 KRAS 驅動胰臟癌中 PKA 活化與 STK11 缺失匯聚於 SIK 抑制之共同抗壓致癌機制】\n\n發表於美國癌症研究協會（AACR）官方旗艦期刊《Cancer Discovery》的重磅基礎腫瘤學研究，結合全基因體 CRISPR 篩選、磷酸化蛋白質體學、轉錄體學與代謝體學分析，在小鼠與人類胰臟癌模型中解開了 KRAS 突變腫瘤常見伴隨突變——蛋白激酶 A（PKA）活化與抑癌基因 STK11/LKB1 缺失的核心協同致癌迴路。研究發現兩者在促進腫瘤生長上具有功能上位性（Functional epistasis），皆收斂於鹽誘導激酶（SIK）受到抑制之抗壓狀態。\n\n■ 核心作用機制：\n1. 匯聚 SIK 關閉態：PKA 活化與 STK11 缺失在 KRAS 驅動壓力下共同導致 SIK 活性受抑（SIK-off state），藉此維持氧化還原穩態、保護細胞膜完整性並減弱細胞週期檢查點阻滯。\n2. 非典型壓力轉錄：SIK 抑制會進一步活化轉錄共活化因子 CRTC2，在不依賴典型整合壓力反應（ISR）途徑下促進 ATF4 累積，驅動 CRTC2-ATF4 共同調控之抗壓保護性轉錄程式。\n3. 逆轉誘導氧化損傷：在動物模型體內實驗中，重新活化 SIK 可瓦解此一抗壓保護狀態，直接觸發腫瘤細胞劇烈氧化損傷並顯著抑制胰臟腫瘤生長。\n\n■ 臨床轉譯與研究展望：\nSTK11 缺失不僅常見於胰臟癌，亦是 KRAS 突變肺癌免疫與標靶抗藥的關鍵惡性亞型；本研究確立「SIK-CRTC2-ATF4 軸」為共同代謝脆弱點，為開發靶向該抗壓迴路之新型小分子療法提供明確分子藍圖。\n\n■ 資料來源 (References)：\n1. Kato H, Wan J, Kondo H, Gritti I, Albertelli L, Kattel P, et al. SIK suppression links PKA activation and STK11 loss in a shared stress-resilience program. Cancer discovery (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2159-8290.CD-26-0326\n2. AACR (美國癌症研究協會) / Cancer Discovery. SIK suppression links PKA activation and STK11 loss in a shared stress-resilience program.. https://doi.org/10.1158/2159-8290.CD-26-0326\n\n#AACR #CancerDiscovery #胰臟癌 #KRAS #STK11 #腫瘤代謝 #分子腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 旗艦期刊機制突破",
+          "headline": "解開 KRAS 驅動胰臟癌\nPKA 活化與 STK11 缺失\n共同抗壓存活之核心開關",
+          "subheadline": "多體學與全基因體 CRISPR 篩選揭示 SIK-CRTC2-ATF4 致癌迴路",
+          "meta_badge": "AACR 研究焦點：KRAS 突變胰臟癌抗壓機制",
+          "footer": "資料來源：Kato et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "PKA 活化與 STK11 缺失\n如何協助 KRAS 突變癌細胞抗壓？",
+          "points": [
+            "上位匯聚效應：兩大常見伴隨變異在生長上呈現功能上位性，共同收斂於抑制鹽誘導激酶之 SIK 關閉狀態",
+            "非典型轉錄軸：SIK 抑制促使 CRTC2 活化，繞過典型整合壓力反應直接累積 ATF4，啟動壓力保護基因轉錄",
+            "多重生理防護：此抗壓狀態可維持癌細胞氧化還原穩態、保存細胞膜結構完整性，並削弱細胞週期檢查點監控"
+          ],
+          "footer": "資料來源：Kato et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "實驗驗證",
+          "headline": "整合多體學與體內重活化實驗\n如何驗證此一致癌脆弱點？",
+          "points": [
+            "全基因體篩選：整合人類與小鼠胰臟癌模型之全基因體 CRISPR 篩選，搭配磷酸化蛋白質體與代謝體全面解析",
+            "繞過典型途徑：分子驗證確認 ATF4 之累積不依賴傳統整合壓力反應（ISR），而是由 CRTC2-ATF4 協同共調控",
+            "體內抑瘤驗證：於活體動物模型中重新激活 SIK 可打破抗壓穩態，誘發致命性氧化損傷並顯著抑制腫瘤生長"
+          ],
+          "footer": "資料來源：Kato et al. AACR / Cancer discovery (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "鎖定 SIK-CRTC2-ATF4 軸\n破解 STK11 缺失腫瘤代謝韌性",
+          "summary": "本研究發表於 AACR《Cancer Discovery》，首次釐清 PKA 活化與 STK11/LKB1 缺失在 KRAS 突變胰臟癌中透過抑制 SIK 匯聚出共同抗壓狀態，並揭示獨立於典型 ISR 的 CRTC2-ATF4 轉錄機制，為極難治癒之共突變腫瘤找出可逆轉的氧化脆弱點。",
+          "cta": "後續觀察：靶向 CRTC2-ATF4 交互作用或重活化 SIK 藥物於 KRAS/STK11 共突變癌種之轉譯開發",
+          "footer": "資料來源：Kato et al. AACR / Cancer discovery (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "單細胞預後模型",
+      "source_name": "National Cancer Institute (NCI)",
+      "source_url": "https://www.cancer.gov/news-events/press-releases/2026/ai-predicts-cancer-survival",
+      "original_title": "NIH-funded AI model predicts cancer survival from single-cell tumor data",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【AACR《Cancer Discovery》與 NCI 報導：scSurvival 單細胞人工智慧模型精準預測癌症存活並定位高風險細胞亞群】\n\n由美國國家衛生研究院（NIH）資助、奧勒岡健康與科學大學（OHSU）等團隊開發並發表於 AACR 旗艦期刊《Cancer Discovery》的計算腫瘤學研究，推出名為「scSurvival」之新型機器學習分析框架。該工具專為單細胞解析度（Single-cell resolution）之大規模臨床腫瘤數據設計，不僅能預測癌症患者之整體存活預後，更能直接從異質性極高的腫瘤組織中揪出驅動不良預後的特定高風險細胞亞群。\n\n■ 研究核心發現：\n1. 單細胞級解析：突破傳統整體組織定序（Bulk sequencing）將數百萬細胞訊號平均化的限制，scSurvival 以機器學習架構直接處理單細胞層級之龐大轉錄特徵。\n2. 臨床隊列驗證：研究團隊在超過 150 例臨床癌症患者之真實單細胞腫瘤數據集上完成模型測試，展現穩健的跨患者存活風險分層能力。\n3. 因果亞群定位：模型不僅輸出患者層級的存活風險評估，更能將高死亡風險直接連結至特定惡性或微環境細胞群體，提供預後背後的細胞學解釋。\n\n■ 臨床轉譯與研究展望：\n誠如美國國家癌症研究所（NCI）所指出，能同時回答「誰屬於高風險」與「哪些細胞導致高風險」的評估工具，將有助於在高度異質性難治癌症中發掘潛在抗藥亞群與新型細胞特異性治療標靶。\n\n■ 資料來源 (References)：\n1. Ren T, Zhao F, Chen C, Zhou L, Wu LY, Mills GB, et al. scSurvival: Single-Cell Survival Analysis of Clinical Cancer Cohort Data at Cellular Resolution. Cancer Discovery. 2026. https://doi.org/10.1158/2159-8290.cd-25-0965\n2. National Cancer Institute (NCI). NIH-funded AI model predicts cancer survival from single-cell tumor data. https://www.cancer.gov/news-events/press-releases/2026/ai-predicts-cancer-survival\n\n#AACR #NCI #單細胞定序 #人工智慧 #計算腫瘤學 #預後模型 #腫瘤異質性",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "AACR 期刊與 NCI 重點研究",
+          "headline": "單細胞機器學習預後模型\n跨越百例臨床腫瘤隊列\n精準揪出致死高風險細胞",
+          "subheadline": "scSurvival 框架實現細胞解析度之癌症存活預測與惡性亞群定位",
+          "meta_badge": "AACR / NCI 焦點：超過 150 例臨床單細胞驗證",
+          "footer": "資料來源：Ren et al. Cancer Discovery (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "演算法機制",
+          "headline": "單細胞機器學習框架 scSurvival\n如何突破傳統組織定序盲區？",
+          "points": [
+            "克服訊號平均：突破傳統大塊組織分析掩蓋少數惡性細胞的限制，於單細胞解析度下解析大規模臨床腫瘤異質性",
+            "雙向關聯建模：透過專屬機器學習框架橋接微觀單細胞基因表現圖譜與巨觀患者臨床存活時間之非線性統計關聯",
+            "解釋性風險歸因：不僅計算患者整體高風險分數，更能逆向追蹤並標定出對不良預後貢獻度最高的特定腫瘤細胞群"
+          ],
+          "footer": "資料來源：Ren et al. Cancer Discovery (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床驗證",
+          "headline": "真實世界臨床癌症患者隊列中\n模型展現何種預測與轉譯價值？",
+          "points": [
+            "百例臨床測試：由 NIH 資助並於奧勒岡健康與科學大學等機構完成超過 150 例癌症患者臨床單細胞數據驗證",
+            "精準存活分層：成功於複雜臨床隊列中預測患者存活結果，證實單細胞轉錄體資訊可直接轉化為臨床預後指標",
+            "揭示致病線索：將不良存活預後具體連結至特定細胞亞群，為難治型癌症提供超越傳統病理分期之生物學風險成因"
+          ],
+          "footer": "資料來源：Ren et al. Cancer Discovery (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從巨觀患者風險分期邁向\n單細胞解析度之精準預後醫學",
+          "summary": "發表於 AACR《Cancer Discovery》的 scSurvival 模型解決了臨床存活數據難以與單細胞圖譜直接對接的方法學瓶頸。透過在逾 150 例患者中精準定位驅動惡性預後的特定細胞群，為腫瘤異質性拆解與精準標靶發現建立關鍵運算基石。",
+          "cta": "後續觀察：scSurvival 於大型前瞻性多癌種單細胞臨床試驗之抗藥亞群預測與標靶篩選應用",
+          "footer": "資料來源：Ren et al. Cancer Discovery (2026)"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
