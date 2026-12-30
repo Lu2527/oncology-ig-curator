@@ -1439,6 +1439,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-30",
+      "post_id": "post-1",
+      "picked_at": "2026-12-30T13:17:29.997Z",
+      "issue": null,
+      "post": {
+        "id": "post-1",
+        "category": "ALK 標靶治療",
+        "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+        "source_url": "https://doi.org/10.1016/j.jtho.2026.106467",
+        "original_title": "Ensartinib vs Crizotinib for Anaplastic Lymphoma Kinase-Positive Non-Small Cell Lung Cancer: Brief report of Final Overall Survival, Efficacy, and Safety Results from the Phase 3 eXalt3 Study.",
+        "theme_color": "#0F766E",
+        "accent_color": "#14B8A6",
+        "caption": "【WCLC / JTO 第三期 eXalt3 最終存活報告：Ensartinib 一線治療 ALK 陽性非小細胞肺癌中位整體存活期達 74.0 個月】\n\n發表於國際肺癌研究協會（IASLC / WCLC）官方旗艦期刊《Journal of Thoracic Oncology》之第三期 eXalt3 隨機對照臨床試驗（NCT02767804）公布最終整體存活期（Overall Survival, OS）與長期追蹤數據。該研究納入未曾接受過間變性淋巴瘤激酶（ALK）酪胺酸激酶抑制劑（TKI）治療之 ALK 陽性晚期非小細胞肺癌（NSCLC）患者，於修正意向治療（mITT）族群中按 1:1 隨機分派接受新一代 ALK 抑制劑 Ensartinib（每日一次 225 mg，n = 121）或第一代抑制劑 Crizotinib（每日兩次 250 mg，n = 126），中位追蹤時間長達 77.2 個月。\n\n■ 研究核心發現：\n1. 無惡化存活優勢：Ensartinib 組之中位無惡化存活期（PFS）顯著優於 Crizotinib 組，分別為 29.7 個月與 12.9 個月，疾病惡化或死亡風險大幅降低 53%（HR = 0.47；95% CI, 0.34–0.63）。\n2. 反應持續時間延長：在治療反應持久度方面，Ensartinib 組之中位反應持續時間（Duration of Response, DOR）達 37.45 個月，遠高於 Crizotinib 組的 13.14 個月（HR = 0.39；95% CI, 0.28–0.57）。\n3. 最終整體存活表現：截至最終數據截止日，Ensartinib 組中位整體存活期（OS）達 74.0 個月（超過 6 年），對照組 Crizotinib 為 55.7 個月（HR = 0.89；95% CI, 0.63–1.26），且長期安全性特徵與既往報告一致，未出現新的非預期毒性訊號。\n\n■ 臨床轉譯與研究展望：\neXalt3 長達逾六年的追蹤數據證實，Ensartinib 作為一線標靶治療能帶來持久的腫瘤控制與超過 74 個月的中位存活表現，為 ALK 陽性晚期非小細胞肺癌的一線精準用藥奠定堅實的長期實證基礎。\n\n■ 資料來源 (References)：\n1. Lovly CM, Wakelee H, Wang Z, Wu G, Poddubskaya E, Reck M, et al. Ensartinib vs Crizotinib for Anaplastic Lymphoma Kinase-Positive Non-Small Cell Lung Cancer: Brief report of Final Overall Survival, Efficacy, and Safety Results from the Phase 3 eXalt3 Study. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.1016/j.jtho.2026.106467\n2. WCLC (世界肺癌大會 / IASLC) / JTO. Ensartinib vs Crizotinib for Anaplastic Lymphoma Kinase-Positive Non-Small Cell Lung Cancer: Brief report of Final Overall Survival, Efficacy, and Safety Results from the Phase 3 eXalt3 Study.. https://doi.org/10.1016/j.jtho.2026.106467\n\n#非小細胞肺癌 #ALK陽性肺癌 #Ensartinib #eXalt3 #WCLC #標靶治療 #精準腫瘤學",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "WCLC 臨床三期最終更新",
+            "headline": "Ensartinib 一線治療\nALK 陽性非小細胞肺癌\n中位存活期達 74 個月",
+            "footer": "資料來源：Lovly et al. WCLC / Journal of thoracic oncology : offici",
+            "subheadline": "eXalt3 第三期試驗逾六年長期追蹤之最終整體存活與療效解析",
+            "meta_badge": "研究設計：eXalt3 多中心隨機對照三期試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "試驗設計",
+            "headline": "新一代 ALK 抑制劑一線治療\n如何驗證長期腫瘤控制效益？",
+            "footer": "資料來源：Lovly et al. WCLC / Journal of thoracic oncology : offici",
+            "points": [
+              "受試者分組：納入未曾接受 ALK-TKI 治療之 ALK 陽性晚期非小細胞肺癌患者進行一比一隨機分派",
+              "給藥方案對照：修正意向治療族群分別接受每日一次 Ensartinib 225 mg 或每日兩次 Crizotinib",
+              "長期追蹤終點：中位追蹤時間長達 77.2 個月，全面評估最終整體存活期、無惡化存活期與安全性"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "臨床數據",
+            "headline": "長達逾六年追蹤數據揭示\n顯著無惡化存活與持久反應優勢",
+            "footer": "資料來源：Lovly et al. WCLC / Journal of thoracic oncology : offici",
+            "points": [
+              "無惡化存活期：Ensartinib 組中位 PFS 達 29.7 個月，相較對照組 12.9 個月降低 53% 惡化風險",
+              "反應持續時間：中位 DOR 高達 37.45 個月，顯著優於 Crizotinib 組之 13.14 個月（HR 為 0.39）",
+              "最終整體存活：Ensartinib 組中位 OS 達 74.0 個月，對照組為 55.7 個月，長期安全性表現穩定"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "晚期 ALK 陽性肺癌邁入\n逾六年長期存活慢病化時代",
+            "footer": "資料來源：Lovly et al. WCLC / Journal of thoracic oncology : offici",
+            "summary": "eXalt3 最終分析確立了 Ensartinib 在一線 ALK 陽性非小細胞肺癌的長期臨床價值，不僅將無惡化存活期推升至近 30 個月，更實現中位整體存活期突破 6 年的里程碑，且長期給藥耐受性維持穩定。",
+            "cta": "後續觀察：一線次世代 ALK-TKI 治療後之獲得性抗藥突變譜與後線接續治療策略"
+          }
+        ]
+      }
     }
   ]
 }
