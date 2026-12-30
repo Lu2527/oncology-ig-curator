@@ -1499,6 +1499,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-30",
+      "post_id": "post-3",
+      "picked_at": "2026-12-30T13:21:18.223Z",
+      "issue": null,
+      "post": {
+        "id": "post-3",
+        "category": "奈米微胞化療免疫",
+        "source_name": "肺癌臨床試驗",
+        "source_url": "https://doi.org/10.1186/s12916-026-05281-1",
+        "original_title": "Nanoparticle polymeric micellar paclitaxel (pm-Pac), platinum, and sintilimab as first-line treatment for advanced or metastatic non-squamous non-small cell lung cancer: a phase II study.",
+        "theme_color": "#6D28D9",
+        "accent_color": "#8B5CF6",
+        "caption": "【晚期非鱗狀非小細胞肺癌一線二期試驗：奈米聚合物微胞紫杉醇（pm-Pac）聯合鉑類與 Sintilimab 之劑量遞增與維持策略】\n\n發表於《BMC Medicine》的一項單臂第二期臨床試驗（NCT05782426），評估新型奈米聚合物微胞紫杉醇（Nanoparticle Polymeric Micellar Paclitaxel, pm-Pac）聯合卡鉑（Carboplatin）與抗 PD-1 抑制劑 Sintilimab，作為未曾接受治療之第 IIIB 至 IV 期晚期或轉移性非鱗狀非小細胞肺癌（Non-Squamous NSCLC）一線治療之安全性導入與臨床療效。\n\n■ 核心作用機制：\n1. 奈米微胞靶向遞送：pm-Pac 為經劑型最佳化之聚合物微胞紫杉醇奈米載體，具備改良之藥物動力學特性與腫瘤組織靶向遞送能力，能在提升腫瘤內藥物濃度的同時改善傳統溶劑型紫杉醇之全身耐受性。\n2. 動態個體化劑量遞增：試驗採用嚴謹的週期劑量調整設計，第一週期給予 pm-Pac 230 mg/m²；若患者絕對嗜中性白血球 ≥ 1.0 × 10⁹/L、血小板 ≥ 80 × 10⁹/L 且無第 2 至 4 級非血液學毒性，自第二週期起遞增至 300 mg/m² 高強度劑量，合併卡鉑（AUC 5）與 Sintilimab（200 mg）每 3 週給藥共 4 至 6 週期。\n3. 雙模式長期維持設計：完成誘導期化療免疫聯合治療後，患者進入長達 2 年之維持治療階段，持續接受 Sintilimab 單藥或合併低劑量 pm-Pac（≤ 230 mg/m²）直至疾病惡化或不可耐受毒性，主要終點為客觀緩解率（ORR）。\n\n■ 臨床轉譯與研究展望：\n本研究將奈米藥物遞送系統導入一線化療免疫聯合骨幹，透過個體化耐受度導引之劑量遞增機制最大化細胞毒殺與免疫原性細胞死亡效應，為晚期非鱗狀非小細胞肺癌提供新型無溶劑紫杉醇聯合方案。\n\n■ 資料來源 (References)：\n1. Wang X, Wang L, Yu S, Liao D, Liu C, Li L, et al. Nanoparticle polymeric micellar paclitaxel (pm-Pac), platinum, and sintilimab as first-line treatment for advanced or metastatic non-squamous non-small cell lung cancer: a phase II study. BMC medicine. 2026. https://doi.org/10.1186/s12916-026-05281-1\n2. 肺癌臨床試驗. Nanoparticle polymeric micellar paclitaxel (pm-Pac), platinum, and sintilimab as first-line treatment for advanced or metastatic non-squamous non-small cell lung cancer: a phase II study.. https://doi.org/10.1186/s12916-026-05281-1\n\n#非小細胞肺癌 #奈米微胞紫杉醇 #Sintilimab #化療免疫聯合 #奈米醫學 #一線治療 #臨床二期",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "臨床二期劑型突破",
+            "headline": "奈米聚合物微胞紫杉醇\n聯合鉑類與抗 PD-1 免疫\n探索晚期肺腺癌一線新方案",
+            "footer": "資料來源：Wang et al. BMC medicine (2026)",
+            "subheadline": "pm-Pac 靶向遞送載體結合耐受度導引劑量遞增之第二期臨床設計解析",
+            "meta_badge": "研究設計：NCT05782426 單臂二期臨床試驗"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "藥物機制",
+            "headline": "奈米聚合物微胞載體技術\n如何強化一線化療免疫協同效應？",
+            "footer": "資料來源：Wang et al. BMC medicine (2026)",
+            "points": [
+              "微胞靶向遞送：利用奈米聚合物微胞包覆紫杉醇，改善藥物動力學並提升腫瘤微環境藥物富集",
+              "高劑量耐受性：突破傳統助溶劑限制，使耐受良好患者可於第二週期安全遞增至 300 mg/m²",
+              "免疫協同激活：高強度細胞毒殺促進腫瘤抗原釋放，協同卡鉑與 PD-1 抑制劑強化抗癌免疫"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "試驗架構",
+            "headline": "嚴謹血液學指標導引之\n個體化劑量遞增與兩年維持方案",
+            "footer": "資料來源：Wang et al. BMC medicine (2026)",
+            "points": [
+              "收案族群設定：納入未曾接受全身治療之第 IIIB 至 IV 期晚期或轉移性非鱗狀非小細胞肺癌",
+              "安全遞增標準：確認嗜中性球與血小板達標且無二級以上非血液毒性後，由 230 升至 300 mg/m²",
+              "長期維持設計：完成四至六週期誘導治療後，接續最長兩年之 Sintilimab 或合併微胞紫杉醇維持"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "臨床轉譯意義",
+            "headline": "從傳統細胞毒殺化療邁向\n奈米靶向載體驅動之精準免疫聯合",
+            "footer": "資料來源：Wang et al. BMC medicine (2026)",
+            "summary": "在非鱗狀非小細胞肺癌的一線免疫聯合治療中，奈米聚合物微胞紫杉醇（pm-Pac）展現了提升給藥強度與改善藥物遞送效率的雙重潛力，為無驅動基因突變患者拓展了傳統培美曲塞方案以外的新型高效聯合選擇。",
+            "cta": "後續觀察：隨機對照三期試驗中 pm-Pac 聯合免疫相較標準含鉑雙藥之長期無惡化存活數據"
+          }
+        ]
+      }
     }
   ]
 }
