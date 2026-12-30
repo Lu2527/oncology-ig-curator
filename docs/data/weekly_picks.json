@@ -1559,6 +1559,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2026-12-30",
+      "post_id": "post-4",
+      "picked_at": "2026-12-30T13:23:09.707Z",
+      "issue": null,
+      "post": {
+        "id": "post-4",
+        "category": "ADC 免疫微環境",
+        "source_name": "AACR (美國癌症研究協會) / Cancer Discovery",
+        "source_url": "https://doi.org/10.1158/2159-8290.CD-26-1448",
+        "original_title": "Immune Remodeling and Tumor-Intrinsic STING Signaling Shape Response to Trastuzumab Deruxtecan and Define Actionable Therapeutic Vulnerabilities.",
+        "theme_color": "#B45309",
+        "accent_color": "#F59E0B",
+        "caption": "【AACR / Cancer Discovery 重大機制突破：腫瘤內源性 STING 訊號與免疫微環境重塑決定 T-DXd 療效並揭示聯合免疫脆弱點】\n\n發表於美國癌症研究協會（AACR）官方旗艦期刊《Cancer Discovery》的重磅研究，結合新型免疫健全小鼠平台與超過 500 名接受第一型拓撲異構酶抑制劑抗體藥物複合體（Topoisomerase I Inhibitor-based ADCs）治療之轉移性乳癌患者臨床檢體，深入揭示 Trastuzumab deruxtecan（T-DXd）在 HER2 表現乳癌中的抗腫瘤機制遠超越單純細胞毒殺，高度仰賴腫瘤內源性 cGAS-STING 訊號傳導與免疫微環境重塑。\n\n■ 核心作用機制：\n1. 腫瘤內源性 STING 激活：T-DXd 治療能直接活化癌細胞內部之 cGAS-STING 先天免疫感測路徑；基因敲除 STING 會顯著削弱 T-DXd 抗腫瘤療效，而給予藥理學 STING 致效劑單次聯合治療即可大幅提升腫瘤消退反應。\n2. 微環境重塑與免疫記憶：T-DXd 誘導促發炎腫瘤微環境，顯著增加 T 細胞與樹突細胞浸潤、減少免疫抑制性骨髓源細胞族群，並建立仰賴 CD8+ T 細胞之持久抗腫瘤免疫記憶。\n3. 檢查點上調與臨床驗證：T-DXd 治療後會伴隨效應 T 細胞表面免疫檢查點表現上調，聯合阻斷 PD-1、TIM-3 或 LAG-3 均可顯著提高完全緩解率（Complete Responses）；臨床分析逾 500 名轉移性乳癌患者更證實，治療前腫瘤高表現 STING1 與更佳的 ADC 臨床預後顯著相關。\n\n■ 臨床轉譯與研究展望：\n此項發現翻轉了對 ADC 僅作為「靶向化療載體」的傳統認知，確立 STING1 作為預測 T-DXd 療效之潛在生物標記，並為 ADC 聯合新一代免疫檢查點抑制劑或 STING 致效劑提供直接機制實證。\n\n■ 資料來源 (References)：\n1. Steele JA, Opalenik SR, Feliciello S, Gonzalez-Ericsson PI, Sanchez V, Marshall JL, et al. Immune Remodeling and Tumor-Intrinsic STING Signaling Shape Response to Trastuzumab Deruxtecan and Define Actionable Therapeutic Vulnerabilities. Cancer discovery (AACR (美國癌症研究協會) / Cancer Discovery). 2026. https://doi.org/10.1158/2159-8290.CD-26-1448\n2. AACR (美國癌症研究協會) / Cancer Discovery. Immune Remodeling and Tumor-Intrinsic STING Signaling Shape Response to Trastuzumab Deruxtecan and Define Actionable Therapeutic Vulnerabilities.. https://doi.org/10.1158/2159-8290.CD-26-1448\n\n#乳癌 #HER2乳癌 #TDXd #抗體藥物複合體 #STING路徑 #AACR #腫瘤微環境",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "AACR 轉譯機制重大突破",
+            "headline": "T-DXd 活化腫瘤 STING\n重塑乳癌促發炎免疫微環境\n逾五百例臨床檢體驗證預後",
+            "footer": "資料來源：Steele et al. AACR / Cancer discovery (2026)",
+            "subheadline": "抗體藥物複合體超越細胞毒殺之先天免疫機制與雙重免疫聯合策略解析",
+            "meta_badge": "研究焦點：HER2 表現乳癌 ADC 免疫重塑機制"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "分子機制",
+            "headline": "T-DXd 如何透過內源性訊號\n將冷腫瘤轉化為持久免疫記憶？",
+            "footer": "資料來源：Steele et al. AACR / Cancer discovery (2026)",
+            "points": [
+              "STING 路徑啟動：拓撲異構酶抑制劑彈頭誘發腫瘤內源性 cGAS-STING 活化，敲除該基因即削弱療效",
+              "微環境去抑制化：促進樹突細胞與 T 細胞大量浸潤，同時削減免疫抑制性骨髓細胞並建立 CD8+ 記憶",
+              "代償檢查點阻斷：治療後效應 T 細胞上調檢查點，聯合 PD-1、TIM-3 或 LAG-3 阻斷可提升完全緩解"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "實驗與臨床",
+            "headline": "跨物種平台與逾五百例乳癌世代\n雙重確立 STING1 臨床轉譯價值",
+            "footer": "資料來源：Steele et al. AACR / Cancer discovery (2026)",
+            "points": [
+              "臨床世代驗證：分析逾 500 名接受拓撲異構酶 I 型 ADC 治療之轉移性乳癌患者，高 STING1 預後更佳",
+              "致效劑協同效應：於免疫健全小鼠模型中，單次聯合藥理學 STING 致效劑即可顯著增強 T-DXd 腫瘤反應",
+              "新穎聯合標靶：除傳統 PD-1 外，首度證實靶向 TIM-3 與 LAG-3 能有效克服 T-DXd 誘導之免疫耗竭"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "學術意義與展望",
+            "headline": "抗體藥物複合體典範轉移：\n從靶向細胞毒殺邁向精準免疫增敏",
+            "footer": "資料來源：Steele et al. AACR / Cancer discovery (2026)",
+            "summary": "本研究揭示 T-DXd 的卓越臨床療效部分源自腫瘤內源性 STING 驅動之適應性免疫反應；以治療前腫瘤 STING1 表現量進行患者分層，並理性設計 ADC 聯合 LAG-3、TIM-3 或 STING 致效劑，將是克服後天抗藥性的關鍵方向。",
+            "cta": "後續觀察：T-DXd 聯合次世代免疫檢查點抑制劑或腫瘤靶向 STING 致效劑之早期臨床試驗表現"
+          }
+        ]
+      }
     }
   ]
 }
