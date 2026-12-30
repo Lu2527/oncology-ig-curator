@@ -40,6 +40,8 @@ FALLBACK_MODELS = [
     "gemini-2.5-flash",
 ]
 
+MIN_POSTS = 5  # 每日須產出的貼文數
+
 
 class BillingError(RuntimeError):
     """專案層級的計費/額度錯誤（HTTP 402），換任何模型都無效。"""
@@ -294,7 +296,19 @@ def call_claude(candidates: list, today_str: str) -> dict:
     raise RuntimeError(f"所有 Claude 模型嘗試皆失敗，最後錯誤：{last_err}")
 
 
-def call_gemini(candidates: list, today_str: str) -> dict:
+def describe_gemini_response(result: dict) -> str:
+    """摘要 Gemini 的原始回應，失敗時寫入執行紀錄以便查原因"""
+    cand = (result.get("candidates") or [{}])[0]
+    parts = (cand.get("content") or {}).get("parts") or []
+    text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+    return (
+        f"finishReason={cand.get('finishReason')}, promptFeedback={result.get('promptFeedback')}, "
+        f"usage={result.get('usageMetadata')}, 回應長度={len(text)}, 開頭={text[:300]!r}"
+    )
+
+
+def call_gemini(candidates: list, today_str: str, articles: list) -> dict:
+    """依序嘗試各模型，直到取得至少 MIN_POSTS 則有效貼文；全部不足時回傳有效貼文最多的一次"""
     user_content = (
         f"今日日期：{today_str}\n"
         f"以下為今日抓取並附帶原文頁面摘錄與驗證出處之國際醫藥網站癌症研究候選清單：\n"
@@ -313,6 +327,7 @@ def call_gemini(candidates: list, today_str: str) -> dict:
     }
     body_bytes = json.dumps(payload).encode("utf-8")
     last_err = None
+    best, best_count = None, 0
 
     # 依序嘗試主力模型與備援模型（解決免費額度 429 或尖峰時段 503 Overloaded 導致中斷的問題）
     models_to_try = []
@@ -326,6 +341,7 @@ def call_gemini(candidates: list, today_str: str) -> dict:
             f"{model_name}:generateContent?key={GEMINI_API_KEY}"
         )
         for attempt in range(1, 3):
+            result = None
             try:
                 print(f"🤖 呼叫 Gemini 模型：{model_name} (第 {attempt} 次嘗試)...")
                 req = urllib.request.Request(
@@ -348,7 +364,14 @@ def call_gemini(candidates: list, today_str: str) -> dict:
                 if text.startswith("```"):
                     text = re.sub(r"^```(?:json)?\s*", "", text)
                     text = re.sub(r"\s*```$", "", text)
-                return json.loads(text.strip())
+                curated = json.loads(text.strip())
+                # 回應格式正確但貼文不足（例如空清單）也視為失敗，重試或換下一個模型
+                count = len(pick_valid_posts(curated, articles))
+                if count >= MIN_POSTS:
+                    return curated
+                if count > best_count:
+                    best, best_count = curated, count
+                raise ValueError(f"有效貼文僅 {count} 則，未達 {MIN_POSTS} 則標準")
             except urllib.error.HTTPError as he:
                 err_body = ""
                 try:
@@ -359,6 +382,8 @@ def call_gemini(candidates: list, today_str: str) -> dict:
                 print(f"[WARN] {last_err}")
                 if he.code == 402:
                     # 預付額度用完是整個專案的問題，換模型或重試都沒有用
+                    if best:
+                        return best
                     raise BillingError(last_err)
                 if he.code in (400, 403, 404):
                     # 模型不存在 / Key 無效：重試無意義，直接換下一個模型
@@ -367,8 +392,13 @@ def call_gemini(candidates: list, today_str: str) -> dict:
             except Exception as exc:
                 last_err = f"{type(exc).__name__} on {model_name}: {exc}"
                 print(f"[WARN] {last_err}")
+                if isinstance(result, dict):
+                    print(f"[WARN] Gemini 回應摘要：{describe_gemini_response(result)}")
                 time.sleep(3 * attempt)
 
+    if best:
+        print(f"ℹ️ 所有 Gemini 模型皆未達 {MIN_POSTS} 則，採用有效貼文最多的一次（{best_count} 則）")
+        return best
     raise RuntimeError(f"所有 Gemini 模型嘗試皆失敗，最後錯誤：{last_err}")
 
 
@@ -468,6 +498,27 @@ def assemble_post(raw: dict, article: dict, n: int) -> dict:
         "caption": caption,
         "slides": slides,
     }
+
+
+def pick_valid_posts(result: dict, articles: list) -> list:
+    """取出編號有效、不重複且格式完整的貼文，回傳 (raw, article) 清單"""
+    picked, used = [], set()
+    for raw in result.get("posts") or []:
+        idx = raw.get("source_index")
+        if not isinstance(idx, int):
+            continue
+        # 相容 1-based 與 0-based 索引
+        if idx not in range(len(articles)) and (idx - 1) in range(len(articles)):
+            idx = idx - 1
+        if idx in used or idx not in range(len(articles)):
+            continue
+        try:
+            assemble_post(raw, articles[idx], 1)  # 先確認格式完整
+            picked.append((raw, articles[idx]))
+            used.add(idx)
+        except Exception as exc:
+            print(f"[WARN] 略過一則格式不符的貼文：{exc}")
+    return picked
 
 
 def write_outputs(base_dir: str, data: dict):
@@ -605,30 +656,15 @@ if __name__ == "__main__":
             except Exception as claude_err:
                 if GEMINI_API_KEY:
                     print(f"[WARN] Claude 編譯失敗（{claude_err}），自動無縫降級切換至 Gemini ({GEMINI_MODEL}) 繼續執行...")
-                    result = call_gemini(candidates, today_str)
+                    result = call_gemini(candidates, today_str, articles)
                 else:
                     raise claude_err
         elif GEMINI_API_KEY:
             print(f"✨ 偵測到 Google AI Studio API Key，使用 Gemini ({GEMINI_MODEL}) 進行編譯")
-            result = call_gemini(candidates, today_str)
+            result = call_gemini(candidates, today_str, articles)
         else:
             raise RuntimeError("未提供任何有效的 API Key (ANTHROPIC_API_KEY 或 GEMINI_API_KEY)")
-        picked, used = [], set()
-        for raw in result.get("posts", []):
-            idx = raw.get("source_index")
-            if not isinstance(idx, int):
-                continue
-            # 相容 1-based 與 0-based 索引
-            if idx not in range(len(articles)) and (idx - 1) in range(len(articles)):
-                idx = idx - 1
-            if idx in used or idx not in range(len(articles)):
-                continue
-            try:
-                assemble_post(raw, articles[idx], 1)  # 先確認格式完整
-                picked.append((raw, articles[idx]))
-                used.add(idx)
-            except Exception as exc:
-                print(f"[WARN] 略過一則格式不符的貼文：{exc}")
+        picked = pick_valid_posts(result, articles)
         picked = mix_by_cancer(picked, 5, LUNG_TARGET, get_article=lambda x: x[1])
         posts = [assemble_post(raw, art, n) for n, (raw, art) in enumerate(picked, 1)]
 
