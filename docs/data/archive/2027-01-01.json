@@ -1,0 +1,282 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T05:52:13.448361+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "ALK標靶治療",
+      "source_name": "肺癌臨床試驗",
+      "source_url": "https://doi.org/10.1016/j.lungcan.2026.109737",
+      "original_title": "Final analysis of a phase III randomized study of first-line ceritinib versus chemotherapy in advanced ALK-positive non-squamous non-small cell lung cancer (ASCEND-4).",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【ASCEND-4 第三期臨床試驗最終分析：一線 Ceritinib 治療晚期 ALK 陽性非小細胞肺癌中位整體存活期逾五年】\n\n發表於《Lung Cancer》之全球多中心第三期隨機對照臨床試驗 ASCEND-4 公布超過 9 年中位追蹤期的最終存活分析。該研究納入 376 名未曾接受全身性治療的晚期間變性淋巴瘤激酶（ALK）陽性非鱗狀非小細胞肺癌（NSCLC）成人患者，隨機分配接受一線二代 ALK 酪胺酸激酶抑制劑（TKI）Ceritinib（每日 750 mg，共 189 人）或標準含鉑化學治療（共 187 人），並允許化療組於疾病確認惡化（PD）後跨組轉換（Crossover）接受 Ceritinib 治療。\n\n■ 研究核心發現：\n1. 無惡化存活期顯著延長：一線使用 Ceritinib 組之中位無惡化存活期（PFS）達 16.8 個月（95% CI: 13.5–22.8），顯著優於標準化療組的 7.2 個月（95% CI: 5.8–9.7），疾病惡化或死亡相對風險降低達 44%（HR: 0.56；95% CI: 0.44–0.71）。\n2. 整體存活期跨越五年門檻：在允許化療組惡化後跨組轉換的設計下，一線 Ceritinib 組之中位整體存活期（OS）仍高達 62.9 個月（95% CI: 44.2–77.6），較化療組的 40.7 個月（95% CI: 28.5–54.5）顯著延長，死亡風險相對降低 24%（HR: 0.76；95% CI: 0.59–0.99；單尾 p = 0.02）。\n3. 超長期追蹤確立一線效益：在長達 9 年以上的追蹤尺度下，研究證實即使後續存在跨組救援治療，於第一線即刻導入高活性 ALK 標靶藥物仍能轉化為具統計顯著性的長期存活優勢。\n\n■ 臨床轉譯與研究展望：\nASCEND-4 最終數據完整勾勒出 ALK 陽性晚期非小細胞肺癌接受一線標靶治療的長期自然病程基準，為後續次世代 ALK 抑制劑之序列治療策略與長期存活比較建立關鍵參照指標。\n\n■ 資料來源 (References)：\n1. Planchard D, Wolf J, Geater SL, Orlov S, Cortinovis D, Yu CJ, et al. Final analysis of a phase III randomized study of first-line ceritinib versus chemotherapy in advanced ALK-positive non-squamous non-small cell lung cancer (ASCEND-4). Lung cancer (Amsterdam, Netherlands). 2026. https://doi.org/10.1016/j.lungcan.2026.109737\n2. 肺癌臨床試驗. Final analysis of a phase III randomized study of first-line ceritinib versus chemotherapy in advanced ALK-positive non-squamous non-small cell lung cancer (ASCEND-4).. https://doi.org/10.1016/j.lungcan.2026.109737\n\n#非小細胞肺癌 #ALK陽性肺癌 #Ceritinib #ASCEND4 #標靶治療 #臨床三期試驗",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "臨床三期最終分析",
+          "headline": "一線 Ceritinib 治療\nALK 陽性晚期肺癌\n中位存活期達 62.9 個月",
+          "subheadline": "ASCEND-4 隨機對照試驗逾九年長期追蹤之無惡化與整體存活數據解析",
+          "meta_badge": "研究設計：多中心隨機對照第三期臨床試驗",
+          "footer": "資料來源：Planchard et al. Lung cancer (Amsterdam, Netherlands) (20"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "試驗設計",
+          "headline": "長達九年以上追蹤期\n如何驗證一線 ALK 標靶長期效益？",
+          "points": [
+            "受試者族群：納入 376 名未接受過治療之晚期 ALK 陽性非鱗狀非小細胞肺癌成人患者進行隨機分組",
+            "治療與跨組：比較一線 Ceritinib 750 mg 與標準化療，允許化療組確認惡化後跨組轉換至標靶組",
+            "惡化後給藥：研究設計允許患者在出現疾病惡化後，若經評估仍具臨床獲益可持續接受原標靶治療"
+          ],
+          "footer": "資料來源：Planchard et al. Lung cancer (Amsterdam, Netherlands) (20"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "即使允許化療惡化後跨組\n一線標靶仍展現顯著存活優勢",
+          "points": [
+            "無惡化存活：中位 PFS 為 16.8 對 7.2 個月，一線標靶降低疾病惡化或死亡風險達 44%（HR 0.56）",
+            "整體存活期：中位 OS 達 62.9 對 40.7 個月，超越五年大關並降低死亡相對風險 24%（HR 0.76）",
+            "統計顯著性：在逾 9 年中位追蹤下，整體存活期風險比之 95% 信賴區間為 0.59 至 0.99（單尾 p=0.02）"
+          ],
+          "footer": "資料來源：Planchard et al. Lung cancer (Amsterdam, Netherlands) (20"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "確立晚期 ALK 陽性肺癌\n逾五年長期存活之臨床基準",
+          "summary": "ASCEND-4 最終結果證實，晚期 ALK 陽性非鱗狀非小細胞肺癌於第一線優先使用二代 ALK 抑制劑 Ceritinib，即使對照組後續可跨組接受標靶救援，一線給藥仍能帶來超過五年的中位整體存活期與顯著風險降幅。",
+          "cta": "後續觀察：不同世代 ALK 抑制劑一線應用與抗藥性突變序列接力治療之超長期存活表現",
+          "footer": "資料來源：Planchard et al. Lung cancer (Amsterdam, Netherlands) (20"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "腫瘤免疫分型",
+      "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+      "source_url": "https://doi.org/10.1016/j.jtho.2026.106477",
+      "original_title": "Immune-based classification of limited-stage Small Cell Lung Cancer identifies a patient subgroup with Tertiary Lymphoid Structures and better prognosis.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【WCLC / IASLC 旗艦期刊《JTO》發表：侷限期小細胞肺癌多體學免疫分型鑑定出「三級淋巴結構」高預後亞群】\n\n由世界肺癌大會（WCLC / IASLC）官方期刊《Journal of Thoracic Oncology》（JTO）發表之最新研究，針對長期缺乏可重複且具免疫反應預測價值分型的小細胞肺癌（SCLC），進行整合性多體學與空間免疫微環境解析。研究團隊對 117 例接受手術切除之侷限期原發性小細胞肺癌腫瘤檢體，結合轉錄體定序分析（Transcriptomic profiling）、免疫表現型鑑定（Immunophenotyping）與空間分布評估，建立獨立於傳統神經內分泌特徵之外的免疫分子分類系統。\n\n■ 核心作用機制：\n1. 雙向免疫微環境分群：非監督式聚類分析顯示，絕大多數 SCLC 腫瘤可獨立於神經內分泌表型，劃分為免疫景觀截然不同的兩大亞群；其中高免疫原性亞群展現豐富的 T 細胞、B 細胞與記憶淋巴球浸潤。\n2. 顯著整體存活期差異：相較於高免疫原性亞群，低免疫原性亞群患者面臨顯著較差的整體存活期（OS），其死亡風險比高達 4.9 倍（HR = 4.9；95% CI: 1.9–13；p < 0.001）。\n3. 三級淋巴結構與趨化軸活化：研究首次於 SCLC 證實三級淋巴結構（Tertiary Lymphoid Structures, TLS）的存在與預後價值，揭示其與 CXCL13/CXCR5 趨化因子訊號軸活化密切相關，並成功開發出可量化相關微環境特徵之 RNA 基礎 TLS 評分系統。\n\n■ 臨床轉譯與研究展望：\n此項多體學研究突破以往僅依賴轉錄因子與神經內分泌特徵的 SCLC 分類框架，證實局部抗腫瘤體液與細胞免疫協同結構在侷限期小細胞肺癌中的關鍵角色，為篩選免疫治療潛在獲益族群提供新穎生物標記。\n\n■ 資料來源 (References)：\n1. Núñez-Buiza Á, Gracia JM, Garrido-Martín EM, Nadeem W, Rosado A, Gómez-Sánchez D, et al. Immune-based classification of limited-stage Small Cell Lung Cancer identifies a patient subgroup with Tertiary Lymphoid Structures and better prognosis. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.1016/j.jtho.2026.106477\n2. WCLC (世界肺癌大會 / IASLC) / JTO. Immune-based classification of limited-stage Small Cell Lung Cancer identifies a patient subgroup with Tertiary Lymphoid Structures and better prognosis.. https://doi.org/10.1016/j.jtho.2026.106477\n\n#小細胞肺癌 #WCLC #三級淋巴結構 #腫瘤微環境 #多體學分析 #免疫生物標記",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "WCLC 腫瘤免疫研究",
+          "headline": "侷限期小細胞肺癌分型\n鑑定三級淋巴結構亞群\n顯著區辨逾四倍死亡風險",
+          "subheadline": "117 例手術切除原發腫瘤之整合轉錄體與空間免疫微環境多體學解析",
+          "meta_badge": "WCLC / JTO：小細胞肺癌免疫分子分型",
+          "footer": "資料來源：Núñez-Buiza et al. WCLC / Journal of thoracic oncology : "
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "獨立於神經內分泌表型之外\n小細胞肺癌如何形成抗腫瘤免疫微環境？",
+          "points": [
+            "多體學整合：對 117 例切除之原發 SCLC 檢體執行轉錄體分析、免疫表型鑑定與空間分布評估",
+            "淋巴球浸潤：高免疫原性亞群展現大量 T 細胞、B 細胞與記憶淋巴球浸潤，不受神經內分泌特徵限制",
+            "趨化軸驅動：三級淋巴結構（TLS）之形成與 CXCL13/CXCR5 趨化訊號軸活化具高度分子關聯"
+          ],
+          "footer": "資料來源：Núñez-Buiza et al. WCLC / Journal of thoracic oncology : "
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "研究數據",
+          "headline": "高免疫原性與三級淋巴結構\n如何轉化為臨床存活預後指標？",
+          "points": [
+            "存活風險比：低免疫原性亞群相較於高免疫原性亞群，整體死亡風險顯著升高（HR = 4.9，p < 0.001）",
+            "首次跨癌驗證：首度於小細胞肺癌中系統性證實三級淋巴結構（TLS）與良好臨床預後之正向關聯",
+            "轉錄體評分：成功建立以 RNA 為基礎之 TLS 量化評分模型，精準捕捉腫瘤內 TLS 相關免疫特徵"
+          ],
+          "footer": "資料來源：Núñez-Buiza et al. WCLC / Journal of thoracic oncology : "
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從神經內分泌傳統分型\n邁向空間免疫結構精準預測",
+          "summary": "本研究透過 117 例手術切除檢體揭示侷限期小細胞肺癌截然不同的雙向免疫微環境，首次確立三級淋巴結構與 CXCL13/CXCR5 軸在 SCLC 的預後價值，並提供具臨床轉譯潛力的 RNA 量化評分工具。",
+          "cta": "後續觀察：RNA 基礎之 TLS 評分於小細胞肺癌免疫檢查點抑制劑治療反應預測之前瞻性驗證",
+          "footer": "資料來源：Núñez-Buiza et al. WCLC / Journal of thoracic oncology : "
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "支持性腫瘤學",
+      "source_name": "肺癌臨床試驗",
+      "source_url": "https://doi.org/10.1016/j.jtocrr.2026.101099",
+      "original_title": "Limb Cryocompression and Chemotherapy-Induced Peripheral Neuropathy During Carboplatin-Taxane Immunochemotherapy in Advanced NSCLC: A Prospective Multicenter Study.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【晚期非小細胞肺癌一線免疫合併紫杉醇類化療：前瞻性多中心研究評估肢體冷凍加壓預防周邊神經病變】\n\n發表於《JTO Clinical and Research Reports》之前瞻性多中心先導臨床研究，探討肢體冷凍加壓療法（Limb cryocompression）於晚期非小細胞肺癌（NSCLC）患者接受第一線卡鉑合併紫杉醇類（Carboplatin-taxane）化學免疫治療期間，對於預防化療引起之周邊神經病變（CIPN）的可行性、順從性與安全性。該研究原設計為單臂第二期試驗，因收案緩慢提前結束並以先導研究形式報告 24 名日本晚期 NSCLC 患者（中位年齡 70.5 歲）之追蹤數據。\n\n■ 研究核心發現：\n1. 圍輸注期冷凍加壓方案：受試者中 13 人接受 Paclitaxel、11 人接受 nab-Paclitaxel 合併卡鉑與免疫治療；肢體冷凍加壓自首次化療輸注前 15 分鐘開始施用，持續至最後一次輸注結束後 15 分鐘。\n2. 周邊神經病變發生率剖析：主要終點為 24 週內或預設追蹤終止事件前記錄之任何級別感覺或運動型 CIPN；結果顯示共 16 名患者發生任何級別 CIPN（66.7%；95% CI: 44.7%–84.4%）。\n3. 中重度神經毒性控制與治療維持：第 2 級以上（Grade ≥2）具臨床顯著影響之 CIPN 僅發生於 2 名患者（8.3%；95% CI: 1.0%–27.0%），且全體受試者中無任何患者因周邊神經病變而需要停用紫杉醇類化療藥物。\n\n■ 臨床轉譯與研究展望：\n在高齡晚期肺癌患者接受一線紫杉醇類免疫化學治療時，累積性神經毒性常限制治療強度；本研究提供前瞻性安全性與第 2 級以上神經病變發生率基準，為後續改良非藥物物理防護醫材與隨機對照試驗奠定實證基礎。\n\n■ 資料來源 (References)：\n1. Hibino M, Ota T, Takoi H, Higa H, Watanabe S, Kamada R, et al. Limb Cryocompression and Chemotherapy-Induced Peripheral Neuropathy During Carboplatin-Taxane Immunochemotherapy in Advanced NSCLC: A Prospective Multicenter Study. JTO clinical and research reports. 2027. https://doi.org/10.1016/j.jtocrr.2026.101099\n2. 肺癌臨床試驗. Limb Cryocompression and Chemotherapy-Induced Peripheral Neuropathy During Carboplatin-Taxane Immunochemotherapy in Advanced NSCLC: A Prospective Multicenter Study.. https://doi.org/10.1016/j.jtocrr.2026.101099\n\n#非小細胞肺癌 #免疫化學治療 #周邊神經病變 #CIPN #冷凍加壓療法 #支持性照護",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "前瞻性多中心研究",
+          "headline": "肢體冷凍加壓輔助防護\n晚期肺癌紫杉醇免疫化療\n二級以上神經病變僅 8.3%",
+          "subheadline": "卡鉑合併紫杉醇類一線免疫化療期間預防化療周邊神經病變之先導臨床評估",
+          "meta_badge": "研究設計：前瞻性多中心單臂第二期先導試驗",
+          "footer": "資料來源：Hibino et al. JTO clinical and research reports (2027)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "介入設計",
+          "headline": "針對紫杉醇類神經毒性\n前瞻性物理冷凍加壓如何執行？",
+          "points": [
+            "研究族群：納入 24 名中位年齡 70.5 歲、接受一線卡鉑與紫杉醇類免疫化療之晚期 NSCLC 患者",
+            "處方組成：包含 13 例使用傳統紫杉醇（Paclitaxel）與 11 例白蛋白結合型紫杉醇（nab-Paclitaxel）",
+            "施用時程：於首次化療藥物輸注前 15 分鐘啟動肢體冷凍加壓，並持續維持至輸注結束後 15 分鐘"
+          ],
+          "footer": "資料來源：Hibino et al. JTO clinical and research reports (2027)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "二十四週追蹤期內\n周邊神經病變發生率與治療維持表現",
+          "points": [
+            "整體發生率：於 24 週評估期內，任何級別感覺或運動型 CIPN 發生率為 66.7%（共 16 名患者）",
+            "中重度毒性：第 2 級或以上之臨床顯著 CIPN 僅出現於 2 名受試者，發生率控制在 8.3%",
+            "療程完整性：全數 24 名受試者於研究期間皆未因周邊神經病變惡化而中斷或停用紫杉醇類藥物"
+          ],
+          "footer": "資料來源：Hibino et al. JTO clinical and research reports (2027)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "維持一線免疫化療劑量強度\n探索非藥物神經保護新策略",
+          "summary": "本研究提供晚期非小細胞肺癌接受卡鉑與紫杉醇類免疫化療併用肢體冷凍加壓的首批前瞻性多中心數據，儘管輕微神經症狀仍常見，但第 2 級以上神經毒性比例低且零停藥率顯示其潛在臨床保護價值。",
+          "cta": "後續觀察：擴大樣本數之隨機對照試驗以確認冷凍加壓對降低中重度 CIPN 之獨立療效",
+          "footer": "資料來源：Hibino et al. JTO clinical and research reports (2027)"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "ROS1精準標靶",
+      "source_name": "肺癌重點期刊",
+      "source_url": "https://doi.org/10.1056/NEJMoa2511031",
+      "original_title": "Zidesamtinib in Previously Treated",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【《NEJM》發表註冊性一／二期臨床試驗：高選擇性次世代抑制劑 Zidesamtinib 突破經治 ROS1 融合陽性固態腫瘤抗藥瓶頸】\n\n發表於《The New England Journal of Medicine》（NEJM）之國際多中心註冊性第一／二期臨床試驗，評估新型次世代 ROS1 酪胺酸激酶抑制劑（TKI）Zidesamtinib 於晚期 ROS1 融合陽性固態腫瘤（Solid tumors）患者之療效與安全性。Zidesamtinib 在臨床前研究中展現針對多種 ROS1 融合蛋白及頑固抗藥性突變（包含最常見的溶劑前沿突變 ROS1 G2032R）之抑制活性，同時具備優異中樞神經系統穿透力，並對原肌球蛋白受體激酶（TRK）具備高選擇性以減少神經毒性。\n\n■ 研究核心發現：\n1. 高比例重度經治族群：在中位追蹤 16.8 個月下，共 118 名曾接受過 1 至 4 線 ROS1 TKI 治療的患者納入療效評估（其中 49% 曾接受過 Lorlatinib、Repotrectinib 或 Taletrectinib 等後線高活性抑制劑，53% 曾接受過化療）。\n2. 跨線別客觀緩解表現：於每日 100 mg 第二期建議劑量下，全體 118 名經治患者之客觀緩解率（ORR）達 47%（95% CI: 37%–56%）；而在先前僅接受過一代標靶 Crizotinib 或 Entrectinib 治療的 56 名患者（46% 曾受過化療）中，客觀緩解率更提升至 54%（95% CI: 40%–67%）。\n3. 克服抗藥突變與脫靶毒性設計：藉由高選擇性避開 TRK 抑制並鎖定 G2032R 等抗藥構型與腦轉移病灶，為多線標靶治療失敗後的 ROS1 融合陽性患者提供明確腫瘤縮小效益。\n\n■ 臨床轉譯與研究展望：\n此項發表於《NEJM》的註冊性試驗顯示，即使在近半數已使用過次世代 TKI 的重度經治族群中，Zidesamtinib 仍能誘導近五成的客觀腫瘤緩解，展現改變後線 ROS1 融合陽性腫瘤治療版圖的潛力。\n\n■ 資料來源 (References)：\n1. Drilon A, Cho BC, Lin JJ, Solomon BJ, Lin CC, de Langen AJ, et al. Zidesamtinib in Previously Treated The New England journal of medicine. 2026. https://doi.org/10.1056/NEJMoa2511031\n2. 肺癌重點期刊. Zidesamtinib in Previously Treated. https://doi.org/10.1056/NEJMoa2511031\n\n#ROS1融合 #Zidesamtinib #抗藥性突變 #G2032R #精準腫瘤學 #NEJM",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "註冊性一至二期試驗",
+          "headline": "新型標靶 Zidesamtinib\n治療經治 ROS1 融合腫瘤\n客觀緩解率最高達 54%",
+          "subheadline": "《NEJM》公布高選擇性穿透腦部且涵蓋 G2032R 抗藥突變之國際臨床數據",
+          "meta_badge": "研究焦點：晚期 ROS1 融合陽性固態腫瘤",
+          "footer": "資料來源：Drilon et al. The New England journal of medicine (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "分子機制",
+          "headline": "面對多線標靶失敗與抗藥突變\nZidesamtinib 具備哪些藥理優勢？",
+          "points": [
+            "抗藥突變覆蓋：針對多樣化 ROS1 基因融合以及關鍵抗藥性突變 ROS1 G2032R 具備強效抑制活性",
+            "高激酶選擇性：對 ROS1 具高度選擇性並避開原肌球蛋白受體激酶（TRK），旨在降低中樞脫靶副作用",
+            "腦部屏障穿透：具備良好血腦屏障穿透能力，於試驗第二期部分採用每日一次 100 mg 口服劑量"
+          ],
+          "footer": "資料來源：Drilon et al. The New England journal of medicine (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床數據",
+          "headline": "近半數曾接受次世代抑制劑治療\n重度經治族群仍展現顯著腫瘤緩解",
+          "points": [
+            "重度經治表現：118 名曾用過 1 至 4 種 ROS1 TKI 患者（49% 用過次世代藥物），ORR 達 47%",
+            "一代標靶後線：56 名先前僅接受過 Crizotinib 或 Entrectinib 治療者，客觀緩解率提升至 54%",
+            "追蹤觀察尺度：全體療效評估世代中位追蹤期達 16.8 個月，涵蓋約半數曾接受全身性化療之患者"
+          ],
+          "footer": "資料來源：Drilon et al. The New England journal of medicine (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "突破多線標靶抗藥與腦轉移瓶頸\n重塑 ROS1 融合腫瘤精準治療序列",
+          "summary": "Zidesamtinib 憑藉針對 G2032R 抗藥突變活性、腦穿透力與迴避 TRK 抑制的高選擇性設計，在《NEJM》註冊性試驗中為一代甚至次世代 TKI 失敗後的 ROS1 融合陽性患者帶來 47% 至 54% 的客觀緩解率。",
+          "cta": "後續觀察：長期緩解持續時間（DoR）、顱內客觀緩解率以及推進至前線治療之隨機對照試驗數據",
+          "footer": "資料來源：Drilon et al. The New England journal of medicine (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "高齡大腸直腸癌",
+      "source_name": "ASCO (美國臨床腫瘤學會) / JCO",
+      "source_url": "https://doi.org/10.1016/j.suronc.2026.102639",
+      "original_title": "Chemotherapy and antibody-based first-line regimens in older patients with metastatic colorectal cancer: a Bayesian network meta-analysis of randomised trials in older or unfit patients and age-defined subgroups.",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【ASCO / ESMO 實證整合網路統合分析：高齡與體能脆弱轉移性大腸直腸癌患者第一線化療與單株抗體處方比較】\n\n高齡長者占轉移性大腸直腸癌（mCRC）患者之大多數，但在標準第一線隨機臨床試驗中長期代表性不足。最新發表於《Surgical Oncology》的研究系統性檢索截至 2026 年 3 月之 PubMed、Embase、Cochrane CENTRAL 以及美國臨床腫瘤學會（ASCO）與歐洲腫瘤內科學會（ESMO）會議論文集，針對高齡（≥65、≥70 或 ≥75 歲年齡分層）或體能不適合強烈治療（Unfit）之 mCRC 第一線隨機對照試驗，執行貝氏隨機效應網路統合分析（Bayesian network meta-analysis）。\n\n■ 研究核心發現：\n1. 八大藥理處方網絡建構：研究共納入 15 項隨機臨床試驗資料來源，以 Fluoropyrimidine（氟嘧啶類）單藥化學治療作為共同參照基準，將第一線全身性治療系統性歸類為八大藥理治療類別。\n2. 雙重存活終點與嚴謹偏倚校正：整合各試驗組間之整體存活期（OS）與無惡化存活期（PFS）風險比（HR），並透過節點分割法（Node-splitting）檢驗網絡不一致性，搭配 RoB 2 工具完成偏倚風險評估。\n3. 分子未篩選族群之實證排序：考量早期與高齡專項試驗之基因檢測異質性，研究團隊嚴格限制僅在未經分子生物標記篩選（Molecularly unselected）之證據網絡內進行處方相對療效排序，並執行敏感度分析確保模型穩健性。\n\n■ 臨床轉譯與研究展望：\n此項整合 ASCO 與 ESMO 歷年隨機試驗實證的貝氏網路統合分析，彌補高齡與脆弱 mCRC 族群缺乏多臂直接比較試驗的實證缺口，為權衡單藥化療、雙藥化療與單株抗體標靶組合的臨床決策建立量化架構。\n\n■ 資料來源 (References)：\n1. Dottorini L, Colombo Zefinetti L, Ghidini A, Iaculli A, Zaniboni A, Barni S, et al. Chemotherapy and antibody-based first-line regimens in older patients with metastatic colorectal cancer: a Bayesian network meta-analysis of randomised trials in older or unfit patients and age-defined subgroups. Surgical oncology (ASCO (美國臨床腫瘤學會) / JCO). 2026. https://doi.org/10.1016/j.suronc.2026.102639\n2. ASCO (美國臨床腫瘤學會) / JCO. Chemotherapy and antibody-based first-line regimens in older patients with metastatic colorectal cancer: a Bayesian network meta-analysis of randomised trials in older or unfit patients and age-defined subgroups.. https://doi.org/10.1016/j.suronc.2026.102639\n\n#大腸直腸癌 #mCRC #老年腫瘤學 #ASCO #單株抗體 #網路統合分析",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ASCO/ESMO 實證統合",
+          "headline": "高齡轉移性大腸直腸癌\n八大一線化療與抗體類\n貝氏網路統合實證比對",
+          "subheadline": "整合 15 項高齡與脆弱族群隨機臨床試驗之無惡化與整體存活風險分析",
+          "meta_badge": "研究設計：隨機試驗貝氏隨機效應網路統合分析",
+          "footer": "資料來源：Dottorini et al. ASCO / Surgical oncology (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "評估架構",
+          "headline": "高齡與脆弱患者常遭試驗排除\n如何建構跨處方一線治療比較網絡？",
+          "points": [
+            "全面實證檢索：涵蓋四大資料庫與截至 2026 年 3 月之 ASCO 及 ESMO 會議隨機對照試驗報告",
+            "目標族群界定：納入專為高齡或體能脆弱患者設計之試驗，以及 ≥65、≥70 或 ≥75 歲預設亞組數據",
+            "藥理分類基準：以氟嘧啶類（Fluoropyrimidine）單藥化療為參照組，將一線療法劃分為八大藥理類別"
+          ],
+          "footer": "資料來源：Dottorini et al. ASCO / Surgical oncology (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "方法數據",
+          "headline": "十五項隨機臨床證據來源整合\n嚴格控管分子異質性與網絡一致性",
+          "points": [
+            "證據納入規模：最終篩選納入 15 項符合標準之隨機試驗與年齡分層彙整分析，評估 OS 與 PFS 風險比",
+            "統計品質檢驗：採用貝氏隨機效應模型，結合節點分割法（Node-splitting）評估網絡不一致性與異質性",
+            "分子分層限制：為避免基因突變狀態干擾推論，嚴格限定於分子未篩選之處方網絡內執行相對療效排序"
+          ],
+          "footer": "資料來源：Dottorini et al. ASCO / Surgical oncology (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "填補老年腫瘤學一線試驗缺口\n推進高齡大腸直腸癌實證分層治療",
+          "summary": "本研究透過貝氏網路統合分析整合 15 項涵蓋 ASCO 與 ESMO 實證之隨機試驗資料，在氟嘧啶單藥參照基準上系統性評估八類化療與單株抗體組合，為代表性不足的高齡及脆弱 mCRC 族群建立嚴謹療效比較架構。",
+          "cta": "後續觀察：結合 RAS/BRAF 與 MSI 分子分型及老年綜合評估（CGA）之前瞻性高齡專項隨機試驗",
+          "footer": "資料來源：Dottorini et al. ASCO / Surgical oncology (2026)"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
