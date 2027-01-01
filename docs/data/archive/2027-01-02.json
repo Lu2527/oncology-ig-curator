@@ -1,0 +1,282 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T06:14:48.633023+08:00",
+  "posts": [
+    {
+      "id": "post-1",
+      "selected": true,
+      "category": "空間免疫表型",
+      "source_name": "WCLC (世界肺癌大會 / IASLC) / JTO",
+      "source_url": "https://doi.org/10.1016/j.jtho.2026.106476",
+      "original_title": "Immunophenotyping via multiplex immunofluorescence is associated with immunotherapy outcomes in non-small cell lung cancer.",
+      "theme_color": "#0F766E",
+      "accent_color": "#14B8A6",
+      "caption": "【WCLC / JTO 重磅研究：多重免疫螢光空間定量 CD8+ 與 PD-1+ 密度精準預測非小細胞肺癌免疫單藥療效】\n\n發表於世界肺癌大會（WCLC / IASLC）官方旗艦期刊《Journal of Thoracic Oncology》（JTO）的最新研究，針對 547 例非小細胞肺癌（NSCLC）腫瘤檢體，採用半自動化多重免疫螢光平台（Multiplex Immunofluorescence, mIF）ImmunoProfile 定量腫瘤微環境中之 CD8、PD-1、FOXP3 與 PD-L1 空間生物標記。研究證實，在 104 例接受免疫檢查點抑制劑（ICI）單藥治療的患者中，同時具備高密度 CD8+ 與 PD-1+ 免疫細胞浸潤者展現最佳臨床獲益，客觀緩解率（ORR）達 53.8%，中位無惡化存活期（PFS）長達 23.0 個月。\n\n■ 研究核心發現：\n1. 多重螢光定量：透過 ImmunoProfile 半自動化平台同步解析 CD8、PD-1、FOXP3 與 PD-L1，發現吸菸史及第一至三期病灶與較高之 CD8+ 及 PD-1+ 細胞密度顯著相關。\n2. 免疫單藥獲益：於單用免疫治療世代中，CD8+ 與 PD-1+ 雙高表現群體之 ORR 達 53.8%（P<0.01），中位 PFS 為 23.0 個月（P<0.001），整體存活期（OS）則尚未達到中位數（P<0.001）。\n3. 獨立預後價值：經校正臨床變數、PD-L1 腫瘤比例分數（TPS）、腫瘤突變負荷（TMB）及 STK11/KEAP1/SMARCA4 共突變後，雙高表型仍為獨立保護因子（PFS HR 0.23；OS HR 0.20，皆 P<0.001）。\n\n■ 臨床轉譯與研究展望：\n傳統單一生物標記如 PD-L1 TPS 或 TMB 對肺癌免疫療效之預測力有限，且易受抗藥性共突變干擾。本研究確立半自動化 mIF 空間免疫分型在臨床病理工作流程中的可行性，能精準識別真正受惠於去化療免疫單藥策略之優勢族群。\n\n■ 資料來源 (References)：\n1. Garbo E, Alessi JV, Ricciuti B, Pecci F, Di Federico A, Aldea M, et al. Immunophenotyping via multiplex immunofluorescence is associated with immunotherapy outcomes in non-small cell lung cancer. Journal of thoracic oncology : official publication of the International Association for the Study of Lung Cancer (WCLC (世界肺癌大會 / IASLC) / JTO). 2026. https://doi.org/10.1016/j.jtho.2026.106476\n2. WCLC (世界肺癌大會 / IASLC) / JTO. Immunophenotyping via multiplex immunofluorescence is associated with immunotherapy outcomes in non-small cell lung cancer.. https://doi.org/10.1016/j.jtho.2026.106476\n\n#非小細胞肺癌 #NSCLC #WCLC #多重免疫螢光 #腫瘤微環境 #免疫檢查點抑制劑 #生物標記 #精準腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "WCLC生物標記研究",
+          "headline": "多重免疫螢光空間定型\n預測非小細胞肺癌免疫療效\n疾病惡化風險降低 77%",
+          "subheadline": "ImmunoProfile 定量 CD8+ 與 PD-1+ 細胞密度之獨立預後解析",
+          "meta_badge": "WCLC / JTO：547 例肺癌空間免疫分析",
+          "footer": "資料來源：Garbo et al. WCLC / Journal of thoracic oncology : offici"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "空間檢測機制",
+          "headline": "半自動化多重免疫螢光平台\n如何克服傳統單一標記限制？",
+          "points": [
+            "四標記同步定量：運用 ImmunoProfile 平台定量腫瘤微環境中 CD8、PD-1、FOXP3 與 PD-L1 之細胞密度",
+            "臨床病理關聯：於 547 例 NSCLC 世代中證實菸草暴露史與第一至三期期別具更高之效應 T 細胞浸潤",
+            "排除基因干擾：整合 PD-L1 TPS、TMB 與 STK11/KEAP1/SMARCA4 共突變進行多變項獨立性校正"
+          ],
+          "footer": "資料來源：Garbo et al. WCLC / Journal of thoracic oncology : offici"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "臨床預後數據",
+          "headline": "CD8+ 與 PD-1+ 雙高密度表型\n展現卓越免疫單藥存活優勢",
+          "points": [
+            "緩解率破五成：於 104 例免疫單藥治療患者中，雙高密度腫瘤之客觀緩解率達 53.8%（P<0.01）",
+            "長效疾病控制：雙高密度群體中位無惡化存活期達 23.0 個月，中位整體存活期尚未達到（P<0.001）",
+            "顯著風險下降：多變項校正後仍具獨立預測力，PFS 風險比為 0.23，OS 風險比達 0.20（P<0.001）"
+          ],
+          "footer": "資料來源：Garbo et al. WCLC / Journal of thoracic oncology : offici"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "從單一蛋白染色邁向\n多維度空間免疫微環境分型",
+          "summary": "本研究證實半自動化多重免疫螢光定量之 CD8+ 與 PD-1+ 雙高密度表型，能跨越 PD-L1、TMB 與高風險抑癌基因共突變之限制，精準篩選出對免疫單藥具長期存活獲益的非小細胞肺癌患者。",
+          "cta": "後續觀察：空間免疫表型評分於前瞻性隨機臨床試驗中指導一線去化療免疫策略之驗證數據",
+          "footer": "資料來源：Garbo et al. WCLC / Journal of thoracic oncology : offici"
+        }
+      ]
+    },
+    {
+      "id": "post-2",
+      "selected": true,
+      "category": "放化療毒性評估",
+      "source_name": "肺癌臨床試驗",
+      "source_url": "https://doi.org/10.1016/j.lungcan.2026.109746",
+      "original_title": "Associations between physician-reported acute esophagitis and physician-reported esophageal sequelae, patient-reported dysphagia, and survival after chemoradiotherapy in limited stage small cell lung cancer: a secondary analysis of a randomized phase II trial.",
+      "theme_color": "#1D4ED8",
+      "accent_color": "#3B82F6",
+      "caption": "【局限期小細胞肺癌隨機二期試驗次級分析：雙日分次胸腔放化療之急性食道炎與長期吞嚥功能縱向評估】\n\n發表於《Lung Cancer》的隨機對照第二期臨床試驗次級分析，針對局限期小細胞肺癌（LS-SCLC）接受同步放化療（Concurrent Chemoradiotherapy, CRT）之患者，深入探討雙日分次（BID）胸腔放射線治療（TRT）比較 60 Gy/40 次與 45 Gy/30 次兩種劑量方案下，急性食道炎與長期食道後遺症、患者自述吞嚥困難（PRO）及存活結局之關聯。研究共納入 170 名受試者並針對實際啟動放療之 166 名患者進行嚴謹的雙軌毒性與預後追蹤。\n\n■ 研究核心發現：\n1. 高劑量雙日放療：針對局限期小細胞肺癌標準同步放化療，於隨機二期架構下對比高劑量 60 Gy/40 次與標準 45 Gy/30 次雙日分次胸腔放療之食道耐受性差異。\n2. 雙軌毒性分級：整合放化療後 3 個月內依據 CTCAE v4.0 判定之醫師端急性食道炎分級（0-1 級無或輕度、2 級中度、≥3 級重度）與長期食道後遺症紀錄。\n3. 縱向患者自評：採用 EORTC QLQ-LC13 量表於第 0、4、8、12、16 週，以及第一年每 10 週、第二年每 3 個月密集收集患者自述吞嚥困難數據（分析世代中位年齡 65 歲，83.7% 為第三期）。\n\n■ 臨床轉譯與研究展望：\n雙日分次胸腔放療雖為局限期小細胞肺癌之實證推薦方案，卻常因臨床對重度急性食道炎的顧慮而普及率受限。本研究建立結合醫師端客觀毒性分級與長達兩年患者自述結局的評估框架，為高劑量加速分次放療的安全性管理提供關鍵依據。\n\n■ 資料來源 (References)：\n1. Grønberg M, Halvorsen TO, Killingberg KT, Grønberg BH, Aanerud M. Associations between physician-reported acute esophagitis and physician-reported esophageal sequelae, patient-reported dysphagia, and survival after chemoradiotherapy in limited stage small cell lung cancer: a secondary analysis of a randomized phase II trial. Lung cancer (Amsterdam, Netherlands). 2026. https://doi.org/10.1016/j.lungcan.2026.109746\n2. 肺癌臨床試驗. Associations between physician-reported acute esophagitis and physician-reported esophageal sequelae, patient-reported dysphagia, and survival after chemoradiotherapy in limited stage small cell lung cancer: a secondary analysis of a randomized phase II trial.. https://doi.org/10.1016/j.lungcan.2026.109746\n\n#小細胞肺癌 #SCLC #同步放化療 #胸腔放療 #急性食道炎 #患者自述結局 #隨機臨床試驗 #放射腫瘤學",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "小細胞肺癌二期研究",
+          "headline": "局限期小細胞肺癌雙日放療\n高劑量與標準分次方案對比\n縱向解析食道毒性與存活",
+          "subheadline": "60 Gy 與 45 Gy 雙日胸腔同步放化療隨機二期試驗次級分析",
+          "meta_badge": "研究設計：166 例隨機二期試驗次級分析",
+          "footer": "資料來源：Grønberg et al. Lung cancer (Amsterdam, Netherlands) (202"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "試驗評估架構",
+          "headline": "如何系統性釐清急性食道炎\n對長期吞嚥後遺症與存活之影響？",
+          "points": [
+            "隨機劑量對照：比較局限期小細胞肺癌接受 60 Gy/40 次與 45 Gy/30 次雙日分次胸腔同步放化療",
+            "客觀毒性分級：依 CTCAE v4.0 標準將放化療後三個月內急性食道炎區分為輕度、中度與三級以上重度",
+            "長期雙向追蹤：結合醫師通報晚期食道後遺症與長達兩年之 EORTC LC13 患者自述吞嚥困難動態量表"
+          ],
+          "footer": "資料來源：Grønberg et al. Lung cancer (Amsterdam, Netherlands) (202"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "世代特徵數據",
+          "headline": "高比例局部晚期患者世代\n建立高密度縱向毒性監測基準",
+          "points": [
+            "受試世代結構：共納入 170 例並分析 166 例啟動胸腔放療患者，中位年齡為 65 歲且女性佔 57.8%",
+            "腫瘤期別分布：高達 89.2% 患者體能狀態為 PS 0-1，且 83.7% 屬於局部晚期之第三期小細胞肺癌",
+            "密集時程採樣：涵蓋治療期每四週、首年每十週及次年每三個月之縱向追蹤，精準捕捉吞嚥功能演變"
+          ],
+          "footer": "資料來源：Grønberg et al. Lung cancer (Amsterdam, Netherlands) (202"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "臨床轉譯意義",
+          "headline": "整合客觀分級與患者自評\n優化雙日加速放化療臨床決策",
+          "summary": "雙日分次胸腔放化療在局限期小細胞肺癌的臨床推行長期受制於食道毒性疑慮。透過結合 CTCAE 醫師評估與 EORTC LC13 縱向患者自述結局，本研究為權衡劑量強化與長期器官功能保留奠定方法學典範。",
+          "cta": "後續觀察：雙日高劑量胸腔放化療銜接鞏固性免疫檢查點抑制劑時之食道安全性與長期存活表現",
+          "footer": "資料來源：Grønberg et al. Lung cancer (Amsterdam, Netherlands) (202"
+        }
+      ]
+    },
+    {
+      "id": "post-3",
+      "selected": true,
+      "category": "真實世界終點",
+      "source_name": "肺癌臨床試驗",
+      "source_url": "https://doi.org/10.1016/j.esmorw.2026.101199",
+      "original_title": "Operationalizing a real-world measure of disease-free survival in patients with resected non-small-cell lung cancer.",
+      "theme_color": "#6D28D9",
+      "accent_color": "#8B5CF6",
+      "caption": "【ESMO 數位與真實世界腫瘤學研究：建構可手術非小細胞肺癌術後輔助治療之真實世界無病存活期指標】\n\n發表於歐洲腫瘤內科學會（ESMO）旗下期刊《ESMO Real World Data and Digital Oncology》的最新研究，針對早期可切除之非小細胞肺癌（NSCLC）患者，利用 N-Power Medicine 多源真實世界肺癌分析資料庫，系統性評估並建立「真實世界無病存活期」（Real-World Disease-Free Survival, rwDFS）的操作型定義。研究納入 537 例接受根治性切除與術後含鉑輔助化療之第 IB 至 IIIB（N2）期患者，精準對標 KEYNOTE-091 與 IMpower010 兩大三期臨床試驗對照組，測得中位 rwDFS 為 42.5 個月。\n\n■ 研究核心發現：\n1. 對標三期試驗：研究世代嚴格篩選第 IB 至 IIIB（N2）期術後接受含鉑輔助化療之非小細胞肺癌患者，在臨床病理特徵上重現 KEYNOTE-091 與 IMpower010 對照組母群體。\n2. 終點操作定義：將 rwDFS 明確界定為自啟動術後輔助化療起，至發生腫瘤復發、第二原發惡性腫瘤或全因死亡之時間，並以 Kaplan-Meier 法估算存活分布。\n3. 量化基準數據：於 537 例多源真實世界患者世代中，中位 rwDFS 達 42.5 個月，證實由常規臨床診療紀錄推導之 rwDFS 與隨機臨床試驗定義之 DFS 具備高度可比性。\n\n■ 臨床轉譯與研究展望：\n隨著圍手術期與術後輔助免疫檢查點抑制劑廣泛進入早期肺癌臨床實務，學界亟需可重複驗證的替代終點來橋接臨床試驗與常規醫療數據。本研究確立 rwDFS 的標準化推導架構，為早期肺癌新療法的上市後療效監測提供穩健工具。\n\n■ 資料來源 (References)：\n1. Hu X, Kao YH, Pathan M, Samkari A, Arunachalam A. Operationalizing a real-world measure of disease-free survival in patients with resected non-small-cell lung cancer. ESMO real world data and digital oncology. 2027. https://doi.org/10.1016/j.esmorw.2026.101199\n2. 肺癌臨床試驗. Operationalizing a real-world measure of disease-free survival in patients with resected non-small-cell lung cancer.. https://doi.org/10.1016/j.esmorw.2026.101199\n\n#非小細胞肺癌 #早期肺癌 #ESMO #真實世界數據 #無病存活期 #術後輔助治療 #數位腫瘤學 #臨床試驗終點",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO真實世界研究",
+          "headline": "早期可切除非小細胞肺癌\n建立真實世界無病存活期標準\n中位無病存活達 42.5 個月",
+          "subheadline": "對標 KEYNOTE-091 與 IMpower010 輔助化療世代之終點驗證",
+          "meta_badge": "ESMO RWD：537 例術後肺癌世代分析",
+          "footer": "資料來源：Hu et al. ESMO real world data and digital oncology (2027"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "終點操作定義",
+          "headline": "如何將常規臨床病歷資料\n轉化為對標臨床試驗之存活終點？",
+          "points": [
+            "多源數據整合：採用 N-Power Medicine 多源真實世界肺癌分析資料庫萃取完整術後診療軌跡",
+            "母群體精準對齊：鎖定第 IB 至 IIIB（N2）期切除後接受含鉑輔助化療者，鏡像重現三期試驗對照組",
+            "複合事件界定：以輔助化療起始日為基準，涵蓋疾病復發、第二原發惡性腫瘤與死亡三大核心終點事件"
+          ],
+          "footer": "資料來源：Hu et al. ESMO real world data and digital oncology (2027"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "真實世界數據",
+          "headline": "五百餘例術後含鉑化療世代\n驗證真實世界無病存活分布特徵",
+          "points": [
+            "大樣本世代規模：共納入 537 例完成根治性手術並接受標準含鉑輔助化療之早期至局部晚期肺癌患者",
+            "中位存活基準：透過 Kaplan-Meier 存活分析估算，整體世代之中位真實世界無病存活期為 42.5 個月",
+            "跨試驗可比性：與 KEYNOTE-091 及 IMpower010 試驗定義之 DFS 分布比對展現高度一致性與可行性"
+          ],
+          "footer": "資料來源：Hu et al. ESMO real world data and digital oncology (2027"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "彌合隨機試驗與臨床實務落差\n奠定早期肺癌真實世界評估標準",
+          "summary": "無病存活期是早期非小細胞肺癌重要的整體存活替代終點。本研究成功將真實世界無病存活期標準化與操作化，使常規醫療數據能直接與大型隨機對照試驗進行跨世代校準，加速圍手術期免疫治療的真實世界效益評估。",
+          "cta": "後續觀察：應用標準化 rwDFS 架構評估術後輔助免疫治療與標靶治療於真實世界世代之長期獲益",
+          "footer": "資料來源：Hu et al. ESMO real world data and digital oncology (2027"
+        }
+      ]
+    },
+    {
+      "id": "post-4",
+      "selected": true,
+      "category": "血清自體抗體",
+      "source_name": "ESMO (歐洲腫瘤內科學會) / Annals of Oncology",
+      "source_url": "https://doi.org/10.1016/j.esmoop.2026.108954",
+      "original_title": "Baseline autoantibodies are associated with response and survival following checkpoint blockade in advanced melanoma.",
+      "theme_color": "#B45309",
+      "accent_color": "#F59E0B",
+      "caption": "【ESMO 免疫生物標記突破：治療前血清 832 種自體抗體圖譜預測晚期黑色素瘤免疫檢查點阻斷療效與存活】\n\n發表於歐洲腫瘤內科學會（ESMO）官方期刊《ESMO Open》的多中心回溯性生物標記研究，針對歐洲多家醫學中心共 166 例接受免疫檢查點抑制劑（ICIs）治療的晚期黑色素瘤患者，利用治療前基線血清檢體進行高達 832 種自體抗體（Autoantibodies, AAbs）的高通量多重微陣列分析。研究涵蓋抗 PD-1 單藥治療（101 例）與抗 CTLA-4 合併抗 PD-1 雙重免疫阻斷（65 例）兩大世代，證實基線特異性自體抗體特徵圖譜與客觀緩解率（ORR）、無惡化存活期（PFS）及整體存活期（OS）顯著相關。\n\n■ 研究核心發現：\n1. 高通量血清圖譜：針對 166 例晚期黑色素瘤治療前血清進行 832 種自體抗體多重定量，藉以反映患者全身性基礎免疫活化狀態與潛在抗腫瘤體液免疫潛能。\n2. 雙世代療效關聯：分別於抗 PD-1 單藥組（n=101）及抗 CTLA-4 合併抗 PD-1 雙免疫組（n=65）中，鑑定出與治療反應及長期存活顯著連動的獨特基線自體抗體特徵譜。\n3. 嚴謹多變項校正：透過微陣列顯著性分析與多變項 Cox 比例風險模型，在校正年齡、性別、乳酸脫氫酶（LDH）與 AJCC M 分期後，基線 AAb 圖譜仍具備獨立預後判別價值。\n\n■ 臨床轉譯與研究展望：\n轉移性黑色素瘤雖為免疫治療標竿癌種，但臨床上仍缺乏非侵入性、可於治療前精準預測單藥或雙免疫療效的血液生物標記。本研究揭示全身性體液免疫基線狀態在檢查點阻斷反應中的關鍵角色，開拓液態免疫組學分層新方向。\n\n■ 資料來源 (References)：\n1. Reschke R, Budde P, Zucht HD, Mangana J, Dummer R, Pföhler C, et al. Baseline autoantibodies are associated with response and survival following checkpoint blockade in advanced melanoma. ESMO open (ESMO (歐洲腫瘤內科學會) / Annals of Oncology). 2026. https://doi.org/10.1016/j.esmoop.2026.108954\n2. ESMO (歐洲腫瘤內科學會) / Annals of Oncology. Baseline autoantibodies are associated with response and survival following checkpoint blockade in advanced melanoma.. https://doi.org/10.1016/j.esmoop.2026.108954\n\n#黑色素瘤 #ESMO #自體抗體 #液態切片 #免疫檢查點抑制劑 #PD1 #CTLA4 #血液生物標記",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "ESMO生物標記研究",
+          "headline": "基線血清八百種自體抗體\n反映全身性基礎免疫活化態\n預測晚期黑色素瘤免疫存活",
+          "subheadline": "抗 PD-1 單藥與雙重免疫檢查點阻斷之多中心血清組學解析",
+          "meta_badge": "ESMO Open：166 例多中心血清研究",
+          "footer": "資料來源：Reschke et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "微陣列分析法",
+          "headline": "血液自體抗體圖譜如何捕捉\n免疫檢查點阻斷前之全身免疫狀態？",
+          "points": [
+            "高通量多重檢測：於治療啟動前採集基線血清，同步定量高達 832 種自體抗體之全身性體液免疫反應",
+            "雙重治療世代：涵蓋 101 例抗 PD-1 單藥治療與 65 例抗 CTLA-4 合併抗 PD-1 雙免疫治療晚期患者",
+            "臨床因子校正：整合微陣列顯著性分析與 Cox 模型，校正年齡、性別、血清 LDH 及 AJCC 遠端轉移分期"
+          ],
+          "footer": "資料來源：Reschke et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "多中心研究數據",
+          "headline": "特異性基線自體抗體特徵譜\n連動腫瘤緩解與長期存活結局",
+          "points": [
+            "跨中心臨床驗證：匯集歐洲多醫學中心共 166 例轉移性黑色素瘤患者檢體，確保生物標記之外部代表性",
+            "區辨單雙藥反應：於單藥 PD-1 阻斷與雙重檢查點阻斷兩大世代中，皆鑑定出與臨床結局顯著相關之抗體譜",
+            "全方位終點關聯：基線自體抗體表現量經多變項校正後，與客觀緩解率、無惡化存活期及整體存活期顯著連動"
+          ],
+          "footer": "資料來源：Reschke et al. ESMO / ESMO open (2026)"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "從腫瘤局部組織切片延伸至\n全身性體液免疫基線液態標記",
+          "summary": "過去免疫檢查點抑制劑生物標記多聚焦於腫瘤組織內 T 細胞與 PD-L1 表現。本研究證實治療前周邊血液中的自體抗體圖譜能敏銳反映宿主全身性免疫活性，為晚期黑色素瘤提供非侵入性的精準療效預測工具。",
+          "cta": "後續觀察：特定自體抗體組合於前瞻性世代中預測雙重免疫治療反應與免疫相關不良事件之雙向效力",
+          "footer": "資料來源：Reschke et al. ESMO / ESMO open (2026)"
+        }
+      ]
+    },
+    {
+      "id": "post-5",
+      "selected": true,
+      "category": "多體學預後模型",
+      "source_name": "SITC (癌症免疫治療學會) / JITC",
+      "source_url": "https://doi.org/10.1136/jitc-2026-016759",
+      "original_title": "Multi-omic prognostic modeling of cancer and stromal cell states across over 10,000 checkpoint blockade treatment cases.",
+      "theme_color": "#BE123C",
+      "accent_color": "#F43F5E",
+      "caption": "【SITC / JITC 萬例多體學里程碑：IRA10K 圖譜揭示跨 15 種癌症免疫治療反應之癌細胞與基質細胞狀態】\n\n發表於癌症免疫治療學會（SITC）官方旗艦期刊《Journal for Immunotherapy of Cancer》（JITC）的重磅研究，建構迄今規模最大的免疫檢查點阻斷（ICB）專屬多體學資料庫「Immunotherapy Response Atlas 10K」（IRA10K），整合橫跨 15 種癌別、超過 10,000 例接受免疫治療且具配對臨床結局之腫瘤檢體。透過泛癌種預後建模，研究團隊鑑定出由 HMGA1 與 HMGB3 標記之「HMG 高表現增殖型癌細胞狀態」預示不良預後，而「CCL19+ 纖維母細胞基質狀態」則與優良免疫治療存活顯著相關。\n\n■ 核心作用機制：\n1. 萬例多體學整合：IRA10K 匯集逾萬例 ICB 治療檢體，涵蓋 5,711 組基因體、5,738 組總體轉錄體、917 組單細胞轉錄體（共 380 萬顆單細胞）、39 組空間轉錄體及 86 組蛋白質體數據。\n2. 雙向細胞狀態：泛癌種模型揭示以 HMGA1/HMGB3 為特徵的 HMG 高增殖癌細胞狀態導致免疫治療預後惡化；反之，富含 CCL19+ 纖維母細胞之微環境基質狀態則顯著提升存活獲益。\n3. 抑制淋巴結構：機制解析證實 HMG 高增殖癌細胞狀態與三級淋巴結構（TLS）、cGAS-STING 路徑及第一型干擾素訊號呈顯著負相關，並在空間轉錄體中對應更狹小的 TLS 面積。\n\n■ 臨床轉譯與研究展望：\nIRA10K 突破過往單一癌別小樣本限制，從單細胞與空間解析度闡明癌細胞內在增殖狀態如何抑制先天免疫感測與三級淋巴結構形成，為開發靶向 HMGA1/HMGB3 或重塑 CCL19+ 基質微環境的免疫增敏策略提供全景藍圖。\n\n■ 資料來源 (References)：\n1. An J, Kang J, Choi JK. Multi-omic prognostic modeling of cancer and stromal cell states across over 10,000 checkpoint blockade treatment cases. Journal for immunotherapy of cancer (SITC (癌症免疫治療學會) / JITC). 2026. https://doi.org/10.1136/jitc-2026-016759\n2. SITC (癌症免疫治療學會) / JITC. Multi-omic prognostic modeling of cancer and stromal cell states across over 10,000 checkpoint blockade treatment cases.. https://doi.org/10.1136/jitc-2026-016759\n\n#癌症免疫治療 #SITC #多體學 #單細胞定序 #空間轉錄體 #三級淋巴結構 #cGASSTING #腫瘤微環境",
+      "slides": [
+        {
+          "slide_num": 1,
+          "type": "cover",
+          "tag": "SITC多體學研究",
+          "headline": "逾萬例泛癌免疫治療多體學\n揭示癌細胞與基質細胞狀態\n精準決定檢查點阻斷預後",
+          "subheadline": "IRA10K 跨 15 種癌症整合 380 萬顆單細胞與空間轉錄體解析",
+          "meta_badge": "SITC / JITC：逾萬例 ICB 多體學圖譜",
+          "footer": "資料來源：An et al. SITC / Journal for immunotherapy of cancer (202"
+        },
+        {
+          "slide_num": 2,
+          "type": "points",
+          "tag": "多體學圖譜",
+          "headline": "萬例免疫治療圖譜 IRA10K\n如何解構腫瘤與基質微環境互作？",
+          "points": [
+            "跨尺度數據匯流：整合跨 15 種癌症逾萬例檢體之 5,711 組基因體、5,738 組轉錄體與 86 組蛋白質體",
+            "單細胞空間解析：納入 917 例共 380 萬顆單細胞轉錄體及 39 組空間轉錄體，精準定位細胞狀態空間分布",
+            "先天免疫訊號網：系統性比對癌細胞增殖狀態對 cGAS-STING 路徑、第一型干擾素及三級淋巴結構之調控"
+          ],
+          "footer": "資料來源：An et al. SITC / Journal for immunotherapy of cancer (202"
+        },
+        {
+          "slide_num": 3,
+          "type": "points",
+          "tag": "細胞狀態關聯",
+          "headline": "HMG 高增殖癌細胞與 CCL19 基質\n呈雙向相反之免疫治療預後效應",
+          "points": [
+            "不良預後癌狀態：由 HMGA1 與 HMGB3 標記之 HMG 高表現增殖型癌細胞狀態，跨癌種顯著預測較差存活",
+            "保護性基質狀態：腫瘤微環境中富集 CCL19+ 纖維母細胞狀態者，接受免疫檢查點阻斷後展現更佳臨床預後",
+            "空間淋巴受抑：HMG 高增殖狀態顯著抑制 cGAS-STING 與干擾素訊號，並直接關聯空間上更小之 TLS 面積"
+          ],
+          "footer": "資料來源：An et al. SITC / Journal for immunotherapy of cancer (202"
+        },
+        {
+          "slide_num": 4,
+          "type": "takeaway",
+          "tag": "學術意義與展望",
+          "headline": "超越單一基因突變視角\n邁向泛癌細胞狀態與空間微環境分型",
+          "summary": "IRA10K 萬例圖譜確立了癌細胞內在 HMG 高增殖狀態與基質 CCL19+ 纖維母細胞在免疫檢查點阻斷中的核心調控地位，揭示腫瘤透過抑制 cGAS-STING 與三級淋巴結構逃避免疫攻擊的跨癌種共通機制。",
+          "cta": "後續觀察：靶向抑制 HMGA1/HMGB3 路徑或誘導三級淋巴結構生成以逆轉免疫抗藥性之轉譯研究",
+          "footer": "資料來源：An et al. SITC / Journal for immunotherapy of cancer (202"
+        }
+      ]
+    }
+  ],
+  "curation_status": "new_curation"
+}
