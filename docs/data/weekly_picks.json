@@ -1619,6 +1619,66 @@
           }
         ]
       }
+    },
+    {
+      "date": "2027-01-02",
+      "post_id": "post-3",
+      "picked_at": "2027-01-02T06:47:29.815Z",
+      "issue": null,
+      "post": {
+        "id": "post-3",
+        "category": "真實世界終點",
+        "source_name": "肺癌臨床試驗",
+        "source_url": "https://doi.org/10.1016/j.esmorw.2026.101199",
+        "original_title": "Operationalizing a real-world measure of disease-free survival in patients with resected non-small-cell lung cancer.",
+        "theme_color": "#6D28D9",
+        "accent_color": "#8B5CF6",
+        "caption": "【ESMO 數位與真實世界腫瘤學研究：建構可手術非小細胞肺癌術後輔助治療之真實世界無病存活期指標】\n\n發表於歐洲腫瘤內科學會（ESMO）旗下期刊《ESMO Real World Data and Digital Oncology》的最新研究，針對早期可切除之非小細胞肺癌（NSCLC）患者，利用 N-Power Medicine 多源真實世界肺癌分析資料庫，系統性評估並建立「真實世界無病存活期」（Real-World Disease-Free Survival, rwDFS）的操作型定義。研究納入 537 例接受根治性切除與術後含鉑輔助化療之第 IB 至 IIIB（N2）期患者，精準對標 KEYNOTE-091 與 IMpower010 兩大三期臨床試驗對照組，測得中位 rwDFS 為 42.5 個月。\n\n■ 研究核心發現：\n1. 對標三期試驗：研究世代嚴格篩選第 IB 至 IIIB（N2）期術後接受含鉑輔助化療之非小細胞肺癌患者，在臨床病理特徵上重現 KEYNOTE-091 與 IMpower010 對照組母群體。\n2. 終點操作定義：將 rwDFS 明確界定為自啟動術後輔助化療起，至發生腫瘤復發、第二原發惡性腫瘤或全因死亡之時間，並以 Kaplan-Meier 法估算存活分布。\n3. 量化基準數據：於 537 例多源真實世界患者世代中，中位 rwDFS 達 42.5 個月，證實由常規臨床診療紀錄推導之 rwDFS 與隨機臨床試驗定義之 DFS 具備高度可比性。\n\n■ 臨床轉譯與研究展望：\n隨著圍手術期與術後輔助免疫檢查點抑制劑廣泛進入早期肺癌臨床實務，學界亟需可重複驗證的替代終點來橋接臨床試驗與常規醫療數據。本研究確立 rwDFS 的標準化推導架構，為早期肺癌新療法的上市後療效監測提供穩健工具。\n\n■ 資料來源 (References)：\n1. Hu X, Kao YH, Pathan M, Samkari A, Arunachalam A. Operationalizing a real-world measure of disease-free survival in patients with resected non-small-cell lung cancer. ESMO real world data and digital oncology. 2027. https://doi.org/10.1016/j.esmorw.2026.101199\n2. 肺癌臨床試驗. Operationalizing a real-world measure of disease-free survival in patients with resected non-small-cell lung cancer.. https://doi.org/10.1016/j.esmorw.2026.101199\n\n#非小細胞肺癌 #早期肺癌 #ESMO #真實世界數據 #無病存活期 #術後輔助治療 #數位腫瘤學 #臨床試驗終點",
+        "slides": [
+          {
+            "slide_num": 1,
+            "type": "cover",
+            "tag": "ESMO真實世界研究",
+            "headline": "早期可切除非小細胞肺癌\n建立真實世界無病存活期標準\n中位無病存活達 42.5 個月",
+            "footer": "資料來源：Hu et al. ESMO real world data and digital oncology (2027",
+            "subheadline": "對標 KEYNOTE-091 與 IMpower010 輔助化療世代之終點驗證",
+            "meta_badge": "ESMO RWD：537 例術後肺癌世代分析"
+          },
+          {
+            "slide_num": 2,
+            "type": "points",
+            "tag": "終點操作定義",
+            "headline": "如何將常規臨床病歷資料\n轉化為對標臨床試驗之存活終點？",
+            "footer": "資料來源：Hu et al. ESMO real world data and digital oncology (2027",
+            "points": [
+              "多源數據整合：採用 N-Power Medicine 多源真實世界肺癌分析資料庫萃取完整術後診療軌跡",
+              "母群體精準對齊：鎖定第 IB 至 IIIB（N2）期切除後接受含鉑輔助化療者，鏡像重現三期試驗對照組",
+              "複合事件界定：以輔助化療起始日為基準，涵蓋疾病復發、第二原發惡性腫瘤與死亡三大核心終點事件"
+            ]
+          },
+          {
+            "slide_num": 3,
+            "type": "points",
+            "tag": "真實世界數據",
+            "headline": "五百餘例術後含鉑化療世代\n驗證真實世界無病存活分布特徵",
+            "footer": "資料來源：Hu et al. ESMO real world data and digital oncology (2027",
+            "points": [
+              "大樣本世代規模：共納入 537 例完成根治性手術並接受標準含鉑輔助化療之早期至局部晚期肺癌患者",
+              "中位存活基準：透過 Kaplan-Meier 存活分析估算，整體世代之中位真實世界無病存活期為 42.5 個月",
+              "跨試驗可比性：與 KEYNOTE-091 及 IMpower010 試驗定義之 DFS 分布比對展現高度一致性與可行性"
+            ]
+          },
+          {
+            "slide_num": 4,
+            "type": "takeaway",
+            "tag": "學術意義與展望",
+            "headline": "彌合隨機試驗與臨床實務落差\n奠定早期肺癌真實世界評估標準",
+            "footer": "資料來源：Hu et al. ESMO real world data and digital oncology (2027",
+            "summary": "無病存活期是早期非小細胞肺癌重要的整體存活替代終點。本研究成功將真實世界無病存活期標準化與操作化，使常規醫療數據能直接與大型隨機對照試驗進行跨世代校準，加速圍手術期免疫治療的真實世界效益評估。",
+            "cta": "後續觀察：應用標準化 rwDFS 架構評估術後輔助免疫治療與標靶治療於真實世界世代之長期獲益"
+          }
+        ]
+      }
     }
   ]
 }
